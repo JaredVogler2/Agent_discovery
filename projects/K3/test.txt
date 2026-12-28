@@ -1,0 +1,51 @@
+test accepted 12
+radii {'Raw': np.float64(1.118033988749895), 'Plane': np.float64(0.5247068909063562)}
+diversity median 0.34914207074070147
+2023-03-24 0 S lag differences 0
+2023-03-24 6 S lag differences 0
+2023-03-24 12 S lag differences 0
+2023-03-24 18 S lag differences 0
+2024-05-11 0 S lag differences 0
+2024-05-11 6 S lag differences 0
+2024-05-11 12 S lag differences 0
+2024-05-11 18 S lag differences 0
+2024-10-11 0 S lag differences 0
+2024-10-11 6 S lag differences 0
+2024-10-11 12 S lag differences 0
+2024-10-11 18 S lag differences 0
+base F Plane 149 288 7 12 100 100 300
+base F Raw 171 288 7 12 100 100 300
+base S Plane 182 288 5 12 175 175 300
+base S Raw 183 288 5 12 175 175 300
+base V Plane 125 288 8 12 25 25 300
+base V Raw 135 288 8 12 50 50 300
+filter F Plane 149 288 7 12 100 100 300
+filter F Raw 171 288 7 12 100 100 300
+filter S Plane 178 288 6 12 150 150 300
+filter S Raw 183 288 5 12 150 150 300
+filter V Plane 135 288 7 12 25 25 300
+filter V Raw 141 288 7 12 50 50 300
+gradients F Plane 284 576 18 24 0 0 600
+gradients F Raw 101 576 24 24 0 0 600
+gradients S Plane 333 576 11 24 0 0 600
+gradients S Raw 109 576 24 24 0 0 600
+gradients V Plane 261 576 16 24 0 0 600
+gradients V Raw 91 576 24 24 0 0 600
+lat F Plane 137 288 9 12 0 0 300
+lat F Raw 49 288 12 12 0 0 300
+lat S Plane 155 288 6 12 0 0 300
+lat S Raw 53 288 12 12 0 0 300
+lat V Plane 121 288 9 12 0 0 300
+lat V Raw 45 288 12 12 0 0 300
+lon F Plane 147 288 9 12 0 0 300
+lon F Raw 52 288 12 12 0 0 300
+lon S Plane 178 288 5 12 0 0 300
+lon S Raw 56 288 12 12 0 0 300
+lon V Plane 140 288 7 12 0 0 300
+lon V Raw 46 288 12 12 0 0 300
+mix F Plane 61 288 11 12 0 6 300
+mix F Raw 93 288 12 12 0 4 300
+mix S Plane 182 288 5 12 175 175 300
+mix S Raw 183 288 5 12 175 175 300
+mix V Plane 43 288 12 12 0 0 300
+mix V Raw 85 288 11 12 0 0 300

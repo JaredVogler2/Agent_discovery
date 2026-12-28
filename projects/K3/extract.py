@@ -46,11 +46,11 @@ def load(key):
         except Exception as error:
             print(day,site,retry,repr(error),flush=True)
             if retry==len(attempts)-1: raise
-            time.sleep(2**retry)
+            time.sleep(12+2**retry)
 if __name__=='__main__':
     phase=sys.argv[2] if len(sys.argv)>2 else 'all'
     days={'all':dev+test,'dev':dev,'test':test}[phase]
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=1) as pool:
         result=list(pool.map(load,product(days,sites)))
     prefix='' if phase=='all' else phase+'_'
     with open(prefix+'sources.csv','w') as f:

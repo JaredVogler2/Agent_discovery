@@ -1,0 +1,2 @@
+Raw distance squared 5 sample pair BOU-2 BOU-1 radius 1.1180339887
+Plane distance squared 201955975353595689/183384734342719331 sample pair BSL-1 FRD1 radius 0.5247068909

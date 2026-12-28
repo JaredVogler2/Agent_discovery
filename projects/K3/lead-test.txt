@@ -1,0 +1,2 @@
+raw [('correct', 175), ('false', 5), ('injected', 288), ('qualified', 175), ('recovered', 183), ('total', 300)]
+plane [('correct', 175), ('false', 5), ('injected', 288), ('qualified', 175), ('recovered', 182), ('total', 300)]
