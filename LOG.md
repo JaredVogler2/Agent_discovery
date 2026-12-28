@@ -430,3 +430,4 @@
 - W1 registered a lead comparison of shorter exposures against the joint clock method before generating fresh phases.
 - 2026-12-28 18:08 UTC • Q3 review → reviewed. Independent optimization and clean replay passed. Size-only weighting failed to reverse common leaders even after one split.
 - 2026-12-28 18:08 UTC • Q4 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 18:08 UTC • X1 scouting → testing. Registered crease repair predictions and mixed panel tests before numerical work.
