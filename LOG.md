@@ -278,3 +278,4 @@
 - 2026-12-28 16:41 UTC • Q2 scouting → testing. Registered before inspecting station coordinates. Synthetic displacements only.
 - 2026-12-28 16:42 UTC • P4 scouting → testing. Registered synthetic event order, propagation geometry, controls and clock limits.
 - 2026-12-28 16:43 UTC • P3 testing → review. Registered follow-up on the 48 eligible primary records. Lead prefix checks passed all subsets on synthetic panel.
+- 2026-12-28 16:44 UTC • Q2 testing → review. Independent circle and four-site calculations reproduce opposite ranking for unrestricted affine motion.

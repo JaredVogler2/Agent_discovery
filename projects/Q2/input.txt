@@ -1,0 +1,2 @@
+https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt 2786134 4f70093f927d7991136accc4842dfaa90823287bfd618e099435c37d922b5a99
+window_km 50 eligible_before_window 86 retained 56

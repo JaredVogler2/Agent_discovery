@@ -1,0 +1,13 @@
+design,frame,tol11,tol9,tol7,perturbed
+peak,translation,7,7,7,7
+peak,rigid,7,7,7,7
+peak,similarity,6,6,6,6
+peak,affine,5,5,5,5
+spread,translation,7,7,7,7
+spread,rigid,7,7,7,7
+spread,similarity,6,6,6,6
+spread,affine,5,5,5,5
+near,translation,7,7,7,7
+near,rigid,7,7,7,7
+near,similarity,6,6,6,6
+near,affine,5,5,5,5
