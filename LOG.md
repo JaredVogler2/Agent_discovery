@@ -398,3 +398,4 @@
 - 2026-12-28 17:48 UTC • V1 review → reviewed. Full archived replay passed. One early frame missed coverage. An induced false date resisted 56 deletions.
 - 2026-12-28 17:48 UTC • N3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:48 UTC • M3 scouting → testing. Registered extinction envelope theorem and synthetic thermal mixture comparisons.
+- 2026-12-28 17:50 UTC • L4 testing → testing. Independent checks confirm 30 exclusions of 853. Register alternative summaries on inspected data.

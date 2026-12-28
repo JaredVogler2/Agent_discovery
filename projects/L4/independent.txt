@@ -1,0 +1,1 @@
+[('days', 3350), ('excluded', 30), ('large turns', 64), ('mode changes', 505), ('possible', 853)]
