@@ -1,0 +1,3 @@
+independent lower, trial (1e-13 degrees) 35611608633064 53417409388435
+grid score minus error (1e-14) 40403380
+strict bound verified True
