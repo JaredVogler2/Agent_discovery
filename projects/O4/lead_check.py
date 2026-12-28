@@ -28,12 +28,13 @@ declines=[[sum(20*x[j]<=3*sum(x[j-4:j]) for x in g.values()) for j in range(4,54
 def pair_sum(x):
     return (sum(x)**2-sum(v*v for v in x))/2
 
-effects=[]
-for m in (11,12,13):
-    values=[[chance(k,len(g)-k,m,m-m//4) for k in row] for g,row in zip(groups.values(),declines)]
-    base=pair_sum([sum(r)/50 for r in values])
-    raw=sum(pair_sum(t) for t in zip(*values))/50
-    c=(raw-base)/comb(len(groups),2)
-    effects.append(c)
-    print(m,len(groups),float(raw/comb(len(groups),2)),float(c))
-print('ratio',float(2*effects[1]/(effects[0]+effects[2])))
+for strict in ([False,True] if sys.argv[1] in ("co","ut") else [False]):
+    effects=[]
+    for m in (11,12,13):
+        values=[[chance(k,len(g)-k,m,(3*m//4+1 if strict else m-m//4)) for k in row] for g,row in zip(groups.values(),declines)]
+        base=pair_sum([sum(r)/50 for r in values])
+        raw=sum(pair_sum(t) for t in zip(*values))/50
+        c=(raw-base)/comb(len(groups),2)
+        effects.append(c)
+        print(m,len(groups),float(raw/comb(len(groups),2)),float(c))
+    print('ratio',float(2*effects[1]/(effects[0]+effects[2])))
