@@ -114,3 +114,4 @@
 - Independent integer optimization agreed on all 62 eligible earthquake difference costs. No all-type strict reversal between uniform policies.
 - 2026-12-28 14:59 UTC • K2 testing → review. scout_a received registered protocol and histogram only.
 - Clean checkout c711f6d reproduced J1 primary, synthetic, independent and cost checks with no diff.
+- Registered K2 numerical area audit after inspecting primary mask geometry.
