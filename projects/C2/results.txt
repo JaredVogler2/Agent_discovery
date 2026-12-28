@@ -1,0 +1,14 @@
+direct checks 154 labeled schedules 934623
+lines cases states nonaligned_better ties max_gain examples 2 190 190 0 0 0 [(2, 2), (2, 3), (2, 4), (2, 5), (2, 6)]
+cap tie groups multi nonzero six_seconds max_width 20 up 169 16 16 5 3115/3718 [((5, 5), 24, '11 13', '12 12')]
+cap tie groups multi nonzero six_seconds max_width 20 down 162 23 23 8 3115/3718 [((5, 5), 24, '11 13', '12 12')]
+cap tie groups multi nonzero six_seconds max_width 12 up 66 0 0 0 0 
+cap tie groups multi nonzero six_seconds max_width 12 down 65 1 1 0 395/4356 [((7, 5), 20, '9 11', '8 12')]
+lines cases states nonaligned_better ties max_gain examples 3 1330 489114 373 869 2/5 [(2, 3, 5)]
+cap tie groups multi nonzero six_seconds max_width 20 up 1001 198 198 117 535/429 [((5, 5, 5), 36, '11 12 13', '12 12 12')]
+cap tie groups multi nonzero six_seconds max_width 20 down 910 253 253 150 535/429 [((5, 5, 5), 36, '11 12 13', '12 12 12')]
+cap tie groups multi nonzero six_seconds max_width 12 up 286 0 0 0 0 
+cap tie groups multi nonzero six_seconds max_width 12 down 275 11 11 7 85/132 [((7, 5, 5), 32, '9 11 12', '8 12 12')]
+lines cases states nonaligned_better ties max_gain examples 4 495 16631419 94 367 2/5 [(2, 2, 3, 5), (2, 3, 3, 5), (2, 3, 5, 5)]
+cap tie groups multi nonzero six_seconds max_width 10 up 495 0 0 0 0 
+cap tie groups multi nonzero six_seconds max_width 10 down 495 0 0 0 0 
