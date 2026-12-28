@@ -197,3 +197,5 @@
 - 2026-12-28 15:56 UTC • N4 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 15:56 UTC • N1 review → reviewed. Synthetic arrivals only. Verified harmonic certificates and clean replay at f436f7b.
 - 2026-12-28 15:56 UTC • H6 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 15:57 UTC • N2 review → reviewed. All 733 combinations verified. Primary model separation failed. Clean replay f436f7b passed.
+- 2026-12-28 15:57 UTC • C2 reserve → scouting. Next ranked question assigned to scout_b.
