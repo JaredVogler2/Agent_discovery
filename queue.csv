@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-G3b,1,testing,scout_b,projects/G3b/protocol.md,,Check extremal contrasts with and without hard core,3/4/4/5,Does matching pair correlations through a finite range suffice to constrain the largest empty interval of a periodic one-dimensional material?
+G3b,1,review,scout_b,projects/G3b/protocol.md,,Resolve independent verification and assess novelty,3/4/4/5,Does matching pair correlations through a finite range suffice to constrain the largest empty interval of a periodic one-dimensional material?
 H1,2,review,prior,projects/H1/protocol.md,,Resolve independent verification and assess novelty,4/3/4/4,Can aggregate rail connection counts certify missed transfers without passenger identities?
 H3,3,review,scout_a,projects/H3/replication_protocol.md,,Replicate on additional stations and cross-check first panel,4/3/4/4,Can percentile baseline uncertainty reverse heatwave duration rankings?
 G1a,4,reserve,,projects/G1/reserve.md,,Separate within-month timing bias from actual change by withholding early or late visits in complete flowering calendars and bounding centroid displacement using only observed visit dates.,4/3/4/4,Can uneven seasonal sampling reverse the sign of a species' estimated phenological shift even after correcting for monthly effort?

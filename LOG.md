@@ -74,3 +74,4 @@
 - J2 clean checkout 4fd6f2d reproduced all 24 holdout rows and verified all listed hashes without changes.
 - 2026-12-28 14:41 UTC • H3 testing → review. prior received original inputs. Registered second panel before retrieval.
 - 2026-12-28 14:41 UTC • H1 testing → review. scout_b assigned protocol and raw evidence before interpretation.
+- 2026-12-28 14:41 UTC • G3b testing → review. scout_a assigned protocol and raw evidence before interpretation.
