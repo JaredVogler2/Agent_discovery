@@ -597,3 +597,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:59 UTC • AD3 testing → review. 4920 paired probabilities agree. No Holm rejections.
 - 2026-12-28 20:01 UTC • AD3 review → reviewed. Clean replay e3083bd and workbook extraction matched. No Holm rejections. One nominal gain.
 - 2026-12-28 20:01 UTC • AF1 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 20:04 UTC • AF1 scouting → testing. Frozen before numerical tests.
