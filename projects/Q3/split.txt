@@ -1,0 +1,12 @@
+synthetic partitions passed 243
+Australia split 809/186 SOV SVO ["Gunwinyguan"] [1, 3] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/4", "31": "1/31"} ["SOV"] ["SOV"]
+Australia merge 53/17 SOV SVO ["Pama-Nyungan", "Western Daly"] [34] {"1": "1", "2": "1", "3": "2/3", "4": "1/2", "31": "2/31", "34": "1/17"} ["SOV"] ["SOV"]
+Eurasia split 13861495/988078 SOV SVO ["Hmong-Mien"] [1, 2] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/4", "6": "1/6", "10": "1/10", "11": "1/11", "13": "1/13", "21": "1/21", "28": "1/28", "61": "1/61", "89": "1/89"} ["SOV"] ["SOV"]
+Eurasia merge 13861495/988078 SOV SVO ["Ainu", "Altaic"] [29] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/4", "6": "1/6", "10": "1/10", "11": "1/11", "13": "1/13", "21": "1/21", "28": "1/28", "29": "1/29", "61": "1/61", "89": "1/89"} ["SOV"] ["SOV"]
+North America split 3743/315 SOV VSO ["Salishan"] [3, 3] {"1": "1", "2": "1", "3": "2/3", "4": "1/2", "6": "1/3", "9": "2/9", "10": "1/5", "19": "1/5", "21": "19/105"} ["SOV"] ["SOV"]
+North America merge 3743/315 SOV VSO ["Chibchan", "Muskogean"] [8] {"1": "1", "2": "1", "3": "2/3", "4": "1/2", "6": "1/3", "8": "1/4", "9": "2/9", "10": "1/5", "19": "1/5", "21": "19/105"} ["SOV"] ["SOV"]
+Papunesia split 1121/68 SOV SVO ["Austronesian"] [26, 119] {"1": "1", "2": "1/2", "3": "1/2", "4": "1/2", "5": "1/2", "10": "1/2", "26": "1/2", "68": "13/68", "119": "13/68", "145": "13/68"} ["SOV"] ["SOV"]
+Papunesia merge 19 SOV SVO ["Asmat-Kamrau Bay", "Baibai-Fas"] [3] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/3", "5": "1/3", "10": "1/3", "68": "1/3", "145": "1/3"} ["SOV"] ["SOV"]
+TNG groups [23, 23, 22] [['Chimbu-Wahgi', 'Mek', 'Boazi', 'Paniai Lakes', 'Marind-Yaqay', 'Dagan', 'Fore-Gimi', 'Guhu-Samane', 'Core Goilalan', 'Mailuan', 'East Strickland', 'Awju', 'Tairora', 'Kowan'], ['Gauwa', 'Rai Coast', 'Ok', 'Nuclear Angan', 'Finisterre', 'Dani', 'Gahuku', 'Kiwaian', 'Kalam-Kobon', 'Somahai', 'Sogeram', 'Turama-Kikorian', 'North Adelbert', 'Yareban'], ['Koiarian', 'Binanderean', 'Siane-Yagaria', 'Bosavi', 'Enga_Kewa-Huli', 'Mabuso', 'Foe', 'Gogodala', 'Ndeiram', 'Becking-Dawi', 'Huon', 'Oksapmin', 'Suki', 'Dumut']] worst after a single switch (Fraction(8, 1), '0', 'SVO')
+South America split 4055/273 SOV SVO ["Guaicuruan"] [1, 3] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/4", "5": "1/5", "7": "1/7", "11": "1/11", "13": "1/13", "14": "1/14"} ["SOV"] ["SOV"]
+South America merge 4055/273 SOV SVO ["Aymaran", "Barbacoan"] [4] {"1": "1", "2": "1/2", "3": "1/3", "4": "1/4", "5": "1/5", "7": "1/7", "11": "1/11", "13": "1/13", "14": "1/14"} ["SOV"] ["SOV"]
