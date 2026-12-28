@@ -1,0 +1,21 @@
+synthetic enumeration passed 4096
+audit {'all_rows': 7079061, 'other_carriers': 1949883, 'invalid_flags': 0, 'diversions': 12672, 'invalid_delay': 0, 'completed': 5049478, 'cancelled': 67028, 'unassigned_band': 0, 'both_flags': 0}
+primary 28 {'interior': 2, 'endpoint_tie': 0, 'reversal': 8, 'tie': 0, 'stable': 2, 'unc_rev': 6, 'unc_tie': 0, 'fail_rev': 1, 'fail_tie': 0, 'penalty_robust': 2, 'robust': 0}
+AA-AS 298 1.481657822 -4.527891184 97.80003398 0
+AS-B6 208 -2.435489068 8.658783236 90.23220869 0
+AS-NK 132 -1.43223938 2.000413458 157.6189555 0
+AS-WN 409 -0.9816986325 5.612655013 69.77809624 0
+B6-NK 639 1.391673009 -1.998743172 161.5472229 1
+DL-UA 1026 0.4033951318 -1.746227965 75.22632922 0
+DL-WN 2037 -0.5428522629 0.3125684447 241.2246905 0
+UA-WN 1922 -0.8386856545 1.324354103 148.8698178 1
+routes 2089 {'interior': 328, 'endpoint_tie': 0, 'reversal': 296, 'tie': 0, 'unc_rev': 260, 'unc_tie': 0, 'fail_rev': 52, 'fail_tie': 0, 'penalty_robust': 66, 'robust': 5}
+band 28 {'interior': 5, 'endpoint_tie': 0, 'reversal': 7, 'tie': 0, 'stable': 0, 'unc_rev': 6, 'unc_tie': 0, 'fail_rev': 1, 'fail_tie': 0, 'penalty_robust': 1, 'robust': 0}
+AA-AS 489 0.6913669738 -3.641922204 62.33815069 0
+AS-B6 331 -2.077805416 6.981957694 93.41227339 0
+AS-NK 223 -1.480544797 1.094881283 212.0665013 0
+AS-WN 930 -2.328583811 3.711051672 148.4929108 0
+B6-NK 936 2.051980027 -0.2621838827 321.6606879 0
+DL-UA 2115 0.5283904194 -1.60996939 97.143293 0
+UA-WN 4325 -1.293589478 0.9846587156 209.6687849 0
+overlap ['AA-AS', 'AS-B6', 'AS-NK', 'AS-WN', 'B6-NK', 'DL-UA', 'UA-WN']

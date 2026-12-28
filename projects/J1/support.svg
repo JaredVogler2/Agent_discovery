@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="374" viewBox="0 0 920 374">
+<rect width="920" height="374" fill="white"/>
+<g fill="#173650" font-family="sans-serif" font-size="15">
+<text x="22" y="32" font-size="20" font-weight="bold">Which early-minus-late MAXC differences are possible?</text>
+<circle cx="32" cy="60" r="7" fill="#aa4819"/><text x="48" y="65">All boundary events rounded up</text>
+<circle cx="367" cy="60" r="6" fill="#066b6b"/><text x="383" y="65">Other attainable differences</text>
+<path d="M155 84V303" stroke="#d6e3ea"/>
+<text x="155" y="327" font-size="13" text-anchor="middle">−0.8</text>
+<path d="M195 84V303" stroke="#d6e3ea"/>
+<text x="195" y="327" font-size="13" text-anchor="middle">−0.7</text>
+<path d="M235 84V303" stroke="#d6e3ea"/>
+<text x="235" y="327" font-size="13" text-anchor="middle">−0.6</text>
+<path d="M275 84V303" stroke="#d6e3ea"/>
+<text x="275" y="327" font-size="13" text-anchor="middle">−0.5</text>
+<path d="M315 84V303" stroke="#d6e3ea"/>
+<text x="315" y="327" font-size="13" text-anchor="middle">−0.4</text>
+<path d="M355 84V303" stroke="#d6e3ea"/>
+<text x="355" y="327" font-size="13" text-anchor="middle">−0.3</text>
+<path d="M395 84V303" stroke="#d6e3ea"/>
+<text x="395" y="327" font-size="13" text-anchor="middle">−0.2</text>
+<path d="M435 84V303" stroke="#d6e3ea"/>
+<text x="435" y="327" font-size="13" text-anchor="middle">−0.1</text>
+<path d="M475 84V303" stroke="#496983"/>
+<text x="475" y="327" font-size="13" text-anchor="middle">0.0</text>
+<path d="M515 84V303" stroke="#d6e3ea"/>
+<text x="515" y="327" font-size="13" text-anchor="middle">0.1</text>
+<path d="M555 84V303" stroke="#d6e3ea"/>
+<text x="555" y="327" font-size="13" text-anchor="middle">0.2</text>
+<path d="M595 84V303" stroke="#d6e3ea"/>
+<text x="595" y="327" font-size="13" text-anchor="middle">0.3</text>
+<path d="M635 84V303" stroke="#d6e3ea"/>
+<text x="635" y="327" font-size="13" text-anchor="middle">0.4</text>
+<path d="M675 84V303" stroke="#d6e3ea"/>
+<text x="675" y="327" font-size="13" text-anchor="middle">0.5</text>
+<path d="M715 84V303" stroke="#d6e3ea"/>
+<text x="715" y="327" font-size="13" text-anchor="middle">0.6</text>
+<path d="M755 84V303" stroke="#d6e3ea"/>
+<text x="755" y="327" font-size="13" text-anchor="middle">0.7</text>
+<path d="M795 84V303" stroke="#d6e3ea"/>
+<text x="795" y="327" font-size="13" text-anchor="middle">0.8</text>
+<path d="M835 84V303" stroke="#d6e3ea"/>
+<text x="835" y="327" font-size="13" text-anchor="middle">0.9</text>
+<path d="M875 84V303" stroke="#d6e3ea"/>
+<text x="875" y="327" font-size="13" text-anchor="middle">1.0</text>
+<text x="22" y="110">Antelope</text>
+<circle cx="715" cy="105" r="9" fill="#aa4819"/>
+<circle cx="755" cy="105" r="6" fill="#066b6b"/>
+<text x="22" y="154">El Mayor</text>
+<circle cx="155" cy="149" r="6" fill="#066b6b"/>
+<circle cx="235" cy="149" r="6" fill="#066b6b"/>
+<circle cx="275" cy="149" r="6" fill="#066b6b"/>
+<circle cx="315" cy="149" r="6" fill="#066b6b"/>
+<circle cx="355" cy="149" r="6" fill="#066b6b"/>
+<circle cx="435" cy="149" r="6" fill="#066b6b"/>
+<circle cx="475" cy="149" r="9" fill="#aa4819"/>
+<circle cx="515" cy="149" r="6" fill="#066b6b"/>
+<circle cx="555" cy="149" r="6" fill="#066b6b"/>
+<circle cx="595" cy="149" r="6" fill="#066b6b"/>
+<circle cx="635" cy="149" r="6" fill="#066b6b"/>
+<circle cx="675" cy="149" r="6" fill="#066b6b"/>
+<circle cx="715" cy="149" r="6" fill="#066b6b"/>
+<circle cx="755" cy="149" r="6" fill="#066b6b"/>
+<circle cx="875" cy="149" r="6" fill="#066b6b"/>
+<text x="22" y="198">Mendocino</text>
+<circle cx="275" cy="193" r="6" fill="#066b6b"/>
+<circle cx="355" cy="193" r="9" fill="#aa4819"/>
+<circle cx="395" cy="193" r="6" fill="#066b6b"/>
+<circle cx="435" cy="193" r="6" fill="#066b6b"/>
+<circle cx="475" cy="193" r="6" fill="#066b6b"/>
+<text x="22" y="242">Napa</text>
+<circle cx="435" cy="237" r="6" fill="#066b6b"/>
+<circle cx="475" cy="237" r="6" fill="#066b6b"/>
+<circle cx="675" cy="237" r="9" fill="#aa4819"/>
+<circle cx="715" cy="237" r="6" fill="#066b6b"/>
+<text x="22" y="286">Ridgecrest</text>
+<circle cx="395" cy="281" r="6" fill="#066b6b"/>
+<circle cx="435" cy="281" r="6" fill="#066b6b"/>
+<circle cx="475" cy="281" r="6" fill="#066b6b"/>
+<circle cx="515" cy="281" r="6" fill="#066b6b"/>
+<circle cx="555" cy="281" r="6" fill="#066b6b"/>
+<circle cx="595" cy="281" r="9" fill="#aa4819"/>
+<circle cx="635" cy="281" r="6" fill="#066b6b"/>
+<circle cx="675" cy="281" r="6" fill="#066b6b"/>
+<circle cx="715" cy="281" r="6" fill="#066b6b"/>
+<circle cx="755" cy="281" r="6" fill="#066b6b"/>
+<text x="515" y="358" text-anchor="middle">First week minus second week, magnitude units</text></g></svg>

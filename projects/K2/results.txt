@@ -1,0 +1,8 @@
+grid 1 samples 19448 classes 2300
+grid 2 samples 19448 classes 2720
+grid 3 samples 19448 classes 3140
+all contiguous, exact 8160
+Primary aggregate allows both signs 8 of 8
+Delta five unchanged global 16 narrower local 16 of 16
+Local-only identification across delta 2..10 6
+Max endpoint error in grid and field containment violation: 0

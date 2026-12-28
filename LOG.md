@@ -116,3 +116,4 @@
 - Clean checkout c711f6d reproduced J1 primary, synthetic, independent and cost checks with no diff.
 - Registered K2 numerical area audit after inspecting primary mask geometry.
 - 2026-12-28 15:01 UTC • J3 testing → review. scout_b received protocol and aggregate evidence.
+- K2 geodesic corner check agreed. Registered a separate curved-edge check. Archived J3 results and J1 figure.
