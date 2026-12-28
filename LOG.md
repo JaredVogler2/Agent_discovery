@@ -218,3 +218,5 @@
 - 2026-12-28 16:07 UTC • H6 review → reviewed. Clean 5e1cab3 replay passed including original failed separation and 36 discrepant class predictions.
 - 2026-12-28 16:07 UTC • O2 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 16:08 UTC • O1 scouting → testing. Registered before source records and simulation.
+- 2026-12-28 16:08 UTC • N4 review → reviewed. Prediction failed in development. All EPA blocks matched. Clean replay 727b8bc passed.
+- 2026-12-28 16:08 UTC • O4 reserve → scouting. Next ranked question assigned to prior.

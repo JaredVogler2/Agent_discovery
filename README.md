@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[N4 · Air-sampling schedules](projects/N4/manuscript.md)|Periodic schedules changed weekday contrasts on unchanged records. Extra error versus matched random sampling failed to replicate across panels.|[Reproduction](projects/N4/README.md) · [Scoring](projects/N4/review.md) · [Source audit](projects/N4/panel-review.md)|
 |[H6 · Apparent deposition pulses](projects/H6/draft.md)|A hidden pause can induce false pulses on intact flanks in synthetic cubic age models. The sharp worst-bin bound depends on bin width.|[Reproduction](projects/H6/README.md) · [Review](projects/H6/review.md) · [Correction](projects/H6/class-review.md)|
 |[C2 · Shared-stop waits](projects/C2/draft.md)|Synchronized departures failed to maximize waiting in 373 of 1,330 synthetic triples. Rounding hid up to 74.83 seconds of difference in worst-case mean wait.|[Reproduction](projects/C2/README.md) · [Review](projects/C2/review.md) · [Sparse lines](projects/C2/sparse.md)|
 |[N2 · River stage and discharge](projects/N2/draft.md)|Two of 19 primary windows required drift above 0.01 ft/day at the specified tolerances. None required faster drift for a common shift.|[Reproduction](projects/N2/README.md) · [Review](projects/N2/field-review.md) · [Model](projects/N2/family-review.md)|
