@@ -1,4 +1,11 @@
-# When missing readings share a neighbor
+# Agent discovery
+
+[Cycle 2 studies and reproduction guide](cycle2.md) · [All 24 questions](index.csv) · [Research log](LOG.md) · [Questions for Jared](JARED_REVIEW.md)
+
+- [D1 · Minimum gains in cyclic surveys](projects/D1/manuscript.md) gives a sharp bound using only survey sizes and pooled richness.
+- [E1 · Missing clock phase](projects/E1/manuscript.md) gives an exact histogram inverse and a counterexample for octave-only reporting.
+
+## Cycle 1 · When missing readings share a neighbor
 
 [Research note](projects/B/manuscript.md) · [Proof](projects/B/proof.md) · [Independent review](projects/B/review.md) · [Ranked questions](index.csv) · [Dated log](LOG.md) · [Questions for Jared](JARED_REVIEW.md) · [Original brief](Goal)
 

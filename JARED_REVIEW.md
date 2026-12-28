@@ -17,3 +17,10 @@ The initial review-file commit 5c51f84 inherited the workspace Git identity Jare
 Are there instrument logs that distinguish linear interpolation of clock phase from interpolation of frequency? Which averaging factors are typically retained in reports? A second possibility is to study seasonal surveys or dry spells. Are there public records with reliable boundary conventions?
 
 The request to repeat the goal came from Jared. The new scientific questions and analyses are AI work. No further human scientific contribution has been recorded.
+
+### Questions after validation
+
+- D1. Can Jared identify complete repeated species lists with a scientifically justified last-to-first comparison and recorded sampling effort?
+- E1. Are there archived simulations with exact or replicated mean variance estimates at every integer averaging factor, including the missing-phase masks for verification?
+
+The new proofs, tests, reviews and manuscripts were produced by AI agents. No additional human contribution is attributed.
