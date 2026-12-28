@@ -32,3 +32,5 @@ python3 -B figure.py
 - [chains.py](chains.py) writes [geometry checks](geometry.csv), [pair differentiation](paired.csv), [inertia and trial directions](inertia.csv), [growth of the reduced eigenvalue](chain.csv) and [summary](chains.txt). Empty entries indicate a full diagonalization or identity check outside its registered range. [Exact elimination](inertia.py) reproduces [negative counts](inertia.txt) independently of floating point, conditional on the reduced matrix.
 - [local.py](local.py) verifies the [straight path](local.txt). [relaxation.py](relaxation.py) computes the [patch minimum](relaxation.txt) and [trial energies](relaxation.csv). [interp.py](interp.py) verifies the quadratic by independent polynomial interpolation. See the [review](review.md) for scope.
 - [Figure source](figure.py) and [SVG](figure.svg). No third-party code, datasets or potential files are distributed. The [source log](sources.md) records a patent-search access gap.
+
+The [uniform estimate](uniform.md) uses a [registered extension](uniform-plan.md). Run `python3 -B rigid.py` with SymPy. [Output](rigid.txt) gives site count, bond count, rank and kernel dimension.

@@ -19,3 +19,7 @@
 - Google Patents `"machine learning" "interatomic potential" "defect"`, `"vacancy" "lattice" "interatomic potential"`, `"moment tensor" "interatomic potential"` and `"vacancy" "lattice" "soft mode"` returned 503. No patent conclusion.
 
 The screened records did not establish this specific combination of affine invisibility, exact threshold and cluster instability. Flexible function classes can readily include perturbations with prescribed zeros. The narrower result worth checking further is the local polynomial example, its signed ring reduction and the nonlinear bound. No external dataset, model, code or image was incorporated.
+
+## Size-independent estimate • 2026-12-28 UTC
+
+Crossref title recheck, six records per query, “atomistic lattice defect Korn inequality vacancy extension stability coercivity triangular lattice Ortner Shapeev”, “localized defects crystal lattices uniform stability periodic supercell acoustic phonons critical bifurcation quartic”, “soft modes nonlinear stability vacancy triangular lattice discrete Korn rank one defect instability”. [Triangular vacancy analysis](https://doi.org/10.1090/S0025-5718-2013-02687-7), [boundary conditions](https://doi.org/10.1007/s00205-016-1019-6) and [bifurcation to localized modes](https://doi.org/10.1016/j.jmps.2014.05.002) are relevant. No general priority claim about rigidity, extension or stability techniques. This supplements the existing source screen for the same potential.

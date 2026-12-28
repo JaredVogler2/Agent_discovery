@@ -70,3 +70,5 @@ Discard only the nonnegative quadratic bonds of w leaving or outside the patch. 
     M = [[15, −9, −12], [−9, 27, 0], [−12, 0, 36]].
 
 The leading principal minors are 15,324,7776. The minimum at (7/12,3/4,1/12) is 4283/4>0. The trial field extending these patch values by zero instead adds 27b²/2+18c², giving 34511/32. It only checks the expansion and need not be the best relaxed trial. The straight path itself gives the tighter upper bound 2153/2. Positivity of the lower bound proves a strict local minimum modulo translations even at the critical parameter. This argument gives no cell-independent radius of that neighborhood or claim of global stability.
+
+A [separate argument](uniform.md) proves a uniform neighborhood by reserving transverse energy before minimizing the quartic expression.

@@ -6,7 +6,7 @@
 
 **Strongest theoretical candidate.** Two explicit interactions on a triangular lattice agree on bulk energies, forces and harmonic responses over a range of uniform deformations. They even agree on fixed-site vacancy energies and forces. Yet one interaction admits a local displacement that lowers energy at a vacancy, while the other is stable there.
 
-The change occurs through a mode confined to six neighboring sites at the critical parameter. In the specified vacancy chain, a separate parameter makes three vacancies unstable even though one or two are stable. Direct differentiation, exact polynomial interpolation and independent elimination give complementary checks. The construction demonstrates a blind spot in the specified validation measurements. It does not establish how often a fitted material model fails this way.
+A [uniform stability proof](projects/P1/uniform.md) shows that the critical model has a neighborhood of stability in bond differences independent of periodic cell size. The change occurs through a mode confined to six neighboring sites at the critical parameter. In the specified vacancy chain, a separate parameter makes three vacancies unstable even though one or two are stable. Direct differentiation, exact polynomial interpolation and independent elimination give complementary checks. The construction demonstrates a blind spot in the specified validation measurements. It does not establish how often a fitted material model fails this way.
 
 **Next decisive check.** Test whether a small set of defect force probes distinguishes similar ambiguities in published potentials. Resolve priority relative to work on defect stability and nonunique potential fitting.
 

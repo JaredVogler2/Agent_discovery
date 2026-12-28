@@ -362,3 +362,4 @@
 - 2026-12-28 17:28 UTC • K3 review → reviewed. Clean replay passed. Geographic projection improved injected recovery under gradients but no gradient calls qualified.
 - 2026-12-28 17:28 UTC • T3 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 17:28 UTC • T2 testing → testing. Both transfer panels independently checked. Registered conditional moment diagnostic after three negative primary tests.
+- P1 • Additional review gives a size-independent local stability estimate in the bond norm. A separate AI reviewer derived the extension estimate and checked the final argument.

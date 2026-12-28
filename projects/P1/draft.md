@@ -4,7 +4,7 @@ A technical note for review. Possible venue after further literature review is *
 
 ## Abstract
 
-We construct two finite-range many-body interactions on a triangular lattice. They agree on energies, forces and full harmonic operators throughout a range of homogeneous deformations. They also agree on the energies and forces of fixed-site single vacancies under those deformations. Yet one has a stable vacancy at zero strain and the other has a negative local direction. A six-dimensional matrix gives the exact onset of this instability. The zero mode at onset is confined to the first ring, and a symmetry-reduced quartic bound proves strict local minimality at the critical parameter in each fixed periodic cell. An extension to chains of disjoint vacancy shells yields a parameter at which the isolated vacancy and a pair are stable while a triple is unstable. These examples distinguish what specified validation responses determine from what requires additional defect probes.
+We construct two finite-range many-body interactions on a triangular lattice. They agree on energies, forces and full harmonic operators throughout a range of homogeneous deformations. They also agree on the energies and forces of fixed-site single vacancies under those deformations. Yet one has a stable vacancy at zero strain and the other has a negative local direction. A six-dimensional matrix gives the exact onset of this instability. The zero mode at onset is confined to the first ring, and a symmetry-reduced quartic bound proves strict local minimality at the critical parameter with a size-independent neighborhood in the norm of bond differences. An extension to chains of disjoint vacancy shells yields a parameter at which the isolated vacancy and a pair are stable while a triple is unstable. These examples distinguish what specified validation responses determine from what requires additional defect probes.
 
 ## 1. Question
 
@@ -84,6 +84,8 @@ After removing translations, the Hessian on the complement of v is positive defi
     2153/2 − a − 15b + 4c + (15a²+27b²+36c²)/2 − 9ab − 12ac.
 
 The minimum at (7/12,3/4,1/12) is **4283/4**. This strictly positive lower bound proves a local minimum modulo translations at the harmonic threshold in each fixed N≥6 cell. Independent interpolation matched 27 coefficient evaluations. Extending the trial field by zero gives a full fourth coefficient 34511/32, reproduced within 0.043% at amplitude 0.005 for N=6,8,12. This trial checks the calculation. The straight path gives a smaller upper bound on the minimum. Neither establishes a cell-independent radius of nonlinear stability.
+
+A [further estimate](uniform.md) controls the radius uniformly in N. Fill the vacancy by the average ring displacement and bound restored longitudinal extensions by patch rigidity. A Fourier estimate on the filled lattice then controls full bond differences by extensions. Keeping half the transverse quadratic energy leaves a positive quartic margin of 1065 in the critical amplitude. This gives a common neighborhood in the ℓ² norm of bond differences and covers compactly supported perturbations of the infinite lattice. It gives no numerical value for the radius.
 
 ## 7. Interpretation
 
