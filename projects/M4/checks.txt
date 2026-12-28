@@ -1,0 +1,2 @@
+equal domain checks 5824
+unequal domain checks 1125

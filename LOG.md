@@ -171,3 +171,5 @@
 - Added L3 to the offline runner, including the exploratory guard calculation. Both five-day pulse fits fail when four days are added to both ends.
 - 2026-12-28 15:37 UTC • L3 review → reviewed. No supported primary event. Two descriptive controls failed four-day guard tests. Clean replay 240b5f6 passed.
 - 2026-12-28 15:37 UTC • N2 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 15:37 UTC • B4 scouting → testing. Registered exact and synthetic Welch comparisons before testing.
+- 2026-12-28 15:37 UTC • M4 testing → review. Scout_a received protocol and K2 input locations independently of results.
