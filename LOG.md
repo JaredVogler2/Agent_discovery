@@ -341,3 +341,4 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 17:15 UTC • S3 scouting → testing. Registered synthetic timing and archive controls before testing.
 - 2026-12-28 17:15 UTC • K3 scouting → testing. Registered directional decoder and held-out storm design.
+- 2026-12-28 17:16 UTC • S1 testing → review. All three conflicts involve 2019, which fails the relaxation alone. Iowa outputs frozen.
