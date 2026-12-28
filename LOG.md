@@ -310,3 +310,4 @@
 - 2026-12-28 16:59 UTC • R1 review → reviewed. Primary failed. A coding exception changed the Ohio result and within-month timing changed Pennsylvania. Clean replay 5f69eeb.
 - 2026-12-28 16:59 UTC • H8 reserve → scouting. Next ranked question assigned to prior.
 - Added a linked selection of findings, evidence limits and next tests. Clean replay of R1, R2 and R3 passed at 5f69eeb using the pinned oceanography packages.
+- 2026-12-28 17:00 UTC • B3 held → reserve. Revised design uses matched attenuation before the nonlinear readout. The single-readout ambiguity remains a control.
