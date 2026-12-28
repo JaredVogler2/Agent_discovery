@@ -1,0 +1,12 @@
+ballyfermot 2 2
+ballymun 3 3
+blessingtonstbasin 6 5
+bullisland 50 50
+chapelizodrd 1 1
+dolphinsbarn 12 12
+drumcondra 24 24
+raheny 68 68
+ranelagh 6 6
+ringsend 16 16
+walkinstown 5 5
+total 193 192

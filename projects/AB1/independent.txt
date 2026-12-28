@@ -1,0 +1,4 @@
+2 8 verified, smallest late/early atom ratio 1.0302
+3 8 verified, smallest late/early atom ratio 1.06506688488119
+5 8 verified, smallest late/early atom ratio 1.180382497291153
+7 8 verified, smallest late/early atom ratio 1.367443364695636

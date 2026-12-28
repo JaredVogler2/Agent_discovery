@@ -1,0 +1,3 @@
+d 1/10 eta 0.694444444444 required timing budget 0.000898742270963
+d 1/5 eta 0.510204081633 required timing budget 0.0017719784313
+d 1/3 eta 0.36 required timing budget 0.00294614140977
