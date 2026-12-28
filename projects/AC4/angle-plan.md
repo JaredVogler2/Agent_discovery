@@ -1,0 +1,11 @@
+# AC4 • Directional extension after the radial study
+
+Radial equality makes a single ray as informative as multiple rays with the same centers. Can twelve disks distinguish them in a controlled nonradial class? This plan follows the radial outcomes. No new field evidence.
+
+Keep the same nominal cone, aperture radius 0.1 m, 12 m square period, known volume and radial slope L=0.18 on the azimuthal mean f. Each head has the same orientation and depth F=f(r)+b h(r) cos(θ−φ), F≥0. Unknown b≥0 and φ, unknown h∈[0,1] with endpoints h(0)=h(12)=0, h=0 outside, Lipschitz constant ≤0.5 per m, attaining 1 somewhere in [2,4] m. The slope on f does not constrain the full angular field to slope 0.18. Peak location is a substantive assumption.
+
+Use nominal cone disk readings. Triad layout T uses 10 centers at radii 0.6+1.2j m for j=0…9 on the positive x axis, with two more at r=3 and azimuths 120° and 240°. Compare a cost-matched single ray including any possible radii and the existing twelve-distinct-radii radial layout treated as a single ray. Compare direct ten-center radial certificate when b=0. Perspective is conditional design, with no optimized placement or prevalence inference.
+
+Primary prediction T certifies DU≥0.80 at ±0.0005 depth error, whereas any one ray admits DU<0.80 at zero error. Use disk rotational symmetry to bound b at the common-radius triplet using the smallest possible angular spread and a lower bound on h across its apertures. Charge the resulting worst-case depth perturbation to radial readings and the superposed field. Also report exact readings, ±0.001 and ±0.005 errors, and a weaker peak-location constraint [2,5] m at primary error. For the latter report failure of the method if the bound degenerates. No negative conclusions from insufficient lower bounds.
+
+For a one-ray adversary set f to the nominal cone and choose transverse angular coefficient 0.66 times h=max(0,1−|r−3|/3). Verify nonnegativity, volume and disk predictions analytically, and enclose DU on the continuous periodic cell with explicit discretization guards. Use at least 2048 grid divisions per axis and a coarser control. The noiseless single-ray witness and universal T bound must both pass for primary separation. No statement about higher harmonics, independent angular phases by head, field conditions or other threshold levels.
