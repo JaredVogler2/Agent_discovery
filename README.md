@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[M4 · Reporting change directions](projects/M4/manuscript.md)|Certification costs up to three extra bits over a promised minimum change. It cost more in 365 of 480 ice-report settings.|[Reproduction](projects/M4/README.md) · [Review](projects/M4/review.md) · [Sharp bound](projects/M4/gap-bound.md)|
 |[B4 · Welch peak rankings](projects/B4/draft.md)|Mean removal reversed two low-frequency peaks in both directions on designed signals. Large relative amplification can coincide with vanishing power.|[Reproduction](projects/B4/README.md) · [Review](projects/B4/review.md) · [Bound](projects/B4/bound-review.md)|
 |[L3 · Marine temperature extremes](projects/L3/draft.md)|One of 221 six-cell events lacked a sustained local event. None also passed the mean of local thresholds throughout.|[Reproduction](projects/L3/README.md) · [Field check](projects/L3/field-review.md) · [Model check](projects/L3/synthetic-review.md)|
 |[M2 · Energy for ramped reserve](projects/M2/draft.md)|Under one specified call rule, matching local windows and extrema can hide the full extra ramp energy of 2(H−1)R.|[Reproduction](projects/M2/README.md) · [Review](projects/M2/review.md)|

@@ -193,3 +193,5 @@
 - Registered a separate finite input check of the remaining shared-generator negative in M4.
 - Archived M4 exact cost results and timeout history for clean replay. Panel 460 subset check in progress.
 - Archived the N1 and N2 field and simulation drafts for replay. M4 independent finite subset check rejected a 16-symbol solution using 1,187 sampled inputs.
+- 2026-12-28 15:56 UTC • M4 review → reviewed. Sharp three-bit ceiling, 960 setting-by-rule costs and independent panel 460 rejection. Clean replay afa001e passed 12 hashes.
+- 2026-12-28 15:56 UTC • N4 reserve → scouting. Next ranked question assigned to prior.
