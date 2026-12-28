@@ -461,3 +461,4 @@
 ### Replay audit • 2026-12-28 UTC
 
 All 66 listed offline suites passed together at 1118104, with single-threaded OpenBLAS and three concurrent suite workers. R3 emitted a seawater deprecation warning. The two additions passed separately, Y3 at 1b53001 and the updated S2 at 34c4dd3. The separate Q1 calibration download replay passed at e35a101. EFN normalized hashes, four reports and two derived tables matched from fresh downloads at 47d75b9 and from a cached replay at 34c4dd3. These tests check numerical reproducibility. External scientific review is pending.
+- 2026-12-28 18:30 UTC • Z2 scouting → testing. Registered synthetic rail and wheel phase schedules and noise bounds.
