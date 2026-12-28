@@ -1,0 +1,8 @@
+8 annual January September oracle, remaining gains mean min-omit max-omit
+2.367182557 0.635039700 0.828324839 0.579855418 -0.090242581 0.765464130
+wins 8 ties 0
+omission with least gain 2022
+7 annual January September oracle, remaining gains mean min-omit max-omit
+2.367182557 0.635039700 1.042338301 0.977516643 0.302759899 1.165513790
+wins 8 ties 0
+omission with least gain 2022
