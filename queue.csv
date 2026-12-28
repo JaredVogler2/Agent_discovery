@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 L3,1,testing,scout_b,projects/L3/protocol.md,,Check coastal transects and translation controls,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
 M1,2,review,prior,projects/M1/protocol.md,,Independently assess compulsory reachability and surface examples,4/4/4/5,Can a single uncertain terrain avoid all optional downhill destinations simultaneously?
-M2,3,scouting,scout_a,projects/M2/assignment.md,,Investigate reserve under ramp and response constraints,4/3/4/5,Which within-bin measurements certify ramp-constrained battery reserve?
+M2,3,testing,scout_a,projects/M2/protocol.md,,Check ramp-reserve equivalence and counterexamples,4/3/4/5,Which within-bin measurements certify ramp-constrained battery reserve?
 M4,4,reserve,,scouting.md,,Compare contiguous codebooks to arbitrary partitions in small domains. Require a guarantee for all compatible dates.,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
 B4,5,reserve,,projects/B/notes.md,,Integrate the detrended Welch kernel for two narrow lines over relative phase.,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
 C2,6,reserve,,projects/C1/scout.md,,Bound second moment at fixed daily trips.,3/2/5/4,Can rounded headways conceal excess waiting time?
