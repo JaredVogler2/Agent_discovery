@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[O4 · Tree-ring synchrony](projects/O4/manuscript.md)|The predicted 25% peak failed in Arizona and New Mexico. In Colorado and Utah, changing how ties count turned a peak into a trough.|[Reproduction](projects/O4/README.md) · [Review](projects/O4/review.md) · [RMS](projects/O4/population.md)|
 |[O2 · Sparse oxygen profiles](projects/O2/draft.md)|Targeting the longest low run cut mean interval width from 575 to 131 dbar with 99/104 later profiles covered. Linear residual intervals were narrower and missed more.|[Reproduction](projects/O2/README.md) · [Review](projects/O2/review.md)|
 |[N4 · Air-sampling schedules](projects/N4/manuscript.md)|Periodic schedules changed weekday contrasts on unchanged records. Extra error versus matched random sampling failed to replicate across panels.|[Reproduction](projects/N4/README.md) · [Scoring](projects/N4/review.md) · [Source audit](projects/N4/panel-review.md)|
 |[H6 · Apparent deposition pulses](projects/H6/draft.md)|A hidden pause can induce false pulses on intact flanks in synthetic cubic age models. The sharp worst-bin bound depends on bin width.|[Reproduction](projects/H6/README.md) · [Review](projects/H6/review.md) · [Correction](projects/H6/class-review.md)|

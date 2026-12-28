@@ -238,3 +238,5 @@
 - Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
 - Added transfer and exact-certificate calculations to clean replay. Includes numerical comparisons and both independent checks.
 - 2026-12-28 16:20 UTC • H7 scouting → testing. Registered complete synthetic enumeration before testing. O1 and O4 passed offline replay at e2c6dd8.
+- 2026-12-28 16:21 UTC • O4 review → reviewed. Original magnitude failed. Transfer confirmed direction reversal and lower RMS. Clean calculations passed e2c6dd8.
+- 2026-12-28 16:21 UTC • P2 reserve → scouting. Next ranked question assigned to prior.
