@@ -1,0 +1,1 @@
+all 25935 feasible 3977 strictly below floor(U) 2352

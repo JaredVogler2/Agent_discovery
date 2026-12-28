@@ -46,3 +46,4 @@ P1 also uses threadpoolctl 3.6.0 and SymPy 1.14.0. P2 uses SciPy including its H
 
 For Q1 run `sh tools/q1_replay.sh` from the repository root. This separate replay retrieves the IntCal20 and Marine20 calibration tables from IntCal in a temporary checkout, requires the exact input hashes, and compares generated tables. It needs network access. It does not redistribute the raw tables.
 P4 figure generation requires Matplotlib 3.10.8. Set MPLCONFIGDIR to a writable cache directory when running with a read-only home.
+R3 uses GSW 3.6.20 and seawater 3.3.5. If installed in a separate environment or local dependency folder, expose these packages to the replay interpreter, alongside the M4 solver dependencies for a full run.
