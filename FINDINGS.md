@@ -92,6 +92,24 @@ For the [specified vibration rejection rule](projects/Y3/draft.md), each measure
 
 **The cost of separation.** The weights reaching that maximum amplify position noise. Retaining the minimum noise of a direct gradient fit under the same vibration constraint allowed only 7.43 cm. A [second calculation](projects/Y3/review.md) bounded this optimum from both sides. Even the constrained direct fit had over fifteen times the noise of the unconstrained fit. The calculation assumes independent position errors. Whether the vibration reduction justifies that penalty on an instrument remains open.
 
+## 13. When does a survey date filter select the wrong records?
+
+In [the US expenditure diary comparison](projects/U2/review.md), the plan was to compare successive weeks within a household while bounding effects of the common calendar. The primary transfer failed. Among valid pairs from 2006–11, 1,142 had published starts exactly seven days apart and none of their chains reached the minimum sample size.
+
+The diagnostic uncovered a stronger concern about using those dates. Among the exact seven-day pairs only 10% to 17.7% had expenditure entries in both weeks, compared with 91.6% at other spacings. Before 2004 the exact-spacing group had over 93% with entries in both weeks. The [source definitions](projects/U2/sources.md) leave the reason for the break open. An empty week need not mean missing data.
+
+## 14. How much of the annual food-price forecast is already known?
+
+For [US food at home over 2009–22](projects/V2/draft.md), the published September midpoint had a mean absolute annual inflation error of 0.635 percentage points. A hindsight mixture of three frozen January paths updated with known prices achieved 0.828. Omitting 2022 reversed the midpoint advantage.
+
+An exploratory alternative simply kept the August price index unchanged through December and rounded annual inflation to the nearest half point. Its average error was 0.244. The advantage concentrated in the earlier years and reversed under the newer forecasting method in 2023–24. This compares midpoint accuracy only. The published ranges and revision policies served additional purposes. [Independent check](projects/V2/review.md)
+
+## 15. When can three passes distinguish wheel and rail vibration?
+
+In a [synthetic two-axle model](projects/Z2/proof.md), three distinct phases visited in opposite cyclic orders identify the two wheel contributions. With the same cyclic order, uniqueness depends on a disk separation threshold. At tangency, the sharp inverse exponent is one third for complex amplitudes and one half for their magnitudes. Within counterrotation, [equally spaced phases](projects/Z2/design.md) maximize the worst normalized determinant.
+
+The signal model matters. With stable relative gains counterrotation returned all 1,024 axle labels correctly both at exact wavelength matching and under the tested slip. Adding independent relative phase drift caused 149 errors among 980 decisions. These results do not validate a field diagnostic. [Independent assessment](projects/Z2/review.md)
+
 ## Further candidates
 
 - [Monthly hiring](projects/U3/draft.md) shows why a vacancy seen at one snapshot cannot explain two separate hires in overlapping comparisons. In three industries the lower bound rose by at least five percentage points over 2016–25. None crossed that threshold in 2021–25. The assumed cap on unmatched hires matters.
