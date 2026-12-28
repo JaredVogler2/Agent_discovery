@@ -361,3 +361,4 @@
 - 2026-12-28 17:27 UTC • K3 testing → review. Held-out unperturbed classifications independently confirmed from USGS inputs.
 - 2026-12-28 17:28 UTC • K3 review → reviewed. Clean replay passed. Geographic projection improved injected recovery under gradients but no gradient calls qualified.
 - 2026-12-28 17:28 UTC • T3 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 17:28 UTC • T2 testing → testing. Both transfer panels independently checked. Registered conditional moment diagnostic after three negative primary tests.
