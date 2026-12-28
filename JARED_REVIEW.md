@@ -132,3 +132,11 @@ AI investigators derived these results. No additional scientific contribution fr
 - [Canopy contrasts](projects/T2/manuscript.md). Is a clipped response the intended application, or should out-of-range estimates exclude a cell?
 
 The AI team developed the additional proofs and tests. No additional human research contribution has been recorded.
+
+## Calibration and dating • 2026-12-28 UTC
+
+- [Unresolved pairs](projects/K4/manuscript.md). Which observations have independent constraints on periodic pointing shifts and amplitude drift?
+- [Bearing diagnostics](projects/U1/draft.md). Is there a separate rig with independently labeled damage and synchronized encoder traces?
+- [Tree dating](projects/V1/review.md). Which independently dated specimens have a documented missing ring and sufficient references beyond their own site?
+
+These remain research decisions for Jared. All calculations, checks and writing to date are AI work. No scientific authorship or inventorship has been assigned.

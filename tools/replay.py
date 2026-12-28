@@ -8,7 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
-    'V1':'align:0 report:0=results0.txt independent:0=independent0.txt align:1 report:1=results1.txt independent:1=independent1.txt worst=worst.txt',
+    'V1':'align:0 report:0=results0.txt independent:0=independent0.txt align:1 report:1=results1.txt independent:1=independent1.txt worst=worst.txt pearson=secondary.txt',
     'K4':'analyze=results.txt controls=controls.txt independent=independent.txt overlap=overlap.txt figure',
     'U3':'tiny=tiny.txt study=study.txt stress=stress.txt direct=direct.txt normalized=normalized.txt compare figure',
     'U1':'analysis:0=results0.txt analysis:1=results1.txt independent:0=independent0.txt independent:1=independent1.txt geometry=geometry.txt figure',

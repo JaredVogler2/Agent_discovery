@@ -40,7 +40,23 @@ The [short proofs](projects/S1/review.md) use reported percentages and integer a
 
 [Manuscript](projects/S1/manuscript.md) · [Source audit](projects/S1/pdf.csv) · [Reproduction](projects/S1/README.md)
 
+## 5. Can an incorrect tree-ring date withstand removing most references?
+
+In a held-out Kaibab frame, removing the fifth of 31 widths from tree DG-012 changed a directional match to a start three years late. Neither intact segment supports that offset. With the target site excluded, the wrong date still won after any 56 of the 85 reference trees were deleted. Some removal of 57 changed the winner. A first-difference correlation check also selected the same wrong date. Searching for a gap did not fix this example.
+
+This was a selected extreme after many artificial deletions. The earliest development frame lacked sufficient data at two sites. The result demonstrates a vulnerability of the specified checks without estimating errors in historical dates.
+
+[Integer check](projects/V1/review.md) · [Confirmation analysis](projects/V1/results1.txt) · [Additional predictions](projects/V1/extension.md)
+
+## 6. How much pointing uncertainty can hide which star varies?
+
+For simulated pairs separated by a quarter pixel, two candidate stars can yield identical flux and first moments in the linearized model. Under the specified amplitude and 1% quarter-to-quarter variation, the minimum pointing allowance needed for ambiguity ranged from about 0.000124 to 0.000155 pixel across 288 unsmoothed calibration cases. Independent checks used the same Kepler calibration templates. The threshold does not apply to all pixel values or establish what happened in a stellar light curve.
+
+[Manuscript](projects/K4/manuscript.md) · [Joint threshold](projects/K4/review.md) · [Registered test](projects/K4/drift-plan.md)
+
 ## Further candidates
+
+- [Monthly hiring](projects/U3/draft.md) shows why a vacancy seen at one snapshot cannot explain two separate hires in overlapping comparisons. In three industries the lower bound rose by at least five percentage points over 2016–25. None crossed that threshold in 2021–25. The assumed cap on unmatched hires matters.
 
 - [Ocean front timing](projects/S3/draft.md) shows that a centered spatial average can switch from apparently early to apparently late as a simulated front widens. The strongest case moved from −7 to +6 pixel transit times. Real satellite coverage supplied a separate test of sampling patterns only.
 
