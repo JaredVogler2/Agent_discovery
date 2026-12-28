@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[Y1 · Pottery chronology](projects/Y1/draft.md)|Withholding a questioned fragment raises informative six-type quartets from 27 to 73 of 210 without reversing a previously forced pair.|[Replay](projects/Y1/README.md) · [Review](projects/Y1/review.md)|
 |[Z1 · Scanner calibration](projects/Z1/draft.md)|Two precisely known shifts and rotation give sharp displacement and strain rates in a dense synthetic model.|[Replay](projects/Z1/README.md) · [Review](projects/Z1/review.md)|
 |[X3 · Event order](projects/X3/draft.md)|An affine hold permits at most two changes. With monotone Lipschitz holds the sharp tolerance for k excursions scales as 0.153426/k.|[Replay](projects/X3/README.md) · [Proof](projects/X3/repeated.md)|
 |[AA3 · Swiss glacier identities](projects/AA3/manuscript.md)|One-to-one matching misses 2.55% and 1.56% of common mapped ice even with 40 m flexibility.|[Replay](projects/AA3/README.md) · [Review](projects/AA3/review.md)|

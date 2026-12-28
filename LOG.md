@@ -529,3 +529,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:10 UTC • Y2 testing → testing. All fifteen single-jump summary rows matched independent determinant scans.
 - 2026-12-28 19:11 UTC • Z1 review → reviewed. Clean clone 89d2c86 passed. Independent enlarged-square argument agrees with both rates.
 - 2026-12-28 19:11 UTC • Z3 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 19:11 UTC • Y1 review → reviewed. Worker reproduced 16 hashes. Lead verified source marks and all 85 possible minima by 510 MILPs. Repository replay in progress.
+- 2026-12-28 19:11 UTC • AA4 reserve → scouting. Next ranked question assigned to scout_b.
