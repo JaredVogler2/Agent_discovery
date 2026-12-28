@@ -1,0 +1,6 @@
+matched counter 1.000000 SE 0.000000
+matched equal gain 1.000000 SE 0.000000
+slip counter 1.000000 SE 0.000000
+slip equal gain 1.000000 SE 0.000000
+drift counter 0.957031 SE 0.007064
+drift equal gain -0.035156 SE 0.010490

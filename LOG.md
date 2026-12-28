@@ -464,3 +464,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:30 UTC • Z2 scouting → testing. Registered synthetic rail and wheel phase schedules and noise bounds.
 - 2026-12-28 18:31 UTC • V2 testing → testing. ERS revised early 2023 estimates. Retain the affected diagnostic and test original vintages before reporting.
 - 2026-12-28 18:32 UTC • V2 testing → review. Matched precision carry check passed, primary omitting 2022 failed. One early 2023 upper bound changed.
+- 2026-12-28 18:33 UTC • Z2 testing → testing. Tangent exponent independently checked. Registered determinant comparison after simulation.
