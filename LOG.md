@@ -588,3 +588,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:52 UTC • AD2 testing → review. Direct numerical integration agreed at all seven spacings. Retain one scale warning.
 - 2026-12-28 19:53 UTC • AC4 review → reviewed. Clean 19fb948 replay passed. Directional separation confirmed under strict model. Design disclosure archived.
 - 2026-12-28 19:53 UTC • AE2 reserve → scouting. Next ranked question assigned to scout_b.
+- Added AG1 through AG3 after wave schema and literature checks. Candidate scores are provisional until screening.
