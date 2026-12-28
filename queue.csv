@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 M4,1,review,prior,projects/M4/protocol.md,,Cross-check sign code lower bounds,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
-B4,2,testing,scout_a,projects/B4/protocol.md,,Check first-bin power and strict local maxima,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
+B4,2,review,scout_a,projects/B4/protocol.md,,Check proofs and repeat prior work search on actual findings,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
 N2,3,scouting,scout_b,projects/N2/assignment.md,,Screen drift and hysteresis in stage-discharge records,4/4/4/5,When can stage and discharge observations rule out every slowly drifting monotone rating curve during a flood?
 N1,4,reserve,,scouting.md,,Construct single-source exclusion regions under common and station-specific errors. Check false exclusions on held-out simulations before considering real events.,4/3/4/5,Can tide-gauge arrivals distinguish a delayed second tsunami source from one source with uncertain origin time and speed?
 N4,5,reserve,,scouting.md,,Compare exact sampling calendars on continuous records against balanced weekday subsampling. Hold out monitor-years and group extremes by episode.,4/3/4/4,Can changes in air sampler schedules manufacture a change in weekday particulate pollution contrasts?

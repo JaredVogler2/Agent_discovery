@@ -35,3 +35,5 @@ The active goal remains the execution mechanism. Queue entries record assignment
 Use `python3 tools/replay.py --list` for supported IDs. Run `python3 tools/replay.py G1 G3b` for selected suites or `python3 tools/replay.py --jobs 3` for all supported suites. With no job setting execution is sequential. Use Git and CPython 3.12.14. The full suite also uses NumPy 2.3.5 and SciPy 1.17.0.
 
 The runner creates an isolated local clone pinned to the current commit and executes the listed scripts with assertions enabled. It checks recorded stdout fixtures where specified, checks tracked files for changes, and validates repository manifests and links. Uncommitted work is excluded. A pass covers the listed programs. It does not verify every prose statement, remote source, literature search or optional test. Floating-point output can differ across platforms. Use each study's source instructions for upstream reconstruction.
+
+The B1, D1 and E1 suites run their original shell scripts, which additionally use POSIX sh, sed and sha256sum. The J2 suite includes the independent holdout and missing-data calculations.

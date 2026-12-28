@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'B1':'', 'D1':'', 'E1':'',
     'G1':'study followup',
     'G2':'study summarize=results.txt figure horizon=horizon.txt',
     'G3':'verify convex figure',
@@ -16,7 +17,7 @@ suites={
     'H2':'enumerate_traces check=results.txt check_continuous=continuous.txt test_fast=fast.txt figure',
     'H4':'experiment figure',
     'G2R1':'enumerate_sets check=results.txt seasonal=seasonal.txt figure',
-    'J2':'study figure',
+    'J2':'study figure gaps check_holdout',
     'G3b':'enumerate_gaps verify=results.txt independent figure residue=residue.txt residue_strong=residue_strong.txt',
     'H1':'verify=results.txt review_check figure',
     'H3':'study independent_review figure',
@@ -35,7 +36,9 @@ suites={
 }
 
 def replay(root,name):
-    base=root/'projects'/name
+    base=root/'projects'/('B' if name=='B1' else name)
+    if not suites[name]:
+        check_output(['sh','reproduce.sh'],cwd=base)
     for task in suites[name].split():
         script,_,fixture=task.partition('=')
         folder,_,module=script.partition('/')
