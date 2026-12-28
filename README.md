@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AB3 · Rain gauges](projects/AB3/manuscript.md)|Each pair fits a two-sided correction within 18.04%. One calibration for 20 Jülich days needs 21.0033%.|[Replay](projects/AB3/README.md) · [Review](projects/AB3/review.md)|
 |[AB2 · Glass stress](projects/AB2/manuscript.md)|Error and wavelength spacing change which extra reading most reduces stress ambiguity in a synthetic model.|[Replay](projects/AB2/README.md) · [Review](projects/AB2/review.md)|
 |[AC2 · Yaw measurements](projects/AC2/draft.md)|Three events preserve worst-case discrimination in a two-height model. Separate positive and negative thresholds erase discrimination.|[Replay](projects/AC2/README.md) · [Review](projects/AC2/review.md)|
 |[Z3 · Dublin sound](projects/Z3/draft.md)|196 conditional majority calls in 15,735 sampled records, with 195 surviving five conventions. Three archives were unavailable.|[Replay](projects/Z3/README.md) · [Review](projects/Z3/review.md)|
