@@ -117,3 +117,5 @@
 - Registered K2 numerical area audit after inspecting primary mask geometry.
 - 2026-12-28 15:01 UTC • J3 testing → review. scout_b received protocol and aggregate evidence.
 - K2 geodesic corner check agreed. Registered a separate curved-edge check. Archived J3 results and J1 figure.
+- 2026-12-28 15:02 UTC • J1 review → reviewed. Three all-type pairs permit both signs. None reversed between uniform tie rules.
+- 2026-12-28 15:02 UTC • L1 reserve → scouting. Next ranked question assigned to scout_a.
