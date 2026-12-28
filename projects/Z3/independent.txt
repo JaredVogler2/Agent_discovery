@@ -1,0 +1,11 @@
+ballyfermot 1398 0 0 0 0
+ballymun 1443 0 0 0 0
+blessingtonstbasin 1416 0 0 0 0
+bullisland 1448 0 0 0 0
+chapelizodrd 1447 0 0 0 0
+dolphinsbarn 1435 3 3 3 3
+drumcondra 1409 0 0 0 0
+raheny 1442 0 0 0 0
+ranelagh 1408 0 0 0 0
+ringsend 1449 0 0 0 0
+walkinstown 1440 0 0 0 0
