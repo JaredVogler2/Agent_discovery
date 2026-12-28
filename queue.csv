@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 G1a,1,review,scout_b,projects/G1a/protocol.md,,Compare independent results with primary computation,4/3/4/4,Can uneven seasonal sampling reverse the sign of a species' estimated phenological shift even after correcting for monthly effort?
-J1,2,testing,scout_a,projects/J1/protocol.md,,Compare catalog bins and synthetic fixed detection,4/3/4/4,Does magnitude rounding alone shift the inferred completeness threshold after large earthquakes?
+J1,2,review,scout_a,projects/J1/protocol.md,,Compare independent implementation against reporting model,4/3/4/4,Does magnitude rounding alone shift the inferred completeness threshold after large earthquakes?
 J3,3,scouting,prior,projects/J3/assignment.md,,Screen cancellation effects on carrier delay comparisons,4/3/4/4,Can shifts in cancellation rates reverse a carrier delay ranking at fixed routes?
 K2,4,reserve,,scouting.md,,Derive sharp area bounds for a fixed concentration band and compare against preselected gridded months with common masks.,4/3/4/4,Can hemispheric sea ice area and extent jointly identify a change in marginal ice coverage across a sensor transition?
 A3,5,reserve,,projects/A/notes.md,,Compare exact interval extrema to all admissible reconstructed contingency tables.,3/2/5/4,Can publication rounding reverse the sign of an inverse variance meta-analysis?
