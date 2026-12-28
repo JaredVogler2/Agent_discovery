@@ -176,3 +176,4 @@
 - M4 independent review matched 161 path and 73 complete graph bit savings over private bins under the gap promise. Registered exact feasibility follow-up on existing panels. Lead separately checked B4 before investigator results.
 - 2026-12-28 15:40 UTC • B4 testing → review. Direct projections and Welch agree on all 3200 designed reversals and the negative controls.
 - 2026-12-28 15:40 UTC • N2 scouting → testing. Registration before numerical and field tests. Lead checked v1 schema only. Legacy B1 D1 E1 and extended J2 offline checks passed.
+- Registered B4 global bound checks following the primary synthetic tests. No extra frequencies evaluated for this follow-up before registration.
