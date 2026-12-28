@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 U3,1,review,scout_b,projects/U3/review.md,,"Check stress caveats, comparison and reproduction",4/3/4/4,What minimum share of hires must come from vacancies absent at both adjacent monthly snapshots under bounded withdrawals?
-K4,2,testing,prior,projects/K4/protocol.md,,Test synthetic stellar pairs on Kepler apertures,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
+K4,2,testing,prior,projects/K4/drift-plan.md,,Test coherence and finite-amplitude perturbations,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
 V1,3,scouting,scout_a,projects/V1/assignment.md,,Test missing-ring alignment under tree deletions,4/3/4/4,When dating short tree-ring samples can one missing ring make a false year robust to every single-tree deletion?
 L4,4,reserve,,scouting.md,,"Derive directional uncertainty using calm counts and bounded speeds, then censor known low-speed vectors on a frozen hourly panel.",3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?
 M3,5,reserve,,scouting.md,,Derive feasible temperature ranges under known line strengths and an attenuation family. Compare exact indistinguishable mixtures against multi-band controls.,3/3/4/4,Can spectral lines distinguish an unresolved two-temperature emitter from a single temperature after wavelength-dependent attenuation?

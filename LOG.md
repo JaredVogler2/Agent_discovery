@@ -384,3 +384,4 @@
 - 2026-12-28 17:39 UTC • U1 review → reviewed. Clean replay passed. Eight correct higher-load companion calls with no wrong calls, but fundamentals resolved twelve.
 - 2026-12-28 17:39 UTC • V1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:40 UTC • U3 testing → review. All 100 normalized LPs confirm the stress formula. Both sectors remained above five percent after omitting 2020–21.
+- 2026-12-28 17:40 UTC • K4 testing → testing. Independent cross-product calculation agreed on both calibrated masks. Register waveform check after primary outcomes.
