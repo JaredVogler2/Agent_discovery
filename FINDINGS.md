@@ -46,7 +46,7 @@ In a held-out Kaibab frame, removing the fifth of 31 widths from tree DG-012 cha
 
 This was a selected extreme after many artificial deletions. The earliest development frame lacked sufficient data at two sites. The result demonstrates a vulnerability of the specified checks without estimating errors in historical dates.
 
-[Integer check](projects/V1/review.md) · [Confirmation analysis](projects/V1/results1.txt) · [Additional predictions](projects/V1/extension.md)
+[Manuscript](projects/V1/draft.md) · [Integer check](projects/V1/review.md) · [Confirmation analysis](projects/V1/results1.txt) · [Additional predictions](projects/V1/extension.md)
 
 ## 6. How much pointing uncertainty can hide which star varies?
 
