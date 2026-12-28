@@ -1,0 +1,15 @@
+synthetic enumeration passed 4096
+audit {'all_rows': 7001619, 'other_carriers': 1944897, 'invalid_flags': 0, 'diversions': 13874, 'invalid_delay': 0, 'completed': 4982495, 'cancelled': 60353, 'unassigned_band': 0, 'both_flags': 0}
+primary 27 {'interior': 2, 'endpoint_tie': 0, 'reversal': 5, 'tie': 0, 'stable': 0, 'unc_rev': 3, 'unc_tie': 0, 'fail_rev': 0, 'fail_tie': 0, 'penalty_robust': 0, 'robust': 0}
+AS-B6 146 0.2216316931 -1.108306442 81.84831931 0
+AS-WN 374 -1.921648283 0.4875567783 289.3444919 0
+DL-NK 1163 0.03555996023 -0.7201503459 41.18085008 0
+DL-WN 1781 -0.5209259993 0.4193778304 209.8868734 0
+NK-WN 1474 -0.04919838571 1.457720114 26.59852281 0
+routes 1873 {'interior': 216, 'endpoint_tie': 0, 'reversal': 204, 'tie': 0, 'unc_rev': 164, 'unc_tie': 0, 'fail_rev': 42, 'fail_tie': 0, 'penalty_robust': 49, 'robust': 1}
+band 28 {'interior': 3, 'endpoint_tie': 0, 'reversal': 4, 'tie': 0, 'stable': 1, 'unc_rev': 2, 'unc_tie': 0, 'fail_rev': 0, 'fail_tie': 0, 'penalty_robust': 0, 'robust': 0}
+AS-B6 258 0.5822738772 -0.3046045072 253.5856345 0
+AS-WN 827 -2.500109449 0.05175221654 352.9041561 0
+DL-WN 3678 -0.4907880162 0.4474691171 198.270887 1
+NK-WN 3069 -0.2477824345 1.576505057 60.45274175 0
+overlap ['AS-B6', 'AS-WN', 'DL-WN', 'NK-WN']

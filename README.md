@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[J3 · Airline cancellations](projects/J3/manuscript.md)|Eight of 28 paired comparisons reversed under a six-hour cancellation penalty in 2024. Neither pair that survived all individual omissions reversed in 2025.|[Reproduction](projects/J3/README.md) · [Review](projects/J3/review.md) · [2025 test](projects/J3/holdout/README.md)|
 |[J1 · Earthquake catalogs](projects/J1/manuscript.md)|Extra rounding shifted the modal magnitude in 361 of 2,000 simulated catalogs. Three field comparisons allowed either sign but none reversed between the two uniform tie rules across all types.|[Reproduction](projects/J1/README.md) · [Review](projects/J1/review.md) · [Minimum changes](projects/J1/cost-audit.md)|
 |[G1a · Flowering schedules](projects/G1a/draft.md)|A one-day visit offset could reverse a reconstructed shift even with monthly weights. All robust reversals shared the same year pair.|[Reproduction](projects/G1a/reproduce.md) · [Review](projects/G1a/review.md) · [Offsets](projects/G1a/offsets.md)|
 |[K1 · Soil temperature](projects/K1/manuscript.md)|A joint fit reduced timing error versus phase alone but flagged 47% and 45% of unshifted wet weeks in successive tests. Shifts were simulated.|[Reproduction](projects/K1/README.md) · [Review](projects/K1/review.md) · [2025 check](projects/K1/holdout/README.md)|

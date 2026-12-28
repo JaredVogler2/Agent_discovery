@@ -1,0 +1,2 @@
+audit {'all_rows': 7001619, 'other_carriers': 1944897, 'invalid_flags': 0, 'diversions': 13874, 'invalid_delay': 0, 'completed': 4982495, 'cancelled': 60353, 'unassigned_band': 0, 'both_flags': 0}
+{'pair': 'AS-WN', 'route': 'SEA-SJC', 'robust': 1, 'cancel_x': 38, 'cancel_y': 3, 'peak_month': 7, 'peak_cancel': 10, 'failed_omissions': '1 2 3 5 6 7 10'}
