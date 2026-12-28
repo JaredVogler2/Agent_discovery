@@ -1,0 +1,3 @@
+north 66935 max relative error 1.328282540180581e-06 changed weights 41
+south 83019 max relative error 1.2797682529264165e-06 changed weights 44
+evaluated {'total': 24, 'bracket': 240, 'global_area': 240, 'local': 240, 'actual': 24} changed {'total': 0, 'bracket': 0, 'global_area': 0, 'local': 0, 'actual': 0}

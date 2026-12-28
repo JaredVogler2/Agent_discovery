@@ -7,3 +7,9 @@ Run `/usr/bin/python3 -B area_check.py /path/to/cache` here with pyproj 3.7.1 an
 ## Additional geometry control
 
 The very small discrepancies motivated a second check before interpreting practical accuracy. Subdivide each projected edge into eight equal segments before inversion and join only successive points geodesically. Repeat the area and sign tests, predicting the same 0.01% tolerance and no sign changes, but at least one rounded cell weight change. This is an approximation to the actual projected boundary. Report any failures and keep the first audit intact.
+
+### Curved-edge outcome
+
+The control registered at 711d4af changed 41 northern and 44 southern rounded weights. Maximum relative differences from the center estimate were 1.33 × 10⁻⁶ and 1.28 × 10⁻⁶ respectively, well within the specified tolerance. None of the 744 interval sign decisions or 24 actual signs changed. The calculation supports the numerical approximation for this panel and resolution only. It says nothing about the accuracy of the retrieved concentrations.
+
+Run `/usr/bin/python3 -B area_check.py /path/to/cache 8` for the [second table](curved_comparison.csv) and [summary](curved_results.txt).

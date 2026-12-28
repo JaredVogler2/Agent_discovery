@@ -5,6 +5,12 @@ from pathlib import Path
 from prepare import DIRS,Dataset,Proj,gather,sources
 from analyze import signature,models,bounds
 
+n=int(sys.argv[2]) if len(sys.argv)>2 else 1
+assert n in (1,8)
+prefix='area' if n==1 else 'curved'
+corners=[(-1,-1),(1,-1),(1,1),(-1,1),(-1,-1)]
+edge=[(12500*(a+(x-a)*i/n),12500*(b+(y-b)*i/n))
+      for (a,b),(x,y) in zip(corners,corners[1:]) for i in range(n)]
 files=gather(Path(sys.argv[1]))
 original=defaultdict(lambda:[0]*101)
 counts=defaultdict(Counter)
@@ -31,8 +37,7 @@ for hemi,(_,epsg,shape) in DIRS.items():
         if code!=50 or int(holes[i])&24 or any(not 0<=m[i]<=100 for m in months.values()):continue
         iy,ix=divmod(i,len(x))
         a,b=x[ix],y[iy]
-        lng,phi=projection([a-12500,a+12500,a+12500,a-12500],
-                           [b-12500,b-12500,b+12500,b+12500],inverse=True)
+        lng,phi=projection([a+dx for dx,dy in edge],[b+dy for dx,dy in edge],inverse=True)
         corner=abs(geod.polygon_area_perimeter(lng,phi)[0])/1e6
         center=625/scale[i]
         valid[i]=round(center),round(corner)
@@ -56,7 +61,7 @@ def limits(hist,d):
 def sign(lower,upper):
     return int(lower>0)-int(upper<0)
 
-with open('area_comparison.csv','w') as f:
+with open(prefix+'_comparison.csv','w') as f:
     writer=csv.writer(f,lineterminator='\n')
     writer.writerow('hemisphere end_year month delta method center_min center_max corner_min corner_max sign_changed'.split())
     seen=Counter()
