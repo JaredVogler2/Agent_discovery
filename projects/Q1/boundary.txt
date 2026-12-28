@@ -1,0 +1,4 @@
+shared1 outer transition 12 13
+shared1/2 outer transition 11 12
+shared0 outer transition 13 14
+nominal0 outer transition 9 10

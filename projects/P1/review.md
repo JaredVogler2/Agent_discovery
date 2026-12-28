@@ -15,3 +15,12 @@ An independent limit check uses d−b−3=a−3−18/(a−3). At a=3+3√2 this 
 ## Independent fourth-order check
 
 After reading the relaxation result I verified its local polynomial with [interp.py](interp.py). Run `python3 -B interp.py` using the standard library. This calculation fixes the reference neighbor set and treats the energy as a formal polynomial. Its large interpolation arguments are outside the small-displacement physical regime. The displacement has degree two, so the moment determinant has degree at most eight and the energy degree at most 32. Rotation makes the energy even. Integer evaluations at 16 nonzero arguments therefore determine the fourth coefficient after removing the zero constant and dividing by t². The polynomial in the three radial multipliers has total degree at most two, so agreement on a three-by-three-by-three grid establishes the identity. All 27 checks passed. The argument for extending the patch bound to arbitrary displacements relies on dihedral symmetry and positive semidefiniteness at the threshold. Neither asserts a stability radius uniform in period.
+
+## Literature cross-check
+
+The lead queried Crossref bibliographic metadata on 2026-12-28 UTC, six records per query.
+
+- vacancy phonon instability atomistic lattice compact localized defect modes triangular lattice stability
+- nonuniqueness interatomic potentials force matching extrapolation bulk vacancy Hessian harmonic force constants
+
+[Force matching](https://doi.org/10.1209/0295-5075/26/8/005) and [localized modes in a triangular lattice](https://doi.org/10.20537/nd180204) are relevant topics. Neither the presence of these terms nor their absence from another title can settle priority for the explicit vacancy construction. This additional screen covered titles only.
