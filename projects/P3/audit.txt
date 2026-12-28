@@ -1,0 +1,27 @@
+2025 https://www.eia.gov/electricity/data/eia860/xls/eia8602025.zip 2b27929d26cc1da9ad6a530da1cac6718cd8496098ee560c4d47cfffd96d08ba
+PV plants 7309 BA plants 933
+shared codes 439
+AC Coupled 210
+DC Coupled eligible 70
+DC Coupled first link mismatch 7
+DC Coupled no direct support flag 6
+DC Coupled outside rating bounds 10
+DC Tightly Coupled eligible 48
+DC Tightly Coupled first link mismatch 1
+DC Tightly Coupled outside rating bounds 1
+multiple units 32
+unknown/ambiguous coupling 54
+2024 https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602024.zip 0aaae04812cd4ab87a3e346bdf93848a3cc15053fd4dc2a4cf82d2aeac95f12b
+PV plants 6482 BA plants 720
+shared codes 357
+AC Coupled 165
+DC Coupled eligible 57
+DC Coupled first link mismatch 7
+DC Coupled no direct support flag 5
+DC Coupled outside rating bounds 9
+DC Tightly Coupled eligible 47
+DC Tightly Coupled first link mismatch 1
+DC Tightly Coupled no direct support flag 1
+DC Tightly Coupled outside rating bounds 1
+multiple units 26
+unknown/ambiguous coupling 38

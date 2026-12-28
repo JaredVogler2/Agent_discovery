@@ -1,0 +1,12 @@
+2024 DC Coupled 6 57 57 0 0
+2024 DC Coupled 8 57 57 2 0
+2024 DC Coupled 10 57 56 33 11
+2024 DC Tightly Coupled 6 47 47 0 0
+2024 DC Tightly Coupled 8 47 47 0 0
+2024 DC Tightly Coupled 10 47 47 21 8
+2025 DC Coupled 6 70 70 0 0
+2025 DC Coupled 8 70 70 2 0
+2025 DC Coupled 10 70 67 39 14
+2025 DC Tightly Coupled 6 48 48 0 0
+2025 DC Tightly Coupled 8 48 48 0 0
+2025 DC Tightly Coupled 10 48 48 22 9

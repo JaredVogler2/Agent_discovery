@@ -1,0 +1,4 @@
+first 0 0 1 10 6 0 0 3 3 3
+cases 4464
+floor flag 0 strictly inside 235
+floor flag 1 strictly inside 134

@@ -1,0 +1,7 @@
+# P3 • Which assumed export caps preserve a material allocation gap?
+
+2026-12-28 UTC, after observing the original three scenarios. Exploratory sensitivity with no fresh plants or revision to the primary test. The 2025 tightly coupled panel had 22 material gaps at G=A and none at 0.8A or 0.6A. Berkeley Lab's [2026 analysis](https://doi.org/10.2172/17430826) slide 19 uses the larger of PV and storage power when empirical POI capacity is unavailable, equal to A under our screen. The actual export limit remains unknown.
+
+For each of these 48 ratings, solve for the entire subset of 0.6≤G/A≤1 with F(1)>0 and F(ρ)≤0.8F(1). Use exact rational arithmetic on the input decimals at floor zero. Partition by changes of active hourly minima, total energy and night caps and the 20% equality. Keep isolated points and check all breakpoints and midpoints against direct substitution. As a separate implementation check compare direct branch LPs at G/A=.95 and .9 to formulas with the primary tolerance. A disagreement suspends interpretation.
+
+Predict at least half of the 22 material examples remain material throughout [0.95,1], and all nonempty material sets in the 48 are single intervals reaching 1. These predictions could fail if clipping is small, the energy budget binds or the shared bottleneck redirects output. Report counts at .95 and .9 and interval endpoints even on failure. Address only sensitivity to assumed export ratings. These are deterministic model sets, not confidence intervals or actual interconnection rights.
