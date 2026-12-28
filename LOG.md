@@ -295,3 +295,5 @@
 - 2026-12-28 16:51 UTC • R1 scouting → testing. Registered releases and minimum transport discrepancy before reading outcomes.
 - P3 lead review registered a conditional explanation for why the observed gap sets reach full export. No new observations.
 - 2026-12-28 16:53 UTC • R3 scouting → testing. Registered separate primary, replication and seasonal checks before reading profiles.
+- All 48 selected ratios satisfy the sufficient profile condition for connected gap ranges. Constructed a disconnected example under a different day.
+- 2026-12-28 16:53 UTC • R1 testing → review. Panel and intervals received before investigator summaries.

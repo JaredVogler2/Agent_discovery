@@ -31,3 +31,5 @@ sha256sum -c inputs.sha256
 ```
 
 A fresh-directory replay from cached ZIPs reproduced the rating inputs, outputs and figure byte for byte. The LP cross-check met the registered tolerance. Numerical libraries may differ in trailing digits.
+
+A [post hoc proof](interval.md) explains the interval shape for this solar profile and gives a counterexample under another profile. Run `python3 -B interval.py > interval.txt`.
