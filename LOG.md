@@ -501,3 +501,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:51 UTC • X2 scouting → testing. Circular orbit and eccentric sensitivity protocol fixed before tests.
 - 2026-12-28 18:52 UTC • AA1 testing → testing. Independent quartets confirmed the registered grid crossings. Lead will test intermediate departures.
 - 2026-12-28 18:52 UTC • AA3 scouting → testing. Freeze 1973 to 2010 results before transfer.
+- 2026-12-28 18:54 UTC • X2 testing → testing. Independent 600 s counts agree. Lead will test 1800 s ambiguity.
