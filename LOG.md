@@ -422,3 +422,4 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:03 UTC • O3 testing → review. Independent quadrature agrees. Simpler tie resolution beat the bin estimate. Only two contact cases have tighter joint bounds.
 - 2026-12-28 18:03 UTC • W1 testing → testing. Independent integration matched all 16-bit comparisons. Registered off-grid test.
+- 2026-12-28 18:04 UTC • Q3 testing → testing. Independent optimization agrees. Registered follow-up on the inspected sample.

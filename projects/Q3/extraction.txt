@@ -1,0 +1,2 @@
+Glottolog categories Counter({'Dialect': 13593, 'Spoken_L1_Language': 7675, 'Family': 4618, 'Bookkeeping': 381, 'Sign_Language': 227, 'Pseudo_Family': 211, 'Unclassifiable': 120, 'Pidgin': 87, 'Unattested': 68, 'Artificial_Language': 31, 'Speech_Register': 15, 'Mixed_Language': 8})
+81A 1376 retained 1375 coverage Counter({'family': 1272, 'isolate': 69, 'not_L1': 23, 'unmatched': 11, 'other': 1})

@@ -1,0 +1,1376 @@
+id,area,family,genus,code,root,status,order
+aab,Papunesia,Torricelli,Kombio-Arapesh,abua1245,nucl1708,family,SVO
+aba,Papunesia,Sepik,Abau,abau1245,sepi1257,family,SOV
+abi,South America,Guaicuruan,Abipon,abip1241,guai1249,family,SVO
+abk,Eurasia,Northwest Caucasian,Northwest Caucasian,abkh1244,abkh1242,family,SOV
+abn,Australia,Pama-Nyungan,Central Pama-Nyungan,arab1267,pama1250,family,SOV
+abo,Africa,Afro-Asiatic,Lowland East Cushitic,arbo1245,afro1255,family,SOV
+abu,Papunesia,Abun,Abun,abun1252,abun1252,isolate,SVO
+abv,Papunesia,Greater West Bomberai,Alor-Pantar,abui1241,timo1261,family,SOV
+ace,Eurasia,Austronesian,Malayo-Sumbawan,achi1257,aust1307,family,No dominant order
+acg,South America,Arawakan,Japura-Colombia,acha1250,araw1281,family,SVO
+acl,Africa,Eastern Sudanic,Western Nilotic,acol1236,nilo1247,family,SVO
+acm,North America,Hokan,Achumawi,achu1247,pala1350,family,SVO
+aco,North America,Keresan,Keresan,west2632,kere1287,family,No dominant order
+adg,Papunesia,Greater West Bomberai,Alor-Pantar,adan1251,timo1261,family,SOV
+adi,Africa,Niger-Congo,Agneby,adio1239,atla1278,family,SVO
+adn,Australia,Pama-Nyungan,Central Pama-Nyungan,adny1235,pama1250,family,No dominant order
+ady,Eurasia,Northwest Caucasian,Northwest Caucasian,adyg1241,abkh1242,family,SOV
+adz,Papunesia,Austronesian,Oceanic,adze1240,aust1307,family,SVO
+aeg,Africa,Afro-Asiatic,Semitic,egyp1253,afro1255,family,SVO
+aga,Papunesia,Trans-New Guinea,Gauwa,agar1252,nucl1709,family,SOV
+agb,Africa,Niger-Congo,Upper Cross,legb1242,atla1278,family,SVO
+agc,Papunesia,Austronesian,Greater Central Philippine,cent2084,aust1307,family,VSO
+agd,Papunesia,Austronesian,Greater Central Philippine,dupa1235,aust1307,family,VSO
+agh,Africa,Niger-Congo,Wide Grassfields,aghe1239,atla1278,family,SVO
+agm,Eurasia,Sino-Tibetan,Angami-Pochuri,anga1288,sino1245,family,SOV
+agt,Australia,Pama-Nyungan,Northern Pama-Nyungan,angu1242,pama1250,family,SOV
+ain,Eurasia,Ainu,Ainu,ainu1240,ainu1252,family,SOV
+aja,Africa,Central Sudanic,Kresh,ajas1235,kres1240,family,SVO
+ajg,Africa,Niger-Congo,Gbe,ajab1235,atla1278,family,No dominant order
+akh,Eurasia,Sino-Tibetan,Burmese-Lolo,akha1245,sino1245,family,SOV
+akn,Africa,Niger-Congo,Tano,akan1250,atla1278,family,SVO
+ala,Papunesia,Sepik,Sepik Hill,alam1246,sepi1257,family,SOV
+alb,Eurasia,Indo-European,Albanian,,,unmatched,SVO
+ale,North America,Eskimo-Aleut,Aleut,aleu1260,eski1264,family,SOV
+alk,Papunesia,Austronesian,Oceanic,arop1243,aust1307,family,SVO
+all,Papunesia,Austronesian,Oceanic,lala1268,aust1307,family,SOV
+aln,Papunesia,Austronesian,Central Malayo-Polynesian,alun1238,aust1307,family,SVO
+alw,Australia,Mangarrayi-Maran,Mara,alaw1244,mang1423,family,No dominant order
+aly,Australia,Pama-Nyungan,Central Pama-Nyungan,alya1239,pama1250,family,SOV
+ama,Papunesia,Austronesian,Oceanic,amar1272,aust1307,family,SVO
+amb,Papunesia,Sepik,Ndu,ambu1247,nduu1242,family,SOV
+amc,South America,Pano-Tacanan,Panoan,amah1246,pano1259,family,No dominant order
+ame,Papunesia,Trans-New Guinea,Mabuso,amel1241,nucl1709,family,SOV
+amh,Africa,Afro-Asiatic,Semitic,amha1245,afro1255,family,SOV
+ami,Papunesia,Austronesian,East Formosan,amis1246,aust1307,family,No dominant order
+aml,Papunesia,Austronesian,Oceanic,east2443,aust1307,family,SVO
+amn,Papunesia,Border,Border,aman1265,bord1247,family,SOV
+amp,Australia,Pama-Nyungan,Central Pama-Nyungan,east2379,pama1250,family,SOV
+amq,Papunesia,Austronesian,South Halmahera - West New Guinea,amba1265,aust1307,family,SVO
+ams,Eurasia,Afro-Asiatic,Semitic,stan1318,afro1255,family,VSO
+anc,Africa,Afro-Asiatic,West Chadic,ngas1240,afro1255,family,SVO
+ane,Papunesia,Anêm,Anêm,anem1249,anem1249,isolate,SVO
+ang,Papunesia,Senagi,Senagi,ango1254,sena1264,family,SOV
+ani,Africa,Khoe-Kwadi,Khoe-Kwadi,anii1246,khoe1240,family,No dominant order
+anj,Papunesia,Austronesian,Oceanic,anei1239,aust1307,family,VOS
+ann,Australia,Gunwinyguan,Anindilyakwa,anin1240,gunw1250,family,No dominant order
+ano,Eurasia,Sino-Tibetan,Nungish,nung1282,sino1245,family,SOV
+anu,Africa,Niger-Congo,Tano,anuf1239,atla1278,family,SVO
+any,Africa,Eastern Sudanic,Western Nilotic,anua1242,nilo1247,family,No dominant order
+ao,Eurasia,Sino-Tibetan,Central Naga,aona1235,sino1245,family,SOV
+aoj,Papunesia,Torricelli,Kombio-Arapesh,mufi1238,nucl1708,family,SVO
+api,South America,Macro-Ge,Je Setentrional,apin1244,nucl1710,family,SOV
+apl,South America,Cariban,Cariban,apal1257,cari1283,family,No dominant order
+apt,Eurasia,Sino-Tibetan,Tani,apat1240,sino1245,family,SOV
+apu,South America,Arawakan,Purus,apur1254,araw1281,family,SVO
+apw,North America,Na-Dene,Athapaskan,west2615,atha1245,family,SOV
+ara,South America,Arawakan,Antillean Arawakan,araw1276,araw1281,family,SVO
+arc,Eurasia,Nakh-Daghestanian,Lezgic,arch1244,nakh1245,family,SOV
+arg,Eurasia,Afro-Asiatic,Semitic,gulf1241,afro1255,family,SVO
+ari,Papunesia,Austronesian,Oceanic,arib1241,aust1307,family,SVO
+arj,Eurasia,Afro-Asiatic,Semitic,gulf1241,afro1255,family,SVO
+arm,Eurasia,Indo-European,Armenian,nucl1235,indo1319,family,No dominant order
+aro,Papunesia,Austronesian,Oceanic,aros1241,aust1307,family,SVO
+arp,Papunesia,Torricelli,Kombio-Arapesh,buki1249,nucl1708,family,SVO
+arq,Eurasia,Afro-Asiatic,Semitic,meso1252,afro1255,family,SVO
+arw,Eurasia,Indo-European,Armenian,homs1234,indo1319,family,SOV
+asm,Papunesia,Asmat-Kamrau Bay,Asmat-Kamrau Bay,cent2117,nucl1709,family,SOV
+ass,Eurasia,Indo-European,Indic,assa1263,indo1319,family,SOV
+asu,South America,Tupian,Maweti-Guarani,toca1235,tupi1275,family,OVS
+asy,Eurasia,Afro-Asiatic,Semitic,nort3139,afro1255,family,No dominant order
+ath,Eurasia,Sino-Tibetan,Himalayish,athp1241,sino1245,family,SOV
+atm,South America,Kunza,Kunza,kunz1244,kunz1244,isolate,SOV
+ats,North America,Hokan,Atsugewi,atsu1245,pala1350,family,No dominant order
+au,Papunesia,Torricelli,Central Wapei,auuu1241,nucl1708,family,SVO
+ava,Eurasia,Nakh-Daghestanian,Avar-Andic-Tsezic,avar1256,nakh1245,family,SOV
+avk,Africa,Niger-Congo,Avikam-Alladian,avik1243,atla1278,family,SVO
+avo,Africa,Central Sudanic,Moru-Ma'di,avok1242,cent2225,family,No dominant order
+awa,Papunesia,Trans-New Guinea,Gauwa,awap1236,nucl1709,family,SOV
+awi,Papunesia,Kamula-Elevala,Elevala,aeky1238,kamu1264,family,SOV
+awp,South America,Barbacoan,Barbacoan,awac1239,barb1265,family,SOV
+awt,Papunesia,Sepik,Ram,awtu1239,sepi1257,family,SOV
+awy,Papunesia,Border,Border,awyi1241,bord1247,family,SOV
+ayi,Africa,Niger-Congo,Tano,anyi1245,atla1278,family,SVO
+aym,South America,Aymaran,Aymaran,cent2142,ayma1253,family,SOV
+ayr,South America,Zamucoan,Zamucoan,ayor1240,zamu1243,family,SVO
+ayw,Papunesia,Austronesian,Oceanic,ayiw1239,aust1307,family,SVO
+aze,Eurasia,Altaic,Turkic,,,unmatched,SOV
+azi,Eurasia,Altaic,Turkic,sout2697,turk1311,family,SOV
+baa,Papunesia,Trans-New Guinea,Koiarian,nucl1630,koia1260,family,SOV
+bab,Africa,Niger-Congo,Wide Grassfields,veng1238,atla1278,family,SVO
+bac,Australia,Wandjiginy,Wandjiginy,wadj1254,wadj1254,isolate,No dominant order
+bae,South America,Arawakan,Japura-Colombia,bare1276,araw1281,family,SVO
+baf,Africa,Niger-Congo,Wide Grassfields,bafu1246,atla1278,family,SVO
+bag,Africa,Central Sudanic,Bongo-Bagirmi,bagi1246,cent2225,family,SVO
+bai,Eurasia,Sino-Tibetan,Macro-Bai,cent2004,sino1245,family,SVO
+baj,Papunesia,Austronesian,Sama-Bajaw,indo1317,aust1307,family,No dominant order
+bak,Africa,Niger-Congo,Ubangi,baka1272,atla1278,family,SVO
+bam,Africa,Mande,Western Mande,bamb1269,mand1469,family,SOV
+bao,Eurasia,Altaic,Mongolic,bona1250,mong1349,family,SOV
+baq,South America,Arawakan,Bolivia-Parana,baur1253,araw1281,family,VOS
+bar,Africa,Eastern Sudanic,Eastern Nilotic,bari1284,nilo1247,family,SVO
+bas,Africa,Niger-Congo,Bantu,basa1284,atla1278,family,SVO
+baw,Eurasia,Sino-Tibetan,Kuki-Chin,bawm1236,sino1245,family,SOV
+bbl,Africa,Niger-Congo,Bantu,dibo1245,atla1278,family,SVO
+bbu,Africa,Niger-Congo,Ubangi,bara1361,atla1278,family,No dominant order
+bbw,Australia,Gunwinyguan,Marne,gunw1252,gunw1250,family,No dominant order
+bch,Africa,Afro-Asiatic,Berber,tach1249,afro1255,family,No dominant order
+bco,North America,Salishan,Bella Coola,bell1243,sali1255,family,VSO
+bdm,Australia,Pama-Nyungan,Western Pama-Nyungan,badi1246,pama1250,family,SOV
+bdu,Africa,Niger-Congo,Bantu,budu1250,atla1278,family,SVO
+bdw,Papunesia,Greater West Bomberai,West Bomberai,baha1258,west2604,family,SOV
+bej,Africa,Afro-Asiatic,Beja,beja1238,afro1255,family,SOV
+ben,Eurasia,Indo-European,Indic,beng1280,indo1319,family,SOV
+ber,Africa,Berta,Berta,bert1248,bert1248,isolate,SVO
+bfg,Africa,Afro-Asiatic,Berber,tazn1238,afro1255,family,VSO
+bgm,Africa,Bangime,Bangime,bang1363,bang1363,isolate,SOV
+bgo,Africa,Central Sudanic,Bongo-Bagirmi,bong1285,cent2225,family,SVO
+bgr,Africa,Central Sudanic,Bongo-Bagirmi,furu1242,cent2225,family,SVO
+bgs,Africa,Niger-Congo,Northern Mel,baga1272,atla1278,family,SVO
+bgz,Papunesia,Austronesian,North Borneo,bong1289,aust1307,family,SVO
+bho,Eurasia,Indo-European,Indic,bhoj1244,indo1319,family,SOV
+bhu,Eurasia,Austro-Asiatic,Munda,mund1320,aust1305,family,SOV
+bid,Africa,Afro-Asiatic,East Chadic,bidi1241,afro1255,family,SVO
+bii,Australia,Pama-Nyungan,Northern Pama-Nyungan,biri1256,pama1250,family,SVO
+bik,Papunesia,Austronesian,South Halmahera - West New Guinea,biak1248,aust1307,family,SVO
+bil,Papunesia,Solomons East Papuan,Bilua,bilu1245,bilu1245,isolate,No dominant order
+bin,Papunesia,Trans-New Guinea,Binanderean,bina1277,nucl1709,family,SOV
+bir,Africa,Niger-Congo,Benue-Congo Plateau,bero1242,atla1278,family,SVO
+biu,Eurasia,Sino-Tibetan,Burmese-Lolo,bisu1246,,not_L1,SOV
+bka,Africa,Central Sudanic,Bongo-Bagirmi,baka1274,cent2225,family,SVO
+bkb,Eurasia,Dravidian,Dravidian,bett1235,drav1251,family,SOV
+bkr,Papunesia,Austronesian,Northwest Sumatra-Barrier Islands,bata1293,aust1307,family,No dominant order
+bkt,Eurasia,Indo-European,Indic,brok1247,indo1319,family,SOV
+bku,Africa,Niger-Congo,Bantu,mokp1239,atla1278,family,SVO
+bla,North America,Algic,Algonquian,siks1238,algi1248,family,No dominant order
+ble,Africa,Niger-Congo,Tano,baou1238,atla1278,family,SVO
+bln,Africa,Afro-Asiatic,Central Cushitic,bili1260,afro1255,family,No dominant order
+blr,Eurasia,Indo-European,Slavic,bela1254,indo1319,family,No dominant order
+blt,Eurasia,Sino-Tibetan,Bodic,balt1258,sino1245,family,SOV
+blx,North America,Siouan,Ohio Valley Siouan,bilo1248,siou1252,family,SOV
+blz,Africa,Niger-Congo,Balanta,bala1300,,not_L1,SVO
+bma,Africa,Afro-Asiatic,Berber,cent2194,afro1255,family,VSO
+bmb,Africa,Niger-Congo,Oti-Volta,bimo1239,atla1278,family,SVO
+bnb,Australia,Bunuban,Bunuban,buna1275,buna1274,family,No dominant order
+bni,Africa,Niger-Congo,Edoid,bini1246,atla1278,family,SVO
+bnk,Africa,Niger-Congo,Bantu,bank1256,atla1278,family,SVO
+bnn,Papunesia,Austronesian,Oceanic,bann1247,aust1307,family,SVO
+boa,Papunesia,Trans-New Guinea,Boazi,kuni1265,anim1240,family,SOV
+bob,Africa,Niger-Congo,Bantu,bang1354,atla1278,family,SVO
+bok,Africa,Mande,Eastern Mande,boko1266,mand1469,family,SOV
+bol,Africa,Niger-Congo,Bantu,boli1255,atla1278,family,SVO
+bon,Papunesia,Trans-New Guinea,Rai Coast,bong1291,nucl1709,family,SOV
+boq,Eurasia,Sino-Tibetan,Tani,boka1249,sino1245,family,SOV
+bra,Eurasia,Austro-Asiatic,Bahnaric,lave1249,aust1305,family,SVO
+bre,Eurasia,Indo-European,Celtic,bret1244,indo1319,family,SVO
+brf,Africa,Afro-Asiatic,Berber,tari1263,afro1255,family,SVO
+bri,North America,Chibchan,Western Isthmic Chibchan,brib1243,chib1249,family,SOV
+brl,Eurasia,Sino-Tibetan,Bodic,lowa1242,sino1245,family,SOV
+brm,Eurasia,Sino-Tibetan,Burmese-Lolo,nucl1310,sino1245,family,SOV
+brn,Africa,Afro-Asiatic,Southern Cushitic,buru1320,afro1255,family,SVO
+brp,Papunesia,Skou,Warapu,wara1302,skoo1245,family,SOV
+brq,Africa,Niger-Congo,Bantu,bera1259,atla1278,family,SVO
+brs,South America,Tucanoan,Tucanoan,bara1380,tuca1253,family,No dominant order
+bsh,Africa,Niger-Congo,Bantu,bush1247,atla1278,family,SVO
+bsq,Eurasia,Basque,Basque,basq1248,basq1248,isolate,SOV
+bti,South America,Betoi,Betoi,beto1236,beto1236,isolate,SOV
+btk,Papunesia,Austronesian,Northern Luzon,cent2292,aust1307,family,No dominant order
+bto,Papunesia,Austronesian,Northwest Sumatra-Barrier Islands,bata1289,aust1307,family,VOS
+bua,Australia,Mangrida,Burarran,bura1267,mani1293,family,SOV
+bub,Africa,Niger-Congo,Bantu,bube1242,atla1278,family,SVO
+bud,Africa,Afro-Asiatic,Biu-Mandara,budu1265,afro1255,family,SVO
+bug,Papunesia,Austronesian,South Sulawesi,bugi1244,aust1307,family,SVO
+bul,Eurasia,Indo-European,Slavic,bulg1262,indo1319,family,SVO
+bum,Papunesia,Austronesian,Oceanic,tean1237,aust1307,family,SVO
+bur,Eurasia,Burushaski,Burushaski,buru1296,buru1296,isolate,SOV
+bus,Africa,Mande,Eastern Mande,busa1253,mand1469,family,SOV
+but,Eurasia,Altaic,Mongolic,mong1330,mong1349,family,SOV
+buu,Papunesia,Austronesian,Central Malayo-Polynesian,buru1303,aust1307,family,SVO
+buy,Africa,Niger-Congo,Oti-Volta,buli1254,atla1278,family,SVO
+bvi,Papunesia,Austronesian,Oceanic,unea1237,aust1307,family,SVO
+bwc,Papunesia,Austronesian,Sama-Bajaw,west2560,aust1307,family,No dominant order
+bzi,Papunesia,Geelvink Bay,Geelvink Bay,bauz1241,geel1240,family,SOV
+cah,North America,Uto-Aztecan,Northern Uto-Aztecan,cahu1264,utoa1244,family,SOV
+cai,Africa,Eastern Sudanic,South Surmic,suri1267,surm1244,family,No dominant order
+cak,North America,Mayan,Mayan,kaqc1270,maya1287,family,VOS
+cam,South America,Camsá,Camsá,cams1241,cams1241,isolate,No dominant order
+can,South America,Candoshi,Candoshi,cand1248,cand1248,isolate,SOV
+car,South America,Cariban,Cariban,gali1262,cari1283,family,SOV
+cas,South America,Pano-Tacanan,Panoan,cash1251,pano1259,family,SOV
+cav,South America,Pano-Tacanan,Tacanan,cavi1250,pano1259,family,No dominant order
+cax,South America,Arawakan,Pre-Andine Arawakan,asha1243,araw1281,family,No dominant order
+cay,South America,Barbacoan,Barbacoan,chac1249,barb1265,family,SOV
+cba,North America,Chumash,Chumash,barb1263,chum1262,family,VOS
+cbo,South America,Pano-Tacanan,Panoan,chac1251,pano1259,family,No dominant order
+ccm,North America,Oto-Manguean,Chinantecan,coma1246,otom1299,family,VSO
+cct,North America,Muskogean,Muskogean,choc1276,musk1252,family,SOV
+cde,South America,Cariban,Cariban,maqu1238,cari1283,family,SOV
+cea,North America,Algic,Algonquian,swam1239,algi1248,family,No dominant order
+ceb,Papunesia,Austronesian,Greater Central Philippine,cebu1242,aust1307,family,VSO
+cem,Papunesia,Austronesian,Oceanic,cemu1238,aust1307,family,VOS
+cga,Africa,Niger-Congo,Bantu,moch1256,atla1278,family,SVO
+cha,Papunesia,Austronesian,Chamorro,cham1312,aust1307,family,VSO
+chb,Papunesia,Ramu-Lower Sepik,Lower Sepik,cham1313,lowe1423,family,SOV
+chc,Eurasia,Nakh-Daghestanian,Nakh,chec1245,nakh1245,family,SOV
+chd,Eurasia,Sino-Tibetan,Bodic,chau1259,sino1245,family,SOV
+che,North America,Iroquoian,Southern Iroquoian,cher1273,iroq1247,family,No dominant order
+chg,Eurasia,Sino-Tibetan,Brahmaputran,chan1313,sino1245,family,SOV
+chh,Africa,Afro-Asiatic,Semitic,seba1251,afro1255,family,SOV
+chj,North America,Mayan,Mayan,chuj1250,maya1287,family,VOS
+chk,Eurasia,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,chuk1273,chuk1271,family,No dominant order
+chp,North America,Na-Dene,Athapaskan,chip1261,atha1245,family,SOV
+chq,North America,Oto-Manguean,Chinantecan,quio1240,otom1299,family,VSO
+chr,Eurasia,Austro-Asiatic,Bahnaric,chra1242,aust1305,family,SVO
+chv,Eurasia,Altaic,Turkic,chuv1255,turk1311,family,SOV
+chw,Eurasia,Austronesian,Malayo-Sumbawan,west2650,aust1307,family,SVO
+cic,Africa,Niger-Congo,Bantu,nyan1308,atla1278,family,SVO
+ckl,North America,Penutian,Chinookan,chin1286,chin1490,family,VOS
+cle,North America,Oto-Manguean,Chinantecan,leal1235,otom1299,family,VOS
+cln,South America,Hobitu-Cholon,Hobitu-Cholon,,,unmatched,SOV
+cme,Eurasia,Austronesian,Malayo-Sumbawan,east2563,aust1307,family,SVO
+cmh,North America,Uto-Aztecan,Northern Uto-Aztecan,chem1251,utoa1244,family,No dominant order
+cml,Eurasia,Sino-Tibetan,Himalayish,caml1239,sino1245,family,SOV
+cmn,North America,Uto-Aztecan,Northern Uto-Aztecan,coma1245,utoa1244,family,SOV
+cmy,North America,Mayan,Mayan,taba1266,maya1287,family,SVO
+cnl,South America,Macro-Ge,Je Setentrional,ramk1239,nucl1710,family,SOV
+cnt,Eurasia,Sino-Tibetan,Chinese,yuec1235,sino1245,family,SVO
+coa,North America,Coahuiltecan,Coahuiltecan,coah1252,coah1252,isolate,SOV
+coc,South America,Tupian,Maweti-Guarani,coca1259,tupi1275,family,SVO
+coo,North America,Oregon Coast,Coosan,coos1249,coos1248,family,No dominant order
+cop,Africa,Afro-Asiatic,Egyptian-Coptic,copt1239,afro1255,family,SVO
+cor,North America,Uto-Aztecan,Corachol,elna1235,utoa1244,family,VSO
+cpl,North America,Oto-Manguean,Chinantecan,pala1351,otom1299,family,VSO
+cpn,Eurasia,Sino-Tibetan,Himalayish,chep1245,sino1245,family,SOV
+cpy,South America,Uru-Chipaya,Uru-Chipaya,chip1262,uruc1242,family,SOV
+cre,North America,Algic,Algonquian,plai1258,algi1248,family,No dominant order
+crn,Eurasia,Indo-European,Celtic,corn1251,indo1319,family,SVO
+cro,North America,Siouan,Missouri River Siouan,crow1244,siou1252,family,SOV
+cso,North America,Oto-Manguean,Zapotecan,west2644,otom1299,family,VSO
+ctl,Eurasia,Indo-European,Romance,stan1289,indo1319,family,SVO
+ctm,North America,Chitimacha,Chitimacha,chit1248,chit1248,isolate,SOV
+ctw,North America,Siouan,Catawban,cata1286,siou1252,family,SOV
+cua,Eurasia,Austro-Asiatic,Bahnaric,cuaa1241,aust1305,family,SVO
+cub,South America,Tucanoan,Tucanoan,cube1242,tuca1253,family,OVS
+cuc,South America,Timote-Cuica,Timote-Cuica,timo1237,timo1237,isolate,SVO
+cui,South America,Guahiban,Guahiban,cuib1242,guah1252,family,SOV
+cup,North America,Uto-Aztecan,Northern Uto-Aztecan,cupe1243,utoa1244,family,SOV
+cya,North America,Oto-Manguean,Zapotecan,west2644,otom1299,family,VSO
+cyv,South America,Cayuvava,Cayuvava,cayu1262,cayu1262,isolate,VOS
+cze,Eurasia,Indo-European,Slavic,czec1258,indo1319,family,SVO
+dag,Papunesia,Trans-New Guinea,Dagan,daga1275,daga1274,family,SOV
+dam,South America,Chibchan,Arhuacic,mala1522,chib1249,family,No dominant order
+dan,Africa,Mande,Eastern Mande,dann1241,mand1469,family,SOV
+daw,South America,Nadahup,Nadahup,daww1239,nada1235,family,SOV
+day,Africa,Niger-Congo,Day,dayy1236,atla1278,family,SVO
+ddj,Africa,Niger-Congo,Kru,godi1239,krua1234,family,No dominant order
+dds,Africa,Dogon,Dogon,donn1239,dogo1299,family,SOV
+deg,Africa,Niger-Congo,Edoid,dege1246,atla1278,family,SVO
+der,Papunesia,Senagi,Senagi,dera1245,sena1264,family,SOV
+des,South America,Tucanoan,Tucanoan,desa1247,tuca1253,family,SOV
+deu,Eurasia,Sino-Tibetan,Brahmaputran,deor1238,sino1245,family,SOV
+dga,Africa,Niger-Congo,Oti-Volta,sout2789,atla1278,family,SVO
+dgb,Africa,Niger-Congo,Oti-Volta,dagb1246,atla1278,family,SVO
+dgo,Africa,Niger-Congo,Ubangi,dong1290,atla1278,family,No dominant order
+dgr,Eurasia,Altaic,Mongolic,daur1238,mong1349,family,SOV
+dha,Africa,Afro-Asiatic,Lowland East Cushitic,daas1238,afro1255,family,SOV
+dhb,Australia,Pama-Nyungan,Northern Pama-Nyungan,dhar1248,pama1250,family,SOV
+dhm,Eurasia,Sino-Tibetan,Dhimalic,dhim1246,sino1245,family,SOV
+dhr,Australia,Pama-Nyungan,Western Pama-Nyungan,dhar1247,pama1250,family,No dominant order
+did,Africa,Eastern Sudanic,South Surmic,didi1258,surm1244,family,VSO
+die,North America,Hokan,Yuman,kumi1248,coch1271,family,SOV
+dig,Eurasia,Sino-Tibetan,Digaroan,diga1241,sino1245,family,SOV
+dim,Africa,Afro-Asiatic,South Omotic,dime1235,sout2845,family,SOV
+din,Africa,Eastern Sudanic,Western Nilotic,dink1262,,not_L1,No dominant order
+dio,Africa,Niger-Congo,Jola,jola1263,atla1278,family,SVO
+diy,Australia,Pama-Nyungan,Central Pama-Nyungan,dier1241,pama1250,family,SOV
+dja,Australia,Pama-Nyungan,Northern Pama-Nyungan,dyaa1242,pama1250,family,SOV
+dji,Australia,Mirndi,Djingili,djin1251,mirn1241,family,SOV
+djm,Australia,Pama-Nyungan,Western Pama-Nyungan,djam1256,pama1250,family,No dominant order
+djn,Australia,Pama-Nyungan,Western Pama-Nyungan,djin1253,pama1250,family,No dominant order
+djp,Australia,Pama-Nyungan,Western Pama-Nyungan,djap1238,pama1250,family,SOV
+djr,Australia,Pama-Nyungan,Western Pama-Nyungan,jaru1254,pama1250,family,No dominant order
+dma,Africa,Niger-Congo,Bantu,duma1253,atla1278,family,SVO
+dni,Papunesia,Trans-New Guinea,Dani,lowe1415,nucl1709,family,SOV
+dok,Africa,Niger-Congo,Bantu,bwel1238,atla1278,family,SVO
+dom,Eurasia,Indo-European,Indic,doma1258,indo1319,family,No dominant order
+don,Eurasia,Tai-Kadai,Kam-Tai,sout2741,taik1256,family,SVO
+doy,Africa,Niger-Congo,Samba-Duru,doya1240,atla1278,family,SVO
+dre,Papunesia,Austronesian,Oceanic,dehu1237,aust1307,family,No dominant order
+drg,Eurasia,Nakh-Daghestanian,Dargwic,darg1241,nakh1245,family,SOV
+drm,Eurasia,Sino-Tibetan,Bodic,darm1243,sino1245,family,SOV
+dsh,Eurasia,Indo-European,Germanic,dani1285,indo1319,family,SVO
+dua,Africa,Niger-Congo,Bantu,dual1243,atla1278,family,SVO
+duk,Africa,Niger-Congo,Central Kainji,huns1239,atla1278,family,SVO
+dum,Papunesia,Skou,Western Skou,vani1248,skoo1245,family,SOV
+dun,Papunesia,Duna-Bogaya,Duna,duna1248,duna1248,isolate,SOV
+dut,Eurasia,Indo-European,Germanic,dutc1256,indo1319,family,No dominant order
+dyi,Australia,Pama-Nyungan,Northern Pama-Nyungan,dyir1250,pama1250,family,No dominant order
+ebi,Africa,Niger-Congo,Nupoid,ebir1243,atla1278,family,SVO
+edo,Papunesia,Trans-New Guinea,Bosavi,edol1239,bosa1245,family,SOV
+ega,Africa,Niger-Congo,Ega,egaa1242,atla1278,family,SVO
+egn,Africa,Niger-Congo,Edoid,enge1239,atla1278,family,SVO
+eip,Papunesia,Trans-New Guinea,Mek,eipo1242,nucl1709,family,SOV
+eka,Papunesia,Trans-New Guinea,Paniai Lakes,ekar1243,nucl1709,family,SOV
+eko,Africa,Niger-Congo,Bantu,koti1238,atla1278,family,SVO
+eme,South America,Tupian,Maweti-Guarani,emer1243,tupi1275,family,SOV
+emm,Australia,Western Daly,Wagaydy,amii1238,west2434,family,No dominant order
+ene,Eurasia,Uralic,Samoyedic,enet1250,,not_L1,SOV
+eng,Eurasia,Indo-European,Germanic,stan1293,indo1319,family,SVO
+eno,Papunesia,Austronesian,Enggano,engg1245,aust1307,family,SVO
+epe,South America,Choco,Choco,epen1239,choc1280,family,SOV
+erk,Papunesia,Austronesian,Oceanic,sout2856,aust1307,family,SVO
+err,Papunesia,Austronesian,Oceanic,siee1239,aust1307,family,SVO
+ese,South America,Pano-Tacanan,Tacanan,esee1248,pano1259,family,SOV
+est,Eurasia,Uralic,Finnic,esto1258,ural1272,family,SVO
+eud,North America,Uto-Aztecan,Opata-Eudeve,eude1234,utoa1244,family,SOV
+eve,Eurasia,Altaic,Tungusic,even1259,tung1282,family,SOV
+evn,Eurasia,Altaic,Tungusic,even1260,tung1282,family,SOV
+ewe,Africa,Niger-Congo,Gbe,ewee1241,atla1278,family,SVO
+ewo,Africa,Niger-Congo,Bantu,ewon1239,atla1278,family,SVO
+fij,Papunesia,Austronesian,Oceanic,fiji1243,aust1307,family,No dominant order
+fin,Eurasia,Uralic,Finnic,finn1318,ural1272,family,SVO
+foe,Papunesia,Trans-New Guinea,Foe,foii1241,east2499,family,SOV
+fon,Africa,Niger-Congo,Gbe,fonn1241,atla1278,family,SVO
+for,Papunesia,Trans-New Guinea,Fore-Gimi,fore1270,nucl1709,family,SOV
+fqs,Papunesia,Baibai-Fas,Baibai-Fas,fass1245,baib1250,family,SOV
+fre,Eurasia,Indo-European,Romance,stan1290,indo1319,family,SVO
+fri,Eurasia,Indo-European,Germanic,west2354,indo1319,family,No dominant order
+fua,Africa,Niger-Congo,Peul-Serer,adam1253,atla1278,family,SVO
+fur,Africa,Fur,Fur,furr1244,fura1235,family,SOV
+fut,Papunesia,Austronesian,Oceanic,futu1245,aust1307,family,SVO
+fye,Africa,Niger-Congo,Benue-Congo Plateau,fyam1238,atla1278,family,SVO
+ga,Africa,Niger-Congo,Ga-Dangme,gaaa1244,atla1278,family,SVO
+gae,Eurasia,Indo-European,Celtic,scot1245,indo1319,family,VSO
+gah,Papunesia,Trans-New Guinea,Gahuku,alek1238,nucl1709,family,SOV
+gal,Eurasia,Sino-Tibetan,Tani,galo1242,sino1245,family,SOV
+gam,Africa,Afro-Asiatic,Ta-Ne-Omotic,gamo1243,gong1255,family,SOV
+gan,Eurasia,Great Andamanese,Great Andamanese,apuc1241,grea1241,family,SOV
+gap,Papunesia,Austronesian,Oceanic,gapa1238,aust1307,family,SOV
+gar,Eurasia,Sino-Tibetan,Brahmaputran,garo1247,sino1245,family,SOV
+gbb,Africa,Niger-Congo,Gbaya-Manza-Ngbaka,gbay1287,atla1278,family,SVO
+gbs,Africa,Niger-Congo,Gbaya-Manza-Ngbaka,sout2785,atla1278,family,SVO
+gds,Papunesia,Trans-New Guinea,Gauwa,gads1258,nucl1709,family,SOV
+gel,Papunesia,Austronesian,Oceanic,gela1263,aust1307,family,VOS
+geo,Eurasia,Kartvelian,Kartvelian,nucl1302,kart1248,family,SOV
+ger,Eurasia,Indo-European,Germanic,stan1295,indo1319,family,No dominant order
+ggu,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,gure1255,pama1250,family,No dominant order
+ghb,South America,Guahiban,Guahiban,guah1255,guah1252,family,SOV
+ghr,Eurasia,Sino-Tibetan,Bodic,gahr1239,sino1245,family,SOV
+gid,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,cond1242,pama1250,family,No dominant order
+gim,Africa,Afro-Asiatic,Ta-Ne-Omotic,benc1235,gong1255,family,SOV
+git,North America,Tsimshianic,Tsimshianic,gitx1241,tsim1258,family,No dominant order
+gjj,South America,Tupian,Maweti-Guarani,guaj1255,tupi1275,family,VSO
+gku,South America,Chonan,Puelche,puel1244,puel1244,isolate,No dominant order
+gla,Eurasia,Tai-Kadai,Kadai,qaua1234,taik1256,family,SVO
+gln,Papunesia,Trans-New Guinea,Chimbu-Wahgi,goli1247,nucl1709,family,SOV
+gmw,Papunesia,Austronesian,Oceanic,guma1254,aust1307,family,SOV
+gmz,Africa,Gumuz,Gumuz,gumu1244,gumu1250,family,SVO
+gnb,Australia,Gunwinyguan,Marne,kunb1251,gunw1250,family,SVO
+gnn,Australia,Worrorran,Worrorran,kwin1241,worr1236,family,No dominant order
+goa,South America,Arawakan,Guajiro-Paraujano,wayu1243,araw1281,family,VSO
+goe,Africa,Afro-Asiatic,West Chadic,goem1240,afro1255,family,SVO
+gog,Papunesia,Trans-New Guinea,Gogodala,gogo1265,suki1244,family,SOV
+gok,Africa,Niger-Congo,Ogonoid,goka1239,atla1278,family,SVO
+gon,Eurasia,Dravidian,Dravidian,,,unmatched,SOV
+goo,Australia,Bunuban,Bunuban,goon1238,buna1274,family,No dominant order
+grb,Africa,Niger-Congo,Kru,sout2826,krua1234,family,SVO
+grf,North America,Arawakan,Antillean Arawakan,gari1256,araw1281,family,VSO
+grg,Australia,Mangrida,Burarran,gura1252,mani1293,family,No dominant order
+grj,North America,Uto-Aztecan,Tarahumaran,huar1255,utoa1244,family,No dominant order
+grk,Eurasia,Indo-European,Greek,mode1248,indo1319,family,No dominant order
+grr,Australia,Garrwan,Garrwan,gara1269,garr1260,family,No dominant order
+grw,Eurasia,Eskimo-Aleut,Eskimo,kala1399,eski1264,family,SOV
+gto,South America,Guató,Guató,guat1253,guat1253,isolate,VSO
+gua,South America,Tupian,Maweti-Guarani,para1311,tupi1275,family,SVO
+gud,Africa,Afro-Asiatic,Biu-Mandara,gude1246,afro1255,family,VSO
+gug,Australia,Pama-Nyungan,Western Pama-Nyungan,koka1244,pama1250,family,SOV
+guh,Papunesia,Trans-New Guinea,Guhu-Samane,guhu1244,nucl1709,family,SOV
+guj,Eurasia,Indo-European,Indic,guja1252,indo1319,family,SOV
+gul,Africa,Central Sudanic,Bongo-Bagirmi,gula1266,cent2225,family,SVO
+gum,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,kumb1268,pama1250,family,No dominant order
+gur,Eurasia,Sino-Tibetan,Bodic,guru1261,sino1245,family,SOV
+guu,Australia,Pama-Nyungan,Northern Pama-Nyungan,gugu1255,pama1250,family,SOV
+guw,Africa,Niger-Congo,Gbe,gunn1250,atla1278,family,SVO
+gwa,Africa,Niger-Congo,Nupoid,,,unmatched,No dominant order
+gwo,Africa,Niger-Congo,Benue-Congo Plateau,tyap1238,atla1278,family,SVO
+hai,North America,Haida,Haida,haid1248,,not_L1,SOV
+hak,Eurasia,Sino-Tibetan,Chinese,hakk1236,sino1245,family,SVO
+hal,Papunesia,Austronesian,Oceanic,hali1244,aust1307,family,SVO
+ham,Papunesia,Trans-New Guinea,Nuclear Angan,hamt1247,anga1289,family,SOV
+hat,Papunesia,Hatim-Mansim,Hatim-Mansim,hata1243,hata1242,family,SVO
+hau,Africa,Afro-Asiatic,West Chadic,haus1257,afro1255,family,SVO
+haw,Papunesia,Austronesian,Oceanic,hawa1245,aust1307,family,VSO
+hay,Eurasia,Sino-Tibetan,Himalayish,wayu1241,sino1245,family,SOV
+hdi,Africa,Afro-Asiatic,Biu-Mandara,hdii1240,afro1255,family,VSO
+heb,Eurasia,Afro-Asiatic,Semitic,hebr1245,afro1255,family,SVO
+heh,Africa,Niger-Congo,Bantu,hehe1240,atla1278,family,SVO
+hei,North America,Wakashan,Northern Wakashan,heil1246,waka1280,family,VSO
+hem,Africa,Niger-Congo,Bantu,hemb1242,atla1278,family,SVO
+hhu,Papunesia,Sepik,Ndu,hang1263,nduu1242,family,SOV
+hid,North America,Siouan,Missouri River Siouan,hida1246,siou1252,family,SOV
+hil,Papunesia,Austronesian,Greater Central Philippine,hili1240,aust1307,family,VSO
+hin,Eurasia,Indo-European,Indic,hind1269,indo1319,family,SOV
+hix,South America,Cariban,Cariban,hixk1239,cari1283,family,OVS
+hlp,North America,Hokan,Yuman,hava1248,coch1271,family,SOV
+hlu,North America,Salishan,Central Salish,halk1245,sali1255,family,VSO
+hmi,South America,Witotoan,Witoto,mini1256,huit1251,family,SOV
+hmo,Eurasia,Hmong-Mien,Hmongic,hmon1264,hmon1336,family,SVO
+hna,Africa,Afro-Asiatic,Biu-Mandara,mina1276,afro1255,family,SVO
+hnd,Africa,Niger-Congo,Bantu,hund1239,atla1278,family,SVO
+hoa,Papunesia,Austronesian,Oceanic,hoav1238,aust1307,family,VSO
+hol,Africa,Niger-Congo,Bantu,holo1240,atla1278,family,SVO
+hop,North America,Uto-Aztecan,Northern Uto-Aztecan,hopi1249,utoa1244,family,SOV
+hpd,South America,Nadahup,Nadahup,hupd1244,nada1235,family,SOV
+htc,North America,Mayan,Mayan,huas1242,maya1287,family,SVO
+hua,Papunesia,Trans-New Guinea,Siane-Yagaria,huaa1250,nucl1709,family,SOV
+huc,Africa,Kxa,=|Hoan,hoaa1235,kxaa1236,family,SVO
+hui,North America,Uto-Aztecan,Corachol,huic1243,utoa1244,family,SOV
+hum,South America,Witotoan,Witoto,muru1274,huit1251,family,SOV
+hun,Eurasia,Uralic,Ugric,hung1274,ural1272,family,No dominant order
+hup,North America,Na-Dene,Athapaskan,hupa1239,atha1245,family,No dominant order
+hve,North America,Huavean,Huavean,sanm1287,huav1256,family,SVO
+hya,Africa,Niger-Congo,Bantu,haya1250,atla1278,family,SVO
+hzb,Eurasia,Nakh-Daghestanian,Avar-Andic-Tsezic,hunz1247,nakh1245,family,SOV
+iaa,Papunesia,Austronesian,Oceanic,iaai1238,aust1307,family,SVO
+iat,Papunesia,Sepik,Ndu,iatm1242,nduu1242,family,SOV
+iba,Papunesia,Austronesian,Malayo-Sumbawan,iban1264,aust1307,family,SVO
+ice,Eurasia,Indo-European,Germanic,icel1247,indo1319,family,SVO
+idn,Papunesia,Austronesian,Oceanic,idun1242,aust1307,family,SOV
+ido,Africa,Niger-Congo,Idomoid,idom1241,atla1278,family,No dominant order
+ifm,Africa,Niger-Congo,Bantu,teke1274,atla1278,family,SVO
+igb,Africa,Niger-Congo,Igboid,nucl1417,atla1278,family,SVO
+ige,Africa,Niger-Congo,Idomoid,iged1239,atla1278,family,SVO
+igs,Africa,Eastern Sudanic,Eastern Jebel,gaam1241,east2386,family,SVO
+iha,Papunesia,Greater West Bomberai,West Bomberai,ihaa1241,west2604,family,SOV
+ijo,Africa,Ijoid,Ijoid,izon1238,ijoi1239,family,SOV
+ik,Africa,Eastern Sudanic,Kuliak,ikkk1242,kuli1252,family,VSO
+ika,South America,Chibchan,Arhuacic,arhu1242,chib1249,family,SOV
+ila,Africa,Niger-Congo,Bantu,ilaa1246,atla1278,family,SVO
+ilo,Papunesia,Austronesian,Northern Luzon,ilok1237,aust1307,family,VSO
+ina,Papunesia,South Bird's Head,Inanwatan,suab1238,sout3418,family,No dominant order
+ind,Papunesia,Austronesian,Malayo-Sumbawan,stin1234,aust1307,family,SVO
+inn,Australia,Pama-Nyungan,Central Pama-Nyungan,yand1253,pama1250,family,SOV
+iqu,South America,Zaparoan,Zaparoan,iqui1243,zapa1251,family,SVO
+iri,Eurasia,Indo-European,Celtic,iris1253,indo1319,family,VSO
+irq,Africa,Afro-Asiatic,Southern Cushitic,iraq1241,afro1255,family,SOV
+irr,Papunesia,Austronesian,South Halmahera - West New Guinea,irar1238,aust1307,family,SVO
+irx,South America,Iranxe,Iranxe,iran1263,iran1263,isolate,SOV
+isa,Papunesia,Skou,Krisa,kris1246,skoo1245,family,SOV
+isi,Papunesia,Tor-Kwerba,Isirawa,isir1237,kwer1242,family,SOV
+ita,Eurasia,Indo-European,Romance,ital1282,indo1319,family,SVO
+ite,Eurasia,Chukotko-Kamchatkan,Southern Chukotko-Kamchatkan,itel1242,chuk1271,family,SOV
+ito,South America,Itonama,Itonama,iton1250,iton1250,isolate,SVO
+iwa,Australia,Iwaidjan,Iwaidjan,iwai1244,iwai1246,family,SVO
+iwm,Papunesia,Sepik,Iwamic,iwam1256,sepi1257,family,SOV
+ixi,North America,Mayan,Mayan,ixil1251,maya1287,family,VSO
+izi,Africa,Niger-Congo,Igboid,izie1238,atla1278,family,SVO
+jab,Papunesia,Austronesian,Oceanic,yabe1254,aust1307,family,SVO
+jad,Eurasia,Sino-Tibetan,Bodic,jadd1243,sino1245,family,SOV
+jak,North America,Mayan,Mayan,,,unmatched,VSO
+jam,Australia,Mirndi,Jaminjungan,djam1255,mirn1241,family,No dominant order
+jar,Africa,Niger-Congo,Benue-Congo Plateau,izer1241,atla1278,family,SVO
+jbt,South America,Macro-Ge,Jabutí,djeo1235,nucl1710,family,SOV
+jeb,South America,Cahuapanan,Cahuapanan,jebe1250,cahu1265,family,No dominant order
+jin,Eurasia,Sino-Tibetan,Burmese-Lolo,jino1236,,not_L1,SOV
+jiv,South America,Jivaroan,Jivaroan,shua1257,jiva1245,family,SOV
+jmo,Africa,Central Sudanic,Bongo-Bagirmi,jurm1239,cent2225,family,SVO
+jms,Africa,Dogon,Dogon,jams1239,dogo1299,family,SOV
+jng,Eurasia,Sino-Tibetan,Brahmaputran,kach1280,sino1245,family,SOV
+joh,Eurasia,Sino-Tibetan,Bodic,rang1266,sino1245,family,SOV
+jpn,Eurasia,Japanese,Japanese,nucl1643,japo1237,family,SOV
+jrw,Eurasia,South Andamanese,South Andamanese,jara1245,jara1244,family,SOV
+juh,Africa,Kxa,Ju-Kung,juho1239,kxaa1236,family,SVO
+juk,Africa,Niger-Congo,Jukunoid,juku1254,atla1278,family,SVO
+jva,South America,Macro-Ge,Karajá,kara1500,nucl1710,family,SOV
+kaa,South America,Tupian,Ramarama,karo1305,tupi1275,family,SOV
+kab,Eurasia,Northwest Caucasian,Northwest Caucasian,kaba1278,abkh1242,family,SOV
+kac,Eurasia,Sino-Tibetan,Brahmaputran,kach1279,sino1245,family,SOV
+kad,Africa,Kadu,Kadugli,kadu1257,kadu1256,family,SVO
+kae,Papunesia,Tate,Tate,kaki1249,kaki1249,isolate,SOV
+kan,Africa,Niger-Congo,Ogonoid,khan1278,atla1278,family,SVO
+kar,Africa,Central Sudanic,Bongo-Bagirmi,kara1482,cent2225,family,SVO
+kas,Eurasia,Indo-European,Indic,kash1277,indo1319,family,SVO
+kau,Papunesia,Austronesian,Oceanic,kaul1240,aust1307,family,SVO
+kay,Australia,Tangkic,Tangkic,kaya1319,tang1340,family,No dominant order
+kba,Africa,Niger-Congo,Bantu,kamb1297,atla1278,family,SVO
+kbl,Africa,Afro-Asiatic,Berber,kaby1243,afro1255,family,VSO
+kbo,Papunesia,Keram,Ap Ma,apma1241,kera1258,family,SOV
+kbu,Africa,Saharan,Western Saharan,kane1243,saha1256,family,SOV
+kbw,Eurasia,Sino-Tibetan,Karen,bwek1238,sino1245,family,SVO
+kby,Africa,Niger-Congo,Grusi,kabi1261,atla1278,family,SVO
+kch,Africa,Songhay,Songhay,koyr1240,song1307,family,SVO
+kdw,South America,Guaicuruan,Kadiwéu,kadi1248,guai1249,family,SVO
+kdz,Papunesia,Austronesian,North Borneo,coas1294,aust1307,family,VSO
+kel,Papunesia,Austronesian,Oceanic,kele1258,aust1307,family,SVO
+kem,Africa,Afro-Asiatic,Central Cushitic,qima1242,afro1255,family,SOV
+ken,Africa,Central Sudanic,Bongo-Bagirmi,keng1240,cent2225,family,SVO
+ker,Africa,Afro-Asiatic,East Chadic,kera1255,afro1255,family,SVO
+ket,Eurasia,Yeniseian,Yeniseian,kett1243,yeni1252,family,SOV
+kew,Papunesia,Trans-New Guinea,Enga_Kewa-Huli,kewa1250,,not_L1,SOV
+kfe,Africa,Niger-Congo,Koromfe,koro1298,atla1278,family,SVO
+kga,Africa,Niger-Congo,Bantu,nucl1379,atla1278,family,SVO
+kgu,Australia,Pama-Nyungan,Northern Pama-Nyungan,kalk1246,pama1250,family,SOV
+kha,Eurasia,Altaic,Mongolic,halh1238,mong1349,family,SOV
+khd,Eurasia,Sino-Tibetan,Bodic,kham1282,sino1245,family,SOV
+khg,Eurasia,Sino-Tibetan,Himalayish,khal1275,sino1245,family,SOV
+khl,Eurasia,Altaic,Turkic,turk1303,turk1311,family,SOV
+khm,Eurasia,Austro-Asiatic,Khmer,cent1989,aust1305,family,SVO
+khn,Eurasia,Tai-Kadai,Kam-Tai,khun1259,taik1256,family,SVO
+kho,Africa,Khoe-Kwadi,Khoe-Kwadi,nama1264,khoe1240,family,SOV
+khr,Eurasia,Austro-Asiatic,Munda,khar1287,aust1305,family,No dominant order
+khs,Eurasia,Austro-Asiatic,Khasian,khas1269,aust1305,family,SVO
+khw,Eurasia,Indo-European,Indic,khow1242,indo1319,family,SOV
+kie,Papunesia,Ramu-Lower Sepik,Ruboni,kire1240,ramu1234,family,SOV
+kik,Africa,Niger-Congo,Bantu,kiku1240,atla1278,family,SVO
+kil,Africa,Niger-Congo,Bantu,luba1250,atla1278,family,SVO
+kim,Papunesia,Kolopom,Kolopom,kima1246,kolo1268,family,SOV
+kin,Africa,Niger-Congo,Bantu,kiny1244,atla1278,family,SVO
+kio,North America,Kiowa-Tanoan,Kiowa-Tanoan,kiow1266,kiow1265,family,SOV
+kir,Africa,Niger-Congo,Kirma-Tyurama,cerm1238,atla1278,family,SVO
+kis,Africa,Niger-Congo,Southern Mel,kiss1245,,not_L1,No dominant order
+kiw,Papunesia,Trans-New Guinea,Kiwaian,sout2949,kiwa1251,family,SOV
+kje,South America,Tucanoan,Tucanoan,kore1283,tuca1253,family,VSO
+kkp,Eurasia,Altaic,Turkic,kara1467,turk1311,family,SOV
+kkq,South America,Cariban,Cariban,kuik1246,cari1283,family,OVS
+kkt,Papunesia,Austronesian,Oceanic,koko1269,aust1307,family,VSO
+kku,Eurasia,Austro-Asiatic,Munda,kork1243,aust1305,family,SOV
+kkv,Papunesia,Austronesian,Oceanic,lusi1240,aust1307,family,SVO
+kkw,North America,Karankawa,Karankawa,kara1289,kara1289,isolate,No dominant order
+kla,Africa,Niger-Congo,Kru,klao1243,krua1234,family,SVO
+kll,Papunesia,Trans-New Guinea,Bosavi,kalu1248,bosa1245,family,SOV
+klm,North America,Penutian,Klamath-Modoc,klam1254,klam1254,isolate,No dominant order
+kls,North America,Salishan,Interior Salish,kali1308,sali1255,family,VSO
+klv,Papunesia,Austronesian,Oceanic,kili1267,aust1307,family,No dominant order
+klw,North America,Hokan,Yuman,kili1268,coch1271,family,SOV
+kma,South America,Tupian,Maweti-Guarani,kama1373,tupi1275,family,SOV
+kmb,Papunesia,Trans-New Guinea,Ndeiram,ndei1235,,not_L1,SOV
+kmh,Eurasia,Sino-Tibetan,Himalayish,west2420,sino1245,family,SOV
+kmj,Africa,Eastern Sudanic,Eastern Nilotic,kara1483,nilo1247,family,VSO
+kmn,Papunesia,Trans-New Guinea,Chimbu-Wahgi,kuma1280,nucl1709,family,SOV
+kmo,Papunesia,Trans-New Guinea,Koiarian,moun1252,koia1260,family,SOV
+kmp,Papunesia,Trans-New Guinea,Core Goilalan,kuni1267,kuni1270,family,SOV
+kmr,Papunesia,Asmat-Kamrau Bay,Asmat-Kamrau Bay,kamo1255,nucl1709,family,SOV
+kms,Eurasia,Uralic,Samoyedic,kama1351,ural1272,family,SOV
+kmu,Eurasia,Austro-Asiatic,Khmuic,khmu1256,aust1305,family,SVO
+kmw,Australia,Eastern Daly,Eastern Daly,kamu1258,east2374,family,No dominant order
+kmz,Papunesia,Torricelli,Marienberg,kama1367,nucl1708,family,SOV
+knb,Papunesia,Yam,Kanum,badi1247,more1255,family,SOV
+knd,Eurasia,Dravidian,Dravidian,nucl1305,drav1251,family,SOV
+kng,South America,Macro-Ge,Je Meridional,kain1272,nucl1710,family,SOV
+kni,Africa,Niger-Congo,Oti-Volta,konn1242,atla1278,family,SVO
+knk,Africa,Afro-Asiatic,West Chadic,dera1248,afro1255,family,SVO
+knm,Africa,Kunama,Kunama,kuna1268,kuna1268,isolate,SOV
+knn,Eurasia,Sino-Tibetan,Bodic,kinn1249,sino1245,family,SOV
+kno,South America,Kapixana,Kapixana,kano1245,kano1245,isolate,SOV
+knr,Africa,Saharan,Western Saharan,cent2050,saha1256,family,SOV
+knz,Eurasia,Sino-Tibetan,Bodic,kham1282,sino1245,family,SOV
+koa,North America,Muskogean,Muskogean,koas1236,musk1252,family,SOV
+kob,Papunesia,Trans-New Guinea,Kalam-Kobon,kobo1249,nucl1709,family,SOV
+koe,Africa,Eastern Sudanic,South Surmic,kweg1241,surm1244,family,SVO
+kok,Eurasia,Sino-Tibetan,Brahmaputran,kokb1239,sino1245,family,SOV
+kol,Eurasia,Dravidian,Dravidian,nort2699,drav1251,family,SOV
+kom,Africa,Koman,Koman,komo1258,koma1264,family,SVO
+kon,Africa,Niger-Congo,Bantu,koon1244,atla1278,family,SVO
+kor,Eurasia,Korean,Korean,kore1280,kore1284,family,SOV
+kos,Papunesia,Austronesian,Oceanic,kosr1238,aust1307,family,SVO
+koy,Eurasia,Dravidian,Dravidian,koya1251,drav1251,family,SOV
+kpw,Eurasia,Sino-Tibetan,Karen,pwoe1235,sino1245,family,SVO
+kqq,South America,Macro-Ge,Aimore,kren1239,nucl1710,family,SOV
+krb,Papunesia,Austronesian,Oceanic,gilb1244,aust1307,family,VOS
+krc,Eurasia,Altaic,Turkic,kara1465,turk1311,family,SOV
+krd,Eurasia,Indo-European,Iranian,cent1972,indo1319,family,SOV
+kre,Africa,Central Sudanic,Kresh,gbay1288,kres1240,family,SVO
+krh,South America,Macro-Ge,Je Setentrional,krah1246,nucl1710,family,SOV
+kri,South America,Kariri,Kariri,kari1255,,not_L1,VOS
+krk,North America,Hokan,Karok,karo1304,karo1304,isolate,No dominant order
+krn,Africa,Khoe-Kwadi,Khoe-Kwadi,kora1292,khoe1240,family,No dominant order
+kro,Africa,Kadu,Kadugli,kron1241,kadu1256,family,VSO
+krr,Papunesia,Austronesian,Oceanic,kair1263,aust1307,family,SOV
+krw,Papunesia,Trans-New Guinea,Becking-Dawi,koro1312,nucl1709,family,SOV
+kry,Eurasia,Chukotko-Kamchatkan,Northern Chukotko-Kamchatkan,kory1246,chuk1271,family,SOV
+krz,Eurasia,Nakh-Daghestanian,Lezgic,kryt1240,nakh1245,family,SOV
+ksa,North America,Keresan,Keresan,east1472,kere1287,family,No dominant order
+kse,Africa,Songhay,Songhay,koyr1242,song1307,family,SOV
+ksg,Eurasia,Sino-Tibetan,Karen,sgaw1245,sino1245,family,SVO
+ksm,Africa,Niger-Congo,Grusi,kase1253,atla1278,family,SVO
+ksn,Eurasia,Austro-Asiatic,Pearic,chon1284,aust1305,family,SVO
+kta,Papunesia,Trans-New Guinea,Koiarian,koit1244,koia1260,family,SOV
+ktc,Africa,Kadu,Kadugli,katc1250,kadu1256,family,SVO
+kte,Africa,Niger-Congo,Bantu,kete1252,atla1278,family,SVO
+kti,Papunesia,Trans-New Guinea,Ok,sout2940,nucl1709,family,SOV
+ktl,Africa,Kordofanian,Katla-Tima,katl1237,katl1246,family,SVO
+kty,Eurasia,Uralic,Ugric,khan1273,ural1272,family,SOV
+kum,Eurasia,Indo-European,Indic,kuma1273,indo1319,family,SOV
+kun,South America,Chibchan,Kuna,bord1248,chib1249,family,SOV
+kuo,Papunesia,Kuot,Kuot,kuot1243,kuot1243,isolate,VSO
+kus,Eurasia,Kusunda,Kusunda,kusu1250,kusu1250,isolate,SOV
+kut,North America,Kutenai,Kutenai,kute1249,kute1249,isolate,No dominant order
+kuv,Eurasia,Dravidian,Dravidian,kuvi1243,drav1251,family,SOV
+kwa,Papunesia,Austronesian,Oceanic,kwai1243,aust1307,family,SVO
+kwk,North America,Wakashan,Northern Wakashan,kwak1269,waka1280,family,No dominant order
+kwn,Africa,Niger-Congo,Bantu,kwan1273,atla1278,family,SVO
+kwo,Papunesia,Sepik,Nukuma,kwom1262,sepi1257,family,SOV
+kws,North America,Uto-Aztecan,Northern Uto-Aztecan,kawa1283,utoa1244,family,No dominant order
+kwt,Papunesia,Kwomtari,Kwomtari,nucl1593,kwom1263,family,SOV
+kwy,Africa,Niger-Congo,Bantu,yomb1244,atla1278,family,SVO
+kwz,South America,Kwaza,Kwaza,kwaz1243,kwaz1243,isolate,No dominant order
+kxo,Africa,Khoe-Kwadi,Khoe-Kwadi,kxoe1243,khoe1240,family,OSV
+kya,Australia,Pama-Nyungan,Northern Pama-Nyungan,kuku1273,pama1250,family,SOV
+kyk,Papunesia,Trans-New Guinea,Enga_Kewa-Huli,kyak1244,nucl1709,family,SOV
+kyl,Eurasia,Sino-Tibetan,Karen,east2342,sino1245,family,SVO
+kyp,South America,Macro-Ge,Je Setentrional,kaya1330,nucl1710,family,SOV
+kyq,North America,Wakashan,Southern Wakashan,nuuc1236,waka1280,family,VSO
+kyr,Papunesia,Pauwasi,Eastern Pauwasi,kark1258,pauw1244,family,SOV
+kyz,South America,Tupian,Maweti-Guarani,kaya1329,tupi1275,family,SOV
+kzy,Eurasia,Uralic,Permic,komi1268,ural1272,family,SVO
+laa,Africa,Laal,Laal,laal1242,laal1242,isolate,SVO
+lab,Papunesia,Austronesian,Oceanic,labu1248,aust1307,family,SVO
+lac,North America,Mayan,Mayan,laca1243,maya1287,family,No dominant order
+lad,Eurasia,Sino-Tibetan,Bodic,lada1244,sino1245,family,SOV
+lag,Africa,Afro-Asiatic,Biu-Mandara,lagw1237,afro1255,family,SVO
+lah,Eurasia,Sino-Tibetan,Burmese-Lolo,lahu1253,sino1245,family,SOV
+lai,Eurasia,Sino-Tibetan,Kuki-Chin,haka1240,sino1245,family,SOV
+lal,Eurasia,Sino-Tibetan,Burmese-Lolo,xish1235,sino1245,family,SOV
+lan,Africa,Eastern Sudanic,Western Nilotic,lang1324,nilo1247,family,SVO
+lao,Eurasia,Tai-Kadai,Kam-Tai,laoo1244,taik1256,family,SVO
+lat,Eurasia,Indo-European,Baltic,latv1249,indo1319,family,SVO
+lav,Papunesia,Solomons East Papuan,Lavukaleve,lavu1241,lavu1241,isolate,SOV
+lbu,Africa,Niger-Congo,Bantu,lund1266,atla1278,family,SVO
+ldo,Africa,Niger-Congo,Bantu,orok1266,atla1278,family,SVO
+ldu,Africa,Central Sudanic,Lendu,lend1245,cent2225,family,No dominant order
+leb,Africa,Niger-Congo,Bantu,ngel1238,atla1278,family,SVO
+lec,South America,Leko,Leko,leco1242,leco1242,isolate,No dominant order
+leg,Africa,Niger-Congo,Bantu,,,unmatched,SVO
+lel,Africa,Afro-Asiatic,East Chadic,lele1276,afro1255,family,SVO
+len,Papunesia,Austronesian,Oceanic,lena1238,aust1307,family,SVO
+lep,Eurasia,Sino-Tibetan,Himalayish,lepc1244,sino1245,family,SOV
+les,Africa,Central Sudanic,Mangbutu-Efe,lese1243,cent2225,family,No dominant order
+let,Papunesia,Austronesian,Central Malayo-Polynesian,leti1246,aust1307,family,SVO
+lew,Papunesia,Austronesian,Oceanic,lewo1242,aust1307,family,SVO
+lez,Eurasia,Nakh-Daghestanian,Lezgic,lezg1247,nakh1245,family,SOV
+lgi,Africa,Niger-Congo,Bantu,lang1320,atla1278,family,SVO
+lgt,Africa,Central Sudanic,Moru-Ma'di,logo1259,cent2225,family,No dominant order
+lgu,Papunesia,Austronesian,Oceanic,long1395,aust1307,family,VOS
+lic,Eurasia,Tai-Kadai,Hlai,hlai1239,taik1256,family,SVO
+lil,North America,Salishan,Interior Salish,lill1248,sali1255,family,VSO
+lin,Africa,Niger-Congo,Bantu,ling1263,atla1278,family,SVO
+lis,Eurasia,Sino-Tibetan,Burmese-Lolo,lisu1250,sino1245,family,SOV
+lit,Eurasia,Indo-European,Baltic,lith1251,indo1319,family,SVO
+lkt,North America,Siouan,Mississippi Valley Siouan,lako1247,siou1252,family,SOV
+llm,Africa,Niger-Congo,Na-Togo,lele1264,atla1278,family,SVO
+lmb,Africa,Niger-Congo,Bantu,lamb1271,atla1278,family,No dominant order
+lmg,Africa,Afro-Asiatic,Biu-Mandara,lama1288,afro1255,family,VSO
+lmh,Papunesia,Austronesian,Central Malayo-Polynesian,lama1277,aust1307,family,SVO
+lml,Australia,Darwin Region,Limilngan,nucl1327,limi1242,family,No dominant order
+lmn,Eurasia,Indo-European,Indic,lamb1269,indo1319,family,SOV
+lmp,Papunesia,Austronesian,Lampungic,lamp1243,aust1307,family,SVO
+lmu,Papunesia,Austronesian,Oceanic,lame1260,aust1307,family,SVO
+lnd,Africa,Niger-Congo,Ubangi,band1344,atla1278,family,SVO
+lon,Papunesia,Austronesian,Oceanic,loni1238,aust1307,family,SVO
+lot,Eurasia,Sino-Tibetan,Central Naga,loth1237,sino1245,family,SOV
+lou,Papunesia,Austronesian,Oceanic,louu1245,aust1307,family,SVO
+luc,Africa,Niger-Congo,Bantu,luch1239,atla1278,family,SVO
+lug,Africa,Central Sudanic,Moru-Ma'di,lugb1240,cent2225,family,No dominant order
+lui,North America,Uto-Aztecan,Northern Uto-Aztecan,luis1253,utoa1244,family,No dominant order
+luo,Africa,Eastern Sudanic,Western Nilotic,luok1236,nilo1247,family,SVO
+luv,Africa,Niger-Congo,Bantu,luva1239,atla1278,family,SVO
+ma,Africa,Niger-Congo,Ubangi,made1252,atla1278,family,SVO
+maa,Africa,Eastern Sudanic,Eastern Nilotic,masa1300,nilo1247,family,VSO
+mab,Africa,Maban,Maban,maba1277,maba1274,family,SOV
+mac,South America,Cariban,Cariban,macu1259,cari1283,family,No dominant order
+mad,Africa,Central Sudanic,Moru-Ma'di,madi1260,cent2225,family,No dominant order
+mae,Papunesia,Austronesian,Oceanic,emae1237,aust1307,family,SVO
+mag,Eurasia,Sino-Tibetan,Himalayish,east2352,sino1245,family,SOV
+maj,Africa,Eastern Sudanic,Majang,maja1242,surm1244,family,VSO
+mak,North America,Wakashan,Southern Wakashan,maka1318,waka1280,family,VSO
+mal,Africa,Austronesian,Barito,plat1254,aust1307,family,VOS
+mam,North America,Mayan,Mayan,mamm1241,maya1287,family,VSO
+man,Africa,Mande,Eastern Mande,mann1248,mand1469,family,SOV
+mao,Papunesia,Austronesian,Oceanic,maor1246,aust1307,family,VSO
+map,South America,Araucanian,Araucanian,mapu1245,arau1255,family,SVO
+mar,North America,Hokan,Yuman,mari1440,coch1271,family,SOV
+mas,Africa,Afro-Asiatic,Masa,masa1322,afro1255,family,SVO
+mau,Australia,Iwaidjan,Iwaidjan,maun1240,iwai1246,family,SVO
+maw,Africa,Mande,Western Mande,west2500,mand1469,family,SOV
+max,South America,Macro-Ge,Maxakalian,maxa1247,nucl1710,family,SOV
+may,Papunesia,Maybrat,Maybrat,maib1239,mayb1237,family,SVO
+mba,Africa,Niger-Congo,Ubangi,mbaa1245,atla1278,family,SVO
+mbe,Africa,Niger-Congo,Bantu,mber1257,atla1278,family,SVO
+mbi,Africa,Niger-Congo,Wide Grassfields,bamb1266,atla1278,family,SVO
+mbm,Africa,Niger-Congo,Mbumic,mbum1254,atla1278,family,SVO
+mbr,Africa,Afro-Asiatic,Biu-Mandara,mbar1260,afro1255,family,SVO
+mbt,Africa,Central Sudanic,Mangbetu,mang1394,cent2225,family,SVO
+mby,Africa,Central Sudanic,Bongo-Bagirmi,mbay1241,cent2225,family,SVO
+mcd,Eurasia,Indo-European,Slavic,mace1250,indo1319,family,SVO
+mcv,South America,Guaicuruan,Qom,moco1246,guai1249,family,SVO
+mda,Africa,Afro-Asiatic,Biu-Mandara,mada1293,afro1255,family,SVO
+mde,Africa,Mande,Western Mande,mend1266,mand1469,family,SOV
+mdg,Africa,Niger-Congo,Mbumic,mund1325,atla1278,family,SVO
+mdl,Australia,Eastern Daly,Eastern Daly,madn1237,east2374,family,SOV
+mdm,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,west2443,pama1250,family,No dominant order
+mdn,North America,Siouan,Mandan,mand1446,siou1252,family,SOV
+mdo,Africa,Niger-Congo,Gbaya-Manza-Ngbaka,gbay1281,atla1278,family,SVO
+mds,Papunesia,Austronesian,Malayo-Sumbawan,mala1481,aust1307,family,SVO
+mdw,Africa,Niger-Congo,Bantu,mbos1242,atla1278,family,SVO
+mea,Papunesia,East Bird's Head,East Bird's Head,meya1236,east1459,family,SVO
+mee,Africa,Eastern Sudanic,South Surmic,meen1242,surm1244,family,SVO
+meh,Eurasia,Afro-Asiatic,Semitic,mehr1241,afro1255,family,No dominant order
+mek,South America,Tupian,Tupari,saki1248,tupi1275,family,SOV
+mem,Papunesia,Border,Border,mane1266,bord1247,family,SOV
+men,North America,Algic,Algonquian,meno1252,algi1248,family,No dominant order
+mer,Papunesia,Eastern Trans-Fly,Eastern Trans-Fly,meri1244,east2503,family,SOV
+mey,Papunesia,Trans-New Guinea,Nuclear Angan,meny1245,anga1289,family,SOV
+mga,Africa,Niger-Congo,Ubangi,ndun1249,atla1278,family,SVO
+mgg,Eurasia,Altaic,Mongolic,tuuu1240,,not_L1,SOV
+mgh,Eurasia,Indo-European,Indic,maga1260,indo1319,family,SOV
+mgi,Papunesia,Trans-New Guinea,Mailuan,mail1248,mail1249,family,SOV
+mgk,Africa,Niger-Congo,Wide Grassfields,mung1266,atla1278,family,SVO
+mgo,Africa,Niger-Congo,Bantu,mong1338,atla1278,family,SVO
+mgu,Africa,Afro-Asiatic,Biu-Mandara,musg1254,afro1255,family,SVO
+mhi,Eurasia,Indo-European,Indic,mara1378,indo1319,family,SOV
+mhu,Africa,Niger-Congo,Bantu,mbal1255,atla1278,family,SVO
+mie,Eurasia,Hmong-Mien,Mienic,iumi1238,hmon1336,family,SVO
+mij,Eurasia,Sino-Tibetan,Kman-Meyor,miju1243,sino1245,family,SOV
+mik,Eurasia,Sino-Tibetan,Karbic,karb1241,sino1245,family,SOV
+min,Papunesia,Austronesian,Malayo-Sumbawan,mina1268,aust1307,family,No dominant order
+mis,North America,Misumalpan,Misumalpan,misk1235,misu1242,family,SOV
+miy,Africa,Afro-Asiatic,West Chadic,miya1266,afro1255,family,No dominant order
+miz,Eurasia,Sino-Tibetan,Kuki-Chin,lush1249,sino1245,family,SOV
+mka,Africa,Mande,Western Mande,maho1249,mand1469,family,SOV
+mkd,Africa,Niger-Congo,Bantu,mako1251,atla1278,family,SVO
+mkg,Africa,Mande,Western Mande,mand1436,mand1469,family,SOV
+mkh,Eurasia,Altaic,Mongolic,kham1281,mong1349,family,SOV
+mki,North America,Muskogean,Muskogean,mika1239,musk1252,family,SOV
+mkj,Papunesia,Greater West Bomberai,East Timor,maka1316,timo1261,family,SOV
+mkl,Papunesia,Bulaka River,Bulaka River,makl1246,bula1259,family,SOV
+mkq,Africa,Niger-Congo,Wide Grassfields,ngem1255,atla1278,family,SVO
+mku,Australia,Western Daly,Wagaydy,mara1386,west2434,family,SOV
+mkz,Africa,Niger-Congo,Bantu,maka1304,atla1278,family,SVO
+mla,Africa,Niger-Congo,Mambiloid,,,unmatched,SVO
+mlg,Africa,Afro-Asiatic,Biu-Mandara,malg1251,afro1255,family,SVO
+mlm,Eurasia,Austro-Asiatic,Khmuic,mlab1235,aust1305,family,SVO
+mlu,Papunesia,Austronesian,Oceanic,male1289,aust1307,family,SVO
+mmb,Papunesia,Austronesian,Oceanic,mbul1263,aust1307,family,SVO
+mmn,Papunesia,Austronesian,Greater Central Philippine,mama1275,aust1307,family,VSO
+mmv,Africa,Central Sudanic,Mangbutu-Efe,mamv1243,cent2225,family,SVO
+mna,Papunesia,Austronesian,Celebic,muna1247,aust1307,family,SVO
+mnc,Eurasia,Altaic,Tungusic,manc1252,tung1282,family,SOV
+mnd,Eurasia,Sino-Tibetan,Chinese,mand1415,sino1245,family,SVO
+mne,North America,Penutian,Maiduan,nort2952,maid1262,family,SOV
+mng,Papunesia,Austronesian,Central Malayo-Polynesian,mang1405,aust1307,family,SVO
+mni,Papunesia,Trans-New Guinea,Paniai Lakes,moni1261,nucl1709,family,SOV
+mnm,Papunesia,Austronesian,Oceanic,mana1295,aust1307,family,SOV
+mno,North America,Uto-Aztecan,Northern Uto-Aztecan,mono1275,utoa1244,family,SOV
+mns,Eurasia,Uralic,Ugric,mans1258,ural1272,family,SOV
+mnv,Papunesia,Austronesian,Oceanic,mina1269,aust1307,family,SOV
+mny,Australia,Pama-Nyungan,Northern Pama-Nyungan,marg1253,pama1250,family,SOV
+moa,Papunesia,Austronesian,Oceanic,mono1273,aust1307,family,No dominant order
+moe,Eurasia,Uralic,Mordvin,erzy1239,ural1272,family,SVO
+mof,Africa,Afro-Asiatic,Biu-Mandara,mofu1248,afro1255,family,SVO
+mog,Eurasia,Altaic,Mongolic,mogh1245,mong1349,family,SOV
+moh,North America,Iroquoian,Northern Iroquoian,moha1258,iroq1247,family,No dominant order
+mok,Papunesia,Austronesian,Oceanic,moki1238,aust1307,family,SVO
+mom,Papunesia,Mombum,Mombum,nucl1452,momb1255,family,SOV
+mon,Eurasia,Austro-Asiatic,Monic,monn1252,aust1305,family,SVO
+moo,Africa,Niger-Congo,Oti-Volta,moss1236,atla1278,family,SVO
+mor,Papunesia,Austronesian,South Halmahera - West New Guinea,morm1235,aust1307,family,SVO
+mos,South America,Mosetenan,Mosetenan,mose1249,mose1249,isolate,SVO
+mou,Africa,Central Sudanic,Moru-Ma'di,moru1253,cent2225,family,No dominant order
+mov,South America,Movima,Movima,movi1243,movi1243,isolate,No dominant order
+mpa,Australia,Southern Daly,Murrinh-Patha,murr1258,sout2772,family,SOV
+mpr,South America,Arawakan,Alto-Orinoco,maip1246,araw1281,family,SVO
+mpt,Papunesia,Trans-New Guinea,Ok,mian1256,nucl1709,family,SOV
+mpu,Papunesia,Mpur,Mpur,mpur1239,mpur1239,isolate,SVO
+mqf,Papunesia,Trans-New Guinea,Somahai,momu1241,soma1242,family,SOV
+mra,Australia,Mangarrayi-Maran,Mara,mara1385,mang1423,family,No dominant order
+mrc,Eurasia,Sino-Tibetan,Bodic,rong1264,sino1245,family,SOV
+mrd,Papunesia,Trans-New Guinea,Marind-Yaqay,nucl1622,anim1240,family,SOV
+mrg,Africa,Afro-Asiatic,Biu-Mandara,marg1265,afro1255,family,SVO
+mrh,Australia,Western Daly,Bringen,mari1424,west2434,family,SOV
+mri,Papunesia,Moraori,Moraori,moro1289,moro1289,isolate,SOV
+mrl,Africa,Eastern Sudanic,South Surmic,murl1244,surm1244,family,VSO
+mro,Africa,Kordofanian,Heiban,moro1285,heib1242,family,SVO
+mrq,Papunesia,Austronesian,Oceanic,,,unmatched,VSO
+mrr,Australia,Western Daly,Bringen,mari1419,west2434,family,SOV
+mrs,Papunesia,Mairasic,Mairasic,nucl1594,mair1253,family,SOV
+mrt,Australia,Pama-Nyungan,Western Pama-Nyungan,mart1255,pama1250,family,SVO
+mru,Eurasia,Sino-Tibetan,Burmese-Lolo,maru1249,sino1245,family,SOV
+mrw,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,muru1266,pama1250,family,No dominant order
+msc,South America,Chibchan,Chibcha-Duit,chib1270,chib1249,family,SOV
+msg,Eurasia,Sino-Tibetan,Tani,misi1242,sino1245,family,SOV
+msk,Africa,Kordofanian,Talodi,ngil1242,narr1279,family,No dominant order
+msl,Africa,Maban,Maban,nucl1440,maba1274,family,SOV
+msm,Papunesia,Austronesian,Oceanic,muso1238,aust1307,family,SVO
+msn,Papunesia,Austronesian,Oceanic,mais1250,aust1307,family,SOV
+msq,North America,Salishan,Central Salish,halk1245,sali1255,family,VSO
+mss,North America,Penutian,Miwok,sout2985,miwo1274,family,No dominant order
+mtb,Africa,Niger-Congo,Bantu,matu1259,atla1278,family,SVO
+mto,Eurasia,Dravidian,Dravidian,kuma1274,drav1251,family,SOV
+mts,South America,Pano-Tacanan,Panoan,mati1255,pano1259,family,SOV
+mtt,North America,Algic,Algonquian,wamp1249,algi1248,family,No dominant order
+mtu,Papunesia,Austronesian,Oceanic,motu1246,aust1307,family,SOV
+mua,Africa,Niger-Congo,Bantu,makh1261,atla1278,family,SVO
+mum,Africa,Niger-Congo,Mumuye-Yandang,nucl1240,atla1278,family,SVO
+mun,Eurasia,Austro-Asiatic,Munda,mund1320,aust1305,family,SOV
+mup,Africa,Afro-Asiatic,West Chadic,mwag1236,afro1255,family,SVO
+mur,Africa,Eastern Sudanic,South Surmic,murs1242,surm1244,family,SVO
+mus,Papunesia,Austronesian,Oceanic,muss1246,aust1307,family,SVO
+mut,North America,Penutian,Costanoan,sout2986,,not_L1,SVO
+muu,South America,Tupian,Munduruku,mund1330,tupi1275,family,SOV
+mwb,Papunesia,Austronesian,Greater Central Philippine,west2555,aust1307,family,VSO
+mwe,Africa,Niger-Congo,Bantu,mwer1248,atla1278,family,SVO
+mwo,Papunesia,Austronesian,Oceanic,motl1237,aust1307,family,SVO
+mxc,North America,Oto-Manguean,Mixtec,sanm1296,otom1299,family,VSO
+mxe,Papunesia,Austronesian,Oceanic,mele1250,aust1307,family,SVO
+mxj,North America,Oto-Manguean,Mixtec,pino1237,otom1299,family,VSO
+mxo,North America,Oto-Manguean,Mixtec,ocot1243,otom1299,family,VSO
+mxp,North America,Oto-Manguean,Mixtec,peno1244,otom1299,family,VSO
+mxx,North America,Mixe-Zoque,Mixe-Zoque,tlah1239,mixe1284,family,No dominant order
+mxy,North America,Oto-Manguean,Mixtec,yoso1239,otom1299,family,VSO
+myg,Africa,Niger-Congo,Ubangi,mayo1261,atla1278,family,SVO
+myi,Australia,Mangarrayi-Maran,Mangarrayi,mang1381,mang1423,family,OVS
+mym,Eurasia,Dravidian,Dravidian,mala1464,drav1251,family,SOV
+myn,Papunesia,Austronesian,Barito,maan1238,aust1307,family,SVO
+myr,South America,Pano-Tacanan,Panoan,mats1244,pano1259,family,SOV
+mzh,North America,Oto-Manguean,Popolocan,huau1238,otom1299,family,No dominant order
+nab,Papunesia,Trans-New Guinea,Huon,naba1256,nucl1709,family,SOV
+nad,South America,Nadahup,Nadahup,nade1244,nada1235,family,OSV
+nag,Papunesia,Yale,Yale,yale1246,yale1246,isolate,SOV
+naj,Eurasia,Afro-Asiatic,Semitic,lish1245,afro1255,family,SOV
+nak,Papunesia,Austronesian,Oceanic,naka1262,aust1307,family,SVO
+nal,Papunesia,Austronesian,Oceanic,nali1244,aust1307,family,SVO
+nam,Papunesia,Sepik,Yellow River,nami1256,sepi1257,family,SOV
+nan,Africa,Eastern Sudanic,Eastern Nilotic,nand1266,nilo1247,family,VSO
+nar,Africa,Eastern Sudanic,Nara,nara1262,nara1262,isolate,SOV
+nas,Papunesia,South Bougainville,South Bougainville,naas1242,sout2948,family,SOV
+nat,North America,Natchez,Natchez,natc1249,natc1249,isolate,SOV
+nau,Papunesia,Austronesian,Oceanic,naur1243,aust1307,family,No dominant order
+nav,North America,Na-Dene,Athapaskan,nava1243,atha1245,family,SOV
+nbd,Africa,Eastern Sudanic,Nubian,dong1288,nubi1251,family,SOV
+nbe,Africa,Niger-Congo,Bantu,ngom1268,atla1278,family,SVO
+nbm,Africa,Niger-Congo,Ubangi,ngba1284,atla1278,family,SVO
+nbr,North America,Chibchan,Guaymiic,ngab1239,chib1249,family,SOV
+nca,Eurasia,Austro-Asiatic,Nicobarese,carn1240,aust1305,family,VOS
+ncm,Africa,Niger-Congo,Oti-Volta,ntch1242,atla1278,family,SVO
+ndb,Africa,Niger-Congo,Bantu,nort2795,atla1278,family,SVO
+ndi,Africa,Niger-Congo,Ubangi,,,unmatched,SVO
+ndj,Australia,Mangrida,Ndjébbana,djee1236,mani1293,family,No dominant order
+ndo,Africa,Niger-Congo,Bantu,ndon1254,atla1278,family,SVO
+ndr,Papunesia,Austronesian,Oceanic,west2519,aust1307,family,No dominant order
+ndt,Africa,Niger-Congo,Cangin,ndut1239,atla1278,family,SVO
+ndu,Africa,Niger-Congo,Bantu,ndum1239,atla1278,family,SVO
+neh,Papunesia,Austronesian,Oceanic,neha1247,aust1307,family,SVO
+nep,Eurasia,Indo-European,Indic,nepa1254,indo1319,family,SOV
+nev,North America,Uto-Aztecan,Tepiman,pima1248,utoa1244,family,SOV
+new,Eurasia,Sino-Tibetan,Himalayish,newa1246,sino1245,family,SOV
+ney,Africa,Niger-Congo,Kru,neyo1238,krua1234,family,No dominant order
+nez,North America,Penutian,Sahaptian,nezp1238,saha1239,family,No dominant order
+nga,Eurasia,Uralic,Samoyedic,ngan1291,ural1272,family,SOV
+ngb,Africa,Niger-Congo,Gbaya-Manza-Ngbaka,ngba1285,atla1278,family,SVO
+ngd,Papunesia,Austronesian,Central Malayo-Polynesian,ngad1261,aust1307,family,SVO
+ngg,Australia,Southern Daly,Ngankikurungkurr,nang1259,sout2772,family,No dominant order
+ngk,Australia,Southern Daly,Ngankikurungkurr,nang1259,sout2772,family,No dominant order
+ngl,Australia,Gunwinyguan,Eastern Gunwinyguan,ngal1293,gunw1250,family,No dominant order
+ngm,Africa,Central Sudanic,Bongo-Bagirmi,ngam1268,cent2225,family,SVO
+ngo,Africa,Niger-Congo,Bantu,ngon1269,,not_L1,SVO
+ngt,Eurasia,Sino-Tibetan,Tangkhul-Maring,tang1336,sino1245,family,SOV
+ngu,Papunesia,Austronesian,Oceanic,nort2836,aust1307,family,SVO
+ngw,Australia,Pama-Nyungan,Northern Pama-Nyungan,ngaw1240,pama1250,family,SVO
+ngz,Africa,Afro-Asiatic,West Chadic,ngiz1242,afro1255,family,SVO
+nha,Australia,Pama-Nyungan,Western Pama-Nyungan,nhan1238,pama1250,family,No dominant order
+nhh,North America,Uto-Aztecan,Aztecan,huas1257,,not_L1,VSO
+nhm,North America,Uto-Aztecan,Aztecan,mich1245,utoa1244,family,SVO
+nhn,North America,Uto-Aztecan,Aztecan,nort2957,utoa1244,family,SVO
+nht,North America,Uto-Aztecan,Aztecan,tete1251,utoa1244,family,SVO
+nia,Papunesia,Austronesian,Northwest Sumatra-Barrier Islands,nias1242,aust1307,family,VOS
+nif,Papunesia,Austronesian,Oceanic,niua1240,aust1307,family,VSO
+niu,Papunesia,Austronesian,Oceanic,niue1239,aust1307,family,VSO
+niv,Eurasia,Nivkh,Nivkh,gily1242,nivk1234,family,SOV
+nkb,Australia,Gunwinyguan,Marne,ngal1292,gunw1250,family,SOV
+nke,Africa,Niger-Congo,Ekoid-Mbe,nkem1242,atla1278,family,SVO
+nkn,Africa,Niger-Congo,Tano,nkon1245,,not_L1,SVO
+nko,Africa,Niger-Congo,Bantu,chig1238,atla1278,family,SVO
+nku,Africa,Eastern Sudanic,Nubian,kenu1243,nubi1251,family,SOV
+nma,Eurasia,Sino-Tibetan,Angami-Pochuri,maon1238,sino1245,family,SOV
+nmb,South America,Nambikuaran,Nambikuaran,sout2994,namb1299,family,SOV
+nmd,Papunesia,Trans-New Guinea,East Strickland,samo1303,east2433,family,SOV
+nnc,Eurasia,Austro-Asiatic,Nicobarese,cent1990,aust1305,family,No dominant order
+nnd,Papunesia,Trans-New Guinea,Sogeram,nend1239,nucl1709,family,SOV
+nne,Papunesia,Austronesian,Oceanic,neng1238,aust1307,family,SVO
+nng,Africa,Niger-Congo,Bantu,nyan1304,atla1278,family,SVO
+nnk,Papunesia,Trans-New Guinea,Finisterre,nank1250,nucl1709,family,SOV
+noc,Eurasia,Sino-Tibetan,Brahmaputran,noct1238,sino1245,family,SOV
+nog,Eurasia,Altaic,Turkic,noga1249,turk1311,family,SOV
+non,Africa,Niger-Congo,Beboid,noon1243,atla1278,family,SVO
+noo,Africa,Niger-Congo,Cangin,noon1242,atla1278,family,SVO
+nor,Eurasia,Indo-European,Germanic,norw1258,indo1319,family,SVO
+nse,Africa,Niger-Congo,Bantu,nsen1242,atla1278,family,SVO
+nsg,North America,Tsimshianic,Tsimshianic,nisg1240,tsim1258,family,VSO
+nti,Africa,Central Sudanic,Lendu,ngit1239,cent2225,family,No dominant order
+ntj,Australia,Pama-Nyungan,Western Pama-Nyungan,ngaa1240,pama1250,family,SOV
+nto,Africa,Niger-Congo,Bantu,ntom1248,atla1278,family,SVO
+ntu,Eurasia,Uralic,Samoyedic,nene1249,ural1272,family,SOV
+nua,Papunesia,Austronesian,Central Malayo-Polynesian,sout2895,aust1307,family,SVO
+nue,Africa,Eastern Sudanic,Western Nilotic,nuer1246,nilo1247,family,No dominant order
+nug,Australia,Gunwinyguan,Nunggubuyu,nung1290,gunw1250,family,No dominant order
+nun,Eurasia,Tai-Kadai,Kam-Tai,nung1283,taik1256,family,SVO
+nup,Africa,Niger-Congo,Nupoid,nupe1254,atla1278,family,SVO
+nus,Eurasia,Sino-Tibetan,Burmese-Lolo,nusu1239,sino1245,family,SOV
+nuu,North America,Wakashan,Southern Wakashan,nuuc1236,waka1280,family,No dominant order
+nwd,Eurasia,Sino-Tibetan,Himalayish,east2773,sino1245,family,SOV
+nyi,Africa,Eastern Sudanic,Nyimang,amas1236,nyim1244,family,SOV
+nyk,Eurasia,Sino-Tibetan,Bodic,tukp1239,sino1245,family,SOV
+nym,Africa,Niger-Congo,Bantu,nyam1276,atla1278,family,No dominant order
+nyn,Australia,Nyulnyulan,Nyulnyulan,nyig1240,nyul1248,family,No dominant order
+nza,Africa,Niger-Congo,Ubangi,nzak1247,atla1278,family,SVO
+obg,Africa,Niger-Congo,Central Delta,ogbr1243,atla1278,family,SVO
+obo,Africa,Niger-Congo,Lower Cross,obol1243,atla1278,family,SVO
+ocu,North America,Oto-Manguean,Matlatzincan,atzi1235,otom1299,family,SVO
+oir,Eurasia,Altaic,Mongolic,kalm1243,mong1349,family,SOV
+oji,North America,Algic,Algonquian,east2542,algi1248,family,No dominant order
+oks,Papunesia,Trans-New Guinea,Oksapmin,oksa1245,nucl1709,family,SOV
+olo,Papunesia,Torricelli,Central Wapei,oloo1241,nucl1708,family,SVO
+omh,North America,Siouan,Mississippi Valley Siouan,omah1247,siou1252,family,SOV
+ond,North America,Iroquoian,Northern Iroquoian,onei1249,iroq1247,family,No dominant order
+one,Papunesia,Torricelli,West Wapei,molm1235,nucl1708,family,SVO
+ong,Eurasia,South Andamanese,South Andamanese,onge1236,jara1244,family,SOV
+ood,North America,Uto-Aztecan,Tepiman,toho1245,utoa1244,family,No dominant order
+ora,Africa,Niger-Congo,Edoid,emai1241,atla1278,family,SVO
+ord,Eurasia,Altaic,Mongolic,peri1253,mong1349,family,SOV
+orh,Africa,Afro-Asiatic,Lowland East Cushitic,east2652,afro1255,family,SOV
+ori,Africa,Kordofanian,Rashad,orig1235,rash1249,family,SOV
+oro,Papunesia,Trans-New Guinea,Binanderean,orok1269,nucl1709,family,SOV
+orw,Africa,Afro-Asiatic,Lowland East Cushitic,waat1238,afro1255,family,SOV
+ory,Papunesia,Tor-Kwerba,Tor-Orya,orya1242,toro1256,family,SOV
+osa,North America,Siouan,Mississippi Valley Siouan,osag1243,siou1252,family,SOV
+oss,Eurasia,Indo-European,Iranian,osse1243,,not_L1,SOV
+otm,North America,Oto-Manguean,Otomian,mezq1235,otom1299,family,VOS
+otr,Africa,Kordofanian,Heiban,otor1240,heib1242,family,SVO
+owi,Papunesia,Left May,Left May,owin1240,left1242,family,SOV
+oya,Eurasia,Indo-European,Indic,oriy1255,indo1319,family,SOV
+paa,Africa,Afro-Asiatic,West Chadic,paaa1242,afro1255,family,SVO
+pae,South America,Páezan,Páezan,paez1247,paez1247,isolate,SOV
+pai,Papunesia,Austronesian,Paiwan,paiw1248,aust1307,family,No dominant order
+pal,Papunesia,Austronesian,Palauan,pala1344,aust1307,family,SVO
+pam,North America,Oto-Manguean,Pamean,sout2999,otom1299,family,SVO
+pan,Eurasia,Indo-European,Indic,panj1256,indo1319,family,SOV
+par,Africa,Eastern Sudanic,Western Nilotic,pari1256,nilo1247,family,OVS
+pat,Papunesia,Austronesian,Oceanic,pate1247,aust1307,family,SVO
+pau,South America,Arauan,Arauan,paum1247,araw1282,family,SVO
+paw,Papunesia,Teberan-Pawaian,Pawaian,pawa1255,pawa1255,isolate,SOV
+pba,North America,Uto-Aztecan,Tepiman,pima1248,utoa1244,family,SOV
+pdp,Papunesia,Teberan-Pawaian,Teberan,folo1238,tebe1251,family,SOV
+per,Africa,Afro-Asiatic,West Chadic,pero1241,afro1255,family,SVO
+pga,South America,Guaicuruan,Qom,pila1245,guai1249,family,SVO
+pip,North America,Uto-Aztecan,Aztecan,pipi1250,utoa1244,family,No dominant order
+pir,South America,Arawakan,Purus,yine1238,araw1281,family,SOV
+pis,Papunesia,Trans-New Guinea,Awju,asue1235,nucl1709,family,SOV
+pkn,Australia,Pama-Nyungan,Central Pama-Nyungan,darl1243,pama1250,family,SVO
+pkt,Africa,Eastern Sudanic,Southern Nilotic,poko1263,nilo1247,family,VSO
+plg,Eurasia,Austro-Asiatic,Palaungic,shwe1236,aust1305,family,SVO
+plh,Papunesia,Austronesian,Central Malayo-Polynesian,paul1238,aust1307,family,SVO
+plk,South America,Arawakan,Palikur,pali1279,araw1281,family,SVO
+pme,North America,Hokan,Pomoan,east2545,pomo1273,family,SOV
+pms,Papunesia,Austronesian,Oceanic,paam1238,aust1307,family,SVO
+png,Africa,Niger-Congo,Bantu,pang1287,atla1278,family,SVO
+pnn,Papunesia,Austronesian,Northern Luzon,pang1290,aust1307,family,VSO
+pno,North America,Uto-Aztecan,Northern Uto-Aztecan,nort2954,utoa1244,family,SOV
+pnu,Eurasia,Hmong-Mien,Hmongic,youn1235,hmon1336,family,SVO
+pnx,South America,Macro-Ge,Je Setentrional,pana1307,nucl1710,family,No dominant order
+pny,Australia,Pama-Nyungan,Western Pama-Nyungan,pany1241,pama1250,family,No dominant order
+pod,Africa,Afro-Asiatic,Biu-Mandara,park1239,afro1255,family,VSO
+pog,Africa,Niger-Congo,Bantu,pogo1243,atla1278,family,SVO
+poh,Papunesia,Austronesian,Oceanic,pohn1238,aust1307,family,SVO
+pok,Papunesia,Skou,Serra Hills,rawo1244,skoo1245,family,No dominant order
+pol,Eurasia,Indo-European,Slavic,poli1260,indo1319,family,SVO
+por,Eurasia,Indo-European,Romance,port1283,indo1319,family,SVO
+ppi,Australia,Pama-Nyungan,Central Pama-Nyungan,pitt1247,pama1250,family,No dominant order
+pra,Eurasia,Indo-European,Nuristani,pras1239,indo1319,family,SOV
+pre,Africa,Niger-Congo,Bantu,asut1235,atla1278,family,SVO
+prh,South America,Mura,Mura,pira1253,pira1253,isolate,SOV
+prk,Eurasia,Sino-Tibetan,Bodic,puri1258,sino1245,family,SOV
+prs,Eurasia,Indo-European,Iranian,west2369,indo1319,family,SOV
+psh,Eurasia,Indo-European,Iranian,cent1973,indo1319,family,SOV
+psm,North America,Algic,Algonquian,male1292,algi1248,family,No dominant order
+pso,North America,Hokan,Pomoan,sout2982,pomo1273,family,SOV
+psw,Papunesia,Austronesian,Oceanic,port1285,aust1307,family,SVO
+ptt,Eurasia,Sino-Tibetan,Bodic,patt1248,sino1245,family,SOV
+ptw,North America,Penutian,Wintuan,patw1250,wint1258,family,No dominant order
+pul,Papunesia,Austronesian,Oceanic,pulu1242,aust1307,family,SVO
+pum,Eurasia,Sino-Tibetan,Na-Qiangic,pumi1242,,not_L1,SOV
+pun,Australia,Wandjiginy,Wandjiginy,wadj1254,wadj1254,isolate,SOV
+pur,North America,Tarascan,Tarascan,pure1242,tara1323,family,SVO
+qaf,Africa,Afro-Asiatic,Lowland East Cushitic,afar1241,afro1255,family,SOV
+qhu,South America,Quechuan,Quechuan,hual1241,quec1387,family,SOV
+qim,South America,Quechuan,Quechuan,imba1240,quec1387,family,SOV
+qui,North America,Chimakuan,Chimakuan,quil1240,chim1311,family,VSO
+qum,North America,Mayan,Mayan,sipa1247,maya1287,family,VSO
+rag,Papunesia,Austronesian,Oceanic,hano1246,aust1307,family,SVO
+ral,Eurasia,Sino-Tibetan,Kuki-Chin,ralt1242,sino1245,family,SOV
+ram,North America,Chibchan,Rama,rama1270,chib1249,family,SOV
+rao,Papunesia,Ramu-Lower Sepik,Rao,raoo1244,ramu1234,family,SOV
+rap,Papunesia,Austronesian,Oceanic,rapa1244,aust1307,family,VSO
+ras,Africa,Kordofanian,Rashad,tega1236,rash1249,family,SOV
+raw,Eurasia,Sino-Tibetan,Nungish,rawa1265,sino1245,family,SOV
+res,South America,Arawakan,Japura-Colombia,resi1247,araw1281,family,SOV
+ret,South America,Tucanoan,Tucanoan,tani1257,tuca1253,family,SOV
+rga,Africa,Niger-Congo,Bantu,rong1268,atla1278,family,SVO
+rgc,Eurasia,Sino-Tibetan,Na-Qiangic,zbua1234,sino1245,family,SOV
+ria,Papunesia,Kolopom,Kolopom,rian1263,kolo1268,family,SOV
+rik,South America,Macro-Ge,Rikbaktsa,rikb1245,nucl1710,family,SOV
+rim,Africa,Niger-Congo,Bantu,nyat1246,atla1278,family,SVO
+rit,Australia,Pama-Nyungan,Western Pama-Nyungan,rita1239,pama1250,family,No dominant order
+rmb,Australia,Gunwinyguan,Eastern Gunwinyguan,remb1249,gunw1250,family,SOV
+rny,Africa,Niger-Congo,Bantu,nyan1307,atla1278,family,SVO
+rom,Eurasia,Indo-European,Romance,roma1327,indo1319,family,SVO
+ron,Africa,Afro-Asiatic,West Chadic,ronn1241,afro1255,family,SVO
+rot,Papunesia,Austronesian,Oceanic,rotu1241,aust1307,family,SVO
+rov,Papunesia,Austronesian,Oceanic,rovi1238,aust1307,family,VSO
+rpa,Eurasia,Sino-Tibetan,Bodic,tibe1272,sino1245,family,SOV
+rru,Africa,Niger-Congo,Bantu,nyor1246,atla1278,family,SVO
+rsu,Eurasia,Indo-European,Romance,roma1326,indo1319,family,SVO
+ruk,Papunesia,Austronesian,Rukai,ruka1240,aust1307,family,No dominant order
+rum,Papunesia,Trans-New Guinea,Turama-Kikorian,rumu1243,tura1263,family,SOV
+run,Africa,Maban,Maban,rung1258,maba1274,family,SOV
+rus,Eurasia,Indo-European,Slavic,russ1263,indo1319,family,SVO
+rut,Eurasia,Nakh-Daghestanian,Lezgic,rutu1240,nakh1245,family,SOV
+rwa,Papunesia,Trans-New Guinea,Finisterre,rawa1267,nucl1709,family,SOV
+rwe,Eurasia,Indo-European,Indic,wels1246,indo1319,family,No dominant order
+sah,Papunesia,North Halmaheran,North Halmaheran,sahu1245,nort2923,family,SVO
+sak,Papunesia,Austronesian,Oceanic,saka1289,aust1307,family,SVO
+sal,North America,Hokan,Salinan,sali1253,sali1253,isolate,SVO
+sam,Papunesia,Austronesian,Oceanic,samo1305,aust1307,family,No dominant order
+san,Africa,Niger-Congo,Ubangi,sang1328,atla1278,family,SVO
+sap,Eurasia,Austro-Asiatic,Bahnaric,sapu1248,aust1305,family,SVO
+sar,Papunesia,Sepik,Sepik Hill,kapr1245,sepi1257,family,SOV
+sav,Eurasia,Indo-European,Indic,savi1242,indo1319,family,SOV
+scr,Eurasia,Indo-European,Slavic,sout1528,indo1319,family,SVO
+sdw,Africa,Sandawe,Sandawe,sand1273,sand1273,isolate,SOV
+sea,Papunesia,Austronesian,Oceanic,sout2859,aust1307,family,SVO
+seb,Africa,Eastern Sudanic,Southern Nilotic,kups1238,nilo1247,family,VSO
+sed,Eurasia,Austro-Asiatic,Bahnaric,seda1262,aust1305,family,SVO
+see,Papunesia,Austronesian,Atayalic,taro1264,aust1307,family,VOS
+sel,South America,Chonan,Chonan Proper,onaa1245,chon1288,family,OVS
+ser,North America,Hokan,Seri,seri1257,seri1257,isolate,SOV
+ses,Africa,Niger-Congo,Bantu,sout2807,atla1278,family,SVO
+sgb,Papunesia,East Bird's Head,East Bird's Head,mani1235,east1459,family,SVO
+sgl,Africa,Niger-Congo,Bantu,seng1278,atla1278,family,SVO
+sgu,Africa,Niger-Congo,Bantu,sang1333,atla1278,family,SVO
+sha,Eurasia,Tai-Kadai,Kam-Tai,shan1277,taik1256,family,SVO
+shb,Africa,Shabo,Shabo,shab1252,shab1252,isolate,SOV
+she,Eurasia,Sino-Tibetan,Bodic,sher1255,sino1245,family,SOV
+shh,South America,Pano-Tacanan,Panoan,shar1245,pano1259,family,SOV
+shi,South America,Yanomam,Yanomam,nina1238,yano1268,family,SOV
+shk,South America,Pano-Tacanan,Panoan,ship1254,pano1259,family,SOV
+shl,Africa,Eastern Sudanic,Western Nilotic,shil1265,nilo1247,family,SVO
+shm,Africa,Niger-Congo,Bantu,sham1280,atla1278,family,SVO
+shn,Africa,Niger-Congo,Bantu,shon1251,atla1278,family,SVO
+sho,North America,Uto-Aztecan,Northern Uto-Aztecan,shos1248,utoa1244,family,SOV
+shp,North America,Penutian,Sahaptian,yaki1237,saha1239,family,VSO
+shs,North America,Hokan,Shasta,shas1239,shas1238,family,No dominant order
+sht,Africa,Eastern Sudanic,Daju,shat1244,daju1249,family,SVO
+shu,North America,Salishan,Interior Salish,shus1248,sali1255,family,No dominant order
+sia,Papunesia,Trans-New Guinea,Siane-Yagaria,sian1257,nucl1709,family,SOV
+sid,Africa,Afro-Asiatic,Highland East Cushitic,sida1246,afro1255,family,SOV
+sil,Africa,Eastern Sudanic,Daju,dars1235,daju1249,family,SOV
+sio,Papunesia,Austronesian,Oceanic,sioo1240,aust1307,family,SVO
+sir,Papunesia,Austronesian,Oceanic,siar1238,aust1307,family,SVO
+sis,Papunesia,Austronesian,Oceanic,baba1268,aust1307,family,SVO
+siu,North America,Oregon Coast,Siuslawan,sius1254,sius1254,isolate,No dominant order
+skm,Africa,Niger-Congo,Bantu,suku1261,atla1278,family,SVO
+sko,Papunesia,Skou,Western Skou,nucl1634,skoo1245,family,SOV
+skp,Eurasia,Uralic,Samoyedic,selk1253,ural1272,family,SOV
+sku,Africa,Niger-Congo,Bantu,suku1259,atla1278,family,SVO
+skw,Eurasia,Indo-European,Indic,shek1243,indo1319,family,SOV
+sla,North America,Na-Dene,Athapaskan,slav1253,,not_L1,SOV
+slb,Papunesia,Austronesian,Oceanic,sali1295,aust1307,family,SOV
+sle,Africa,Niger-Congo,Samba-Duru,samb1305,atla1278,family,SVO
+slo,Eurasia,Indo-European,Slavic,slov1268,indo1319,family,SVO
+sme,Africa,Siamou,Siamou,siam1242,siam1242,isolate,SOV
+sml,Eurasia,Austro-Asiatic,Aslian,seme1247,aust1305,family,No dominant order
+smn,North America,Muskogean,Muskogean,cree1270,musk1252,family,SOV
+smp,Eurasia,Shompen,Shompen,shom1245,shom1245,isolate,VSO
+sna,Eurasia,Indo-European,Indic,shin1264,indo1319,family,SOV
+snc,North America,Iroquoian,Northern Iroquoian,sene1264,iroq1247,family,No dominant order
+sng,Papunesia,Austronesian,Oceanic,sina1266,aust1307,family,SOV
+snh,Eurasia,Indo-European,Indic,sinh1246,indo1319,family,SOV
+snm,South America,Yanomam,Yanomam,sanu1240,yano1268,family,SOV
+snn,Africa,Mande,Western Mande,soni1259,mand1469,family,SOV
+sno,Eurasia,Uralic,Saami,nort2671,ural1272,family,SVO
+snt,Papunesia,Sentanic,Sentanic,nucl1632,sent1261,family,SOV
+so,Africa,Eastern Sudanic,Kuliak,sooo1256,kuli1252,family,VSO
+sob,Papunesia,Austronesian,Oceanic,sobe1238,aust1307,family,SVO
+sod,Africa,Afro-Asiatic,Semitic,kist1241,afro1255,family,SOV
+som,Africa,Afro-Asiatic,Lowland East Cushitic,soma1255,afro1255,family,SOV
+son,Papunesia,Austronesian,Oceanic,sons1242,aust1307,family,SVO
+spa,Eurasia,Indo-European,Romance,stan1288,indo1319,family,SVO
+spi,Eurasia,Sino-Tibetan,Bodic,spit1240,sino1245,family,SOV
+squ,North America,Salishan,Central Salish,squa1248,sali1255,family,VSO
+srb,Eurasia,Indo-European,Slavic,sorb1249,,not_L1,SOV
+src,North America,Na-Dene,Athapaskan,sars1236,atha1245,family,SOV
+srd,Eurasia,Indo-European,Romance,camp1261,indo1319,family,SVO
+sre,Eurasia,Austro-Asiatic,Bahnaric,koho1244,aust1305,family,SVO
+srn,South America,Tupian,Maweti-Guarani,siri1273,tupi1275,family,SOV
+sro,Papunesia,Trans-New Guinea,Rai Coast,siro1249,nucl1709,family,SOV
+ssa,Africa,Niger-Congo,Grusi,tumu1242,atla1278,family,SVO
+sta,Eurasia,Altaic,Mongolic,dong1285,mong1349,family,SOV
+sti,Eurasia,Austro-Asiatic,Bahnaric,stie1250,,not_L1,SVO
+stl,Eurasia,Austro-Asiatic,Munda,sant1410,aust1305,family,SOV
+stn,Africa,Niger-Congo,Bantu,pedi1238,atla1278,family,SVO
+sud,Papunesia,Austronesian,Oceanic,sude1239,aust1307,family,SVO
+sue,Papunesia,Trans-New Guinea,Binanderean,suen1241,nucl1709,family,SOV
+suk,Papunesia,Trans-New Guinea,Suki,suki1245,suki1244,family,SOV
+sul,Papunesia,Sulka,Sulka,sulk1246,sulk1246,isolate,SVO
+sun,Papunesia,Austronesian,Malayo-Sumbawan,sund1252,aust1307,family,SVO
+sup,Africa,Niger-Congo,Senufo,supy1237,atla1278,family,SOV
+sus,Africa,Mande,Western Mande,susu1250,mand1469,family,SOV
+svs,Papunesia,Solomons East Papuan,Savosavo,savo1255,savo1255,isolate,SOV
+swa,Africa,Niger-Congo,Bantu,swah1253,atla1278,family,SVO
+swe,Eurasia,Indo-European,Germanic,swed1254,indo1319,family,SVO
+swt,Africa,Niger-Congo,Bantu,swat1243,atla1278,family,No dominant order
+syu,Papunesia,Trans-New Guinea,Chimbu-Wahgi,salt1242,nucl1709,family,SOV
+tab,Papunesia,Austronesian,South Halmahera - West New Guinea,east2440,aust1307,family,SVO
+tac,South America,Pano-Tacanan,Tacanan,taca1256,pano1259,family,No dominant order
+taf,Papunesia,Austronesian,Oceanic,sapo1253,aust1307,family,SVO
+tag,Papunesia,Austronesian,Greater Central Philippine,taga1270,aust1307,family,VSO
+tah,Papunesia,Austronesian,Oceanic,tahi1242,aust1307,family,VSO
+taj,Eurasia,Indo-European,Iranian,taji1245,indo1319,family,SOV
+tak,Papunesia,Austronesian,Oceanic,taki1248,aust1307,family,SOV
+tal,Africa,Niger-Congo,Bantu,tali1258,atla1278,family,SVO
+tam,Eurasia,Sino-Tibetan,Bodic,,,unmatched,SOV
+tan,Africa,Afro-Asiatic,West Chadic,nucl1696,afro1255,family,SVO
+tao,Eurasia,Sino-Tibetan,Kuki-Chin,tara1313,sino1245,family,SOV
+tar,South America,Arawakan,Japura-Colombia,tari1256,araw1281,family,SOV
+tas,Africa,Afro-Asiatic,Berber,tach1250,afro1255,family,No dominant order
+tau,Papunesia,Trans-New Guinea,Rai Coast,tauy1241,nucl1709,family,SOV
+taw,Papunesia,Austronesian,Oceanic,tawa1275,aust1307,family,SOV
+tba,Papunesia,Trans-New Guinea,Chimbu-Wahgi,sina1271,nucl1709,family,SOV
+tbl,Papunesia,Sentanic,Sentanic,tabl1243,sent1261,family,SOV
+tbo,Papunesia,Austronesian,Bilic,tbol1240,aust1307,family,VSO
+tbt,Papunesia,Austronesian,Oceanic,toba1266,aust1307,family,OSV
+tbu,Africa,Saharan,Western Saharan,tebu1238,,not_L1,SOV
+tbw,Africa,Niger-Congo,Bantu,taab1238,atla1278,family,SVO
+tce,North America,Uto-Aztecan,Tarahumaran,cent2131,utoa1244,family,SOV
+tdi,Eurasia,Sino-Tibetan,Bodic,tibe1272,sino1245,family,SOV
+tdr,Eurasia,Sino-Tibetan,Bodic,tibe1272,sino1245,family,SOV
+tee,North America,Totonacan,Totonacan,hueh1236,toto1251,family,No dominant order
+tel,Eurasia,Dravidian,Dravidian,telu1262,drav1251,family,SOV
+ten,Africa,Eastern Sudanic,South Surmic,tenn1246,surm1244,family,VSO
+teo,Papunesia,Austronesian,Oceanic,teop1238,aust1307,family,SVO
+tep,North America,Totonacan,Totonacan,tlac1235,toto1251,family,SVO
+ter,Africa,Afro-Asiatic,Biu-Mandara,tera1251,afro1255,family,SVO
+tes,Africa,Eastern Sudanic,Eastern Nilotic,teso1249,nilo1247,family,VSO
+tet,Africa,Niger-Congo,Bantu,tete1250,atla1278,family,SVO
+tgk,Papunesia,Austronesian,Oceanic,tiga1245,aust1307,family,SVO
+tgl,Eurasia,Sino-Tibetan,Bodic,tsha1245,sino1245,family,SOV
+tgn,Papunesia,Austronesian,Central Malayo-Polynesian,tugu1245,aust1307,family,SVO
+tgr,Africa,Afro-Asiatic,Semitic,tigr1270,afro1255,family,SOV
+tha,Eurasia,Tai-Kadai,Kam-Tai,thai1261,taik1256,family,SVO
+thk,Eurasia,Sino-Tibetan,Bodic,thak1245,sino1245,family,SOV
+thn,Eurasia,Sino-Tibetan,Himalayish,than1259,sino1245,family,SOV
+tho,North America,Salishan,Interior Salish,thom1243,sali1255,family,No dominant order
+thu,Eurasia,Sino-Tibetan,Himalayish,thul1246,sino1245,family,SOV
+thy,Australia,Pama-Nyungan,Northern Pama-Nyungan,thay1249,pama1250,family,SOV
+tia,Africa,Kordofanian,Katla-Tima,tima1241,katl1246,family,SVO
+tib,Eurasia,Sino-Tibetan,Bodic,tibe1272,sino1245,family,SOV
+tic,South America,Ticuna,Ticuna,ticu1245,ticu1244,family,No dominant order
+tid,Papunesia,North Halmaheran,North Halmaheran,tido1248,nort2923,family,SVO
+tig,Africa,Afro-Asiatic,Semitic,tigr1271,afro1255,family,SOV
+tik,Africa,Niger-Congo,Tikar,tika1246,atla1278,family,No dominant order
+tim,Papunesia,Austronesian,North Borneo,timu1262,aust1307,family,VSO
+tin,Papunesia,Austronesian,Oceanic,tiri1258,aust1307,family,No dominant order
+tir,South America,Cariban,Cariban,trio1238,cari1283,family,OVS
+tiv,Africa,Niger-Congo,Tivoid,tivv1240,atla1278,family,SVO
+tiw,Australia,Tiwian,Tiwian,tiwi1244,tiwi1244,isolate,SVO
+tja,North America,Hokan,Yuman,kumi1248,coch1271,family,SOV
+tki,Africa,Niger-Congo,Bantu,tuki1240,atla1278,family,SVO
+tkl,North America,Takelma,Takelma,take1257,take1257,isolate,SOV
+tkm,Eurasia,Altaic,Turkic,turk1304,turk1311,family,SOV
+tla,Papunesia,Austronesian,Oceanic,kuan1248,aust1307,family,SVO
+tlf,Papunesia,Trans-New Guinea,Ok,tele1256,nucl1709,family,SOV
+tli,North America,Na-Dene,Tlingit,tlin1245,atha1245,family,SOV
+tlo,Papunesia,North Halmaheran,North Halmaheran,tobe1252,nort2923,family,SOV
+tlp,North America,Oto-Manguean,Subtiaba-Tlapanec,acat1239,otom1299,family,VSO
+tma,Africa,Eastern Sudanic,Taman,tama1331,tama1329,family,SOV
+tmc,North America,Timucua,Timucua,timu1245,timu1245,isolate,SOV
+tmg,Papunesia,Kayagar,Kayagar,tama1336,kaya1327,family,SOV
+tml,Eurasia,Dravidian,Dravidian,tami1289,drav1251,family,SOV
+tmm,Papunesia,Austronesian,Oceanic,malo1243,aust1307,family,SVO
+tmn,Africa,Eastern Sudanic,Temein,nucl1339,teme1251,family,SVO
+tmo,Eurasia,Sino-Tibetan,Bodic,tibe1272,sino1245,family,SOV
+tmr,Eurasia,Austro-Asiatic,Aslian,temi1246,aust1305,family,SVO
+tna,Africa,Eastern Sudanic,Eastern Nilotic,turk1308,nilo1247,family,VSO
+tne,Africa,Niger-Congo,Northern Mel,timn1235,atla1278,family,SVO
+tng,Papunesia,Austronesian,Oceanic,tong1325,aust1307,family,No dominant order
+tni,Eurasia,Sino-Tibetan,Bodic,tina1246,sino1245,family,SOV
+tnk,Papunesia,Austronesian,Oceanic,tung1290,aust1307,family,SVO
+tnn,Africa,Niger-Congo,Bantu,tune1261,atla1278,family,SOV
+tno,Papunesia,Austronesian,Minahasan,tond1251,aust1307,family,No dominant order
+tob,South America,Guaicuruan,Qom,toba1269,guai1249,family,No dominant order
+tod,Eurasia,Sino-Tibetan,Bodic,stod1241,sino1245,family,SOV
+ton,North America,Tonkawa,Tonkawa,tonk1249,tonk1249,isolate,No dominant order
+toz,Africa,Niger-Congo,Bantu,tong1318,atla1278,family,SVO
+tpn,North America,Uto-Aztecan,Tepiman,nort2959,utoa1244,family,VSO
+tpr,Africa,Niger-Congo,Mbumic,tupu1244,atla1278,family,SVO
+tpt,South America,Tupian,Maweti-Guarani,tapi1253,tupi1275,family,SOV
+trb,North America,Chibchan,Western Isthmic Chibchan,teri1250,chib1249,family,SOV
+tri,North America,Oto-Manguean,Trique,copa1237,otom1299,family,VSO
+trm,Africa,Eastern Sudanic,South Surmic,suri1267,surm1244,family,SVO
+trr,Papunesia,Trans-New Guinea,Tairora,nort2920,nucl1709,family,SOV
+tru,South America,Trumai,Trumai,trum1247,trum1247,isolate,No dominant order
+trw,Eurasia,Indo-European,Indic,torw1241,indo1319,family,SOV
+tsf,South America,Barbacoan,Barbacoan,colo1256,barb1265,family,SOV
+tsh,North America,Uto-Aztecan,Northern Uto-Aztecan,pana1305,utoa1244,family,SOV
+tsi,North America,Tsimshianic,Tsimshianic,nucl1649,tsim1258,family,VSO
+tsk,Africa,Afro-Asiatic,Berber,tama1365,afro1255,family,VSO
+tsr,South America,Taushiro,Taushiro,taus1253,taus1253,isolate,VSO
+tsz,Eurasia,Nakh-Daghestanian,Avar-Andic-Tsezic,dido1241,nakh1245,family,SOV
+ttd,Papunesia,Austronesian,Central Malayo-Polynesian,tetu1246,aust1307,family,SVO
+tte,North America,Siouan,Ohio Valley Siouan,tute1247,siou1252,family,SOV
+ttn,Papunesia,Austronesian,Central Malayo-Polynesian,tetu1245,aust1307,family,SVO
+ttu,Eurasia,Nakh-Daghestanian,Nakh,bats1242,nakh1245,family,SOV
+tuk,Papunesia,Austronesian,Celebic,tuka1248,aust1307,family,VOS
+tul,Eurasia,Dravidian,Dravidian,tulu1258,drav1251,family,SOV
+tum,Papunesia,Austronesian,Oceanic,tuml1238,aust1307,family,SVO
+tun,North America,Tunica,Tunica,tuni1252,tuni1252,isolate,SOV
+tur,Eurasia,Altaic,Turkic,nucl1301,turk1311,family,SOV
+tus,North America,Iroquoian,Northern Iroquoian,tusc1257,iroq1247,family,No dominant order
+tuv,Eurasia,Altaic,Turkic,tuvi1240,turk1311,family,SOV
+tuy,South America,Tucanoan,Tucanoan,tuyu1244,tuca1253,family,SOV
+tvl,Papunesia,Austronesian,Oceanic,tuva1244,aust1307,family,OVS
+tvo,Eurasia,Altaic,Turkic,tata1255,turk1311,family,SOV
+twe,North America,Uto-Aztecan,Tarahumaran,lowl1265,utoa1244,family,SOV
+twn,North America,Kiowa-Tanoan,Kiowa-Tanoan,nort1550,kiow1265,family,No dominant order
+txj,North America,Totonacan,Totonacan,xico1235,toto1251,family,SVO
+tye,Australia,Northern Daly,Northern Daly,tyar1236,nort1547,family,SOV
+tzo,North America,Mayan,Mayan,tzot1259,maya1287,family,VOS
+tzu,North America,Mayan,Mayan,tzut1248,maya1287,family,No dominant order
+uby,Eurasia,Northwest Caucasian,Northwest Caucasian,ubyk1235,abkh1242,family,SOV
+udh,Eurasia,Altaic,Tungusic,udih1248,tung1282,family,SOV
+udi,Eurasia,Nakh-Daghestanian,Lezgic,udii1243,nakh1245,family,SOV
+udm,Eurasia,Uralic,Permic,udmu1245,ural1272,family,SOV
+uhi,Australia,Pama-Nyungan,Northern Pama-Nyungan,atam1239,pama1250,family,SOV
+ukr,Eurasia,Indo-European,Slavic,ukra1253,indo1319,family,SVO
+uld,Africa,Afro-Asiatic,Biu-Mandara,wuzl1236,afro1255,family,SVO
+uli,Papunesia,Austronesian,Oceanic,ulit1238,aust1307,family,SVO
+una,Papunesia,Trans-New Guinea,Mek,unaa1239,nucl1709,family,SOV
+ung,Australia,Worrorran,Worrorran,ngar1284,worr1236,family,OVS
+ura,Papunesia,Austronesian,Oceanic,urav1235,aust1307,family,SVO
+urd,Eurasia,Indo-European,Indic,urdu1245,indo1319,family,SOV
+urk,South America,Tupian,Maweti-Guarani,urub1250,tupi1275,family,SOV
+url,Eurasia,Austronesian,Malayo-Sumbawan,urak1238,aust1307,family,SVO
+urn,South America,Urarina,Urarina,urar1246,urar1246,isolate,OVS
+urt,Papunesia,Torricelli,Urat,urat1244,nucl1708,family,SVO
+usa,Papunesia,Trans-New Guinea,North Adelbert,usan1239,nucl1709,family,SOV
+usr,Papunesia,Trans-New Guinea,Gauwa,usar1243,nucl1709,family,SOV
+ute,North America,Uto-Aztecan,Northern Uto-Aztecan,utee1244,utoa1244,family,No dominant order
+uyg,Eurasia,Altaic,Turkic,uigh1240,turk1311,family,SOV
+uzb,Eurasia,Altaic,Turkic,uzbe1247,,not_L1,SOV
+vai,Africa,Mande,Western Mande,vaii1241,mand1469,family,SOV
+ven,Africa,Niger-Congo,Bantu,vend1245,atla1278,family,SVO
+vie,Eurasia,Austro-Asiatic,Vietic,viet1252,aust1305,family,SVO
+vnm,Papunesia,Austronesian,Oceanic,vinm1237,aust1307,family,SVO
+wag,Australia,Wagiman,Wagiman,wage1238,wage1238,isolate,SOV
+wah,Papunesia,Trans-New Guinea,Chimbu-Wahgi,wahg1249,,not_L1,SOV
+wai,South America,Cariban,Cariban,waiw1244,cari1283,family,No dominant order
+wak,Eurasia,Indo-European,Iranian,wakh1245,indo1319,family,SOV
+wal,Papunesia,Torricelli,West Palei,valm1241,nucl1708,family,SVO
+wam,Australia,Mirndi,Wambayan,wamb1258,mirn1241,family,No dominant order
+wan,Australia,Pama-Nyungan,Central Pama-Nyungan,ngur1261,pama1250,family,No dominant order
+wao,South America,Waorani,Waorani,waor1240,waor1240,isolate,SOV
+wap,North America,Wappo-Yukian,Wappo,wapp1239,yuki1242,family,SOV
+war,South America,Chapacura-Wanham,Chapacura-Wanham,wari1268,chap1271,family,VOS
+was,North America,Washo,Washo,wash1253,wash1253,isolate,SOV
+way,South America,Tupian,Maweti-Guarani,waya1270,tupi1275,family,SOV
+wbn,Papunesia,Trans-New Guinea,Dumut,wamb1259,nucl1709,family,SOV
+wch,South America,Matacoan,Matacoan,wich1264,mata1289,family,SVO
+wec,Eurasia,Indo-European,Celtic,wels1247,indo1319,family,VSO
+wed,Papunesia,Austronesian,Oceanic,weda1241,aust1307,family,SOV
+wel,Eurasia,Indo-European,Celtic,wels1247,indo1319,family,VSO
+wem,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,west2443,pama1250,family,VOS
+wic,North America,Caddoan,Northern Caddoan,wich1260,cadd1255,family,No dominant order
+wik,North America,Penutian,Yokuts,yoku1256,yoku1255,family,No dominant order
+win,North America,Penutian,Wintuan,wint1259,wint1258,family,No dominant order
+wiy,North America,Algic,Wiyot,wiyo1248,algi1248,family,No dominant order
+wlf,Africa,Niger-Congo,Wolof,nucl1347,atla1278,family,SVO
+wlo,Papunesia,Austronesian,Celebic,woli1241,aust1307,family,VSO
+wlw,Australia,Pama-Nyungan,Western Pama-Nyungan,warl1256,pama1250,family,SOV
+wly,Africa,Afro-Asiatic,Ta-Ne-Omotic,wola1242,gong1255,family,SOV
+wma,Papunesia,North Halmaheran,North Halmaheran,west2600,nort2923,family,SVO
+wme,Eurasia,Sino-Tibetan,Himalayish,wamb1257,sino1245,family,SOV
+wmu,Australia,Pama-Nyungan,Northern Pama-Nyungan,wikm1247,pama1250,family,SOV
+wn,Australia,Pama-Nyungan,Northern Pama-Nyungan,wikn1245,pama1250,family,OSV
+wna,Africa,Mande,Eastern Mande,wann1242,mand1469,family,SOV
+wol,Papunesia,Austronesian,Oceanic,wole1240,aust1307,family,SVO
+wom,Papunesia,Skou,Serra Hills,womo1238,skoo1245,family,SOV
+wrd,Australia,Yangmanic,Yangmanic,ward1246,yang1287,family,No dominant order
+wrg,Australia,Pama-Nyungan,Northern Pama-Nyungan,warr1255,pama1250,family,No dominant order
+wrk,South America,Arawakan,Alto-Orinoco,guar1293,araw1281,family,SVO
+wrl,Australia,Pama-Nyungan,Western Pama-Nyungan,warl1254,pama1250,family,No dominant order
+wrm,Papunesia,Austronesian,South Halmahera - West New Guinea,ware1253,aust1307,family,SVO
+wrn,Australia,Mangarrayi-Maran,Mara,wand1263,mang1423,family,SVO
+wrw,Australia,Nyulnyulan,Nyulnyulan,warr1258,nyul1248,family,No dominant order
+wry,Australia,Gunwinyguan,Western Gunwinyguan,wara1290,gunw1250,family,SVO
+wsk,Papunesia,Trans-New Guinea,Kowan,wask1241,nucl1709,family,SOV
+wth,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,wath1238,pama1250,family,VOS
+wwa,Africa,Niger-Congo,Oti-Volta,waam1244,atla1278,family,SVO
+wya,North America,Iroquoian,Northern Iroquoian,wyan1247,iroq1247,family,No dominant order
+xam,Africa,Tu,Tu,xamm1241,tuuu1241,family,SVO
+xar,Papunesia,Austronesian,Oceanic,xara1244,aust1307,family,SVO
+xas,Africa,Mande,Western Mande,xaas1235,mand1469,family,SOV
+xbi,Papunesia,Torricelli,Kombio-Arapesh,komb1272,nucl1708,family,SVO
+xer,South America,Macro-Ge,Je Central,xere1240,nucl1710,family,SOV
+xho,Africa,Niger-Congo,Bantu,xhos1239,atla1278,family,SVO
+xns,Eurasia,Sino-Tibetan,Bodic,kana1283,sino1245,family,SOV
+xoo,Africa,Tu,Tu,huaa1248,tuuu1241,family,SVO
+yag,South America,Peba-Yaguan,Peba-Yaguan,yagu1244,peba1241,family,No dominant order
+yah,South America,Yámana,Yámana,yama1264,yama1264,isolate,SOV
+yal,Papunesia,Trans-New Guinea,Mek,kosa1249,nucl1709,family,SOV
+yam,South America,Pano-Tacanan,Panoan,yami1256,pano1259,family,SOV
+yao,Africa,Niger-Congo,Bantu,yaoo1241,atla1278,family,SVO
+yap,Papunesia,Austronesian,Yapese,yape1248,aust1307,family,VSO
+yaq,North America,Uto-Aztecan,Cahita,yaqu1251,utoa1244,family,SOV
+yar,Papunesia,Trans-New Guinea,Yareban,yare1248,yare1250,family,SOV
+yay,Eurasia,Tai-Kadai,Kam-Tai,bouy1240,taik1256,family,SVO
+ycn,South America,Arawakan,Japura-Colombia,yucu1253,araw1281,family,SVO
+yei,Papunesia,Yam,Yei,yeii1239,more1255,family,SOV
+yel,Papunesia,Yele,Yele,yele1255,yele1255,isolate,SOV
+ygr,Papunesia,Trans-New Guinea,Siane-Yagaria,yaga1260,nucl1709,family,SOV
+yid,Australia,Pama-Nyungan,Northern Pama-Nyungan,yidi1250,pama1250,family,SOV
+yin,Australia,Pama-Nyungan,Western Pama-Nyungan,yind1247,pama1250,family,SVO
+yiw,Eurasia,Sino-Tibetan,Burmese-Lolo,wudi1238,sino1245,family,SOV
+yko,Eurasia,Yukaghir,Yukaghir,sout2750,yuka1259,family,SOV
+ykt,Eurasia,Altaic,Turkic,yaku1245,turk1311,family,SOV
+ylm,Papunesia,Bulaka River,Bulaka River,yelm1242,bula1259,family,SOV
+yng,Australia,Pama-Nyungan,Western Pama-Nyungan,ying1247,pama1250,family,SVO
+yok,North America,Penutian,Yokuts,yoku1256,yoku1255,family,No dominant order
+yor,Africa,Niger-Congo,Defoid,yoru1245,atla1278,family,SVO
+ypk,North America,Eskimo-Aleut,Eskimo,cent2127,eski1264,family,No dominant order
+yqy,Papunesia,Trans-New Guinea,Marind-Yaqay,yaqa1246,anim1240,family,SOV
+ytu,Eurasia,Yukaghir,Yukaghir,nort2745,yuka1259,family,SOV
+yuc,North America,Yuchi,Yuchi,yuch1247,yuch1247,isolate,SOV
+yuk,Australia,Tangkic,Tangkic,gang1267,tang1340,family,SVO
+yul,Africa,Central Sudanic,Bongo-Bagirmi,nucl1427,cent2225,family,SVO
+yur,North America,Algic,Yurok,yuro1248,algi1248,family,No dominant order
+yus,Eurasia,Eskimo-Aleut,Eskimo,cent2128,eski1264,family,No dominant order
+yuw,Australia,Pama-Nyungan,Southeastern Pama-Nyungan,gami1243,pama1250,family,SOV
+ywl,North America,Penutian,Yokuts,yoku1256,yoku1255,family,No dominant order
+ywr,Australia,Nyulnyulan,Nyulnyulan,yawu1244,nyul1248,family,No dominant order
+zag,Africa,Saharan,Eastern Saharan,zagh1240,saha1256,family,SOV
+zai,North America,Oto-Manguean,Zapotecan,isth1244,otom1299,family,VSO
+zan,Africa,Niger-Congo,Ubangi,zand1248,atla1278,family,SVO
+zap,North America,Oto-Manguean,Zapotecan,mitl1236,otom1299,family,VSO
+zar,Africa,Songhay,Songhay,zarm1239,song1307,family,No dominant order
+zay,Africa,Afro-Asiatic,Ta-Ne-Omotic,zays1235,gong1255,family,SOV
+zaz,Eurasia,Indo-European,Iranian,diml1238,indo1319,family,SOV
+zch,North America,Mixe-Zoque,Mixe-Zoque,chim1300,mixe1284,family,SVO
+zhn,Eurasia,Tai-Kadai,Kam-Tai,guib1245,taik1256,family,SVO
+zim,Papunesia,Trans-New Guinea,Boazi,zima1244,anim1240,family,SOV
+zpr,South America,Zaparoan,Zaparoan,zapa1253,zapa1251,family,SVO
+zqc,North America,Mixe-Zoque,Mixe-Zoque,copa1236,mixe1284,family,VOS
+zqo,North America,Mixe-Zoque,Mixe-Zoque,ostu1241,mixe1284,family,No dominant order
+zqs,North America,Mixe-Zoque,Mixe-Zoque,high1276,mixe1284,family,SVO
+zul,Africa,Niger-Congo,Bantu,zulu1248,atla1278,family,SVO
+zun,North America,Zuni,Zuni,zuni1245,zuni1245,isolate,SOV
+zzo,North America,Oto-Manguean,Zapotecan,zoog1238,otom1299,family,VSO

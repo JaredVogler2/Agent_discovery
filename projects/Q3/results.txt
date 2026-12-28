@@ -1,0 +1,31 @@
+synthetic 625
+family Africa 331 26 SVO SOV 2 2 SOV ["Niger-Congo", "Central Sudanic"] ["SOV"] 9682400/9798241 -115841/53200
+family Australia 52 15 SOV SOV    "" ""  311/62
+family Eurasia 278 27 SOV SOV 4 4 SVO ["Sino-Tibetan", "Altaic", "Dravidian", "Nakh-Daghestanian"] ["SVO"]  14849573/988078
+family North America 121 33 SOV SOV 3 3 VSO ["Uto-Aztecan", "Siouan", "Hokan"] ["VSO"]  8153/630
+family Papunesia 297 43 SOV SOV 1 1 SVO ["Trans-New Guinea"] ["SVO"]  20
+family South America 107 44 SOV SOV    "" ""  4328/273
+seventh Africa 363 26 SVO SOV 2 2 SOV ["Niger-Congo", "Central Sudanic"] ["SOV"] 4010974968/4064237167 -14693674/5509581
+seventh Australia 95 20 No dominant order No dominant order 9 9 SOV ["Nyulnyulan", "Gunwinyguan", "Mangarrayi-Maran", "Bunuban", "Mangrida", "Mirndi", "Southern Daly", "Tangkic", "Worrorran"] ["SOV"]  13/3
+seventh Eurasia 295 27 SOV SOV 4 4 SVO ["Sino-Tibetan", "Altaic", "Dravidian", "Nakh-Daghestanian"] ["SVO"]  5027641/343896
+seventh North America 176 41 SOV SOV 1 1 No dominant order ["Siouan"] ["No dominant order"]  3841/3185
+seventh Papunesia 318 44 SOV SOV 1 1 SVO ["Trans-New Guinea"] ["SVO"]  59/3
+seventh South America 128 52 SOV SOV    "" ""  135257/9240
+genus Africa 331 101 SVO SVO    "" ""  22579/595
+genus Australia 52 22 SOV SOV    "" ""  193/28
+genus Eurasia 278 77 SOV SOV 11 11 SVO ["Sino-Tibetan / Bodic", "Indo-European / Indic", "Altaic / Turkic", "Sino-Tibetan / Himalayish", "Dravidian / Dravidian", "Altaic / Mongolic", "Sino-Tibetan / Burmese-Lolo", "Indo-European / Iranian", "Sino-Tibetan / Brahmaputran", "Nakh-Daghestanian / Lezgic", "Sino-Tibetan / Kuki-Chin"] ["SVO"]  2431/126
+genus North America 121 63 SOV SOV 10 11 VSO ["Uto-Aztecan / Northern Uto-Aztecan", "Hokan / Yuman", "Na-Dene / Athapaskan", "Muskogean / Muskogean", "Siouan / Mississippi Valley Siouan", "Chibchan / Western Isthmic Chibchan", "Hokan / Pomoan", "Siouan / Missouri River Siouan", "Siouan / Ohio Valley Siouan", "Uto-Aztecan / Tarahumaran", "Uto-Aztecan / Tepiman"] ["VSO"]  113/6
+genus Papunesia 297 123 SOV SOV 17 18 SVO ["Trans-New Guinea / Chimbu-Wahgi", "Trans-New Guinea / Gauwa", "Border / Border", "Sepik / Ndu", "Trans-New Guinea / Binanderean", "Trans-New Guinea / Koiarian", "Trans-New Guinea / Mek", "Trans-New Guinea / Ok", "Trans-New Guinea / Rai Coast", "Trans-New Guinea / Siane-Yagaria", "Asmat-Kamrau Bay / Asmat-Kamrau Bay", "Bulaka River / Bulaka River", "Greater West Bomberai / Alor-Pantar", "Greater West Bomberai / West Bomberai", "Kolopom / Kolopom", "Senagi / Senagi", "Sentanic / Sentanic", "Sepik / Sepik Hill"] ["SVO"]  30
+genus South America 107 65 SOV SOV    "" ""  3947/165
+matched Africa 324 26 SVO SOV 2 2 SOV ["Niger-Congo", "Central Sudanic"] ["SOV"] 9093552/9205463 -111911/51376
+matched Australia 52 15 SOV SOV    "" ""  311/62
+matched Eurasia 265 27 SOV SOV 4 4 SVO ["Sino-Tibetan", "Altaic", "Nakh-Daghestanian", "Dravidian"] ["SVO"]  442603/29580
+matched North America 116 32 SOV SOV 3 3 VSO ["Uto-Aztecan", "Siouan", "Hokan"] ["VSO"]  304/25
+matched Papunesia 293 43 SOV SOV 1 1 SVO ["Trans-New Guinea"] ["SVO"]  19
+matched South America 105 42 SOV SOV    "" ""  4055/273
+root Africa 324 41 SVO SOV 3 3 SOV ["atla1278", "afro1255", "cent2225"] ["SOV"] 2305602/2340817 -6090/2171
+root Australia 52 15 SOV SOV    "" ""  311/62
+root Eurasia 265 29 SOV SOV 7 7 SVO ["sino1245", "turk1311", "nakh1245", "drav1251", "mong1349", "abkh1242", "tung1282"] ["SVO"]  501763/29580
+root North America 116 38 SOV SOV 4 4 VSO ["utoa1244", "siou1252", "atha1245", "coch1271"] ["VSO"]  4259/300
+root Papunesia 293 62 SOV SOV 1 1 SVO ["nucl1709"] ["SVO"]  27
+root South America 105 42 SOV SOV    "" ""  4055/273

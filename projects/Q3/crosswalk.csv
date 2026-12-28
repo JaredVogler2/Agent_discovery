@@ -1,0 +1,7 @@
+area,records,codes,families,roots,splits,mergers,split_map,merger_map
+Africa,324,324,26,41,5,0,"{""Afro-Asiatic"": [""afro1255"", ""gong1255"", ""sout2845""], ""Central Sudanic"": [""cent2225"", ""kres1240""], ""Eastern Sudanic"": [""daju1249"", ""east2386"", ""kuli1252"", ""nara1262"", ""nilo1247"", ""nubi1251"", ""nyim1244"", ""surm1244"", ""tama1329"", ""teme1251""], ""Kordofanian"": [""heib1242"", ""katl1246"", ""rash1249""], ""Niger-Congo"": [""atla1278"", ""krua1234""]}",{}
+Australia,52,52,15,15,0,0,{},{}
+Eurasia,265,257,27,29,1,0,"{""Altaic"": [""mong1349"", ""tung1282"", ""turk1311""]}",{}
+North America,116,112,32,38,2,0,"{""Hokan"": [""coch1271"", ""pala1350"", ""pomo1273"", ""sali1253"", ""seri1257""], ""Penutian"": [""chin1490"", ""maid1262"", ""saha1239""]}",{}
+Papunesia,293,293,43,62,7,1,"{""Greater West Bomberai"": [""timo1261"", ""west2604""], ""Ramu-Lower Sepik"": [""lowe1423"", ""ramu1234""], ""Sepik"": [""nduu1242"", ""sepi1257""], ""Solomons East Papuan"": [""lavu1241"", ""savo1255""], ""Teberan-Pawaian"": [""pawa1255"", ""tebe1251""], ""Tor-Kwerba"": [""kwer1242"", ""toro1256""], ""Trans-New Guinea"": [""anga1289"", ""anim1240"", ""bosa1245"", ""daga1274"", ""east2433"", ""east2499"", ""kiwa1251"", ""koia1260"", ""kuni1270"", ""mail1249"", ""nucl1709"", ""soma1242"", ""suki1244"", ""tura1263"", ""yare1250""]}","{""nucl1709"": [""Asmat-Kamrau Bay"", ""Trans-New Guinea""]}"
+South America,105,105,42,42,0,0,{},{}
