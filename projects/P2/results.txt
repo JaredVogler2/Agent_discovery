@@ -1,0 +1,17 @@
+primary 0 0
+omit Actinolite 0 0
+omit Albite 0 0
+omit Calcite 0 0
+omit Diopside 0 0
+omit Dolomite 0 0
+omit Hornblende 0 0
+omit Kaolinite 0 0
+omit Microcline 0 0
+omit Montmorillonite 0 0
+omit Muscovite 0 0
+omit Serpentine 0 0
+omit Talc 0 0
+two 0 0
+coarse 0 0
+raw 1 0
+mix 1 1
