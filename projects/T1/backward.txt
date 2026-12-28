@@ -1,0 +1,13 @@
+534 916714 916
+0 45271 45271 True
+1 57 544 False
+2 0 0 False
+3 0 0 False
+0 38421 38421 True
+1 0 137 False
+2 0 0 False
+3 0 0 False
+0 26685 26685 True
+1 0 0 False
+2 0 0 False
+3 0 0 False

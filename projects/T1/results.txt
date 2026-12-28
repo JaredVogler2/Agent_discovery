@@ -1,0 +1,15 @@
+Exhaustive directional and zero controls pass
+stations, docks, total starts returns kept starts returns, budget units
+534 9256 458419 458295 398436 398014 [np.int64(0), np.int64(458), np.int64(916), np.int64(4583), np.int64(9167)]
+100 15 10 1 1 1 1 1
+100 15 20 1 1 1 1 1
+100 15 40 1 1 1 1 1
+100 30 10 2 2 1 1 1
+primary [100, 30, 20, 1, np.int64(0), np.int64(77), np.int64(57), np.int64(544), 15]
+100 30 20 2 2 1 1 1
+100 30 40 2 1 1 1 1
+100 60 10 4 3 2 1 1
+100 60 20 3 2 2 1 1
+100 60 40 3 2 2 1 1
+125 30 20 2 1 1 1 1
+200 30 20 1 1 1 1 1
