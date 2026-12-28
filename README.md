@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[G1a · Flowering schedules](projects/G1a/draft.md)|A one-day visit offset could reverse a reconstructed shift even with monthly weights. All robust reversals shared the same year pair.|[Reproduction](projects/G1a/reproduce.md) · [Review](projects/G1a/review.md) · [Offsets](projects/G1a/offsets.md)|
 |[K1 · Soil temperature](projects/K1/manuscript.md)|A joint fit reduced timing error versus phase alone but flagged 47% and 45% of unshifted wet weeks in successive tests. Shifts were simulated.|[Reproduction](projects/K1/README.md) · [Review](projects/K1/review.md) · [2025 check](projects/K1/holdout/README.md)|
 |[G2R2 · Thermal lag](projects/G2R2/manuscript.md)|Sample order bounds a first-order lag under monotone readout. The best registered simulated ratio was 1.10381, missing the target below 1.10.|[Reproduction](projects/G2R2/README.md) · [Review](projects/G2R2/review.md)|
 |[H3 · Heatwave duration](projects/H3/manuscript.md)|Four station comparisons across two panels reversed at intermediate climate baselines despite agreeing at both endpoints. Counting ties removed all four.|[Reproduction](projects/H3/README.md) · [Audit](projects/H3/source-audit.md) · [Review](projects/H3/review.md)|
