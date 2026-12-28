@@ -90,3 +90,4 @@
 - 2026-12-28 14:47 UTC • K1 scouting → testing. Registered soil temperature harmonic test before retrieval.
 - 2026-12-28 14:47 UTC • G1a scouting → testing. Registered phenology test with aggregate-only archiving.
 - 2026-12-28 14:48 UTC • G2R2 scouting → testing. Registered unknown monotone sensor response study.
+- 2026-12-28 14:48 UTC • K1 testing → review. scout_b assigned protocol and raw inputs before interpretations.
