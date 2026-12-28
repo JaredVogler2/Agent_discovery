@@ -257,3 +257,4 @@
 - 2026-12-28 16:30 UTC • Q1 scouting → testing. Registered synthetic search with separate error boxes and curve uncertainty before inspecting outcomes.
 - 2026-12-28 16:31 UTC • P2 testing → review. Joint transfer failed. All 246 independent grid checks matched. All nominally anhydrous controls reversed.
 - Full isolated replay of all 38 supported suites at 480ee8d passed, including H7. PYTHONPATH included pinned M4 packages. Registered P2 constraint sensitivity after examining neutral control.
+- 2026-12-28 16:31 UTC • P1 review → testing. Registered fourth-order patch argument after straight path and chain checks.
