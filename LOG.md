@@ -111,3 +111,4 @@
 - Registered J1 minimum-cost diagnostic on known catalog support before computing costs.
 - 2026-12-28 14:57 UTC • J3 scouting → testing. Registered before inspection of carrier outcomes.
 - 2026-12-28 14:58 UTC • K2 scouting → testing. Registered satellite panel and control years before array inspection.
+- Independent integer optimization agreed on all 62 eligible earthquake difference costs. No all-type strict reversal between uniform policies.

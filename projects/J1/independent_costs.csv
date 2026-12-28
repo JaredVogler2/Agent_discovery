@@ -1,0 +1,67 @@
+sequence,subset,difference_tenths,flips
+Antelope,all,6,0
+Antelope,all,7,8
+Antelope,ML,4,0
+El Mayor,all,-8,36
+El Mayor,all,-6,37
+El Mayor,all,-5,28
+El Mayor,all,-4,36
+El Mayor,all,-3,8
+El Mayor,all,-1,9
+El Mayor,all,0,0
+El Mayor,all,1,8
+El Mayor,all,2,17
+El Mayor,all,3,87
+El Mayor,all,4,30
+El Mayor,all,5,20
+El Mayor,all,6,29
+El Mayor,all,7,38
+El Mayor,all,10,41
+El Mayor,ML,-4,142
+El Mayor,ML,-3,52
+El Mayor,ML,-2,7
+El Mayor,ML,-1,1
+El Mayor,ML,0,6
+El Mayor,ML,1,0
+El Mayor,ML,2,7
+El Mayor,ML,3,7
+El Mayor,ML,4,9
+El Mayor,ML,5,31
+El Mayor,ML,6,31
+El Mayor,ML,7,33
+El Mayor,ML,8,81
+El Mayor,ML,9,88
+El Mayor,ML,10,136
+Ferndale,all,-2,5
+Ferndale,all,-1,0
+Mendocino,all,-5,8
+Mendocino,all,-3,0
+Mendocino,all,-2,2
+Mendocino,all,-1,10
+Mendocino,all,0,6
+Mendocino,ML,0,0
+Mendocino,ML,1,1
+Napa,all,-1,5
+Napa,all,0,2
+Napa,all,5,0
+Napa,all,6,4
+Ridgecrest,all,-2,264
+Ridgecrest,all,-1,181
+Ridgecrest,all,0,113
+Ridgecrest,all,1,52
+Ridgecrest,all,2,9
+Ridgecrest,all,3,0
+Ridgecrest,all,4,11
+Ridgecrest,all,5,35
+Ridgecrest,all,6,98
+Ridgecrest,all,7,132
+Ridgecrest,ML,-2,264
+Ridgecrest,ML,-1,181
+Ridgecrest,ML,0,113
+Ridgecrest,ML,1,52
+Ridgecrest,ML,2,9
+Ridgecrest,ML,3,0
+Ridgecrest,ML,4,11
+Ridgecrest,ML,5,35
+Ridgecrest,ML,6,98
+Ridgecrest,ML,7,132
