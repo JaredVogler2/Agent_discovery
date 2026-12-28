@@ -36,3 +36,4 @@
 - Registered an exploratory G3a calendar-origin sensitivity check on already observed station years, separate from the primary predictions.
 - 2026-12-28 14:24 UTC • C1 testing → review. Archived C1 support data. Investigators remain accountable for their own studies during cross-review. Prior reviews H2, scout_a reviews C1 and scout_b reviews G3a.
 - Independently parsed the alternate NOAA CSV distribution. All six G3a station inputs and five excluded year records matched. Hashes and script in projects/G3a.
+- Registered C1 tight-box check on previously unused totals 25 through 28, extending beyond the sampled publication schemas.
