@@ -565,3 +565,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:36 UTC • AB2 testing → review. Independent MILP confirms reversal. Spread-band bracket failed.
 - 2026-12-28 19:36 UTC • AB2 review → reviewed. Clean replay f202c1e passed. Both primary rankings invert at higher error. One continuum bracket failed.
 - 2026-12-28 19:36 UTC • AC3 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 19:37 UTC • AE1 scouting → testing. Seven calibration years independently checked. All pass coverage.
