@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-L3,1,testing,scout_b,projects/L3/protocol.md,,Check coastal transects and translation controls,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
+L3,1,review,scout_b,projects/L3/protocol.md,,Compare all 48 field tabulations and check exceptional events,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
 M2,2,review,scout_a,projects/M2/protocol.md,,Compare independent power and energy checks,4/3/4/5,Which within-bin measurements certify ramp-constrained battery reserve?
 M4,3,scouting,prior,projects/M4/assignment.md,,Screen sign guarantees for marginal ice reports,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
 B4,4,reserve,,projects/B/notes.md,,Integrate the detrended Welch kernel for two narrow lines over relative phase.,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
