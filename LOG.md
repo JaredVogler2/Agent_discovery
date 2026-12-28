@@ -48,3 +48,4 @@
 - 2026-12-28 14:29 UTC • J2 scouting → testing. Registered four coastal gauges, coverage controls and phase predictions.
 - 2026-12-28 14:29 UTC • H2 drafting → reviewed. Reproduced fast solver at 3a3bafb. Manuscript and proof archived.
 - 2026-12-28 14:29 UTC • G1b reserve → scouting. Assigned next ranked network question.
+- 2026-12-28 14:30 UTC • H4 scouting → testing. Registered digitized diffusion comparison.
