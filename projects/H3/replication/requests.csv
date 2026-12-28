@@ -1,0 +1,9 @@
+station,url,retrieved_utc,last_modified,sha256
+USW00003947,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00003947.dly,2026-12-28T14:42:10.854821+00:00,"Mon, 28 Dec 2026 12:30:30 GMT",eaacebbe077d3b971700a15ba3464a58427da3c47f46f96c7172e1550d8be84b
+USW00013874,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00013874.dly,2026-12-28T14:42:12.600684+00:00,"Mon, 28 Dec 2026 12:31:50 GMT",5d4eb84fd69f252f397790e188821559a7dbe61d5cba5bb983962e736991fa60
+USW00014733,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00014733.dly,2026-12-28T14:42:14.325326+00:00,"Mon, 28 Dec 2026 12:32:42 GMT",e8a74c50569dbb90320bf374b44cfd97466f0a57dd57653dee1367b18005cf9d
+USW00023155,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00023155.dly,2026-12-28T14:42:15.988231+00:00,"Mon, 28 Dec 2026 12:34:23 GMT",2bec9cf53279e867ffb9f04a1ff47ca1869c5150973982343a151d3e8d6b947a
+USW00023185,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00023185.dly,2026-12-28T14:42:17.635250+00:00,"Mon, 28 Dec 2026 12:34:30 GMT",060fd54f192b204f6beaef9115536e645a052a6f2e09e57ea8033500b1f9d8f0
+USW00024131,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00024131.dly,2026-12-28T14:42:18.893490+00:00,"Mon, 28 Dec 2026 12:35:05 GMT",f1ffa8903e4daa92d1722297520951be3f0276a5e4854c3f96b112a4032ea95d
+USW00093819,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00093819.dly,2026-12-28T14:42:20.259659+00:00,"Mon, 28 Dec 2026 12:37:08 GMT",c35966c891f9ebe57040af3188a4081e1f91559441ac13110f5ee65c96e7437a
+USW00094847,https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094847.dly,2026-12-28T14:42:21.771447+00:00,"Mon, 28 Dec 2026 12:37:54 GMT",0aee10f36c34bd23e6f0ace6b608921d3a4900fe8c8ec6b127a5e9a4527785e6

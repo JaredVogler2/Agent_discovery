@@ -1,0 +1,8 @@
+minimum pool 7 450
+minimum pool 2 150
+2024 USW00014733 USW00024131 [-2, -2, -2, 0, 1, 1, -1, -1, 1, 1, -2] [-9, -9, -8, -6, -5, -4, -7, -7, -3, -3, -9]
+primary {'same': 98, 'tie': 36, 'opposite': 6, 'hidden': 1, 'persistent': 1, 'constant_total_sign': 1} max 1 overlap [(2024, 'USW00014733', 'USW00024131')]
+type7 {'same': 98, 'tie': 36, 'opposite': 6, 'hidden': 1, 'persistent': 1, 'constant_total_sign': 1} max 1 overlap [(2024, 'USW00014733', 'USW00024131')]
+inclusive {'same': 112, 'tie': 24, 'opposite': 4} max 0 overlap []
+narrow {'same': 98, 'hidden': 3, 'persistent': 3, 'constant_total_sign': 2, 'tie': 38, 'opposite': 4} max 2 overlap []
+level {'same': 111, 'tie': 29, 'hidden': 3, 'persistent': 0, 'constant_total_sign': 2} max 1 overlap []

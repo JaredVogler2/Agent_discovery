@@ -9,6 +9,7 @@ import time
 from urllib.request import urlopen
 
 SITES = ['USW000'+s for s in ('12842','13743','13968','13994','14739','24127','24229','94846')]
+SECOND = ['USW000'+s for s in ('03947','13874','14733','23155','23185','24131','93819','94847')]
 BASE = 'https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/'
 
 
@@ -42,14 +43,14 @@ def parse(data, st):
             yield st,d.isoformat(),day,value,code,status
 
 
-def main(path):
+def main(path, sites=SITES):
     path.mkdir(parents=True,exist_ok=False)
     with (path/'days.csv').open('w',newline='') as a,(path/'requests.csv').open('w',newline='') as b:
         days = csv.writer(a,lineterminator='\n')
         sources = csv.writer(b,lineterminator='\n')
         days.writerow(['station','date','offset','TMAX','MQS','status'])
         sources.writerow(['station','url','retrieved_utc','last_modified','sha256'])
-        for st in SITES:
+        for st in sites:
             url = BASE+st+'.dly'
             for delay in (0.5,3,12):
                 time.sleep(delay)
@@ -69,4 +70,4 @@ def main(path):
 
 
 if __name__=='__main__':
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]),SECOND if sys.argv[2:]==['second'] else SITES)

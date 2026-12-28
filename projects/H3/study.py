@@ -4,7 +4,7 @@ from datetime import date,timedelta
 from fractions import Fraction as Q
 from itertools import combinations
 from pathlib import Path
-from retrieve import SITES
+from retrieve import SITES,SECOND
 
 HERE = Path(__file__).resolve().parent
 WINDOWS = range(1981,1992)
@@ -12,9 +12,9 @@ TARGETS = range(2021,2026)
 METHODS = ['primary','level','type7','inclusive','narrow']
 
 
-def load():
+def load(panel,sites):
     data = {}
-    with (HERE/'inputs/days.csv').open() as f:
+    with (HERE/panel/'days.csv').open() as f:
         for row in csv.DictReader(f):
             d = date.fromisoformat(row['date'])
             off = int(row['offset'])
@@ -22,7 +22,7 @@ def load():
             key = row['station'], d.year, off
             assert key not in data
             data[key] = int(row['TMAX']) if row['status']=='ok' else None
-    assert len(data)==len(SITES)*(106*40+92*5)
+    assert len(data)==len(sites)*(106*40+92*5)
     return data
 
 
@@ -64,17 +64,18 @@ def classify(diff):
     return ('hidden' if max(opposite) else 'agree'),persistent,max(opposite)
 
 
-def report():
+def report(panel, sites, prefix):
     assert classify([1,-1,1])==('hidden',False,1)
     assert classify([1,0,1])==('agree',False,0)
     assert classify([-1,3,2,-1])==('hidden',True,3)
-    data = load()
+    print(panel)
+    data = load(panel,sites)
     quantiles = [['station','half_width','start','offset','valid_days','nearest','type7']]
     masks = [['station','target','method','start','exceedances','duration','mask']]
     paired = [['A','B','target','method','duration_diff','count_diff','endpoint_test',
                'persistent','max_opposite_margin','count_constant_sign']]
     scores = {}
-    for st in SITES:
+    for st in sites:
         valid,rows,nr,t7 = thresholds(data,st,7)
         narrow_valid,nrows,narrow,_ = thresholds(data,st,2)
         quantiles += rows+nrows
@@ -105,7 +106,7 @@ def report():
     for label in METHODS:
         group = []
         hidden = set()
-        for a,b in combinations(SITES,2):
+        for a,b in combinations(sites,2):
             for y in TARGETS:
                 if (a,y,label) not in scores or (b,y,label) not in scores:
                     continue
@@ -118,6 +119,8 @@ def report():
                               int(persistent),margin,int(min(c)>0 or max(c)<0)])
         if label=='primary':
             primary = hidden
+            common = set.intersection(*({(a,y),(b,y)} for a,b,y in hidden)) if hidden else set()
+            print('Distinct hidden years',sorted({y for a,b,y in hidden}), 'shared', sorted(common))
         print(label, 'pairs', len(group), 'endpoint tie, disagreement, same sign',
               *(sum(row[6] in keys for row in group)
                 for keys in [('tie',),('disagree',),('hidden','agree')]),
@@ -127,11 +130,12 @@ def report():
               max((row[8] for row in group),default=0),len(hidden & primary))
         paired.extend(group)
     for name,rows in [('quantiles',quantiles),('masks',masks),('pairs',paired)]:
-        with (HERE/(name+'.csv')).open('w',newline='') as f:
+        with (HERE/(prefix+name+'.csv')).open('w',newline='') as f:
             csv.writer(f,lineterminator='\n').writerows(rows)
 
 
 if __name__=='__main__':
     if not __debug__:
         raise RuntimeError('Enable assertions')
-    report()
+    report('inputs',SITES,'')
+    report('replication',SECOND,'replication_')
