@@ -294,3 +294,4 @@
 - 2026-12-28 16:51 UTC • R2 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 16:51 UTC • R1 scouting → testing. Registered releases and minimum transport discrepancy before reading outcomes.
 - P3 lead review registered a conditional explanation for why the observed gap sets reach full export. No new observations.
+- 2026-12-28 16:53 UTC • R3 scouting → testing. Registered separate primary, replication and seasonal checks before reading profiles.
