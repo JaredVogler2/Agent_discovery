@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'W1':'generate checks=checks.txt experiment=experiment.txt independent=independent.txt generate_continuous rounding=rounding.txt continuous=continuous.txt',
     'O3':'check=check.txt historical=historical.txt independent=independent.txt bounds=bounds.txt figure',
     'N3':'audit_threshold=audit_threshold.txt predict:calibrate regenerate predict:predict independent=independent.txt evaluate=performance.txt figure',
     'L4':'exhaustive=exhaustive.txt replay_years independent=independent.txt compare24=compare24.txt chart',
