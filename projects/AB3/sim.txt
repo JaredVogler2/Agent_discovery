@@ -1,0 +1,20 @@
+stable
+i0 strict 257 empty 0 miss 0 wrong 0
+i5 strict 679 empty 0 miss 0 wrong 0
+s0 strict 734 empty 0 miss 0 wrong 0
+s5 strict 888 empty 0 miss 0 wrong 0
+s1 strict 965 empty 0 miss 0 wrong 0
+s10 strict 837 empty 0 miss 0 wrong 0
+s20 strict 796 empty 0 miss 0 wrong 0
+raw wrong 29
+scaled wrong 10
+gain over s0 154 266 [0.51890267 0.6367442 ]
+gain over i5 209 321 [0.59744082 0.70116626]
+max absolute discrepancy 5e-10
+variable
+i0 strict 267 empty 0 miss 0 wrong 0
+i5 strict 668 empty 0 miss 0 wrong 0
+s0 strict 722 empty 0 miss 84 wrong 2
+s5 strict 882 empty 3 miss 132 wrong 3
+raw wrong 24
+scaled wrong 20

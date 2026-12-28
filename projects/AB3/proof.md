@@ -1,0 +1,19 @@
+# Extremizing a ratio with moving peak windows
+
+Write the score of event A as E_A(x) max_i W_Ai(x), and likewise B. All energies and retained window rates are positive affine functions throughout a nonempty compact polytope P of common corrections. Discard identically zero windows in the rainfall setting. No general position condition is needed.
+
+**One-sided reduction.** For the minimum A/B, intersect P with W_Ai ≥ W_Ak for every k, separately for each i. Keep vertices and edges of each nonempty cell, even if a whole cell is lower dimensional. On cell i minimize E_A W_Ai / (E_B W_Bj) over these edges and vertices and all j. The least value is the sharp lower bound. For the upper bound take the reciprocal of the lower bound after swapping events.
+
+Indeed the ratio on cell i is the pointwise minimum over j of these individual fractions, so the minima over x and j commute. Fix j and take a minimizer x with smallest containing face dimension in this cell. If that dimension is at least two, a nonzero tangent v to the face annihilates the linear part of E_A − r E_B with r=E_A(x)/E_B(x). Along the whole chord x+tv in that face the energy ratio is constant. The other ratio is linear fractional in t with positive denominator, hence monotone or constant. One endpoint attains the minimum on a proper subface, contradicting minimality. Dimension zero includes singleton cells. At tied peaks the same argument works in any containing cell. In general both orientations need to be solved.
+
+For endpoint parameter t in [0,1], each candidate is (a+bt+ct²)/(d+et+ft²). Test both endpoints and real interior roots of (bd−ae)+2(cd−af)t+(ce−bf)t². Identically zero derivative needs only endpoints. This finite reduction gives a mathematical optimum. Numerical software uses double precision. It does not guarantee a small number of edges in high dimension.
+
+**Counterexample.** Let corrections be (t,1), 1≤t≤2, specific energies (2,8). Observed two-class totals are (1,3/8) for A and (1,9/8) for B. First half-hour depths are (1,3/2)/4 and 751(1,1/2)/4000 respectively. Spread each first depth evenly over six five-minute bins and each residual evenly over the next 72. Both classes decrease strictly after bin six, so each first window is always peak. The ratio is
+
+    1000 (t+3/2)^2 / [751 (t+1/2)(t+9/2)].
+
+At t=1 and 2 it is 25000/24783 and 9800/9763. At t=3/2 it is 750/751. Thus vertex tests can yield a false strict order even with no switches. [Exact arithmetic](witness.py) verifies all windows. This constructed warning makes no frequency claim.
+
+**Implementation for three classes.** For shared corrections normalize z=x/x₃. For rows r and bounds l ≤ r·x ≤ u (identity and depth rows), all r·z are positive. A scale exists precisely if every l_i/(r_i·z) ≤ u_j/(r_j·z). Cross multiplication yields polygon constraints. Projective scaling preserves the ratio since the physical scores are homogeneous quadratic. Projected cells therefore suffice. The solver safely drops a candidate window only when some other window strictly dominates it throughout the polygon. Clip by remaining comparisons, enumerate edges and use a cancellation-resistant quadratic formula.
+
+For independent boxes and totals, take separate score minima and maxima. Nonnegative coefficients give monotonicity. If feasible, the minimum is attained on the smallest permitted total plane and the maximum on the largest. Interpolate toward the all-low or all-high corner to attain these planes. Eliminate the largest depth coefficient to get a polygon. On a peak cell the log of a product of two positive affine functions is concave, so a minimum occurs at a vertex. For the maximum, maximize each window product independently on the original polygon. Holding energy fixed along a chord leaves an affine function, hence the maximum can be found on an edge. Empty regions imply no identified order. All interval statements require the specified correction model.

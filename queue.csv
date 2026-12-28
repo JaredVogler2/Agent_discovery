@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-AB3,1,testing,scout_b,projects/AB3/protocol.md,,Check storm kinetic energy rankings under shared gauge constraints,4/3/3/4,When does a collocated rain gauge resolve an erosivity ranking between storms with size-dependent drop losses?
+AB3,1,review,scout_b,projects/AB3/review.md,,Replay Jülich field and simulation tests from a clean checkout,4/3/3/4,When does a collocated rain gauge resolve an erosivity ranking between storms with size-dependent drop losses?
 AE1,2,testing,scout_a,projects/AE1/calibration_caps.csv,,Apply frozen caps to 2024 and 2025,4/3/4/4,Can an hourly flood-duration ranking disagree with the full six-minute ranking for every rate-limited completion of missing records?
 AC3,3,testing,prior,projects/AC3/protocol.md,,Compare staggered stroke energy and variance objectives,3/3/4/4,Can stroke phasing that minimizes shell speed variation increase propulsion work at fixed mean speed?
 AC4,4,reserve,,scouting.md,,Build equal-volume radial profiles giving the same lattice observations. Bound field low-quarter means under slope limits and test a cost-matched second layout.,4/3/3/4,Can staggering catch cans certify low-quarter irrigation uniformity when the radial spray profile is known only through finite collector averages?

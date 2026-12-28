@@ -1,0 +1,50 @@
+filter 0.5 scale 1 width 0.1 n 20 190 joint False
+i0 empty 0 strict 97
+s0 empty 0 strict 164
+i10 empty 85 strict 92
+s10 empty 85 strict 101
+new 11 vs raw,scaled 0 1
+delete-one empty n / fraction, new n / fraction of feasible ambiguous
+[66.          0.38596491  7.          0.66666667] [80.          0.46783626 11.          0.84615385]
+filter 0.5 scale 1 width 0.05 n 20 190 joint False
+i0 empty 0 strict 97
+s0 empty 0 strict 164
+i5 empty 112 strict 68
+s5 empty 113 strict 75
+new 9 vs raw,scaled 0 1
+filter 0.5 scale 1 width 0.2 n 20 190 joint False
+i0 empty 0 strict 97
+s0 empty 0 strict 164
+i20 empty 54 strict 116
+s20 empty 54 strict 128
+new 7 vs raw,scaled 0 1
+filter 0.5 scale 0.6666666666666666 width 0.1 n 20 190 joint False
+i0 empty 0 strict 97
+s0 empty 0 strict 164
+i10 empty 0 strict 147
+s10 empty 16 strict 163
+new 15 vs raw,scaled 1 4
+filter 0.3 scale 1 width 0.1 n 20 190 joint False
+i0 empty 0 strict 99
+s0 empty 0 strict 164
+i10 empty 70 strict 105
+s10 empty 70 strict 112
+new 7 vs raw,scaled 0 0
+filter 0.3 scale 1 width 0.05 n 20 190 joint False
+i0 empty 0 strict 99
+s0 empty 0 strict 164
+i5 empty 70 strict 107
+s5 empty 80 strict 105
+new 10 vs raw,scaled 0 0
+filter 0.3 scale 1 width 0.2 n 20 190 joint False
+i0 empty 0 strict 99
+s0 empty 0 strict 164
+i20 empty 19 strict 137
+s20 empty 19 strict 158
+new 8 vs raw,scaled 0 7
+filter 0.3 scale 0.6666666666666666 width 0.1 n 20 190 joint False
+i0 empty 0 strict 99
+s0 empty 0 strict 164
+i10 empty 0 strict 149
+s10 empty 16 strict 162
+new 12 vs raw,scaled 0 5

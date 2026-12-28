@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'AB3':'generate independent sim=sim.txt witness=witness.txt certificate=certificate.txt figure',
     'AB2':'solve=summary.txt independent compare=comparison.txt band=band.txt figure',
     'AC2':'',
     'Z3':'',

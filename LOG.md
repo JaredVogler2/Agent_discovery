@@ -568,3 +568,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:37 UTC • AE1 scouting → testing. Seven calibration years independently checked. All pass coverage.
 - 2026-12-28 19:38 UTC • AC3 scouting → testing. Fixed before periodic integration.
 - Added AF1 through AF3 after Crossref screening. Candidate scores are provisional until screening.
+- 2026-12-28 19:40 UTC • AB3 testing → review. Independent day totals, feasibility LP and signed minors confirm four active dates.
