@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="445" viewBox="0 0 850 445">
+<rect width="100%" height="100%" fill="#fafaf7"/><g font-family="sans-serif" fill="#142b3d">
+<text x="26" y="34" font-size="21" fill="#142b3d">Can one planting-week-independent delay distribution fit both seasons?</text>
+<text x="26" y="62" font-size="15" fill="#142b3d">At ±2 percentage points. Diagonal entries test each season separately.</text>
+<text x="26" y="105" font-size="19" fill="#142b3d">Iowa</text>
+<text x="26" y="170" font-size="15" fill="#142b3d">2018</text>
+<text x="108" y="128" font-size="15" fill="#142b3d">2018</text>
+<rect x="86" y="137" width="72" height="52" fill="#155e67"/>
+<text x="105" y="169" font-size="15" fill="#fff">Fits</text>
+<rect x="161" y="137" width="72" height="52" fill="#83563d"/>
+<text x="175" y="169" font-size="15" fill="#fff">Single</text>
+<rect x="236" y="137" width="72" height="52" fill="#155e67"/>
+<text x="255" y="169" font-size="15" fill="#fff">Fits</text>
+<rect x="311" y="137" width="72" height="52" fill="#155e67"/>
+<text x="330" y="169" font-size="15" fill="#fff">Fits</text>
+<text x="26" y="225" font-size="15" fill="#142b3d">2019</text>
+<text x="183" y="128" font-size="15" fill="#142b3d">2019</text>
+<rect x="161" y="192" width="72" height="52" fill="#af352b"/>
+<text x="180" y="224" font-size="15" fill="#fff">Fails</text>
+<rect x="236" y="192" width="72" height="52" fill="#83563d"/>
+<text x="250" y="224" font-size="15" fill="#fff">Single</text>
+<rect x="311" y="192" width="72" height="52" fill="#83563d"/>
+<text x="325" y="224" font-size="15" fill="#fff">Single</text>
+<text x="26" y="280" font-size="15" fill="#142b3d">2020</text>
+<text x="258" y="128" font-size="15" fill="#142b3d">2020</text>
+<rect x="236" y="247" width="72" height="52" fill="#155e67"/>
+<text x="255" y="279" font-size="15" fill="#fff">Fits</text>
+<rect x="311" y="247" width="72" height="52" fill="#155e67"/>
+<text x="330" y="279" font-size="15" fill="#fff">Fits</text>
+<text x="26" y="335" font-size="15" fill="#142b3d">2021</text>
+<text x="333" y="128" font-size="15" fill="#142b3d">2021</text>
+<rect x="311" y="302" width="72" height="52" fill="#155e67"/>
+<text x="330" y="334" font-size="15" fill="#fff">Fits</text>
+<text x="436" y="105" font-size="19" fill="#142b3d">Illinois</text>
+<text x="436" y="170" font-size="15" fill="#142b3d">2022</text>
+<text x="518" y="128" font-size="15" fill="#142b3d">2022</text>
+<rect x="496" y="137" width="72" height="52" fill="#155e67"/>
+<text x="515" y="169" font-size="15" fill="#fff">Fits</text>
+<rect x="571" y="137" width="72" height="52" fill="#155e67"/>
+<text x="590" y="169" font-size="15" fill="#fff">Fits</text>
+<rect x="646" y="137" width="72" height="52" fill="#155e67"/>
+<text x="665" y="169" font-size="15" fill="#fff">Fits</text>
+<rect x="721" y="137" width="72" height="52" fill="#155e67"/>
+<text x="740" y="169" font-size="15" fill="#fff">Fits</text>
+<text x="436" y="225" font-size="15" fill="#142b3d">2023</text>
+<text x="593" y="128" font-size="15" fill="#142b3d">2023</text>
+<rect x="571" y="192" width="72" height="52" fill="#155e67"/>
+<text x="590" y="224" font-size="15" fill="#fff">Fits</text>
+<rect x="646" y="192" width="72" height="52" fill="#af352b"/>
+<text x="665" y="224" font-size="15" fill="#fff">Fails</text>
+<rect x="721" y="192" width="72" height="52" fill="#af352b"/>
+<text x="740" y="224" font-size="15" fill="#fff">Fails</text>
+<text x="436" y="280" font-size="15" fill="#142b3d">2024</text>
+<text x="668" y="128" font-size="15" fill="#142b3d">2024</text>
+<rect x="646" y="247" width="72" height="52" fill="#155e67"/>
+<text x="665" y="279" font-size="15" fill="#fff">Fits</text>
+<rect x="721" y="247" width="72" height="52" fill="#155e67"/>
+<text x="740" y="279" font-size="15" fill="#fff">Fits</text>
+<text x="436" y="335" font-size="15" fill="#142b3d">2025</text>
+<text x="743" y="128" font-size="15" fill="#142b3d">2025</text>
+<rect x="721" y="302" width="72" height="52" fill="#155e67"/>
+<text x="740" y="334" font-size="15" fill="#fff">Fits</text>
+<text x="26" y="389" font-size="15" fill="#142b3d">Single = one season already fails by itself. In Illinois two pairs fail only when combined.</text>
+<text x="26" y="417" font-size="15" fill="#142b3d">Every pair fits the reported whole percentages exactly when delay may depend on planting week.</text>
+</g></svg>

@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'S1':'analyze:Iowa analyze:Illinois cumulative:Iowa=Iowa-lead.txt cumulative:Illinois=Illinois-lead.txt certify verify=verified.txt bounds figure',
     'S3':'score=scores.txt certificate=certificate.txt independent=independent.txt figure',
     'B1':'', 'D1':'', 'E1':'',
     'G1':'study followup',

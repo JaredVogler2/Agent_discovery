@@ -346,3 +346,4 @@
 - 2026-12-28 17:18 UTC • S3 testing → review. Independent counts agree and the continuous sign certificate excludes zero.
 - 2026-12-28 17:19 UTC • S3 review → reviewed. Exact continuous sign check and clean replay passed. Observed masks test synthetic timing only.
 - 2026-12-28 17:19 UTC • T1 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 17:20 UTC • S1 testing → review. An explicit daily construction resolves the remaining Illinois pair. Both source formats agree on 153 state rows.
