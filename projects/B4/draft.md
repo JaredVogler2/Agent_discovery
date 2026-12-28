@@ -4,7 +4,7 @@ Methods note for review · 28 December 2026 · Possible venue *IEEE Signal Proce
 
 ## Abstract
 
-With periodic Hann tapering and no zero padding, subtracting each segment's arithmetic mean changes only the first positive Fourier bin below Nyquist. For a cosine of uniform random phase the sign of the power change alternates across four frequency ranges, with a crossover tending to 3.07 cycles per segment. We construct records with two resolved low-frequency peaks whose order reverses in either direction under mean removal, independently of initial phases. A tone half a bin below Nyquist increases the first bin's leakage relative to the untampered mean case by a factor asymptotic to $N^6/(5\pi^6)$, yet the resulting power decays as $N^{-2}$. We give the sharp supremum of this ratio and distinguish expectations from coherent single-record effects. These are analytic and synthetic results under a specified implementation.
+With periodic Hann tapering and no zero padding, subtracting each segment's arithmetic mean changes only the first positive Fourier bin below Nyquist. For a cosine of uniform random phase the sign of the power change alternates across four frequency ranges, with a crossover tending to 3.07 cycles per segment. We construct records with two resolved low-frequency peaks whose order reverses in either direction under mean removal, independently of initial phases. A tone half a bin below Nyquist increases the first bin's leakage relative to leaving the mean intact by a factor asymptotic to $N^6/(5\pi^6)$, yet the resulting power decays as $N^{-2}$. We give the sharp supremum of this ratio and distinguish expectations from coherent single-record effects. These are analytic and synthetic results under a specified implementation.
 
 ## Context and conventions
 
@@ -80,3 +80,45 @@ $$
 
 As $y$ approaches zero both inequalities approach equality, although the common factor $|G|^2$ vanishes at Nyquist itself. In the other gain region $1<u<2$, $\sin x\,|a_-|=2A\cot(x-\alpha)/|\sin(x-2\alpha)|\ge 2\cos\alpha$. The triangle inequality bounds the ratio by $(1+\sqrt{2}/(2\cos\alpha))^2<3<U$. Integer tones with nonzero response give ratios zero or one. For finite mixtures of uncorrelated lines with independent uniform phases, the ratio of expectations is a raw-power-weighted average of contributing ratios. A [separate polynomial proof](bound-review.md) verifies the same supremum.
 
+## When does bin order reverse?
+
+For independent uniform phases, take one cosine of unit amplitude at u and a second cosine of amplitude h exactly at bin 4. The second tone contributes nothing to bin 1. A strict reversal in expected power occurs exactly when $h^2$ lies strictly between $K_1(u)-K_4(u)$ and $K'_1(u)-K_4(u)$. The order of those endpoints gives the reversal direction. To require actual peaks we separately compare bin 1 to 2 (excluding DC) and bin 4 to both 3 and 5. These comparisons must each be strict in both analyses.
+
+The [registered record experiment](protocol.md) used eight half-overlapped segments and N=32, 64, 128, 256 or 512. Each phase varied independently over the eight multiples of π/4 from 0 to 7π/4. The control consists of C without its remote high-frequency line.
+
+|Record|Frequencies and cosine amplitudes|Bin 1 versus bin 4|Reversals / records|
+|---|---|---|---:|
+|A|0.75 at 1, 4 at 0.9|Higher to lower|320 / 320|
+|B|1.25 at 1, 4 at 1|Lower to higher|320 / 320|
+|C|1 at 1/(4N), 4 at 1/(2N), N/2−0.5 at 1|Lower to higher|2,560 / 2,560|
+|Control|1 at 1/(4N), 4 at 1/(2N)|Lower throughout|0 / 320|
+
+These primary results are phase-independent by design. A cross term for signed tone frequencies with difference Δ is multiplied by the average of $\exp(i\pi j\Delta)$ over j=0,…,7. This vanishes for every quarter-integer multiple of a cycle difference except even integers. In A and B the off-grid line cancels against its opposite and against the integer line. In C the remote line cancels likewise. The integer tones at 1 and 4 have disjoint supports on the tested positive bins, and the opposite image of each integer tone contributes zero there. Thus the phase-averaged prediction is also the actual averaged spectrum at bins 1 through 5 for arbitrary initial phases in these designs.
+
+![Single-tone sign chart with holes at zero raw and adjusted powers, and comparisons across four synthetic records](rank.svg)
+
+**Figure 1.** At N=32 the first-bin response changes sign between consecutive integer intervals near DC. Open circles mark common zeros where the plotted relative difference is undefined. The second panel compares the peak ratios for the specified mixtures.
+
+## Numerical checks and sensitivities
+
+The [first plan](protocol.md) was committed at 7c2ed5a before testing. A four-phase transform sweep at 1/32-bin spacing for N=16 through 256 in powers of two included 7,941 tones. Kernel errors were below $3\times10^{-15}$, all 7,688 nonintegral signs agreed, and higher interior power differences were below $6\times10^{-16}$. The half-bin-below-Nyquist ratio divided by its asymptotic expression was 0.99993835 at N=1024. These comparisons use exact phase cancellation and floating numerical checks, with no population sampling.
+
+For full records, SciPy mean Welch spectrum values in bins 1–5 differed from the summed single-tone predictions by less than $7\times10^{-16}$. All specified local maxima and orders cleared the registered $10^{-12}$ tolerance. Symmetric Hann with eight segments and periodic Hann with seven segments gave the same reversal counts on the tested grid, though their peak powers varied with phase. A rectangular window yielded no reversals. The [independent assessment](review.md) used direct tone projections and high-precision geometric sums.
+
+After seeing the initial results we [registered the supremum check](supremum-plan.md) at c1820a6. None of 44,220 noninteger grid ratios reached the bound. Across 540 near-Nyquist comparisons using 85-decimal-digit arithmetic, the largest relative discrepancy between finite geometric sums and the trigonometric expression was below $10^{-67}$. At offsets of $2^{-40}$ bin, every ratio was strictly below the bound by a relative gap smaller than $1.3\times10^{-24}$.
+
+## Limits and implications
+
+Changing from spectrum to density scaling multiplies both compared powers by the same constant at fixed taper and sampling rate. Changing the taper, padding, centering convention or across-segment averaging can change the mechanism. Unconditional sign and ratio laws here concern phase-averaged powers. They do not predict the sign on every realized segment. The coherent examples deliberately use a phase-canceling hop and record length. The remote tone case also requires very weak low-frequency comparison lines. No measurements of artifact prevalence or detector errors were made.
+
+For an unpadded periodic Hann analysis whose interpretation hinges on bin 1, reporting the rank with and without segment centering directly checks this sensitivity. A mean offset itself can affect the uncentered rank, so this comparison alone cannot select a correct physical line. Which detrending choice is appropriate depends on the signal model.
+
+## References and availability
+
+1. Welch. [The use of fast Fourier transform for the estimation of power spectra](https://doi.org/10.1109/TAU.1967.1161901).
+2. Harris. [On the use of windows for harmonic analysis with the discrete Fourier transform](https://doi.org/10.1109/PROC.1978.10837).
+3. [Bias correction of quadratic spectral estimators](https://arxiv.org/abs/2410.12386).
+4. [Non-asymptotic analysis of classical spectrum estimators for mixing time-series data with estimated means](https://arxiv.org/abs/2504.00217).
+5. [SciPy 1.17.0 spectral implementation](https://github.com/scipy/scipy/blob/v1.17.0/scipy/signal/_spectral_py.py#L515).
+
+[Reproduction](README.md) · [Literature screen and access limits](sources.md). Novelty remains uncertain.
