@@ -83,3 +83,5 @@
 - 2026-12-28 14:45 UTC • K1 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 14:45 UTC • G3b review → reviewed. Independent enumeration matched all 30 designs.
 - 2026-12-28 14:45 UTC • G1a reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 14:45 UTC • H3 review → reviewed. Both station panels reproduced and all four hidden cases vanished with inclusive comparison.
+- 2026-12-28 14:45 UTC • G2R2 reserve → scouting. Next ranked question assigned to scout_a.
