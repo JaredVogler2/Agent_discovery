@@ -1,0 +1,7 @@
+variable,values,unit
+length,180 240 300 360 420 480 540 600,mm
+range,80 450,mm
+length_error,5,mm
+residual_length,0.20,mm
+reading,0.10,cent
+temperature,303.15 293.15,K

@@ -520,3 +520,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:03 UTC • X3 testing → review. Independent fits and telescoping proof agree.
 - 2026-12-28 19:04 UTC • X3 review → reviewed. Clean replay e832c5e passed. Sharp alternating margins decrease inversely with excursion count.
 - 2026-12-28 19:04 UTC • Z1 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 19:05 UTC • Y2 scouting → testing. Phase comparison and robustness thresholds registered before outcomes.
