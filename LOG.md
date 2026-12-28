@@ -182,3 +182,4 @@
 - N2 forecast failed for 24 of 27 constructed families. Lead separately derived equality witnesses and verified corrected mixed rates. Archived B4 sharp bound and draft for replay.
 - 2026-12-28 15:45 UTC • B4 review → reviewed. Independent projections and symbolic proof checked the gain and synthetic reversals. B4 replay passed at 41a5b7e.
 - 2026-12-28 15:45 UTC • N1 reserve → scouting. Next ranked question assigned to scout_a.
+- N2 primary and independent field filters agree on all 7,326 retained station timestamps and values. Vertical datum information unavailable.

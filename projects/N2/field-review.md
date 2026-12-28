@@ -1,0 +1,9 @@
+# N2 independent field review
+
+I used only protocol.md, field.csv.gz and channel.csv.gz. Run `python3 -B field_review.py` with NumPy 2.3.5 and SciPy 1.17.0. I grouped by site, visit and UTC timestamp. I accepted a unique channel at the visit or unambiguous same-time direct channels under one measurement number. Of 7,566 relevant visit-time groups, seven were unpaired, 21 flagged, 174 excluded for method and 38 excluded on flow checks. I retained 7,326. The datum field was “None” throughout. The data therefore do not establish stable datum.
+
+I formed F exactly by rational comparisons. I independently minimized C in an LP using consecutive increments as variables, then checked whether C=F by rational difference constraints at F. The 19 eligible 2011/2019 windows at ±5%, ±0.02 ft had five positive F, of which two exceeded 0.01. Vicksburg 2011 reached 0.1403702245 ft/day and Rulo 2011 reached 0.0646117387. Every eligible primary window admitted a common shift at F. Thus the strict separation prediction fails in the main tolerance scenario.
+
+Exact reported values produced 16 of 19 above 0.01 and four strict C>F windows. Maximum C−F was approximately 0.026687 ft/day at Kansas City 2019. The wider ±10%, ±0.05 ft boxes retained 19 eligible, one above 0.01 and no strict separation. The Good or Excellent restriction with primary tolerances left eight, two above 0.01 and no separation. These sensitivities underline dependence on tolerance and visit selection. I did not verify USGS retrieval, inferred physical mechanisms, nonprimary years or deletion curves.
+
+After both extractions the lead added an optional output dictionary to the independent filter and checked [all retained visits](compare_visits.py). Run `python3 -B compare_visits.py` after generating observations.csv. All 7,326 station and UTC timestamp keys matched one-to-one on discharge, stage and discharge rating.
