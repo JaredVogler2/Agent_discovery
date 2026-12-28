@@ -13,3 +13,7 @@
 - Archived E1 evidence and registered D1 at bc012b2. Enumerated occurrence histories. A separate agent optimized labeled survey subsets. A reviewer checked the D1 proposed proof and raw minima independently. Lead inspected implementations and proofs. The path and correlation controls delimit both studies.
 - Post hoc E1 rounding test initially failed at 0.33. Accounting for two opposing errors gives a sufficient radius strictly below 1/6 at B=12. Retained the failure as a negative control. At f0de983 a fresh GitHub clone ran both reproduction scripts including review programs. All five hashes matched and the checkout stayed clean.
 - Drafted [two manuscripts](cycle2.md), recorded access gaps and indexed remaining routes. No human peer review, real-data validation, legal priority determination or external submission.
+
+## Ongoing program • 2026-12-28 UTC
+
+- Reconciled GitHub 2f40a63 with clean local 6ae4952 by fast-forward. The revised brief is named Goal. Resumed A1 as G1, E3 as G2 and F1 as G3. All three worker slots assigned concurrently with one lead. Scouts cover ecology, networks, astronomy, metrology, hydrology and statistical physics. Registered G1 and G3 before enumeration.
