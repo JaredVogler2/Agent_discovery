@@ -39,7 +39,7 @@ suites={
     'P1':'differentiate test=results.txt local=local.txt chains=chains.txt inertia=inertia.txt relaxation=relaxation.txt interp figure',
     'P2':'analyze=results.txt game=game.csv match transfer=lengths.txt blend_game=blend_game.csv blend_match certificate:witness=witness.txt certificate:gypsum=gypsum.txt certificate:reversal=reversal.txt verify=verified.csv bounds=bounds.txt figure=figure.svg',
     'P3':'analyze summarize=summary.csv caps=caps.txt cut=cut.txt ratings_check=ratings_check.txt compare figure=figure.svg',
-    'P4':'exact sweep stress touch=touch.txt asymptotic predict=predict.txt domino_check=domino_check.txt',
+    'P4':'exact sweep stress touch=touch.txt asymptotic predict=predict.txt domino_check=domino_check.txt figure',
     'Q2':'stations study independent=independent.txt crossing=crossing.txt finite=finite.txt figure',
     'H7':'generate test lead_check=lead_check.txt figure',
     'O1':'synthetic=synthetic.txt analyze:development=development.txt analyze:reserved=reserved.txt control:2016=control2016.csv control:2020=control2020.csv compare:development compare:reserved endpoints=endpoints.txt endpoint_check verify=verify.txt figure',
