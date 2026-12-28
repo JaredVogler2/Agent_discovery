@@ -473,3 +473,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:35 UTC • U2 testing → review. Holdout failed coverage. Earlier separate comparison agrees with development subject to variance assumption.
 
 - Clean checkout additions after the 66-suite run. V2 including the plot passed at aa873bc, Z2 at 636af0a and U2 at 81d42a4. Together with Y3 and S2 these bring the numerical replay index to 71 offline suites. Runs were at different commits. U2 starts from published aggregates. It does not retrieve private records. The separate calibration and EFN retrieval checks remain outside the offline total.
+- 2026-12-28 18:37 UTC • Z2 review → reviewed. Clean replay passed. Disk contact exponents and determinant optimum checked. Transfer drift produced wrong labels.
+- 2026-12-28 18:37 UTC • W2 reserve → scouting. Next ranked question assigned to scout_b.
