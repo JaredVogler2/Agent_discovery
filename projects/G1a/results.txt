@@ -1,0 +1,14 @@
+Primary cross-schedule comparisons
+pairs 20
+undefined 0
+tie 0
+raw_reverse 1
+reverse 1
+both_gt1 0
+source_undefined 0
+persistent 1
+narrower 20
+identified 2
+ambiguous 18
+zero_boundary 0
+Predictions 1, 2, 3 True True True

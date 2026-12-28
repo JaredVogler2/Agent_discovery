@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="430" viewBox="0 0 920 430">
+<rect width="920" height="430" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1e3445">
+<text x="21" y="31" text-anchor="start" font-size="21">Clock-shift errors at 5–10 cm during wet weeks</text>
+<text x="21" y="56" text-anchor="start" font-size="14">Mean absolute error in minutes, 2023–24. Each row represents one station.</text>
+<text x="21" y="95" text-anchor="start" font-size="15">Station (weeks)</text>
+<text x="252" y="95" text-anchor="start" font-size="15">Relative to the injected shift</text>
+<path d="M252.0 109 L252.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="252.0" y="370" text-anchor="middle" font-size="13">0</text>
+<path d="M320.75 109 L320.75 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="320.75" y="370" text-anchor="middle" font-size="13">30</text>
+<path d="M389.5 109 L389.5 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="389.5" y="370" text-anchor="middle" font-size="13">60</text>
+<path d="M458.25 109 L458.25 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="458.25" y="370" text-anchor="middle" font-size="13">90</text>
+<path d="M527.0 109 L527.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="527.0" y="370" text-anchor="middle" font-size="13">120</text>
+<text x="606" y="95" text-anchor="start" font-size="15">After subtracting the unshifted estimate</text>
+<path d="M606.0 109 L606.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="606.0" y="370" text-anchor="middle" font-size="13">0</text>
+<path d="M661.0 109 L661.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="661.0" y="370" text-anchor="middle" font-size="13">3</text>
+<path d="M716.0 109 L716.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="716.0" y="370" text-anchor="middle" font-size="13">6</text>
+<path d="M771.0 109 L771.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="771.0" y="370" text-anchor="middle" font-size="13">9</text>
+<path d="M826.0 109 L826.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="826.0" y="370" text-anchor="middle" font-size="13">12</text>
+<path d="M881.0 109 L881.0 351" stroke="#dce3e8" stroke-width="1"/>
+<text x="881.0" y="370" text-anchor="middle" font-size="13">15</text>
+<text x="21" y="127" text-anchor="start" font-size="14">TX · Muleshoe (14)</text>
+<path d="M284.28696718903655 119 L270.4252111208038 125" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="284.28696718903655" cy="119" r="4.4" fill="#126965"/>
+<circle cx="270.4252111208038" cy="125" r="4.4" fill="#b84d1c"/>
+<path d="M664.8989860446618 119 L631.0602690912805 125" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="664.8989860446618" cy="119" r="4.4" fill="#126965"/>
+<circle cx="631.0602690912805" cy="125" r="4.4" fill="#b84d1c"/>
+<text x="21" y="158" text-anchor="start" font-size="14">OK · Stillwater (8)</text>
+<path d="M379.8653396404889 150 L505.9666991276799 156" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="379.8653396404889" cy="150" r="4.4" fill="#126965"/>
+<circle cx="505.9666991276799" cy="156" r="4.4" fill="#b84d1c"/>
+<path d="M748.8586168779736 150 L684.0649797399669 156" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="748.8586168779736" cy="150" r="4.4" fill="#126965"/>
+<circle cx="684.0649797399669" cy="156" r="4.4" fill="#b84d1c"/>
+<text x="21" y="189" text-anchor="start" font-size="14">KS · Manhattan (14)</text>
+<path d="M380.3181102793669 181 L431.3454017296313 187" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="380.3181102793669" cy="181" r="4.4" fill="#126965"/>
+<circle cx="431.3454017296313" cy="187" r="4.4" fill="#b84d1c"/>
+<path d="M712.652891773634 181 L674.0949972883083 187" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="712.652891773634" cy="181" r="4.4" fill="#126965"/>
+<circle cx="674.0949972883083" cy="187" r="4.4" fill="#b84d1c"/>
+<text x="21" y="220" text-anchor="start" font-size="14">NE · Lincoln (15)</text>
+<path d="M279.43602821177353 212 L277.9124466611256 218" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="279.43602821177353" cy="212" r="4.4" fill="#126965"/>
+<circle cx="277.9124466611256" cy="218" r="4.4" fill="#b84d1c"/>
+<path d="M725.3137515237315 212 L666.3180268605001 218" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="725.3137515237315" cy="212" r="4.4" fill="#126965"/>
+<circle cx="666.3180268605001" cy="218" r="4.4" fill="#b84d1c"/>
+<text x="21" y="251" text-anchor="start" font-size="14">IA · Des Moines (4)</text>
+<path d="M347.0253853759766 243 L414.6782950741251 249" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="347.0253853759766" cy="243" r="4.4" fill="#126965"/>
+<circle cx="414.6782950741251" cy="249" r="4.4" fill="#b84d1c"/>
+<path d="M828.7222971048766 243 L701.434965054669 249" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="828.7222971048766" cy="243" r="4.4" fill="#126965"/>
+<circle cx="701.434965054669" cy="249" r="4.4" fill="#b84d1c"/>
+<text x="21" y="282" text-anchor="start" font-size="14">MO · Chillicothe (10)</text>
+<path d="M341.88984051108025 274 L388.05284057852384 280" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="341.88984051108025" cy="274" r="4.4" fill="#126965"/>
+<circle cx="388.05284057852384" cy="280" r="4.4" fill="#b84d1c"/>
+<path d="M791.1547053174602 274 L700.3965098138665 280" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="791.1547053174602" cy="274" r="4.4" fill="#126965"/>
+<circle cx="700.3965098138665" cy="280" r="4.4" fill="#b84d1c"/>
+<text x="21" y="313" text-anchor="start" font-size="14">IL · Champaign (10)</text>
+<path d="M266.3732490068476 305 L263.74624342855276 311" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="266.3732490068476" cy="305" r="4.4" fill="#126965"/>
+<circle cx="263.74624342855276" cy="311" r="4.4" fill="#b84d1c"/>
+<path d="M684.6342796190801 305 L679.7841906642028 311" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="684.6342796190801" cy="305" r="4.4" fill="#126965"/>
+<circle cx="679.7841906642028" cy="311" r="4.4" fill="#b84d1c"/>
+<text x="21" y="344" text-anchor="start" font-size="14">AR · Batesville (16)</text>
+<path d="M313.9387036033002 336 L401.0979344909292 342" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="313.9387036033002" cy="336" r="4.4" fill="#126965"/>
+<circle cx="401.0979344909292" cy="342" r="4.4" fill="#b84d1c"/>
+<path d="M682.7715164699468 336 L677.2211578370092 342" stroke="#8396a5" stroke-width="1.5"/>
+<circle cx="682.7715164699468" cy="336" r="4.4" fill="#126965"/>
+<circle cx="677.2211578370092" cy="342" r="4.4" fill="#b84d1c"/>
+<circle cx="250" cy="401" r="4.4" fill="#126965"/>
+<text x="263" y="406" text-anchor="start" font-size="14">Joint diffusion and shift</text>
+<circle cx="535" cy="401" r="4.4" fill="#b84d1c"/>
+<text x="548" y="406" text-anchor="start" font-size="14">Phase only</text>
+</g></svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="805" height="405" viewBox="0 0 805 405">
+<rect width="805" height="405" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#173750">
+<text x="18" y="28" font-size="20" font-weight="bold">Lag intervals from 65 readings along one descending ramp</text>
+<text x="18" y="56">True lag</text><text x="140" y="56" fill="#067367">Exact readings</text>
+<text x="310" y="56" fill="#ac4c15">Bounded error</text>
+<text x="493" y="56">Black dot = simulated lag</text>
+<path d="M140.0 73V349" stroke="#dde5ed"/>
+<text x="140.0" y="370" text-anchor="middle">1/64</text>
+<path d="M207.0 73V349" stroke="#dde5ed"/>
+<text x="207.0" y="370" text-anchor="middle">1/32</text>
+<path d="M274.0 73V349" stroke="#dde5ed"/>
+<text x="274.0" y="370" text-anchor="middle">1/16</text>
+<path d="M341.0 73V349" stroke="#dde5ed"/>
+<text x="341.0" y="370" text-anchor="middle">1/8</text>
+<path d="M408.0 73V349" stroke="#dde5ed"/>
+<text x="408.0" y="370" text-anchor="middle">1/4</text>
+<path d="M475.0 73V349" stroke="#dde5ed"/>
+<text x="475.0" y="370" text-anchor="middle">1/2</text>
+<path d="M542.0 73V349" stroke="#dde5ed"/>
+<text x="542.0" y="370" text-anchor="middle">1</text>
+<path d="M609.0 73V349" stroke="#dde5ed"/>
+<text x="609.0" y="370" text-anchor="middle">2</text>
+<path d="M676.0 73V349" stroke="#dde5ed"/>
+<text x="676.0" y="370" text-anchor="middle">4</text>
+<path d="M743.0 73V349" stroke="#dde5ed"/>
+<text x="743.0" y="370" text-anchor="middle">8</text>
+<text x="39" y="98" text-anchor="middle">0.0625</text>
+<path d="M196.22403849983957 87H743.0" stroke="#067367" stroke-width="6"/>
+<path d="M196.22403849983957 99H743.0" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="274.0" cy="93" r="3.4" fill="#17212c"/>
+<text x="39" y="144" text-anchor="middle">0.125</text>
+<path d="M325.24844013847587 133H743.0" stroke="#067367" stroke-width="6"/>
+<path d="M325.24844013847587 145H743.0" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="341.0" cy="139" r="3.4" fill="#17212c"/>
+<text x="39" y="190" text-anchor="middle">0.25</text>
+<path d="M396.2266558812843 179H415.20333254851386" stroke="#067367" stroke-width="6"/>
+<path d="M391.1815994948853 191H435.6917687262074" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="408.0" cy="185" r="3.4" fill="#17212c"/>
+<text x="39" y="236" text-anchor="middle">0.5</text>
+<path d="M467.4551987068279 225H477.9373689938451" stroke="#067367" stroke-width="6"/>
+<path d="M458.13229862669107 237H477.93736899384385" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="475.0" cy="231" r="3.4" fill="#17212c"/>
+<text x="39" y="282" text-anchor="middle">1</text>
+<path d="M537.472064400941 271H547.0190806514903" stroke="#067367" stroke-width="6"/>
+<path d="M524.7861660562179 283H559.9960679290781" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="542.0" cy="277" r="3.4" fill="#17212c"/>
+<text x="39" y="328" text-anchor="middle">2</text>
+<path d="M603.6698270124696 317H622.3746460679884" stroke="#067367" stroke-width="6"/>
+<path d="M564.9543357797415 329H743.0" stroke="#ac4c15" stroke-width="6"/>
+<circle cx="609.0" cy="323" r="3.4" fill="#17212c"/>
+<text x="447" y="397" text-anchor="middle">Time constant on a logarithmic scale, half-period = 1</text></g></svg>

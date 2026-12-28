@@ -1,0 +1,20 @@
+ideal maximum absolute error 2.220446049250313e-15
+5-10 0.05 wet 4 30 joint/phase MAE 0.4970983600942902 0.6055960070205464 joint correct 0.701058201058201
+primary delta -0.10849764692625619 LOSO min/max -0.15395342349506927 0.016515019512154283
+predictions MAE, classification True False
+5-10 0.05 dry 2 12 joint/phase MAE 0.5432080541611629 0.5365137289057477 joint correct 0.6111111111111112
+5-10 0.05 rain_only 1 4 joint/phase MAE 0.1000924793745309 0.10297721630092305 joint correct 1.0
+5-10 0.1 wet 3 22 joint/phase MAE 0.4871245479484421 0.4678330316712409 joint correct 0.6992945326278659
+5-10 0.1 dry 2 11 joint/phase MAE 0.5979289866098483 0.5204698977011765 joint correct 0.5555555555555556
+5-10 0.1 rain_only no eligible sites
+10-20 0.05 wet 3 23 joint/phase MAE 0.35667323014264346 0.5754233476280278 joint correct 0.798941798941799
+10-20 0.05 dry 2 12 joint/phase MAE 0.4407320899530668 0.3740418266171162 joint correct 0.7222222222222223
+10-20 0.05 rain_only no eligible sites
+10-20 0.1 wet 1 9 joint/phase MAE 0.38551698477062246 0.14694450987040877 joint correct 0.7777777777777778
+10-20 0.1 dry 1 6 joint/phase MAE 0.5491226205874815 0.2028946478746183 joint correct 0.6111111111111112
+10-20 0.1 rain_only no eligible sites
+omit AR_Batesville_8_WNW daily corrected minus joint -0.13228086619280566
+omit KS_Manhattan_6_SSW daily corrected minus joint 0.17793838147026836
+omit NE_Lincoln_11_SW daily corrected minus joint 0.16498464377337588
+omit TX_Muleshoe_19_S daily corrected minus joint 0.13019051248311891
+eligible True

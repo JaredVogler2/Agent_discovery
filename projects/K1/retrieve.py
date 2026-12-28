@@ -40,10 +40,10 @@ def subset(args):
     print(site,y,len(rows),flush=True)
     return [site,y,url,hashlib.sha256(data).hexdigest(),len(data),len(rows)],rows
 
-def main(cache):
+def main(cache, years=range(2021,2025)):
     cache.mkdir(parents=True,exist_ok=True)
     with ThreadPoolExecutor(4) as pool:
-        out=list(pool.map(subset,[(s,y,cache) for s in sites for y in range(2021,2025)]))
+        out=list(pool.map(subset,[(s,y,cache) for s in sites for y in years]))
     with open('manifest.csv','w',newline='') as f,gzip.GzipFile('inputs.csv.gz','wb',mtime=0) as z,io.TextIOWrapper(z) as g:
         meta=csv.writer(f,lineterminator='\n')
         records=csv.writer(g,lineterminator='\n')
