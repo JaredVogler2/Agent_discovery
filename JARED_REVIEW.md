@@ -86,5 +86,6 @@ The AI team proposed and analyzed these models. No new human scientific contribu
 - [Oxygen](projects/O2/draft.md). Should the next comparison use independent bottle samples or additional dense sections with simulated omissions?
 - [Tree rings](projects/O4/transfer-plan.md). Does the target concern a common sample size or an entire collection? These lead to different error criteria.
 - [Cyclone motion](projects/O1/draft.md). Should the next test use independently estimated position errors or focus on establishing priority for the interval bound?
+- [Repeat use](projects/H7/draft.md). Should the next proof study censored observation windows or partially linked starts and ends?
 
 The AI team prepared these mathematical analyses and comparisons. No additional human scientific contributions are recorded.

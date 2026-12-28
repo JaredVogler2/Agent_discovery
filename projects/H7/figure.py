@@ -1,4 +1,4 @@
-"""Show the registered FIFO comparison's first counterexample, translated in time."""
+"""Show the registered FIFO comparison's first counterexample."""
 import csv
 with open('examples.csv') as f:
     example = next(row for row in csv.DictReader(f) if row['gap']=='0' and row['comparison']=='fifo_repeat')

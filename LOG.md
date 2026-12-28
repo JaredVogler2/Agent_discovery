@@ -251,3 +251,4 @@
 - 2026-12-28 16:27 UTC • P1 testing → review. Independent polynomial expansion verified the directional sign reversal and threshold using a finite neighborhood.
 - 2026-12-28 16:27 UTC • P2 review → testing. No primary additions in twelve queries. Independent scores agreed. Registered conditional transfer for one selected host.
 - 2026-12-28 16:28 UTC • P1 review → testing. Registered geometry and critical values before multi-vacancy testing.
+- 2026-12-28 16:29 UTC • P1 testing → review. Exact elimination predicts the first unstable chain of length three at inverse coefficient 19 and independently verifies the limiting threshold.

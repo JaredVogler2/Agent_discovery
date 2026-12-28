@@ -9,3 +9,7 @@ A separate count sorts both start and end times. Matching by rank works if each 
 Across 87,073 margins at each of three turnaround choices, all 617,309 distinct records matched. The priority recurrence achieved the observed best prefix for every k. The complete histogram criterion and the resulting repeat-count formula for every stipulated positive user count had zero discrepancies. A choice of endpoints can matter. With two starts on day 2, one each on 3 and 4 and discharges on 3,4,5,5, zero turnaround permits one person to take three consecutive stays while another covers [2,5). Matching earliest starts to earliest ends precludes the three-stay chain.
 
 The counts describe finite sets of synthetic possibilities. They carry no sampling frequencies. The enumeration cannot settle validity beyond six stays and six days or under fixed linkage, censoring or identity-specific rules.
+
+## Proof review after unblinding
+
+I checked the simultaneous priority argument, shifted path construction and suffix exchange in the [draft](draft.md). In particular the shifts preserve the two delayed inequalities even for g=0 because departures precede admissions. The unshifted component in each extremum restores the zero past. The transfer argument requires re-pairing permission. At most two stays per person implies that all feasible assignments with fixed P have exactly N−P repeat users, consistent with the gap-two control. These checks do not establish priority over prior queueing work.
