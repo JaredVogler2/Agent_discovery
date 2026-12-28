@@ -509,3 +509,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:56 UTC • AA3 testing → testing. First era 59718 losses confirmed by checked primal and dual bounds. Transfer not examined.
 - 2026-12-28 18:56 UTC • X2 testing → review. Rodrigues reconstruction agrees for all 529 fitted alternatives.
 - 2026-12-28 18:58 UTC • X3 scouting → testing. Freeze crossing and control predictions before simulation.
+- 2026-12-28 18:59 UTC • X2 review → reviewed. Clean replay 22b3a73 passed and independent reconstruction confirmed 529 alternatives.
+- 2026-12-28 18:59 UTC • Y1 reserve → scouting. Next ranked question assigned to scout_b.

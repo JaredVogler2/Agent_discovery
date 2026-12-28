@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[X2 · Shadow clocks](projects/X2/draft.md)|Six ideal rays determine the time offset, yet 251 of 260 eligible simulated cases admit half-hour alternatives at ±.005 mm.|[Replay](projects/X2/README.md) · [Review](projects/X2/review.md)|
 |[AA1 · Falling sphere design](projects/AA1/draft.md)|Four speeds resolve ±0.005 exponent departures in the reduced model. Small speed-dependent errors can hide even ±0.01.|[Replay](projects/AA1/README.md) · [Review](projects/AA1/review.md)|
 |[W2 · Thermal diffusivity](projects/W2/draft.md)|Joint balances narrowed ideal intervals by 41% at the median. A hidden timing shift excluded truth in all 108 simulations.|[Replay](projects/W2/README.md) · [Review](projects/W2/review.md)|
 |[W3 · Acoustic absorption](projects/W3/manuscript.md)|Complementary centered spacings reduced the modeled hidden absorption gap from 0.230 to 0.130 at 30° and 0.5° error.|[Replay](projects/W3/README.md) · [Review](projects/W3/review.md)|

@@ -8,7 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
-    'X2':'generate check response=results.txt independent=independent.txt eccentric=eccentric.txt finite=finite.txt verify=verification.txt',
+    'X2':'generate check response=results.txt independent=independent.txt eccentric=eccentric.txt finite=finite.txt verify=verification.txt figure',
     'AA1':'design contrast=results.txt rational=rational.txt independent=independent.txt continuous=continuous.txt figure',
     'V3':'prepare:train=calibration.txt audit_train=audit_train.txt prepare:test score=results.txt independent=independent.txt residual=residual.txt dual=dual.txt three_months=three_months.txt figure',
     'W2':'generate infer=results.txt independent=independent.txt exact=exact.txt timing=timing.txt balanced=balanced.txt grid=grid.txt figure',
