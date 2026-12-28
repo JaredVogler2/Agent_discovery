@@ -125,3 +125,5 @@
 - 2026-12-28 15:06 UTC • J3 review → reviewed. Eight primary reversals. Neither omission-stable pair repeated in 2025. Clean e9f88e1 matched primary checks.
 - 2026-12-28 15:06 UTC • L2 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 15:06 UTC • L1 scouting → testing. Registered before inspection of hourly reports.
+- 2026-12-28 15:06 UTC • K2 review → reviewed. Geometry and primary checks reproduced. Local sign gains limited to narrow brackets.
+- 2026-12-28 15:06 UTC • L3 reserve → scouting. Next ranked question assigned to scout_b.
