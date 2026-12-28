@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[P4 · Seismic timing](projects/P4/draft.md)|Reordering the same synthetic events under linear clock drift gives an extreme sensitivity ratio asymptotic to e mᵐ for m nonreference stations on the specified network.|[Reproduction](projects/P4/README.md) · [Proof](projects/P4/proof.md) · [Review](projects/P4/review.md)|
 |[Q2 · GNSS station choice](projects/Q2/draft.md)|On real station geometry, synthetic fault detection favored different networks under rigid and affine background motion. A 20 km source removed the ranking reversal.|[Reproduction](projects/Q2/README.md) · [Review](projects/Q2/review.md)|
 |[P3 · Solar storage](projects/P3/manuscript.md)|For 22 of 48 tightly coupled rating sets the modeled recovery gap reached 20% when export capacity equaled inverter nameplate. Five met the criterion at 90% capacity.|[Reproduction](projects/P3/README.md) · [Cut formula](projects/P3/cut.md)|
 |[Q1 · Radiocarbon dating](projects/Q1/draft.md)|Pairwise compatibility guaranteed a common correction under the full independent error bands. With shared marine errors a synthetic counterexample depended on assuming same-age pairs.|[Reproduction](projects/Q1/README.md) · [Review](projects/Q1/review.md)|

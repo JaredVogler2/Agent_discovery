@@ -290,3 +290,5 @@
 - P3 and P4 core replay passed at 6d6dcde and Q2 including offline site selection passed at 96cb1cb. Independent clean downloads at a6bfafb reproduced the EIA-860 rating selections, exclusions and hashes and NGL site selection and input hash. P3 summary stdout matched its fixture.
 - 2026-12-28 16:50 UTC • Q2 review → reviewed. Primary ranking reversed under strain. Short-source test failed. Replayed geometry and primary study, including fresh metadata.
 - 2026-12-28 16:50 UTC • R3 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 16:51 UTC • P4 review → reviewed. Clean replay including figure passed 4c96387. Independent interpolation confirms asymptotic ratio. All capped boundary cases resolved.
+- 2026-12-28 16:51 UTC • R2 reserve → scouting. Next ranked question assigned to scout_b.
