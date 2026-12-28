@@ -1,0 +1,5 @@
+F prediction failures 24
+families 27 all critical cycles require k comparisons
+return pulse 0 0 0 0
+return pulse 1 1 1 0
+three observations Counter({'total': 46656, 'positive': 12438, 'different': 0})

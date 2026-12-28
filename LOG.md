@@ -179,3 +179,4 @@
 - Registered B4 global bound checks following the primary synthetic tests. No extra frequencies evaluated for this follow-up before registration.
 - 2026-12-28 15:43 UTC • N2 testing → review. Prior received protocol and raw USGS records before outcomes. All 24 requests succeeded.
 - Registered M4 finite reduction before Boolean checks in response to integer solver timeouts. Verified the B4 global bound by exact polynomial expansion.
+- N2 forecast failed for 24 of 27 constructed families. Lead separately derived equality witnesses and verified corrected mixed rates. Archived B4 sharp bound and draft for replay.

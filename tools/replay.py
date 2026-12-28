@@ -33,6 +33,7 @@ suites={
     'M1':'grid=grid.txt reduction sat_check=sat.txt diameter=diameter.txt diameter_audit=diameter_audit.txt figure review_graph',
     'L3':'checks pulse=pulse.txt fractional=fraction.txt synthetic_check short_check pulse_figure analyze=results.txt fractional:--field=field_fits.txt field_compare guards guard_figure',
     'M2':'inputs checks independent figure',
+    'B4':'models test_welch supremum figure lead_check=lead_check.txt bound_check=bound_check.txt',
 }
 
 def replay(root,name):

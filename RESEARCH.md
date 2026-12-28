@@ -37,3 +37,5 @@ Use `python3 tools/replay.py --list` for supported IDs. Run `python3 tools/repla
 The runner creates an isolated local clone pinned to the current commit and executes the listed scripts with assertions enabled. It checks recorded stdout fixtures where specified, checks tracked files for changes, and validates repository manifests and links. Uncommitted work is excluded. A pass covers the listed programs. It does not verify every prose statement, remote source, literature search or optional test. Floating-point output can differ across platforms. Use each study's source instructions for upstream reconstruction.
 
 The B1, D1 and E1 suites run their original shell scripts, which additionally use POSIX sh, sed and sha256sum. The J2 suite includes the independent holdout and missing-data calculations.
+
+B4 also requires mpmath 1.3.0 and SymPy 1.14.0.
