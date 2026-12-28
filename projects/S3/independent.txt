@@ -1,0 +1,7 @@
+Counter({'eligible': 2489, 'unique': 230, '0.5%': 134, '1%': 62})
+0.03777851261104803 (-110887, (0, -3, 6, -7), (-8, -7, -6, -3, 4, 5, 7, 8))
+Atlantic 2020-10-31T12:00:00Z
+Pacific 2020-11-21T12:00:00Z
+Pacific 2020-12-05T12:00:00Z
+Pacific 2021-07-09T12:00:00Z
+[(('Atlantic', '2020', 'eligible'), 16), (('Atlantic', '2020', 'flip'), 1), (('Atlantic', '2021', 'eligible'), 20), (('Pacific', '2020', 'eligible'), 27), (('Pacific', '2020', 'flip'), 2), (('Pacific', '2021', 'eligible'), 26), (('Pacific', '2021', 'flip'), 1)]

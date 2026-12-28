@@ -1,0 +1,47 @@
+eligible, unique reversal, 0.5%, 1% (retrieved rows give raw count only)
+all 127858 12448 6254 2458
+center 64839 6424 3184 1034
+primary 2489 230 134 62
+primary_sym 247 0 0 0
+zero 4898 604 368 196
+candidate 110887 [1, 1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 1, 0, 1, 1] 0.03777851261104803
+1/2 0.6005612043932249 -7 0.2177793904684801 512 -7.0 0.22222391764322935 0.18856789999756096 0.03365601764566839
+9/10 1.540391312380551 6 0.03777851261104803 512 5.90625 0.3484742932214415 0.3361789509438258 0.012295342277615695
+2020 43 4 3 2
+2021 46 2 1 1
+Atlantic-2020 16 2 1 0
+Atlantic-2020_centerColumn0 2 0 0 0
+Atlantic-2020_centerColumn1 14 2 1 0
+Atlantic-2020_centerPixel0 6 0 0 0
+Atlantic-2020_centerPixel1 10 2 1 0
+Atlantic-2020_centroid+ 7 1 1 0
+Atlantic-2020_centroid- 6 1 0 0
+Atlantic-2020_centroid0 3 0 0 0
+Atlantic-2020_retrieved 50
+Atlantic-2021 20 0 0 0
+Atlantic-2021_centerColumn0 1 0 0 0
+Atlantic-2021_centerColumn1 19 0 0 0
+Atlantic-2021_centerPixel0 4 0 0 0
+Atlantic-2021_centerPixel1 16 0 0 0
+Atlantic-2021_centroid+ 7 0 0 0
+Atlantic-2021_centroid- 12 0 0 0
+Atlantic-2021_centroid0 1 0 0 0
+Atlantic-2021_retrieved 53
+Pacific-2020 27 2 2 2
+Pacific-2020_centerColumn0 4 0 0 0
+Pacific-2020_centerColumn1 23 2 2 2
+Pacific-2020_centerPixel0 15 2 2 2
+Pacific-2020_centerPixel1 12 0 0 0
+Pacific-2020_centroid+ 13 1 1 1
+Pacific-2020_centroid- 12 1 1 1
+Pacific-2020_centroid0 2 0 0 0
+Pacific-2020_retrieved 50
+Pacific-2021 26 2 1 1
+Pacific-2021_centerColumn0 5 1 1 1
+Pacific-2021_centerColumn1 21 1 0 0
+Pacific-2021_centerPixel0 15 1 1 1
+Pacific-2021_centerPixel1 11 1 0 0
+Pacific-2021_centroid+ 14 1 1 1
+Pacific-2021_centroid- 11 1 0 0
+Pacific-2021_centroid0 1 0 0 0
+Pacific-2021_retrieved 53

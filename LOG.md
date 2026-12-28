@@ -343,3 +343,4 @@
 - 2026-12-28 17:15 UTC • K3 scouting → testing. Registered directional decoder and held-out storm design.
 - 2026-12-28 17:16 UTC • S1 testing → review. All three conflicts involve 2019, which fails the relaxation alone. Iowa outputs frozen.
 - 2026-12-28 17:17 UTC • S1 review → testing. Both Illinois pair contradictions verified by hand. Register follow-up for the remaining ambiguous pair.
+- 2026-12-28 17:18 UTC • S3 testing → review. Independent counts agree and the continuous sign certificate excludes zero.

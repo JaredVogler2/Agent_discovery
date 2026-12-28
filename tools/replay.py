@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'S3':'score=scores.txt certificate=certificate.txt independent=independent.txt figure',
     'B1':'', 'D1':'', 'E1':'',
     'G1':'study followup',
     'G2':'study summarize=results.txt figure horizon=horizon.txt',
