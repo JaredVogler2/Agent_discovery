@@ -375,3 +375,5 @@
 - 2026-12-28 17:34 UTC • T2 review → reviewed. Fresh directory replay matched. The averaging order changed scores but none of 874 cells had the predicted strong reversal.
 - 2026-12-28 17:34 UTC • K4 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 17:34 UTC • U1 testing → testing. Freeze 26 development records and exact bin checks. Twelve shared anchors and eleven correct companion calls.
+- Clean checkout runs passed for P1 and T1 at 7dd5cf4, K3 at ea3e214 and T2 at 2475052. T2 includes the completed 220-cell moment diagnostics and 874-cell upper checks.
+- Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.

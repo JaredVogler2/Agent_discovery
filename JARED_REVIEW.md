@@ -123,3 +123,12 @@ The lead recorded these questions for review. They do not assign authorship or i
 - [Ocean fronts](projects/S3/draft.md). Which buoy time series has sufficiently rapid sampling and independently documented front motion to compare against fixed satellite coverage?
 
 AI investigators derived these results. No additional scientific contribution from Jared has been recorded.
+
+## Transfer and external evidence • 2026-12-28 UTC
+
+- [Crystal stability](projects/P1/uniform.md). Is there a candidate empirical potential with a fitted bulk response and independently measured defect forces?
+- [Station timing](projects/K3/draft.md). Which magnetometer archive offers timing logs independent of the published waveforms?
+- [Bike redistribution](projects/T1/draft.md). Do open records document handling times, depot flows and temporary valet storage for the same month?
+- [Canopy contrasts](projects/T2/manuscript.md). Is a clipped response the intended application, or should out-of-range estimates exclude a cell?
+
+The AI team developed the additional proofs and tests. No additional human research contribution has been recorded.
