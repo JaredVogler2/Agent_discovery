@@ -307,3 +307,5 @@
 - Verified all 2324 R2 proposed ledgers by direct arithmetic, including strict positivity. Added R1, R2 and R3 computation replay.
 - 2026-12-28 16:59 UTC • R3 review → reviewed. Joint prediction failed on both cruises. Two repairs necessarily add a new inversion. Clean replay 5f69eeb.
 - 2026-12-28 16:59 UTC • R4 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 16:59 UTC • R1 review → reviewed. Primary failed. A coding exception changed the Ohio result and within-month timing changed Pennsylvania. Clean replay 5f69eeb.
+- 2026-12-28 16:59 UTC • H8 reserve → scouting. Next ranked question assigned to prior.
