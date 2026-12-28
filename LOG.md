@@ -213,3 +213,5 @@
 - Added lead post-correction H6 proof check and independent C2 and N4 assessments. N4 failed the pooled development prediction despite the positive withheld result.
 - C2 archived full analysis, extension and proofs for clean replay. H6 replay command added.
 - H6 corrected analysis archived with failed claims intact. EPA source audit matched 15,868 blocks. Adding a separate 18-hour minimum removed two blocks without changing the decision.
+- 2026-12-28 16:06 UTC • C2 review → reviewed. Clean replay ea99ba3 matched all phase and rounding checks. Triple alignment conjecture failed.
+- 2026-12-28 16:06 UTC • O1 reserve → scouting. Next ranked question assigned to scout_b.

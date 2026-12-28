@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[C2 · Shared-stop waits](projects/C2/draft.md)|Synchronized departures failed to maximize waiting in 373 of 1,330 synthetic triples. Rounding hid up to 74.83 seconds of difference in worst-case mean wait.|[Reproduction](projects/C2/README.md) · [Review](projects/C2/review.md) · [Sparse lines](projects/C2/sparse.md)|
 |[N2 · River stage and discharge](projects/N2/draft.md)|Two of 19 primary windows required drift above 0.01 ft/day at the specified tolerances. None required faster drift for a common shift.|[Reproduction](projects/N2/README.md) · [Review](projects/N2/field-review.md) · [Model](projects/N2/family-review.md)|
 |[N1 · First arrivals on a ring](projects/N1/draft.md)|Direction-dependent speed produced 799 false exclusions in 1,000 single-origin simulations. A model allowing directional speed passed a separate synthetic check.|[Reproduction](projects/N1/README.md) · [Review](projects/N1/review.md)|
 |[M4 · Reporting change directions](projects/M4/manuscript.md)|Certification costs up to three extra bits over a promised minimum change. It cost more in 365 of 480 ice-report settings.|[Reproduction](projects/M4/README.md) · [Review](projects/M4/review.md) · [Sharp bound](projects/M4/gap-bound.md)|
