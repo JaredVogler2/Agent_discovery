@@ -8,6 +8,8 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[G2R1 · Parallax visits](projects/G2R1/draft.md)|For two repeating annual observation times the worst loss of information occurs with missed visits concentrated in one season or split as evenly as possible.|[Reproduction](projects/G2R1/reproduce.md) · [Review](projects/G2R1/review.md)|
+|[H4 · Pixel rounding](projects/H4/manuscript.md)|An exact histogram test checks scaling compatibility. Identical recorded pairs can still hide distinct latent motion.|[Reproduction](projects/H4/README.md) · [Review](projects/H4/review.md)|
 |[H2 · Battery telemetry](projects/H2/draft.md)|When cyclic dispatch is known only through energy totals, one common initial charge can require twice the capacity of trace-specific initial charges.|[Reproduction](projects/H2/reproduce.md) · [Proof](projects/H2/proof.md) · [Review](projects/H2/review.md)|
 |[C1 · Integer Gini coefficients](projects/C1/manuscript.md)|Rounded cumulative shares can rule out apparently feasible Gini values. The draft gives a sharp gap bound and a sufficient rounding threshold.|[Reproduction](projects/C1/README.md) · [Review](projects/C1/review.md) · [Extra checks](projects/C1/boxes.md)|
 |[G3a · Missing precipitation](projects/G3a/manuscript.md)|With annual wet-day totals held fixed, ten dispersed artificial gaps per year left both dry-spell trend signs possible at six US airports. One specified block did so at none.|[Reproduction](projects/G3a/README.md) · [Source audit](projects/G3a/source-audit.md) · [Review](projects/G3a/review.md)|

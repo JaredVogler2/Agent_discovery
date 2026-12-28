@@ -61,3 +61,7 @@
 - 2026-12-28 14:34 UTC • G2R1 testing → review. Archived exact surviving-visit cases and orbital sensitivity.
 - 2026-12-28 14:36 UTC • J2 testing → drafting. One of three 2025 pairs qualified. The prespecified two-pair minimum failed.
 - 2026-12-28 14:36 UTC • G2R1 review → drafting. Review checked all surviving sets. Lead reran exact and seasonal studies at e5b213c.
+- 2026-12-28 14:37 UTC • G2R1 drafting → reviewed. Two season theorem passed, no general mission improvement claim.
+- 2026-12-28 14:37 UTC • G3b reserve → scouting. Next ranked materials route assigned.
+- 2026-12-28 14:37 UTC • H4 drafting → reviewed. H4 simulated observables and checksums reproduced on clean clone ae27615.
+- 2026-12-28 14:37 UTC • H1 reserve → scouting. Next ranked transport route assigned.

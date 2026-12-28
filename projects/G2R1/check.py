@@ -46,3 +46,15 @@ for h in [F(1,4),F(1,2),F(3,4)]:
           'even fails',len(failed_even),failed_even[:1])
     if h==F(1,2):
         assert failed_one and failed_even
+
+# Post-grid check of the explicit switching inequality in the draft.
+for Y,k,h in groups:
+    if k>=Y or k<2:
+        continue
+    m=2*Y-k
+    p=Y*(Y-k)
+    q=m*m//4
+    threshold=F(m*m*(m*m-1-3*p)*(m*m-1-3*q),36*p*q)
+    diff=(h+F(k,2))**2-threshold
+    observed=fixed(Y,k,Y,h)-fixed(Y,k,Y-k//2,h)
+    assert (diff>0)-(diff<0)==(observed>0)-(observed<0)
