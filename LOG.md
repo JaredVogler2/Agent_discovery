@@ -604,3 +604,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 20:07 UTC • AE2 review → reviewed. Clean replay 1707ebb passed. All 33 ratios and fixed-coupling inverse checks archived. Geometric model only.
 - 2026-12-28 20:07 UTC • AH1 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 20:08 UTC • AF1 testing → review. Primal polygon and harmonic extension agree. Predicted two-model conflict absent.
+- 2026-12-28 20:11 UTC • AG1 review → reviewed. Clean replay 74ade84 and additional Fourier check 8d12241 passed. Paired prediction failed. All three overlapping pairs remained reversible.
+- 2026-12-28 20:11 UTC • AF2 reserve → scouting. Next ranked question assigned to prior.
