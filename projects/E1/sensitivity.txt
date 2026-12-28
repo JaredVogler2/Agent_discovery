@@ -1,0 +1,2 @@
+(3, 6, 6, 6, 6, 6, 9, 9, 9) projection and padding verified, 4096 corners passed at .16, false length 12 at .17
+(4, 4, 4, 8, 8, 8, 8, 8, 8) projection and padding verified, 4096 corners passed at .16, false length 12 at .17
