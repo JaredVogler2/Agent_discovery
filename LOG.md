@@ -448,3 +448,5 @@
 - 2026-12-28 18:21 UTC • S2 testing → testing. Independent screening matched all three reversals. Registered an additional look at the velocity coverage.
 - 2026-12-28 18:22 UTC • Y3 testing → review. Independent direct fit and interval primal and dual checks agree at N=120.
 - 2026-12-28 18:22 UTC • S2 testing → review. Independent terminal check found three negative signs at terminal speed among the three peak reversals.
+- 2026-12-28 18:23 UTC • Y3 review → reviewed. Clean replay, rational signs and interval basis checks passed. Vibration rejection raises noise relative to an unconstrained fit.
+- 2026-12-28 18:23 UTC • V2 reserve → scouting. Next ranked question assigned to scout_a.
