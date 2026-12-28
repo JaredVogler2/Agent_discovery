@@ -100,3 +100,4 @@
 - 2026-12-28 14:53 UTC • G2R2 review → reviewed. Order interval verified in clean clone d995b55. Precision threshold failed.
 - 2026-12-28 14:53 UTC • J1 reserve → scouting. Next ranked question assigned to scout_a.
 - Checkout d995b55 reproduced all K1 panels, G2R2 checks, G1a field outputs and figures available at that commit without a diff. Registered G1a schedule sensitivity.
+- 2026-12-28 14:55 UTC • J1 scouting → testing. Registered six earthquake sequence comparisons before retrieval.
