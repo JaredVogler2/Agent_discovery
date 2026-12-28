@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 U1,1,review,scout_a,projects/U1/review.md,,Compare against fundamental frequencies and check archive,4/3/4/4,Can two fault locations remain indistinguishable in a bearing envelope spectrum after adding an independently measured shaft speed?
-U3,2,testing,scout_b,projects/U3/protocol.md,,Check matching conditions and sector panels,4/3/4/4,What minimum share of hires must come from vacancies absent at both adjacent monthly snapshots under bounded withdrawals?
+U3,2,testing,scout_b,projects/U3/followup.md,,Test the sharp stress share and omit 2020–21,4/3/4/4,What minimum share of hires must come from vacancies absent at both adjacent monthly snapshots under bounded withdrawals?
 K4,3,testing,prior,projects/K4/protocol.md,,Test synthetic stellar pairs on Kepler apertures,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
 V1,4,reserve,,scouting.md,,Use withheld trees with known dates and injected deletions. Compare single-tree and whole-site robustness to the true offset. Exclude the target and all its other cores.,4/3/4/4,When dating short tree-ring samples can one missing ring make a false year robust to every single-tree deletion?
 L4,5,reserve,,scouting.md,,"Derive directional uncertainty using calm counts and bounded speeds, then censor known low-speed vectors on a frozen hourly panel.",3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?

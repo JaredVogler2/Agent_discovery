@@ -1,0 +1,3 @@
+T 1 feasibility 756 collapsed 182 valid 174 budget checks 315
+T 2 feasibility 63504 collapsed 10192 valid 9676 budget checks 25184
+T 3 feasibility 5334336 collapsed 578984 valid 541296 budget checks 1839669
