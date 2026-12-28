@@ -120,3 +120,4 @@
 - 2026-12-28 15:02 UTC • J1 review → reviewed. Three all-type pairs permit both signs. None reversed between uniform tie rules.
 - 2026-12-28 15:02 UTC • L1 reserve → scouting. Next ranked question assigned to scout_a.
 - K2 curved boundary approximation changed 85 cell weights, with no sign changes.
+- Registered temporal J3 validation on five routes and two pairs after the exploratory 2024 deletion results.

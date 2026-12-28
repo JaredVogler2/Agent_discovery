@@ -1,0 +1,6 @@
+audit {'all_rows': 7079061, 'other_carriers': 1949883, 'invalid_flags': 0, 'diversions': 12672, 'invalid_delay': 0, 'completed': 5049478, 'cancelled': 67028, 'unassigned_band': 0, 'both_flags': 0}
+{'pair': 'AS-UA', 'route': 'SEA-IAD', 'robust': 1, 'cancel_x': 8, 'cancel_y': 31, 'peak_month': 1, 'peak_cancel': 24, 'failed_omissions': '1'}
+{'pair': 'AS-WN', 'route': 'SAN-HNL', 'robust': 1, 'cancel_x': 13, 'cancel_y': 1, 'peak_month': 1, 'peak_cancel': 11, 'failed_omissions': '1 2 3'}
+{'pair': 'AS-WN', 'route': 'SJC-SEA', 'robust': 1, 'cancel_x': 47, 'cancel_y': 1, 'peak_month': 1, 'peak_cancel': 24, 'failed_omissions': '1 9'}
+{'pair': 'DL-UA', 'route': 'SEA-IAD', 'robust': 1, 'cancel_x': 1, 'cancel_y': 31, 'peak_month': 1, 'peak_cancel': 16, 'failed_omissions': '1'}
+{'pair': 'UA-WN', 'route': 'TUS-DEN', 'robust': 1, 'cancel_x': 2, 'cancel_y': 11, 'peak_month': 1, 'peak_cancel': 6, 'failed_omissions': '1 3 4 5 8 10 11'}
