@@ -466,3 +466,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:32 UTC • V2 testing → review. Matched precision carry check passed, primary omitting 2022 failed. One early 2023 upper bound changed.
 - 2026-12-28 18:33 UTC • Z2 testing → testing. Tangent exponent independently checked. Registered determinant comparison after simulation.
 - 2026-12-28 18:33 UTC • U2 testing → testing. Original holdout failed the coverage requirement. Separate earlier result agrees. Registered spacing diagnostic.
+- 2026-12-28 18:33 UTC • Z2 testing → testing. Registered separate modulus exponent after reviewing equal-amplitude tangent examples.
