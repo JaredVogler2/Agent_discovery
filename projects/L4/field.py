@@ -1,5 +1,5 @@
 """Prespecified masking and certification on UTC station-days."""
-import csv,gzip,io
+import calendar,csv,gzip,io
 from collections import defaultdict,Counter
 from math import degrees,radians,cos,sin,atan2
 from support import Projection,scores,oracle
@@ -74,6 +74,8 @@ with gzip.open('inputs/raw.csv.gz','rt') as f:
         data[row['site'],row['stamp'][:10]].append((int(row['degree']),int(row['speed'])))
 sites=sorted({site for site,day in data})
 assert len(sites)==12
+year,={int(day[:4]) for site,day in data}
+num_days=365+calendar.isleap(year)
 cases=[]
 audit=[]
 for k,c in ((8,30),(8,20),(8,40),(16,30),(9,30)):
@@ -85,7 +87,7 @@ for k,c in ((8,30),(8,20),(8,40),(16,30),(9,30)):
         else:
             cases.append(dict(k=k,c=c,site=site,day=day,**r))
             dropped['eligible']+=1
-    dropped['sparse']+=365*len(sites)-len(data)
+    dropped['sparse']+=num_days*len(sites)-len(data)
     audit.append(dict(k=k,c=c,**{t:dropped[t] for t in ('sparse','unchanged','few_retained','zero','eligible')}))
 save('audit.csv',audit)
 save('days.csv.gz',cases)

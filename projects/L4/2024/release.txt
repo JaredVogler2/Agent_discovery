@@ -1,0 +1,83 @@
+negligible 2 days 3319
+site possible full low signed four_0 four_22.5 four_45 four_67.5 eight octant axial radius
+all 820 41 176 94 385 399 388 379 520 493 368 514
+KATL 99 7 30 9 59 61 65 60 78 78 69 56
+KBOS 51 5 13 10 24 23 25 26 35 27 21 37
+KDEN 54 3 11 7 20 21 21 20 27 25 19 36
+KDFW 51 4 14 10 34 32 31 34 43 43 30 31
+KJFK 38 3 7 5 16 17 13 12 19 16 13 22
+KLAX 78 1 9 8 26 26 26 24 35 19 15 61
+KMIA 51 4 14 7 26 28 28 27 32 29 28 32
+KMSP 55 0 14 6 27 29 32 26 39 39 27 31
+KORD 65 7 22 10 36 40 36 36 46 45 40 41
+KPHX 146 3 15 13 48 50 46 47 71 78 40 90
+KSEA 91 3 23 6 51 53 48 48 71 76 52 46
+KSFO 41 1 4 3 18 19 17 19 24 18 14 31
+pairs among count-only possible
+full low 34
+full signed 23
+full four_0 38
+full four_22.5 38
+full four_45 38
+full four_67.5 41
+full eight 41
+full octant 38
+full axial 40
+full radius 40
+low signed 73
+low four_0 176
+low four_22.5 173
+low four_45 173
+low four_67.5 175
+low eight 176
+low octant 169
+low axial 174
+low radius 168
+signed four_0 91
+signed four_22.5 92
+signed four_45 93
+signed four_67.5 91
+signed eight 94
+signed octant 77
+signed axial 85
+signed radius 94
+four_0 four_22.5 343
+four_0 four_45 322
+four_0 four_67.5 336
+four_0 eight 381
+four_0 octant 339
+four_0 axial 316
+four_0 radius 305
+four_22.5 four_45 356
+four_22.5 four_67.5 324
+four_22.5 eight 399
+four_22.5 octant 353
+four_22.5 axial 325
+four_22.5 radius 311
+four_45 four_67.5 329
+four_45 eight 388
+four_45 octant 337
+four_45 axial 314
+four_45 radius 306
+four_67.5 eight 379
+four_67.5 octant 334
+four_67.5 axial 314
+four_67.5 radius 302
+eight octant 434
+eight axial 360
+eight radius 375
+octant axial 343
+octant radius 318
+axial radius 264
+boundary and false exclusions all days
+full 0 0
+low 0 0
+signed 0 0
+four_0 0 0
+four_22.5 0 0
+four_45 0 0
+four_67.5 0 0
+eight 0 0
+octant 0 0
+axial 0 0
+radius 0 0

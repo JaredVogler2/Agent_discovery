@@ -5,6 +5,7 @@ from itertools import combinations
 from support import Projection,scores
 
 EPS=1e-7
+negligible=[]
 def tag_signed(z):
     assert -1-EPS<=z<=1+EPS
     # Preserve exact bin boundaries within floating-point roundoff.
@@ -40,6 +41,11 @@ def score(records,row):
         margins['four_'+str(rot)]=max(sum(30*values[b] for b in bins) for values in
             [scores(theta-rot,4,True) for theta in (beta-135,beta+135)])-offset
     margins['eight']=float(row['cap_oracle_value'])
+    if row['day'].startswith('2024-'):
+        from controls import extra
+        small,added=extra(r,h,d)
+        negligible.append(small)
+        margins.update(added)
     assert all(observed<=x+EPS for x in margins.values())
     return {k:'N' if x< -EPS else 'Y' if x>EPS else 'B' for k,x in margins.items()}
 
@@ -54,7 +60,11 @@ with gzip.open('days.csv.gz','rt') as f:
             site,day=r['site'],r['day']
             verdicts=score(data[site,day],r)
             out.append(dict(site=site,day=day,base=r['cap_base'],turn=r['turn'],**verdicts))
-assert len(out)==3350
+if negligible:
+    assert len(out)==len(negligible)
+    print('negligible',sum(negligible),'days',len(out))
+else:
+    assert len(out)==3350
 with open('release.csv','w') as f:
     w=csv.DictWriter(f,list(out[0]),lineterminator='\n')
     w.writeheader()

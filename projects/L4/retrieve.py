@@ -1,10 +1,13 @@
 """Online optional regeneration of FM-15 hourly input. Python standard library."""
-import sys,csv,gzip,io,hashlib,datetime,time
+import calendar,sys,csv,gzip,io,hashlib,datetime,time
 from pathlib import Path
 from urllib.request import urlopen
 from collections import Counter
 stations=dict(zip('KMIA KATL KDFW KPHX KLAX KSFO KBOS KORD KDEN KMSP KSEA KJFK'.split(),
                   '72202012839 72219013874 72259003927 72278023183 72295023174 72494023234 72509014739 72530094846 72565003017 72658014922 72793024233 74486094789'.split(),strict=True))
+year=int(sys.argv[3]) if len(sys.argv)>3 else 2023
+assert year in (2023,2024)
+hours_total=(365+calendar.isleap(year))*24
 out=Path(sys.argv[1])
 out.mkdir(exist_ok=False)
 cache=Path(sys.argv[2])
@@ -35,7 +38,7 @@ def get(url,path):
 obs=[]
 sources=[]
 for code,key in stations.items():
-    url='https://noaa-global-hourly-pds.s3.amazonaws.com/2023/'+key+'.csv'
+    url=f'https://noaa-global-hourly-pds.s3.amazonaws.com/{year}/'+key+'.csv'
     file=cache/(key+'.csv')
     if not file.exists():
         get(url,file)
@@ -43,7 +46,7 @@ for code,key in stations.items():
     count=Counter()
     hours={}
     for row in csv.DictReader(io.StringIO(data.decode('utf-8-sig'))):
-        assert row['STATION']==key and row['DATE'].startswith('2023-')
+        assert row['STATION']==key and row['DATE'].startswith(f'{year}-')
         count['rows']+=1
         if row['REPORT_TYPE'].strip()!='FM-15':
             count['other']+=1
@@ -66,7 +69,7 @@ for code,key in stations.items():
     metrics={k:count[k] for k in ['rows','other','invalid','qc','duplicate']}
     assert metrics['rows']==len(hours)+sum(list(metrics.values())[1:])
     sources.append(dict(site=code,url=url,sha256=hashlib.sha256(data).hexdigest(),bytes=len(data),**metrics,
-                        kept=len(hours),missing=8760-len(hours)))
+                        kept=len(hours),missing=hours_total-len(hours)))
     print(code,len(hours),flush=True)
 save('manifest.csv',sources)
 save('raw.csv.gz',obs)

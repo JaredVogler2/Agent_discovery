@@ -36,3 +36,11 @@ Given sorted weights and prefix sums, evaluating q costs O(K) time by walking th
 ## Scope
 
 This is a continuous-bearing worst case. Recorded integer bearings, repeated directions, serial dependence, known calm mechanisms or physical speed floors can constrain possible completions further. A strictly negative margin excludes a strict turn even under arbitrary dependence. A positive margin constructs a hypothetical explanation in this model. A zero resultant has no defined direction and is never counted as a strict turn. The empirical check omits degenerate actual vectors and sets aside near-zero computed margins.
+
+## Extra releases and comparisons
+
+For a tag based on the suppressed mode alone, set all a_j to zero in the count conditions and retain the actual R separately. For a known histogram, use its fixed sector slots directly. Equal-width bins on the circle must be rotated together with the normal when applying a change of sector origin.
+
+For the controls based on the suppressed resultant H, write D=n c and (x,y) for its coordinates normalized by D along and transverse to R. The possible set is the unit disk up to closure. For any nonzero point assign each missing wind one nth of H. Zero can be approached. The maximum of the two extra projections at 45° equals D (|y|−x)/√2. With a transverse bin only, set x=−√(1−y²), and try the bin endpoints and ±1/√2 if included. With an axial bin only, set |y|=√(1−x²) and try the endpoints and −1/√2 if included. With a magnitude bin use its upper radius in either outward direction. With a geographic octant apply the sector cosine rule with bound D, enlarged by the registered tiny disk for numerical zeros. These bounds are specialized to the release available in each comparison. Knowing individual speeds would generally shrink the disk.
+
+The reference code snaps scalar bin indices only within 1e−12 of integers. Projection values are checked directly against the observed suppressed vectors with tolerance 1e−7 tenths of m/s. A tag of a different type can exclude different cases even at the same bit count. There is no distribution-free guarantee that one of these summaries dominates every other.

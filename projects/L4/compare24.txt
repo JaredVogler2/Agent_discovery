@@ -1,0 +1,2 @@
+[('days', 3350), ('excluded', 30), ('large turns', 64), ('mode changes', 505), ('possible', 853)]
+[('axial', 368), ('days', 3319), ('full', 41), ('low', 176), ('mode changes', 478), ('octant', 493), ('possible', 820), ('size', 514), ('transverse', 94)]

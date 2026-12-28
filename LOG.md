@@ -406,3 +406,4 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 17:54 UTC • M3 testing → review. Both primary and extension counts agree independently. One turn plus one loss is infeasible at the 1% floor.
 - 2026-12-28 17:55 UTC • N3 testing → testing. Gadsden passed in 2017–19 with 68 pairs. Independent threshold calculation agreed. Freeze before geographic transfer.
+- 2026-12-28 17:56 UTC • L4 testing → review. 2024 independently checked. Full mode excludes exactly 5% of possible turns. Magnitude excluded 514 of 820.
