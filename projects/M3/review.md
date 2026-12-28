@@ -13,3 +13,9 @@ To isolate M as the unique deepest gap, take F_k(E)=log(exp(−2k(E−M))+exp(�
 ## Panel enumeration
 
 The [second enumeration](independent.py) uses the same extracted transition table as the investigator. With exactly two wavelengths per level, alternation is equivalent to exactly one endpoint wavelength falling strictly inside the interval spanned by the middle level. The [output](independent.txt) lists temperatures, optical depth, upper wavelength, flux floor, panel count, protected count and best protected distance, with line IDs at the primary band and cut. Under the main conditions only five of 35 panels satisfy the order condition. Their largest distance is about 0.0211, below 0.10. Extending the band to 4.8 μm with the same floor gives a best distance of 0.2914. This is a synthetic comparison given the excitation model and line constants.
+
+## Order and deletion follow-up
+
+The [independent run count](edge.py) expands the same line table into panels with two or three lines per level and deletes each line in turn. Each restricted endpoint/interior sequence must have at least r+3 runs when r turns are allowed. Indeed, strict separation of the two labels would force two adjacent slopes of opposite signs at every internal point of an alternating subsequence. Conversely if there are at most r+2 runs, the interpolation construction above has at most r turns. The proof is for the stated broad screen model.
+
+At R=1000 with the primary source and a 1% floor, the [simple calculation](edge.txt) without uncertainty padding reproduces the padded selected-line counts 240, 48 and zero, respectively for one turn, two turns and one turn after any deletion. At the 0.1% floor the corresponding counts are 1,241, 185 and two. The strict isolation screen against additional transitions was calculated separately by the investigator.

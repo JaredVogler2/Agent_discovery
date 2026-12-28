@@ -404,3 +404,4 @@
 - 2026-12-28 17:51 UTC • M3 testing → testing. Primary distance cutoff failed. Register post hoc resolving power and missing line search.
 - 2026-12-28 17:53 UTC • N3 testing → testing. Gadsden 2023–25 had no valid precipitation. Preserve failure and register earlier window before outcome inspection.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- 2026-12-28 17:54 UTC • M3 testing → review. Both primary and extension counts agree independently. One turn plus one loss is infeasible at the 1% floor.
