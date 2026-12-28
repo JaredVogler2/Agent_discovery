@@ -110,3 +110,4 @@
 - Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
 - Registered J1 minimum-cost diagnostic on known catalog support before computing costs.
 - 2026-12-28 14:57 UTC • J3 scouting → testing. Registered before inspection of carrier outcomes.
+- 2026-12-28 14:58 UTC • K2 scouting → testing. Registered satellite panel and control years before array inspection.
