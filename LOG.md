@@ -267,3 +267,5 @@
 - 2026-12-28 16:36 UTC • Q1 testing → review. Spread diagnostic reported sensitivity to lab tolerance and asynchrony. Replaced four unfinished outputs in b415949 after generation.
 - 2026-12-28 16:37 UTC • P2 review → reviewed. All three predictions failed. Investigator clean rerun matched. Lead verified 432 primary scores and 246 blend cases.
 - 2026-12-28 16:37 UTC • P3 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 16:37 UTC • P1 review → reviewed. Numerical and polynomial checks passed. Complete replay at 34e1327. Exact instability threshold for synthetic potentials.
+- 2026-12-28 16:37 UTC • P4 reserve → scouting. Next ranked question assigned to scout_b.
