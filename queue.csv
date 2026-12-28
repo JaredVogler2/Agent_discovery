@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-W1,1,scouting,scout_b,projects/W1/assignment.md,,Screen rolling shutter illumination ambiguities,4/3/4/4,Can two exposure times rule out every wrong illumination frequency compatible with row and frame timing in a rolling shutter camera?
+W1,1,testing,scout_b,projects/W1/protocol.md,,Test joint clock and exposure alias bounds,4/3/4/4,Can two exposure times rule out every wrong illumination frequency compatible with row and frame timing in a rolling shutter camera?
 O3,2,testing,prior,projects/O3/protocol.md,,Test shared rounding errors and anonymous heading patterns,3/3/4/4,Can a runway closure leave no heading covering an entire range of uncertain wind vectors?
 Q3,3,scouting,scout_a,projects/Q3/assignment.md,,Screen word order weighting across language families,3/3/4/4,How many language families must change sampling weight to overturn a dominant word order within a region?
 Q4,4,reserve,,scouting.md,,Compare paired synthetic encodings of identical circular orbit parameters under nodal precession. Require a change remaining outside a prespecified drag sensitivity band.,3/3/4/4,Can rounding in mean orbital elements alone change a ground track repeat classification over a month?
