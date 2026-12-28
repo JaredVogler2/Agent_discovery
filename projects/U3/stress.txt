@@ -1,0 +1,23 @@
+T 1 small boxes 27
+T 2 small boxes 729
+T 3 small boxes 15309
+full
+230000 14.27611 5.18614 5.82871
+710000 13.20623 5.57694 6.1696
+leaves >=5 by gain,conservative,sharp 3 2 2
+early
+230000 23.01508 9.75216 11.58947
+710000 25.41411 11.93986 14.45846
+leaves >=5 by gain,conservative,sharp 3 2 2
+shock
+230000 12.35067 4.22883 4.76642
+710000 8.23351 3.6227 3.84875
+leaves >=5 by gain,conservative,sharp 3 0 0
+late
+230000 4.75128 0.81813 0.85538
+710000 3.05645 0.0 0.0
+leaves >=5 by gain,conservative,sharp 0 0 0
+omission
+230000 14.20171 5.44077 6.06581
+710000 14.31807 6.01402 6.71515
+leaves >=5 by gain,conservative,sharp 3 2 2
