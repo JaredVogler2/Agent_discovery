@@ -16,13 +16,16 @@ META = ['Study_Name','Investigators','NOAA_Landing_Page','Dataset_DOI',
 def extract(data):
     rows = [r.split('\t') for r in data.splitlines() if r and r[0] != '#']
     head = rows.pop(0)
+    if head[-1] == '' and all(r[-1] == '' for r in rows):
+        head = head[:-1]
+        rows = [r[:-1] for r in rows]
     assert head[0] == 'age_CE' and all(x.endswith('_raw') for x in head[1:])
     assert all(len(r) == len(head) for r in rows)
     assert len(set(r[0] for r in rows)) == len(rows)
     raw = {int(r[0]): r[1:] for r in rows}
     names = [k[:-4].strip() for k in head[1:]]
     allowed = {r.split('\t')[0][3:-4].strip() for r in data.splitlines()
-               if r.startswith('## ') and '\ttotal ring width,' in r}
+               if r.startswith('## ') and r.split('\t')[1].split(',')[0].strip() == 'total ring width'}
     counts = Counter()
     seen = set()
     keep = {}

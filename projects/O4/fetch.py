@@ -13,7 +13,7 @@ def source(code):
 
 
 def codes(state):
-    return [c for c in Path('collections.txt').read_text().splitlines() if c.startswith(state)]
+    return [c for c in Path('transfer-codes.txt' if state in ('co', 'ut') else 'collections.txt').read_text().splitlines() if c.startswith(state)]
 
 
 def fetch(cache, code):

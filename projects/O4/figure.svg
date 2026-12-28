@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="510" viewBox="0 0 840 510">
+<rect width="840" height="510" fill="#fff"/><g font-family="DejaVu Sans,sans-serif">
+<text x="25" y="31" fill="#1d3144" text-anchor="start" font-size="21">A    One tie rule creates a peak, the other a trough</text>
+<text x="25" y="57" fill="#1d3144" text-anchor="start" font-size="15">Expected covariance relative to the 11- and 13-series average</text>
+<text x="591" y="56" fill="#006955" text-anchor="start" font-size="16">≥ 75%</text>
+<text x="693" y="56" fill="#a34124" text-anchor="start" font-size="16">&gt; 75%</text>
+<text x="153" y="91" fill="#1d3144" text-anchor="middle" font-size="16">Arizona</text>
+<text x="66" y="242.0" fill="#1d3144" text-anchor="end" font-size="14">0.75</text>
+<path d="M83 237.0L223 237.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="66" y="183" fill="#1d3144" text-anchor="end" font-size="14">1.00</text>
+<path d="M83 178L223 178" fill="none" stroke="#9aa8b4" stroke-width="1"/>
+<text x="66" y="124.0" fill="#1d3144" text-anchor="end" font-size="14">1.25</text>
+<path d="M83 119.0L223 119.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="88" y="274" fill="#1d3144" text-anchor="middle" font-size="14">11</text>
+<text x="153" y="274" fill="#1d3144" text-anchor="middle" font-size="14">12</text>
+<text x="218" y="274" fill="#1d3144" text-anchor="middle" font-size="14">13</text>
+<path d="M88 194.31834990653806L153 145.6478973141614" fill="none" stroke="#006955" stroke-width="2"/>
+<path d="M153 145.6478973141614L218 161.681650093462" fill="none" stroke="#006955" stroke-width="2"/>
+<circle cx="153" cy="145.6478973141614" r="5" fill="#006955"/>
+<text x="153" y="136.6478973141614" fill="#006955" text-anchor="middle" font-size="13">1.14</text>
+<path d="M88 194.31834990653806L153 209.3720740016787" fill="none" stroke="#a34124" stroke-width="2"/>
+<path d="M153 209.3720740016787L218 161.681650093462" fill="none" stroke="#a34124" stroke-width="2"/>
+<circle cx="153" cy="209.3720740016787" r="5" fill="#a34124"/>
+<text x="153" y="226.3720740016787" fill="#a34124" text-anchor="middle" font-size="13">0.87</text>
+<circle cx="88" cy="194.31834990653806" r="5" fill="#1d3144"/>
+<circle cx="218" cy="161.681650093462" r="5" fill="#1d3144"/>
+<text x="343" y="91" fill="#1d3144" text-anchor="middle" font-size="16">New Mexico</text>
+<path d="M273 237.0L413 237.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<path d="M273 178L413 178" fill="none" stroke="#9aa8b4" stroke-width="1"/>
+<path d="M273 119.0L413 119.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="278" y="274" fill="#1d3144" text-anchor="middle" font-size="14">11</text>
+<text x="343" y="274" fill="#1d3144" text-anchor="middle" font-size="14">12</text>
+<text x="408" y="274" fill="#1d3144" text-anchor="middle" font-size="14">13</text>
+<path d="M278 197.69412678277666L343 142.2514604206636" fill="none" stroke="#006955" stroke-width="2"/>
+<path d="M343 142.2514604206636L408 158.30587321722336" fill="none" stroke="#006955" stroke-width="2"/>
+<circle cx="343" cy="142.2514604206636" r="5" fill="#006955"/>
+<text x="343" y="133.2514604206636" fill="#006955" text-anchor="middle" font-size="13">1.15</text>
+<path d="M278 197.69412678277666L343 214.66863432995342" fill="none" stroke="#a34124" stroke-width="2"/>
+<path d="M343 214.66863432995342L408 158.30587321722336" fill="none" stroke="#a34124" stroke-width="2"/>
+<circle cx="343" cy="214.66863432995342" r="5" fill="#a34124"/>
+<text x="343" y="231.66863432995342" fill="#a34124" text-anchor="middle" font-size="13">0.84</text>
+<circle cx="278" cy="197.69412678277666" r="5" fill="#1d3144"/>
+<circle cx="408" cy="158.30587321722336" r="5" fill="#1d3144"/>
+<text x="533" y="91" fill="#1d3144" text-anchor="middle" font-size="16">Colorado</text>
+<path d="M463 237.0L603 237.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<path d="M463 178L603 178" fill="none" stroke="#9aa8b4" stroke-width="1"/>
+<path d="M463 119.0L603 119.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="468" y="274" fill="#1d3144" text-anchor="middle" font-size="14">11</text>
+<text x="533" y="274" fill="#1d3144" text-anchor="middle" font-size="14">12</text>
+<text x="598" y="274" fill="#1d3144" text-anchor="middle" font-size="14">13</text>
+<path d="M468 195.399211255127L533 140.85105225785293" fill="none" stroke="#006955" stroke-width="2"/>
+<path d="M533 140.85105225785293L598 160.60078874487303" fill="none" stroke="#006955" stroke-width="2"/>
+<circle cx="533" cy="140.85105225785293" r="5" fill="#006955"/>
+<text x="533" y="131.85105225785293" fill="#006955" text-anchor="middle" font-size="13">1.16</text>
+<path d="M468 195.399211255127L533 211.6238083325233" fill="none" stroke="#a34124" stroke-width="2"/>
+<path d="M533 211.6238083325233L598 160.60078874487303" fill="none" stroke="#a34124" stroke-width="2"/>
+<circle cx="533" cy="211.6238083325233" r="5" fill="#a34124"/>
+<text x="533" y="228.6238083325233" fill="#a34124" text-anchor="middle" font-size="13">0.86</text>
+<circle cx="468" cy="195.399211255127" r="5" fill="#1d3144"/>
+<circle cx="598" cy="160.60078874487303" r="5" fill="#1d3144"/>
+<text x="723" y="91" fill="#1d3144" text-anchor="middle" font-size="16">Utah</text>
+<path d="M653 237.0L793 237.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<path d="M653 178L793 178" fill="none" stroke="#9aa8b4" stroke-width="1"/>
+<path d="M653 119.0L793 119.0" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="658" y="274" fill="#1d3144" text-anchor="middle" font-size="14">11</text>
+<text x="723" y="274" fill="#1d3144" text-anchor="middle" font-size="14">12</text>
+<text x="788" y="274" fill="#1d3144" text-anchor="middle" font-size="14">13</text>
+<path d="M658 207.61940352902897L723 122.24843249957493" fill="none" stroke="#006955" stroke-width="2"/>
+<path d="M723 122.24843249957493L788 148.38059647097103" fill="none" stroke="#006955" stroke-width="2"/>
+<circle cx="723" cy="122.24843249957493" r="5" fill="#006955"/>
+<text x="723" y="113.24843249957493" fill="#006955" text-anchor="middle" font-size="13">1.24</text>
+<path d="M658 207.61940352902897L723 232.84661392149394" fill="none" stroke="#a34124" stroke-width="2"/>
+<path d="M723 232.84661392149394L788 148.38059647097103" fill="none" stroke="#a34124" stroke-width="2"/>
+<circle cx="723" cy="232.84661392149394" r="5" fill="#a34124"/>
+<text x="723" y="249.84661392149394" fill="#a34124" text-anchor="middle" font-size="13">0.77</text>
+<circle cx="658" cy="207.61940352902897" r="5" fill="#1d3144"/>
+<circle cx="788" cy="148.38059647097103" r="5" fill="#1d3144"/>
+<text x="440" y="296" fill="#1d3144" text-anchor="middle" font-size="14">Series per collection</text>
+<path d="M26 315L814 315" fill="none" stroke="#dfe3e6" stroke-width="1"/>
+<text x="25" y="347" fill="#1d3144" text-anchor="start" font-size="21">B    How much change remains after averaging subsets?</text>
+<text x="25" y="373" fill="#1d3144" text-anchor="start" font-size="15">RMS difference from the original 11-series cohort, in covariance units × 1,000</text>
+<text x="25" y="414" fill="#1d3144" text-anchor="start" font-size="16">Colorado</text>
+<path d="M136 400L342.5404583710415 400" fill="none" stroke="#1d3144" stroke-width="10"/>
+<text x="350.5404583710415" y="405" fill="#1d3144" text-anchor="start" font-size="14">0.700   binary</text>
+<path d="M136 421L179.01243790754484 421" fill="none" stroke="#006955" stroke-width="10"/>
+<text x="187.01243790754484" y="426" fill="#006955" text-anchor="start" font-size="14">0.146   averaged</text>
+<text x="25" y="470" fill="#1d3144" text-anchor="start" font-size="16">Utah</text>
+<path d="M136 456L601.4111614392293 456" fill="none" stroke="#1d3144" stroke-width="10"/>
+<text x="609.4111614392293" y="461" fill="#1d3144" text-anchor="start" font-size="14">1.578   binary</text>
+<path d="M136 477L210.5135644267329 477" fill="none" stroke="#006955" stroke-width="10"/>
+<text x="218.5135644267329" y="482" fill="#006955" text-anchor="start" font-size="14">0.253   averaged</text>
+</g></svg>

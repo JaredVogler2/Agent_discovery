@@ -124,7 +124,7 @@ def main(state):
             for m in DEPTH:
                 x = np.delete(matrix(flags, m), np.s_[start:start+10], axis=1)
                 out.writerow(['omit-'+str(1900+start), len(data), m, *measures(x)])
-    simulate(flags, exact, 4701 if state == 'az' else 4702)
+    simulate(flags, exact, {'az': 4701, 'nm': 4702, 'co': 4703, 'ut': 4704}[state])
 
 
 if __name__ == '__main__':
