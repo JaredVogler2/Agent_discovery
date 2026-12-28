@@ -107,3 +107,4 @@
 - 2026-12-28 14:56 UTC • J1 testing → review. prior assigned the catalog and protocol.
 - 2026-12-28 14:56 UTC • G1a review → reviewed. Clean checkout c3da684 reproduced upstream aggregation, tests, original and expanded visits. All robust reversals concern one year pair.
 - 2026-12-28 14:56 UTC • K2 reserve → scouting. Next ranked question assigned to scout_b.
+- Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
