@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="348" viewBox="0 0 880 348">
+<rect width="880" height="348" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1e3445">
+<text x="24" y="29" text-anchor="start" font-size="19">Apparent diffusivity ratio</text>
+<text x="24" y="52" text-anchor="start" font-size="14">Short lag divided by long lag under H = 0.5</text>
+<path d="M 62 252 L 391 252" stroke="#dce3e8" stroke-width="1"/>
+<text x="54" y="257" text-anchor="end" font-size="13">1</text>
+<path d="M 62 212 L 391 212" stroke="#dce3e8" stroke-width="1"/>
+<text x="54" y="217" text-anchor="end" font-size="13">1.25</text>
+<path d="M 62 172 L 391 172" stroke="#dce3e8" stroke-width="1"/>
+<text x="54" y="177" text-anchor="end" font-size="13">1.5</text>
+<path d="M 62 132 L 391 132" stroke="#dce3e8" stroke-width="1"/>
+<text x="54" y="137" text-anchor="end" font-size="13">1.75</text>
+<path d="M 62 92 L 391 92" stroke="#dce3e8" stroke-width="1"/>
+<text x="54" y="97" text-anchor="end" font-size="13">2</text>
+<path d="M 96 252 L 96 92.00000000000011" stroke="#126965" stroke-width="4"/>
+<circle cx="96" cy="92.00000000000011" r="4" fill="#126965"/>
+<text x="96" y="276" text-anchor="middle" font-size="13">0.0625</text>
+<path d="M 182 252 L 182 105.06456751323114" stroke="#126965" stroke-width="4"/>
+<circle cx="182" cy="105.06456751323114" r="4" fill="#126965"/>
+<text x="182" y="276" text-anchor="middle" font-size="13">0.25</text>
+<path d="M 268 252 L 268 232.80000004163531" stroke="#126965" stroke-width="4"/>
+<circle cx="268" cy="232.80000004163531" r="4" fill="#126965"/>
+<text x="268" y="276" text-anchor="middle" font-size="13">1</text>
+<path d="M 354 252 L 354 250.75324675324669" stroke="#126965" stroke-width="4"/>
+<circle cx="354" cy="250.75324675324669" r="4" fill="#126965"/>
+<text x="354" y="276" text-anchor="middle" font-size="13">4</text>
+<text x="225" y="302" text-anchor="middle" font-size="14">Short-lag SD (pixels)</text>
+<text x="463" y="29" text-anchor="start" font-size="19">Paired zero-displacement contrast F</text>
+<text x="463" y="52" text-anchor="start" font-size="14">Simulation with simultaneous 99% intervals</text>
+<path d="M 511 232.0 L 852 232.0" stroke="#dce3e8" stroke-width="1"/>
+<text x="504" y="237.0" text-anchor="end" font-size="13">-0.1</text>
+<path d="M 511 168 L 852 168" stroke="#8396a5" stroke-width="1"/>
+<text x="504" y="173" text-anchor="end" font-size="13">0</text>
+<path d="M 511 104.0 L 852 104.0" stroke="#dce3e8" stroke-width="1"/>
+<text x="504" y="109.0" text-anchor="end" font-size="13">0.1</text>
+<path d="M 557 211.09776601578994 L 557 200.31983398421005" stroke="#126965" stroke-width="2"/>
+<path d="M 552 200.31983398421005 L 562 200.31983398421005" stroke="#126965" stroke-width="1.5"/>
+<path d="M 552 211.09776601578994 L 562 211.09776601578994" stroke="#126965" stroke-width="1.5"/>
+<circle cx="557" cy="205.7088" r="4" fill="#126965"/>
+<text x="567" y="276" text-anchor="middle" font-size="13">0.25</text>
+<path d="M 670 172.63376601578994 L 670 161.85583398421005" stroke="#126965" stroke-width="2"/>
+<path d="M 665 161.85583398421005 L 675 161.85583398421005" stroke="#126965" stroke-width="1.5"/>
+<path d="M 665 172.63376601578994 L 675 172.63376601578994" stroke="#126965" stroke-width="1.5"/>
+<circle cx="670" cy="167.2448" r="4" fill="#126965"/>
+<text x="680" y="276" text-anchor="middle" font-size="13">0.5</text>
+<path d="M 783 121.01296601578994 L 783 110.23503398421006" stroke="#126965" stroke-width="2"/>
+<path d="M 778 110.23503398421006 L 788 110.23503398421006" stroke="#126965" stroke-width="1.5"/>
+<path d="M 778 121.01296601578994 L 788 121.01296601578994" stroke="#126965" stroke-width="1.5"/>
+<circle cx="783" cy="115.624" r="4" fill="#126965"/>
+<text x="793" y="276" text-anchor="middle" font-size="13">0.75</text>
+<path d="M 577 249.08976601578993 L 577 238.31183398421007" stroke="#a44525" stroke-width="2"/>
+<path d="M 572 238.31183398421007 L 582 238.31183398421007" stroke="#a44525" stroke-width="1.5"/>
+<path d="M 572 249.08976601578993 L 582 249.08976601578993" stroke="#a44525" stroke-width="1.5"/>
+<circle cx="577" cy="243.70080000000002" r="4" fill="#a44525"/>
+<path d="M 690 173.87696601578995 L 690 163.09903398421005" stroke="#a44525" stroke-width="2"/>
+<path d="M 685 163.09903398421005 L 695 163.09903398421005" stroke="#a44525" stroke-width="1.5"/>
+<path d="M 685 173.87696601578995 L 695 173.87696601578995" stroke="#a44525" stroke-width="1.5"/>
+<circle cx="690" cy="168.488" r="4" fill="#a44525"/>
+<path d="M 803 109.96976601578994 L 803 99.19183398421006" stroke="#a44525" stroke-width="2"/>
+<path d="M 798 99.19183398421006 L 808 99.19183398421006" stroke="#a44525" stroke-width="1.5"/>
+<path d="M 798 109.96976601578994 L 808 109.96976601578994" stroke="#a44525" stroke-width="1.5"/>
+<circle cx="803" cy="104.5808" r="4" fill="#a44525"/>
+<text x="680" y="302" text-anchor="middle" font-size="14">Hurst exponent H</text>
+<circle cx="548" cy="325" r="4" fill="#126965"/>
+<text x="559" y="330" text-anchor="start" font-size="13">SD 0.25</text>
+<circle cx="698" cy="325" r="4" fill="#a44525"/>
+<text x="709" y="330" text-anchor="start" font-size="13">SD 1</text>
+</g></svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="520" viewBox="0 0 850 520">
+<rect width="850" height="520" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="24" y="34" font-size="23" fill="#18304a">Two lost visits can favor different worst cases</text>
+<text x="24" y="62" font-size="14" fill="#18304a">Half-year separations. Filled dots are retained observations and crosses are losses.</text>
+<text x="24" y="101" font-size="17" fill="#18304a">3 years, worst split 1 + 1</text>
+<text x="24" y="140" font-size="14" fill="#18304a">Early</text>
+<circle cx="108" cy="135" r="6" fill="#057268"/>
+<circle cx="155" cy="135" r="6" fill="#057268"/>
+<path d="M196,129 L208,141" stroke="#ae4622" stroke-width="3"/>
+<path d="M196,141 L208,129" stroke="#ae4622" stroke-width="3"/>
+<text x="24" y="174" font-size="14" fill="#18304a">Late</text>
+<path d="M125,163 L137,175" stroke="#ae4622" stroke-width="3"/>
+<path d="M125,175 L137,163" stroke="#ae4622" stroke-width="3"/>
+<circle cx="178" cy="169" r="6" fill="#057268"/>
+<circle cx="225" cy="169" r="6" fill="#057268"/>
+<text x="24" y="205" font-size="13" fill="#18304a">Minimum information per squared contrast = 4/13</text>
+<text x="439" y="101" font-size="17" fill="#18304a">6 years, worst split 2 + 0</text>
+<text x="439" y="140" font-size="14" fill="#18304a">Early</text>
+<circle cx="523" cy="135" r="6" fill="#057268"/>
+<circle cx="570" cy="135" r="6" fill="#057268"/>
+<circle cx="617" cy="135" r="6" fill="#057268"/>
+<circle cx="664" cy="135" r="6" fill="#057268"/>
+<path d="M705,129 L717,141" stroke="#ae4622" stroke-width="3"/>
+<path d="M705,141 L717,129" stroke="#ae4622" stroke-width="3"/>
+<path d="M752,129 L764,141" stroke="#ae4622" stroke-width="3"/>
+<path d="M752,141 L764,129" stroke="#ae4622" stroke-width="3"/>
+<text x="439" y="174" font-size="14" fill="#18304a">Late</text>
+<circle cx="546" cy="169" r="6" fill="#057268"/>
+<circle cx="593" cy="169" r="6" fill="#057268"/>
+<circle cx="640" cy="169" r="6" fill="#057268"/>
+<circle cx="687" cy="169" r="6" fill="#057268"/>
+<circle cx="734" cy="169" r="6" fill="#057268"/>
+<circle cx="781" cy="169" r="6" fill="#057268"/>
+<text x="439" y="205" font-size="13" fill="#18304a">Minimum information per squared contrast = 60/31</text>
+<path d="M24,228 L824,228" stroke="#ced8df" stroke-width="1"/>
+<text x="24" y="260" font-size="18" fill="#18304a">Gain from changing the separation, with one visit lost</text>
+<text x="24" y="284" font-size="14" fill="#18304a">Worst-case information gain over a half-year separation, circular orbit (%)</text>
+<path d="M60,455 L808,455" stroke="#c5cdd3" stroke-width="1"/>
+<text x="35" y="460" font-size="14" fill="#18304a">0</text>
+<path d="M60,413 L808,413" stroke="#c5cdd3" stroke-width="1"/>
+<text x="35" y="418" font-size="14" fill="#18304a">1</text>
+<path d="M60,371 L808,371" stroke="#c5cdd3" stroke-width="1"/>
+<text x="35" y="376" font-size="14" fill="#18304a">2</text>
+<path d="M60,329 L808,329" stroke="#c5cdd3" stroke-width="1"/>
+<text x="35" y="334" font-size="14" fill="#18304a">3</text>
+<rect x="72" y="313.53755977203366" width="39" height="141.46244022796637" fill="#057268"/>
+<text x="81" y="476" font-size="14" fill="#18304a">2</text>
+<rect x="140" y="410.6397780060076" width="39" height="44.36022199399243" fill="#057268"/>
+<text x="149" y="476" font-size="14" fill="#18304a">3</text>
+<rect x="208" y="438.7417515073777" width="39" height="16.258248492622272" fill="#057268"/>
+<text x="217" y="476" font-size="14" fill="#18304a">4</text>
+<rect x="276" y="447.9949738595019" width="39" height="7.005026140498094" fill="#057268"/>
+<text x="285" y="476" font-size="14" fill="#18304a">5</text>
+<rect x="344" y="451.57183443472894" width="39" height="3.428165565271035" fill="#057268"/>
+<text x="353" y="476" font-size="14" fill="#18304a">6</text>
+<rect x="412" y="453.14131392682157" width="39" height="1.8586860731784505" fill="#057268"/>
+<text x="421" y="476" font-size="14" fill="#18304a">7</text>
+<rect x="480" y="453.9553199466342" width="39" height="1.0446800533657985" fill="#057268"/>
+<text x="489" y="476" font-size="14" fill="#18304a">8</text>
+<rect x="548" y="454.3264112728268" width="39" height="0.6735887271731578" fill="#057268"/>
+<text x="557" y="476" font-size="14" fill="#18304a">9</text>
+<rect x="616" y="454.5916317515088" width="39" height="0.4083682484911755" fill="#057268"/>
+<text x="625" y="476" font-size="14" fill="#18304a">10</text>
+<rect x="684" y="454.77316098266266" width="39" height="0.22683901733735468" fill="#057268"/>
+<text x="693" y="476" font-size="14" fill="#18304a">11</text>
+<rect x="752" y="454.82271480316365" width="39" height="0.17728519683637423" fill="#057268"/>
+<text x="761" y="476" font-size="14" fill="#18304a">12</text>
+<text x="385" y="505" font-size="14" fill="#18304a">Years</text>
+</g></svg>

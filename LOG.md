@@ -59,3 +59,5 @@
 - J2 lead registered a separate full-grid partial identification analysis after failed day coverage. No change to the registered primary conclusion.
 - 2026-12-28 14:34 UTC • J2 testing → testing. Registered 2025 matched-hour validation before retrieval. Annual completion check allows both signs for all nine original pairs.
 - 2026-12-28 14:34 UTC • G2R1 testing → review. Archived exact surviving-visit cases and orbital sensitivity.
+- 2026-12-28 14:36 UTC • J2 testing → drafting. One of three 2025 pairs qualified. The prespecified two-pair minimum failed.
+- 2026-12-28 14:36 UTC • G2R1 review → drafting. Review checked all surviving sets. Lead reran exact and seasonal studies at e5b213c.
