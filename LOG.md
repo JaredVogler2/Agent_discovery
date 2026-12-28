@@ -186,3 +186,4 @@
 - Matched all 733 N2 window and scenario bounds to exact feasible solutions and lower certificates. Registered post-result flow tolerance analysis retaining the 2010 control separately.
 - 2026-12-28 15:47 UTC • N1 scouting → testing. Precommitted simulation, anisotropy controls and exact envelope predictions.
 - 2026-12-28 15:49 UTC • N1 testing → review. Independent regeneration matched 336000 synthetic arrival values. Detection, excess and run totals agreed in all 75 settings.
+- Registered N1 anisotropy extension on new seed. All 28 archived suites passed concurrent offline replay at 53fb7be with no tracked changes.
