@@ -282,3 +282,4 @@
 - 2026-12-28 16:45 UTC • Q2 review → testing. Registered after verifying primary ordering, before crossover and finite-length tests.
 - 2026-12-28 16:45 UTC • P4 testing → review. Held-out reconstruction agreed on every registered schedule and small enumeration extrema.
 - 2026-12-28 16:46 UTC • P4 review → testing. Registered two schedules and leading constant before computing their contrasts.
+- 2026-12-28 16:46 UTC • Q2 testing → review. 20 km source failed ordering reversal while 40 and 80 km retained it. Independent primary estimates agree.
