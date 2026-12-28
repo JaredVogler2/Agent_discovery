@@ -80,6 +80,18 @@ In [the Papunesia word-order sample](projects/Q3/draft.md), subject–object–v
 
 The difference depends on singling out particular families. No permitted rule based only on sampled family size overturned the leader in any of the five regions where the two endpoints agreed, even after one genus-preserving family split or one family merger. These are [sample sensitivity calculations](projects/Q3/review.md), with no implied preferred taxonomy or weighting of speakers.
 
+## 11. How much do shared creases change an origami repair?
+
+Four vertices can each fold flat and still disagree on the motion of their common edges. In [a quadrilateral loop with fixed folding modes](projects/X1/manuscript.md), a correction chosen independently at each vertex always underestimates the smallest maximum change in crease direction for an incompatible regular loop. **Twice the independent correction always suffices**, even with the central face fixed. The factor two is attained, and other examples approach one.
+
+The [numerical check](projects/X1/arithmetic.md) bounded 424 of 427 selected mixed examples within 1% of the independent correction. The original comparison with a factor of 1.5 left one unresolved. A [separate follow-up](projects/X1/review.md) put it below 1.5, giving 375 above and 52 below. The theorem assumes an ideal hinged patch in the specified angle range. It does not address material thickness or collisions between faces.
+
+## 12. How far apart can two gravity measurements lie within a single drop?
+
+For the [specified vibration rejection rule](projects/Y3/draft.md), each measurement must use at least one full vibration period of center times. The maximum effective distance between measurements is known exactly from one to one and a half periods. At one and a half periods in the simulated drop, the maximum was 14.96 cm.
+
+**The cost of separation.** The weights reaching that maximum amplify position noise. Retaining the minimum noise of a direct gradient fit under the same vibration constraint allowed only 7.43 cm. A [second calculation](projects/Y3/review.md) bounded this optimum from both sides. Even the constrained direct fit had over fifteen times the noise of the unconstrained fit. The calculation assumes independent position errors. Whether the vibration reduction justifies that penalty on an instrument remains open.
+
 ## Further candidates
 
 - [Monthly hiring](projects/U3/draft.md) shows why a vacancy seen at one snapshot cannot explain two separate hires in overlapping comparisons. In three industries the lower bound rose by at least five percentage points over 2016–25. None crossed that threshold in 2021–25. The assumed cap on unmatched hires matters.

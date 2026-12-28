@@ -155,3 +155,11 @@ The questions remain open. The calculations, tests and draft text were produced 
 - [Word-order sensitivity](projects/Q3/review.md). Is there an externally justified sampling rule or an independent regional sample to test the targeted reweighting example?
 
 The experimental design, proof, code and manuscripts are AI work. Jared requested the research program. No additional scientific contribution, ownership determination or submission decision has been recorded.
+
+## Physical measurement questions • 2026-12-28 UTC
+
+- [Quadrilateral folding](projects/X1/manuscript.md). Does a target application fix the central face and edge lengths, or permit free adjustment? Is the relevant tolerance a maximum angular change?
+- [Gravity contrast](projects/Y3/draft.md). Are vibration spectra and position noise covariance available from a real drop instrument?
+- [Fireball reports](projects/S2/draft.md). Are independent speed estimates available at the same point on the trajectory, with documented processing and uncertainty?
+
+These are possible directions for validation. No outreach or spending is authorized. AI generated the research, evaluations and drafts. No new human research contribution has been recorded.
