@@ -49,3 +49,7 @@ P4 figure generation requires Matplotlib 3.10.8. Set MPLCONFIGDIR to a writable 
 R3 uses GSW 3.6.20 and seawater 3.3.5. If installed in a separate environment or local dependency folder, expose these packages to the replay interpreter, alongside the M4 solver dependencies for a full run.
 
 For the recent K3 and T2 studies, use OPENBLAS_NUM_THREADS=1 when running tools/replay.py. Provide writable XDG_CACHE_HOME and MPLCONFIGDIR directories for plotting. The T2 moment diagnostic and full coverage upper bounds run from the archived extracted Sentinel windows. See [T2 reproduction](projects/T2/README.md) for the source rebuild.
+
+For W1, X1 and Y3, keep OPENBLAS_NUM_THREADS=1 and the writable plotting cache settings above. Use the individual study instructions for exact package versions. X1 includes the separate integer endpoint check and targeted threshold follow-up. Y3 includes the interval basis check.
+
+S2's offline suite uses the JPL extract and plots the archived aggregate results. For the paired European Fireball Network calculations run `python3 tools/efn_replay.py`. This retrieves the two VizieR extracts in a temporary folder, verifies the normalized hashes and checks the two derived tables and four reports in a clean Git export. An optional argument specifies an existing directory containing normalized efn.csv and terminal.csv for an offline check. Keep those two source files outside the repository.
