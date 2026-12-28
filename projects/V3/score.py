@@ -77,3 +77,18 @@ def assess(p,t,rows,s,q,ref):
         f=1 if name=='no_slack' else (.95 if name=='fuel5' else .98)
         row[name]=(f*H/d-1) if d else ''
     return row
+
+if __name__=='__main__':
+    panel=[assess(*c) for c in cases()]
+    write('bounds',' '.join(panel[0]),[list(r.values()) for r in panel])
+    eligible=[r for r in panel if r['screen']=='qualified']
+    print('screens',Counter(r['screen'] for r in panel))
+    print('coverage',Counter(r['plant'] for r in eligible))
+    print('meets minimum',len(eligible)>=36 and len({r['plant'] for r in eligible})>=2)
+    print('crude alarms',sum(r['crude'] for r in eligible))
+    for k in list(panel[0])[list(panel[0]).index('primary'):]:
+        scored=[r for r in eligible if r[k]!='']
+        flags={(r['plant'],int(r['ym'][:4])*12+int(r['ym'][4:])) for r in scored if r[k]>1e-8}
+        pairs=sorted((p,m) for p,m in flags if (p,m-1) in flags)
+        print(k,'supported',len(scored),'crossings',len(flags),'adjacent pairs',len(pairs),
+              'max margin',max((r[k] for r in scored),default=None))

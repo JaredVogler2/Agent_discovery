@@ -1,0 +1,14 @@
+screens Counter({'qualified': 85, 'fuel': 42, 'short net_gross fuel': 7, 'no_output short no_net': 4, 'short net_gross': 3, 'short fuel': 2, 'net_gross': 1})
+coverage Counter({'3944': 27, '3954': 23, '6004': 19, '3943': 16})
+meets minimum True
+crude alarms 17
+primary supported 85 crossings 0 adjacent pairs 0 max margin -0.06578758280719743
+calendar supported 85 crossings 0 adjacent pairs 0 max margin -0.07887011091197593
+totals supported 85 crossings 0 adjacent pairs 0 max margin -0.41689730346131004
+actual supported 85 crossings 0 adjacent pairs 0 max margin -0.055314467723415306
+no_slack supported 85 crossings 0 adjacent pairs 0 max margin -0.03909434622357655
+no_start supported 85 crossings 0 adjacent pairs 0 max margin -0.052572257643273446
+double supported 85 crossings 0 adjacent pairs 0 max margin -0.06935676868069807
+maximum supported 85 crossings 0 adjacent pairs 0 max margin -0.21526676014708224
+fuel5 supported 85 crossings 0 adjacent pairs 0 max margin -0.09438592210901797
+raw_mw supported 85 crossings 0 adjacent pairs 0 max margin -0.0658285707540005
