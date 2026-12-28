@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[Q3 · Word order](projects/Q3/draft.md)|Reweighting one family reversed the Papunesia sample leader. No allowed size-only rule did so even after one family split or merger.|[Replay](projects/Q3/README.md) · [Review](projects/Q3/review.md)|
 |[O3 · Angular coverage](projects/O3/manuscript.md)|Averaging rounding errors cut squared error by 58.6% for 185 synthetic contact cases. Infinitesimal tie resolution did slightly better.|[Replay](projects/O3/README.md) · [Review](projects/O3/review.md)|
 |[N3 · Temperature disagreement](projects/N3/draft.md)|The blinded rain test located 97 of 98 synthetic 0.30 °C shifts and flagged two common shifts. At 0.15 °C post-only scoring did better.|[Reproduction](projects/N3/README.md) · [Review](projects/N3/review.md)|
 |[M3 · Thermal mixtures](projects/M3/manuscript.md)|Wavelength order preserves model separation under specified extinction differences. The primary 2.8 μm window failed the practical separation test.|[Reproduction](projects/M3/README.md) · [Review](projects/M3/review.md)|

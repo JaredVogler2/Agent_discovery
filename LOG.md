@@ -428,3 +428,5 @@
 - 2026-12-28 18:06 UTC • W1 testing → review. Off-grid certificate retained truth in the tested simulations. Independent rounded loss count matched.
 - 2026-12-28 18:06 UTC • Q3 testing → review. No one-family split reversed the size-only result. Three groups can remove the targeted reversal.
 - W1 registered a lead comparison of shorter exposures against the joint clock method before generating fresh phases.
+- 2026-12-28 18:08 UTC • Q3 review → reviewed. Independent optimization and clean replay passed. Size-only weighting failed to reverse common leaders even after one split.
+- 2026-12-28 18:08 UTC • Q4 reserve → scouting. Next ranked question assigned to scout_a.
