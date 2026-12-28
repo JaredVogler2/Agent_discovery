@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 425" width="840" height="425">
+<rect width="840" height="425" fill="white"/><g font-family="DejaVu Sans,sans-serif" fill="#152849">
+<text x="30" y="32" font-size="21">The highest peak and deepest trough require different traces</text>
+<text x="30" y="57" font-size="14">Same signed bin energies (−1, +1, +1) and zero final drift. Internal energy changes by +2 or −3.</text>
+<path d="M67,325 L769,325" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="330" font-size="14">-6</text>
+<path d="M67,300 L769,300" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="305" font-size="14">-5</text>
+<path d="M67,275 L769,275" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="280" font-size="14">-4</text>
+<path d="M67,250 L769,250" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="255" font-size="14">-3</text>
+<path d="M67,225 L769,225" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="230" font-size="14">-2</text>
+<path d="M67,200 L769,200" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="205" font-size="14">-1</text>
+<path d="M67,175 L769,175" stroke="#778799" stroke-width="1"/>
+<text x="39" y="180" font-size="14">0</text>
+<path d="M67,150 L769,150" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="155" font-size="14">1</text>
+<path d="M67,125 L769,125" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="130" font-size="14">2</text>
+<path d="M67,100 L769,100" stroke="#dce2ea" stroke-width="1"/>
+<text x="39" y="105" font-size="14">3</text>
+<path d="M67,92 L67,333" stroke="#708096" stroke-width="1"/>
+<text x="62" y="351" font-size="14">0</text>
+<text x="140" y="351" font-size="14">1</text>
+<text x="218" y="351" font-size="14">2</text>
+<path d="M301,92 L301,333" stroke="#708096" stroke-width="1"/>
+<text x="296" y="351" font-size="14">3</text>
+<text x="374" y="351" font-size="14">4</text>
+<text x="452" y="351" font-size="14">5</text>
+<path d="M535,92 L535,333" stroke="#708096" stroke-width="1"/>
+<text x="530" y="351" font-size="14">6</text>
+<text x="608" y="351" font-size="14">7</text>
+<text x="686" y="351" font-size="14">8</text>
+<path d="M769,92 L769,333" stroke="#708096" stroke-width="1"/>
+<text x="764" y="351" font-size="14">9</text>
+<text x="389" y="374" font-size="14">Time (ticks)</text>
+<path d="M67,175 L145,250" stroke="#b3411e" stroke-width="3"/>
+<path d="M145,250 L223,250" stroke="#b3411e" stroke-width="3"/>
+<path d="M223,250 L301,250" stroke="#b3411e" stroke-width="3"/>
+<path d="M301,250 L379,250" stroke="#b3411e" stroke-width="3"/>
+<path d="M379,250 L457,250" stroke="#b3411e" stroke-width="3"/>
+<path d="M457,250 L535,200" stroke="#b3411e" stroke-width="3"/>
+<path d="M535,200 L613,150" stroke="#b3411e" stroke-width="3"/>
+<path d="M613,150 L691,100" stroke="#b3411e" stroke-width="3"/>
+<path d="M691,100 L769,175" stroke="#b3411e" stroke-width="3"/>
+<path d="M75,399 L110,399" stroke="#b3411e" stroke-width="4"/>
+<text x="121" y="404" font-size="14">Peak +3</text>
+<path d="M67,175 L145,250" stroke="#00706b" stroke-width="3"/>
+<path d="M145,250 L223,325" stroke="#00706b" stroke-width="3"/>
+<path d="M223,325 L301,275" stroke="#00706b" stroke-width="3"/>
+<path d="M301,275 L379,275" stroke="#00706b" stroke-width="3"/>
+<path d="M379,275 L457,275" stroke="#00706b" stroke-width="3"/>
+<path d="M457,275 L535,225" stroke="#00706b" stroke-width="3"/>
+<path d="M535,225 L613,225" stroke="#00706b" stroke-width="3"/>
+<path d="M613,225 L691,225" stroke="#00706b" stroke-width="3"/>
+<path d="M691,225 L769,175" stroke="#00706b" stroke-width="3"/>
+<path d="M255,399 L290,399" stroke="#00706b" stroke-width="4"/>
+<text x="301" y="404" font-size="14">Trough −6</text>
+<text x="442" y="404" font-size="14">Common initial charge requires capacity 9.</text>
+<text x="67" y="82" font-size="14">Cumulative change in stored energy</text>
+</g></svg>

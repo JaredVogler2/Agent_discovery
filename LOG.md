@@ -45,3 +45,6 @@
 - 2026-12-28 14:28 UTC • H2 testing → drafting. Fast solver matches both grids and 135 fractional controls. Clean replication pending.
 - 2026-12-28 14:29 UTC • C1 drafting → reviewed. C1 proof and all three checks integrated.
 - 2026-12-28 14:29 UTC • H4 reserve → scouting. Assigned the next ranked physical measurement study.
+- 2026-12-28 14:29 UTC • J2 scouting → testing. Registered four coastal gauges, coverage controls and phase predictions.
+- 2026-12-28 14:29 UTC • H2 drafting → reviewed. Reproduced fast solver at 3a3bafb. Manuscript and proof archived.
+- 2026-12-28 14:29 UTC • G1b reserve → scouting. Assigned next ranked network question.

@@ -78,3 +78,4 @@ assert not obs
 print('disjoint',disjoint)
 print('fractional',fractional)
 assert fractional is not None
+assert disjoint is not None
