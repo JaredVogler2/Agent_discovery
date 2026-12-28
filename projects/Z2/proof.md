@@ -86,3 +86,21 @@ For measured coefficients U,V and ratio r=U/V, the first-term ratio differs by a
 \]
 
 Indeed the true ratio error multiplies a denominator bounded by 1+ρ, and the phase errors multiply qb and rd. For invertible A and θ̂=A⁻¹r the component errors are at most E=|A⁻¹|v with entrywise absolute values. Wheel disk centers are θ̂₂/θ̂₁ and θ̂₃, radii (E₂+ρE₁)/|θ̂₁| and E₃ by substituting θ₂=b θ₁. A threshold label is issued only if its disk cannot cross the threshold. These are mathematical enclosures under the declared model. Floating computation is checked against truth with tolerance, without directed rounding. This is a sufficient rule and can abstain unnecessarily.
+
+## Registered follow-up on amplitudes
+
+Under preserved order and a=a_*, let G=max(|b−c|,|b'−c'|). The product bound gives amplitude changes ≤Cε/G when G>0. At G=0 uniqueness at the tangent point settles both amplitudes. For the first amplitude,
+
+\[
+ 0\le ρ-|b|\le ρ+\Re b\le |b-c|.
+\]
+
+For the second, the identity
+
+\[
+ ρ^2-|d|^2=\frac{(1-a^2ρ^2)(R^2-|c+h|^2)}{|1+ac|^2}
+\]
+
+bounds the left side by a fixed multiple of |b−c| since R²−|c+h|²≤2R(p−Re c) with p=−ρ. Divide by ρ+|d|≥ρ. The same holds for the primed pair. Each modulus change is therefore O(min(G,ε/G)), hence O(√ε). If an amplitude threshold τ<ρ is crossed, at least one cap deficit is ≥ρ−τ, so G is bounded below by a fixed multiple of ρ−τ. In that case the crossed amplitude difference is O(ε/(ρ−τ)). This bound does not guarantee a correct label arbitrarily close to τ.
+
+Sharpness follows by setting k=1, b=p+mt and c=p−(3−m)t for m=1,2. Both lie inside their disks for sufficiently small positive t. Each reduced ratio is 1+3tz/(1+cz), so their difference is of order t². The first amplitude difference equals t. The inverse transformation has a nonzero real derivative at p and d tends to +ρ, giving a second amplitude difference of order t. At ρ=.5, the [high precision check](magnitude.txt) passes all 14 admissibility checks and gives final ratios 2.000000, 2.000031 and 3.999982. Thus 1/2 is sharp globally, even though fixed interior threshold comparisons have a stronger margin.
