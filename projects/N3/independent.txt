@@ -1,0 +1,13 @@
+dry change False True 98
+dry change True True 98
+dry post False False 3
+dry post False True 95
+dry post True True 98
+rain change False False 2
+rain change False True 96
+rain change True False 1
+rain change True True 97
+rain post False False 5
+rain post False True 93
+rain post True False 2
+rain post True True 96
