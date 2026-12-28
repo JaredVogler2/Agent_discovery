@@ -1,0 +1,20 @@
+# H8 • When does a subpixel shift stop resolving two particles?
+
+28 December 2026. Theory and synthetic imaging, no measurements. Search before numerical tests. A before/after shift counterexample alone would be weak. The intended advance is a quantitative orientation-dependent limit and transition window for false mergers. A merger means one connected component instead of two. It does not imply contact or failure of other segmentation procedures.
+
+## Geometry and theoretical prediction
+
+Identical opaque disks radius R pixels, centers ±(R+g/2)n, unit vector n. Unblurred pixels integrate the union over a unit square. Retain at least half coverage. Use four or eight neighbors. Assume R≥2 and gap g≥1/√2. Translate the grid uniformly, keeping the true gap fixed. Let h be maximum projection of a neighbor step onto n. Predict no mergers for g≥h. Below h predict all phases merge for sufficiently large R at fixed irrational slope. At primitive rational normal k/K (integer k, K its length), expect limiting merger probability min(1,K(h−g)). For a perturbation of its angle by τ/√R, use h at the original direction, w=h−g>0. Predict
+
+    P = min(1,K(w+τ²))              if |τ|≤√w
+        min(1,2K|τ|√w)             otherwise.
+
+The proposed mechanism is a lattice of projected edge midpoints with strips separated by 1/K. Near contact, the admissible strip in the tangent coordinate scaled by √R has parabolic boundaries. The rival extrapolation uses only P at τ=0 regardless of tilt. Need prove both necessity and sufficiency, including possible mixed-pixel or disconnected-mask failures. Report threshold ties explicitly. The result concerns fixed gap in pixel units, not fixed physical gap under arbitrary magnification.
+
+## Fixed numerical challenges
+
+1. Primary finite-radius challenge. Use (k,neighbors,g) of ((1,0),4,0.90), ((1,1),8,1.20), ((4,3),8,1.32), and τ in {−2,−1.2,−0.8,−0.6,−0.4,−0.2,0,0.2,0.4,0.6,0.8,1.2,2}. At R=2048, require **both** lower and upper fractions on a deterministic phase grid to lie within 0.05 of P for every case and the worst endpoint error over cases to be less than half that for the no-tilt extrapolation. Lower and upper masks use centers within √(R²−1/2) and R respectively. A failure of either criterion defeats the finite prediction. Compare R=8,32,128,512 and report lack of convergence if present. For an irrational control use n=(1,√2)/√3, 8 neighbors, g=1.2, τ=0 at the same radii. No rate prediction there. These are exact geometric bounds with floating point calculations, not statistical confidence intervals.
+2. Grid of midpoint phases ((i+½)/(256K))n₀ + ((j+½)K/8)t₀ with i=0…255, j=0…7, t₀ the positive perpendicular to the reference n₀. This rectangle is a fundamental domain for rational k. For the irrational case use the same grid with reference (1,0). Double both resolutions at R=2048 as sensitivity. Apply an additional symmetric uniform square blur of half-width 0.1 pixel at R=8,32,128,512,2048, using a radial inner guarantee of √(R²−0.72) and the same outer mask. Prove applicability for these gaps. This control addresses modest bounded spreading, not a calibrated instrument.
+3. Direct unblurred verification. For all four orientations above at τ=0, radii 2,4,8,16 and all 16×16 square-grid midpoint phases in Cartesian coordinates, compute actual disk-square areas, threshold their sum, and count components. Also test both connectivities at both axis and diagonal orientations for g=1/√2, 1 and √2, R=4. Require one or two components, all outcomes between geometric masks and the union threshold result identical to taking the union of two thresholded masks. Count cases within 10⁻¹⁰ of a threshold for numerical caution. Compare direct merger rates with point sampling. No tuning or random trials.
+
+Claim only mathematical limits established by proof. Report failed predictions separately. The studies probe a diffraction-free silhouette model and bounded blur. Other point spread functions, different object profiles, digital noise and finite field boundaries could invalidate it. No particle data will be inferred.

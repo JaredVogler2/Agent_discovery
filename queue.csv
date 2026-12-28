@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 R4,1,scouting,scout_a,projects/R4/assignment.md,,Screen within-day reservoir head constraints,4/3/3/5,Can a reservoir satisfy its daily downstream releases without ever crossing a minimum generation head between observations?
-H8,2,scouting,prior,projects/H8/assignment.md,,Screen optical resolution and component counts,3/2/5/4,Can subpixel translation change component counts in thresholded particle images?
+H8,2,testing,prior,projects/H8/protocol.md,,Check orientation transition for particle mergers,3/2/5/4,Can subpixel translation change component counts in thresholded particle images?
 B3,3,scouting,scout_b,projects/B3/assignment.md,,Test damping identification from paired readout levels,4/3/4/5,Can nonlinear oscillator damping be separated from amplitude-dependent readout gain using decay alone?
 K3,4,reserve,,scouting.md,,Compare common three-axis shifts with fitted directional response on held-out storms and injected clock faults.,4/3/3/4,Can nearby magnetic observatories distinguish local induction from timestamp slips using storm direction changes?
 K4,5,reserve,,scouting.md,,Inject synthetic blends at fixed sky positions through rotated pixel masks and compare joint flux and centroid phase with single-source controls.,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
