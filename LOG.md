@@ -357,3 +357,4 @@
 - 2026-12-28 17:24 UTC • T1 testing → review. The primary exclusion failed. Independent backward interval optimization agrees on 544 exceptions.
 - 2026-12-28 17:25 UTC • T1 review → testing. Register follow-up on same month after an inconclusive interval threshold.
 - P1 • Additional lead review of the existing proof registered in [uniform-plan.md](projects/P1/uniform-plan.md). All three worker assignments continue.
+- 2026-12-28 17:27 UTC • T2 testing → testing. Valley outputs frozen. Independent implementation agrees on 69 affected cells of 393 and no strong reversals.
