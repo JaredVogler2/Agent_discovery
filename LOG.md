@@ -17,3 +17,4 @@
 ## Ongoing program • 2026-12-28 UTC
 
 - Reconciled GitHub 2f40a63 with clean local 6ae4952 by fast-forward. The revised brief is named Goal. Resumed A1 as G1, E3 as G2 and F1 as G3. All three worker slots assigned concurrently with one lead. Scouts cover ecology, networks, astronomy, metrology, hydrology and statistical physics. Registered G1 and G3 before enumeration.
+- Registered G2 before transit simulations. Assigned unique G1a and G1b identifiers to the ecology and network reserves.
