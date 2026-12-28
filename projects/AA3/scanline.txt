@@ -1,0 +1,5 @@
+1973 records 3051 mask 3277456 different counts 0
+2010 records 1999 mask 2361122 different counts 0
+dev shared 2344771 extra 0 missing 0
+2016 records 1400 mask 2403292 different counts 0
+transfer shared 2240221 extra 0 missing 0

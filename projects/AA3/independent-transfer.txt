@@ -1,0 +1,13 @@
+transfer-base-0.csv n 2240221 45754 2.042388
+transfer-base-20.csv n 2240221 38378 1.713135
+transfer-base-40.csv n 2240221 34903 1.558016
+transfer-base-40.csv interior 1656006 20315 1.226747
+transfer-record-0.csv n 2240221 98950 4.416975
+transfer-record-40.csv n 2240221 88074 3.931487
+transfer-record-40.csv interior 1656006 46743 2.822635
+transfer-shift-0.csv n 2240187 45763 2.042821
+transfer-shift-40.csv n 2240187 34946 1.559959
+transfer-shift-40.csv interior 1655937 20322 1.227221
+transfer-fine-0.csv n 8961412 183226 2.044611
+transfer-fine-40.csv n 8961412 139707 1.558984
+transfer-fine-40.csv interior 6601589 80762 1.223372

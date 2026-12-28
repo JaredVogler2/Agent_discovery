@@ -4,7 +4,6 @@ from collections import Counter,defaultdict
 from math import floor
 import numpy as np
 from scipy.ndimage import maximum_filter,minimum_filter
-import shapely as sh
 
 
 def emit(path,header,rows):
@@ -68,6 +67,7 @@ def tiles(shapes):
 
 
 def layer(records,x,y):
+    import shapely as sh
     grid=np.zeros((len(y),len(x)),dtype='int32')
     ties=np.zeros_like(grid,dtype=bool)
     for rid,p in records:

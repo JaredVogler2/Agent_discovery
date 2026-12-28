@@ -1,6 +1,5 @@
 """Rebuild GLAMOS lattice overlays in LV95. Archive derived patterns only."""
-from grid import emit,tiles,layer,patterns,compress,Counter,np,sh
-import shapefile
+from grid import emit,tiles,layer,patterns,compress,Counter,np
 import sys,hashlib,io,zipfile,urllib.request
 
 YEARS={'dev':(1973,2010),'transfer':(2010,2016)}
@@ -9,11 +8,14 @@ RELEASE={1973:1976,2010:2010,2016:2020}
 
 
 def polygons(g):
+    import shapely as sh
     if g.geom_type in ('Polygon','MultiPolygon'): return g
     return sh.union_all([polygons(x) for x in getattr(g,'geoms',[]) if 'Polygon' in x.geom_type or x.geom_type=='GeometryCollection'])
 
 
 def load(y):
+    import shapefile
+    import shapely as sh
     url=f'https://doi.glamos.ch/data/inventory/inventory_sgi{y}_r{RELEASE[y]}.zip'
     with urllib.request.urlopen(url,timeout=90) as f: raw=f.read()
     print(y,url,hashlib.sha256(raw).hexdigest(),flush=True)

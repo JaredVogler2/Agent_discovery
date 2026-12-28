@@ -1,0 +1,7 @@
+2010 https://doi.glamos.ch/data/inventory/inventory_sgi2010_r2010.zip ddaec55b5acda778477e0f516dd22c2507e78ade36a3a586ea9657375587c312
+2010 records ids excess blank repairs 1999 1441 558 0 0
+2016 https://doi.glamos.ch/data/inventory/inventory_sgi2016_r2020.zip 36ff3252f24f76f0a93eafaa29086ba63725cc2cc99593deca34c15699e933a7
+2016 records ids excess blank repairs 1400 1400 0 0 0
+transfer base overlaps 0 0
+transfer fine overlaps 0 0
+transfer shift overlaps 0 0

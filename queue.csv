@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-AA3,1,testing,prior,projects/AA3/freeze.md,,Compare 2010 to 2016 and test identity concentration per attribution-plan.md,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
+AA3,1,review,prior,projects/AA3/review.md,,Replay both Swiss comparisons and check attribution,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
 X3,2,testing,scout_a,projects/X3/protocol.md,,Test convexity and robust margins in the two-clock model,3/3/4/4,Can two gradients agree on peak order yet allow a reversal between them under uncertain pump delay?
 Y1,3,scouting,scout_b,projects/Y1/assignment.md,,Screen pottery recoding and seriation,3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?
 Y2,4,reserve,,scouting.md,,Compare fingerings under a segmented sound-speed model. Require a contrast outside length and hole uncertainty and verify with an independent wave model.,3/3/4/4,Can changing open tone holes distinguish nonuniform bore warming from a uniform tuning adjustment?

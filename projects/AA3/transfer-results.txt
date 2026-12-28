@@ -1,0 +1,18 @@
+exact ID overlap, lost 2165737 74484
+components, common cells [('single', 893, 462538), ('split', 23, 65148), ('merge', 8, 23663), ('many', 84, 1688872)]
+base 2010 mask, only, empty records, vector m2 empty, vector m2 all 2361122 120901 5 34.076 944425916.84
+base 2016 mask, only, empty records, vector m2 empty, vector m2 all 2403292 163071 0 0 961399307.631
+fine 2010 mask, only, empty records, vector m2 empty, vector m2 all 9444046 482634 5 34.076 944425916.84
+fine 2016 mask, only, empty records, vector m2 empty, vector m2 all 9614043 652631 0 0 961399307.631
+shift 2010 mask, only, empty records, vector m2 empty, vector m2 all 2360795 120608 6 1044.728 944425916.84
+shift 2016 mask, only, empty records, vector m2 empty, vector m2 all 2403608 163421 0 0 961399307.631
+base 0 n n, loss, %, upper minus score, relaxation loss 2240221 45754 2.042388 0 45754
+base 20 n n, loss, %, upper minus score, relaxation loss 2240221 38378 1.713135 0 31024
+base 40 n n, loss, %, upper minus score, relaxation loss 2240221 34903 1.558016 0 15034
+base 40 interior n, loss, %, upper minus score, relaxation loss 1656006 20315 1.226747 0 8291
+fine 0 n n, loss, %, upper minus score, relaxation loss 8961412 183226 2.044611 0 183226
+fine 40 n n, loss, %, upper minus score, relaxation loss 8961412 139707 1.558984 0 59605
+shift 0 n n, loss, %, upper minus score, relaxation loss 2240187 45763 2.042821 0 45763
+shift 40 n n, loss, %, upper minus score, relaxation loss 2240187 34946 1.559959 0 15035
+record 0 n n, loss, %, upper minus score, relaxation loss 2240221 98950 4.416975 0 98950
+record 40 n n, loss, %, upper minus score, relaxation loss 2240221 88074 3.931487 0 67532
