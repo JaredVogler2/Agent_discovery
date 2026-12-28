@@ -19,3 +19,12 @@ This is at least 2. The first i numerator distances use 2i distinct days. The la
 In D, numerator lengths differ by O(1) from m+1. In the odd construction, the upper and lower days are paired with the middle day unused. In the even construction, consecutive low indices differ by at most two. The middle day is used instead of the last high day, losing at most four in the sum. Denominators are one. Expanding log of each distance divided by m+1 gives total O(1/m) since the signed deviations sum to O(1) and the squared deviations sum to O(m). Thus the last term alone is asymptotic to 2(m+1)ᵐ.
 
 Reflection gives a first numerator of one and denominator m+O(1). At every subsequent interior domino the incoming day was paired with that spoke in D, again giving numerator one. The denominator spans adjacent dominoes of D and is m+O(1). The final multiplier remains bounded since the original probe and left reference are separated by m+O(1). Thus all terms after the first domino sum to O(1/m) and S tends to 2. Together these estimates yield K ∼ e mᵐ. Run `python3 -B domino_check.py > domino_check.txt` for a finite check. The [columns](domino_check.txt) give m, S(D)/(2(m+1)ᵐ), S(reflected D), and the ratio normalized by mᵐ. At m=1024 the last entry is 2.69722236.
+
+## Supplementary title search
+
+The lead checked the first six Crossref bibliographic titles per query on 2026-12-28 UTC.
+
+- network clock synchronization affine drift graph rigidity schedule sensitivity pairwise offset time
+- seismic double differences affine station clock drift repeating earthquake velocity changes
+
+Candidates included work on [seismic clock drift correction](https://doi.org/10.1016/j.eqrea.2022.100199) and [joint offset and drift compensation](https://doi.org/10.1109/icc.2018.8423047). This additional metadata check leaves priority unresolved.

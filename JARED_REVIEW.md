@@ -92,3 +92,11 @@ The AI team proposed and analyzed these models. No new human scientific contribu
 - [Radiocarbon](projects/Q1/review.md). Which independent evidence could constrain the age difference within each pair and the dependence of marine calibration errors?
 
 The AI team prepared these mathematical analyses and comparisons. No additional human scientific contributions are recorded.
+
+## Engineering evidence gaps • 2026-12-28 UTC
+
+- [Solar storage](projects/P3/cut.md). Which public sites document both inverter-level allocation and a binding interconnection limit? A generator-level link alone leaves both questions open.
+- [Seismic timing](projects/P4/review.md). Are the relevant observations controlled source repeats with externally known epochs? Clock constraints and origin times play different roles in this model.
+- [Network selection](projects/Q2/review.md). What strain bounds and plausible rupture lengths would be defensible for a future station comparison?
+
+These questions and the associated calculations were developed by the AI team. No new human scientific input is recorded.

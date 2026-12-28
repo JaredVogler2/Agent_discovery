@@ -26,3 +26,12 @@ Thus the sink-side branches can be a prefix by decreasing density. Break equal-c
 The [synthetic checks](cut.txt) include 4,464 allocations. The [ratings check](ratings_check.txt) lists year, coupling, ten times cap fraction, record count, positive upper outputs, count losing at least 20% under the concentrated design and corresponding count with the half-mean density floor. These are conditional comparisons under one daily profile.
 
 Run `python3 -B compare.py` to check both LP tables after the investigator calculations. All 13,392 synthetic value comparisons agreed within 9 × 10⁻¹⁵ MWh and all 1,998 field-rating scenario endpoints agreed within 1.2 × 10⁻¹³ MWh on this platform. Some endpoints are also checked by the investigator using the analytical expression. The lead verification uses the extracted ratings as given.
+
+## Supplementary title search
+
+The lead checked the first six Crossref bibliographic titles per query on 2026-12-28 UTC.
+
+- DC coupled PV storage inverter loading clipping recovery shared interconnection battery sizing curtailment
+- battery allocation multiple inverter solar photovoltaic DC clipping energy storage branch
+
+Candidates included work on [PV clipping](https://doi.org/10.1109/peeic47157.2019.8976581) and [inverter architecture](https://doi.org/10.1109/tec.2018.2873664). This additional metadata check leaves priority unresolved.

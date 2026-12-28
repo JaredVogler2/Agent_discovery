@@ -13,6 +13,8 @@ runpy.run_path('tools/check_queue.py')
 links=hashes=figures=0
 for filename in sorted(tracked):
     path=Path(filename)
+    if path.suffix in ('.txt','.csv','.json','.gz','.svg') and not path.stat().st_size:
+        raise ValueError(('empty evidence file',path))
     if path.suffix=='.md':
         for href in re.findall(r'\]\(([^)]+)\)',path.read_text()):
             if href.startswith(('https:','http:','#','mailto:')):
@@ -21,7 +23,7 @@ for filename in sorted(tracked):
             if str(target) not in tracked and not target.is_dir():
                 raise ValueError((path,href))
             links+=1
-    if path.name in ('SHA256SUMS','checksums.sha256'):
+    if path.name in ('SHA256SUMS','checksums.sha256','inputs.sha256'):
         for line in path.read_text().splitlines():
             if not line:
                 continue

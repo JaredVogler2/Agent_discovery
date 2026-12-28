@@ -284,3 +284,4 @@
 - 2026-12-28 16:46 UTC • P4 review → testing. Registered two schedules and leading constant before computing their contrasts.
 - 2026-12-28 16:46 UTC • Q2 testing → review. 20 km source failed ordering reversal while 40 and 80 km retained it. Independent primary estimates agree.
 - 2026-12-28 16:47 UTC • P4 testing → review. Independent product estimate and integer schedules support leading constant e.
+- Added automated input hash and empty evidence checks after detecting intermediate table writes. Added Q2 geometry selection to offline replay. Supplemented title searches and noted open engineering questions.
