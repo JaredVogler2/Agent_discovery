@@ -453,3 +453,5 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:25 UTC • U2 scouting → testing. Registered paired diary definitions, nonidentifiability and aggregate reporting controls.
 - 2026-12-28 18:25 UTC • V2 scouting → testing. Registered price release eligibility and comparator paths.
+- 2026-12-28 18:26 UTC • S2 review → reviewed. Fresh catalog replay passed. Three paired EFN reversals fell short of five. Fitted speeds can share errors.
+- 2026-12-28 18:26 UTC • Z2 reserve → scouting. Next ranked question assigned to scout_b.

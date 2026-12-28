@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[S2 · Atmospheric entry](projects/S2/draft.md)|Three of 822 pairs crossed from above escape speed initially to below it at peak brightness under the tested allowances. Five were predicted.|[Replay](projects/S2/README.md) · [Review](projects/S2/review.md)|
 |[Y3 · Gravity measurement](projects/Y3/draft.md)|On one simulated drop the largest separation was 14.96 cm. Matching the noise of a constrained direct fit allowed 7.43 cm.|[Replay](projects/Y3/README.md) · [Review](projects/Y3/review.md)|
 |[X1 · Folding corrections](projects/X1/manuscript.md)|In the regular loop model shared directions can double the required correction. Of 427 selected cases, 375 exceeded a factor of 1.5.|[Replay](projects/X1/README.md) · [Review](projects/X1/review.md) · [Arithmetic](projects/X1/arithmetic.md)|
 |[Q4 · Synthetic orbits](projects/Q4/draft.md)|Rounding flipped 993 labels at zero drift and 719 across a narrow drift range. The wider range ruled out robust flips.|[Replay](projects/Q4/README.md) · [Review](projects/Q4/review.md)|

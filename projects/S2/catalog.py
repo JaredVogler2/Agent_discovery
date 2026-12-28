@@ -53,6 +53,9 @@ def run():
     assert len(rows)==1050
     assert all(r['lat'] and r['lon'] and r['vy'] and r['vz'] for r in rows if r['vx'])
     out=[evaluate(r) for r in rows if r['vx']]
+    for r in out:
+        if r['sign']=='?':
+            assert r['min_corner'] < -EPS and r['max_corner'] > EPS
     with open('cneos.csv','w') as f:
         w=csv.DictWriter(f,list(out[0]),lineterminator='\n')
         w.writeheader()
