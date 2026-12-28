@@ -12,3 +12,14 @@ The [queue](queue.csv) combines the prior archive with [ecology and networks](pr
 |H6|Can an age-depth hiatus mimic a sedimentation pulse after resampling?|4/3/3/4|Dating uncertainty alone.|Compare linear interpolation with a known hiatus in synthetic cores.|
 |H7|How tightly can synthetic daily bed occupancy and discharge counts bound repeat occupancy?|3/3/4/4|Unconstrained network flow.|Enumerate unit histories under minimum turnaround.|
 |H8|Can subpixel translation change component counts in thresholded particle images?|3/2/5/4|Sampling alone may explain apparent mergers.|Test area-conserving pixels on analytic pairs of disks.|
+
+## Lead follow-up • 2026-12-28 UTC
+
+The documentation pages below responded to metadata checks on this date. No event, tide, flight or trip records were analyzed for these proposals. Require a frozen protocol before primary data inspection. These routes are distinct from the current wet-day erasure study because the mechanisms involve detection completeness, sampling phase, conditional reporting and spatial aggregation.
+
+|ID|Question|Score|Rival and source|Next test|
+|---|---|---|---|---|
+|J1|Does magnitude rounding alone shift the inferred completeness threshold after large earthquakes?|4/3/4/4|Changing network sensitivity is a competing cause. [USGS catalog interface](https://earthquake.usgs.gov/fdsnws/event/1/).|Pair preregistered synthetic catalogs under fixed detection with public magnitude histograms from matched periods.|
+|J2|Can routine hourly sampling reverse annual rankings of coastal flood duration between nearby gauges?|5/3/4/5|Simple tidal phase aliasing and datum changes. [NOAA CO-OPS documentation](https://api.tidesandcurrents.noaa.gov/api/prod/).|Compare six-minute reference duration with all ten hourly origins using matched dates and documented local thresholds.|
+|J3|Can shifts in cancellation rates reverse a carrier delay ranking at fixed routes?|4/3/4/4|Route composition is a rival. [BTS reporting documentation](https://www.bts.gov/explore-topics-and-geography/topics/airline-time-performance-and-causes-flight-delays).|Bound cancellations as censored late trips with explicit loss thresholds on common route-months.|
+|J4|When does aggregating taxi zones reverse net commuter-flow rankings?|3/3/3/4|Land use and changing boundary definitions. [NYC trip metadata](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page).|Compare zonal net-flow ranks across predeclared partitions using aggregate origin-destination tables only.|

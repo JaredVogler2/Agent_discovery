@@ -40,3 +40,6 @@
 - 2026-12-28 14:26 UTC • H2 testing → testing. Archived continuous control and registered fractional performance study.
 - 2026-12-28 14:26 UTC • C1 review → drafting. Independent review completed and all-box search found no counterexample.
 - 2026-12-28 14:26 UTC • G3a analysis → drafting. G3a independent path check passed. Archived 4,380 origin and station rows.
+- 2026-12-28 14:28 UTC • G3a drafting → reviewed. All 875 annual rows, 30 slopes and 4,380 alignment cases reran cleanly. C1 and H2 reviews and additional checks also reproduced at 8ef490f.
+- 2026-12-28 14:28 UTC • J2 reserve → scouting. Added four lead questions and assigned highest-ranked coastal sampling question.
+- 2026-12-28 14:28 UTC • H2 testing → drafting. Fast solver matches both grids and 135 fractional controls. Clean replication pending.

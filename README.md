@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[G3a · Missing precipitation](projects/G3a/manuscript.md)|With annual wet-day totals held fixed, ten dispersed artificial gaps per year left both dry-spell trend signs possible at six US airports. One specified block did so at none.|[Reproduction](projects/G3a/README.md) · [Source audit](projects/G3a/source-audit.md) · [Review](projects/G3a/review.md)|
 |[G1 · Survey overlap](projects/G1/manuscript.md)|Conditioning on pooled richness induces a common normalized covariance for distinct comparisons, strictly negative between the two endpoint pool sizes.|[Code and data](projects/G1/README.md) · [Review](projects/G1/review.md)|
 |[G2 · Transit timing](projects/G2/draft.md)|Longer integration can create or resolve an exact alias between proposed transit periods. A finite horizon suffices to decide agreement.|[Reproduction](projects/G2/reproduce.md) · [Review](projects/G2/review.md) · [Horizon](projects/G2/horizon.md)|
 |[G3 · Four-position counts](projects/G3/manuscript.md)|Two constructed binary cycles jointly bound all convex scores at fixed occupancy and transition counts.|[Code and data](projects/G3/README.md) · [Review](projects/G3/review.md) · [Extension](projects/G3/extension-review.md)|

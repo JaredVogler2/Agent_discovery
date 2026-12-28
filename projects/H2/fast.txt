@@ -1,0 +1,4 @@
+Integer labels checked 23296
+Continuous labels checked 5058
+Fresh cases 135 maximum error 0
+Maxima {(Fraction(1, 1), Fraction(1, 1)): Fraction(4337, 204), (Fraction(9, 10), Fraction(10, 9)): Fraction(53711311, 1285200), (Fraction(19, 20), Fraction(20, 19)): Fraction(168566791, 5426400)}
