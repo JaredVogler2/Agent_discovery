@@ -1,0 +1,7 @@
+cases 6885 max VP discrepancy 6.661338147750939e-16
+max ratio upper, V excess, P excess [3.04751411 0.         0.        ]
+offset mismatches V, A 0 26
+at threshold V, A 0 26
+peak 8 1 20.0 0.3 0.4 -0.8 0.5 0.5 0.5 0.0 0.0
+peak 9 99 36.0 0.3 0.8 0.8 0.5 0.5 0.22 0.0 0.06163999478749704
+refined 1 0.5 0.5 0.5 0.0 0.0

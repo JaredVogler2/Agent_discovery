@@ -157,3 +157,12 @@ A [weave design study](projects/AA4/draft.md) compared 297,200 balanced binary r
 
 - [Eclipse light curves](projects/AB1/manuscript.md). If a brightness transition starts with a jump to half intensity, changing one valley geometry in the model reduces the largest hidden onset shift from 20.71% to 8.16% of the transition width. For smooth profiles with nearly flat maximum slopes, the inflection point can remain poorly determined. The construction uses simulated curves.
 - [Dublin sound](projects/Z3/draft.md). A high L10 alone explains 193 of 196 nominal majority calls under the stated rank, rounding and background assumptions. Three sites had unreadable archives. In a separate check on observed five-minute levels aggregated over 3,826 interior-day windows, the method identified 20 of 239 capped majorities and produced no false positives. Neither analysis identifies a particular source.
+
+## When every pair fits and one calibration fails
+
+The [Jülich rainfall study](projects/AB3/manuscript.md) tested 20 days with both a weighing gauge and optical drop counts. Allow each of three drop size bands a correction between two-thirds and four-thirds of its recorded amount. At 20% tolerance every pair of days admits some shared calibration. A calibration shared across all days requires 21.0033%. [Four dates](projects/AB3/certificate.txt) suffice to prove the discrepancy, independently checked from rounded totals. Narrowing the accepted velocity range moves the pooled requirement just below 20%, so the numerical verdict depends on preprocessing. Neither instrument supplies error-free ground truth.
+
+## Designing measurements in two synthetic models
+
+- [Optical stress](projects/AB2/manuscript.md). At .0025 cycles error, adding a color to a closely spaced set reduces worst-case stress ambiguity by 2.12 MPa more than the best reference measurement. With widely spaced colors the reference wins by 4.62 MPa. Both comparisons reverse at .010 cycles.
+- [Wind-turbine alignment](projects/AC2/proof.md). Three trigger events suffice to preserve the worst-case separation of two bias hypotheses for any finite schedule in the stated reset model. Sometimes no two suffice. Independent positive and negative dead-band widths can erase discrimination.

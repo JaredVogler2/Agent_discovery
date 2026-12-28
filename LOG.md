@@ -575,3 +575,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:43 UTC • AE1 review → inconclusive. Clean replay 3475fcb passed. Only 15 eligible pair-years and none in 2025. No forced reversal.
 - 2026-12-28 19:43 UTC • AD1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 19:43 UTC • AC4 scouting → testing. Registered before sprinkler tests.
+- 2026-12-28 19:44 UTC • AC3 testing → review. All 153 checks agree after correcting reference stroke indexing. Primary prediction failed.
