@@ -315,3 +315,4 @@
 - 2026-12-28 17:01 UTC • B3 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 17:01 UTC • H8 scouting → testing. Registered large-radius bounds and direct small disk integration under prescribed pixel shifts.
 - 2026-12-28 17:02 UTC • R4 scouting → testing. Registered endpoint experiments and sampling comparison before outcome inspection.
+- 2026-12-28 17:03 UTC • B3 scouting → testing. Registered synthetic matches, attenuation assumptions and timing uncertainty before experiments.
