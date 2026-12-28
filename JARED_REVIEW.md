@@ -76,3 +76,14 @@ These are optional choices for future work. AI investigators designed and checke
 - [Reserve](projects/M2/draft.md). Does the relevant dispatch contract require restoration of energy or only a return to baseline power?
 
 The AI team proposed and analyzed these models. No new human scientific contribution or authorization for external action is recorded.
+
+## Decisions for recently checked models • 2026-12-28 UTC
+
+- [Shared-stop waiting](projects/C2/draft.md). Do passengers accept every route and do public summaries round to whole minutes?
+- [Sedimentation](projects/H6/draft.md). Are extra knots or independently constrained pause boundaries available?
+- [Air sampling](projects/N4/manuscript.md). Is there a documented cadence transition with co-located continuous data and known instrument changes?
+- [Cyclones](projects/O1/protocol.md). What latitude uncertainty is justified for the intended application beyond simple rounding?
+- [Oxygen](projects/O2/draft.md). Should the next comparison use independent bottle samples or additional dense sections with simulated omissions?
+- [Tree rings](projects/O4/transfer-plan.md). Does the target concern a common sample size or an entire collection? These lead to different error criteria.
+
+The AI team prepared these mathematical analyses and comparisons. No additional human scientific contributions are recorded.

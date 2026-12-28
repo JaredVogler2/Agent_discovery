@@ -235,3 +235,4 @@
 - Archived O2 exact feasible sets and O4 independent population estimates. Both O4 smoothing ratios agreed with simulation within 1.6 Monte Carlo standard errors.
 - 2026-12-28 16:18 UTC • O2 review → reviewed. Clean replay 1c79061 reproduced 99/104 coverage and narrower widths. Set membership scores unchanged.
 - 2026-12-28 16:18 UTC • H7 reserve → scouting. Next ranked question assigned to scout_a.
+- Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
