@@ -353,3 +353,4 @@
 - 2026-12-28 17:22 UTC • T1 scouting → testing. Registered disjoint-window lower bounds and handling sensitivity before aggregate extraction.
 - 2026-12-28 17:22 UTC • K3 testing → testing. Registered additional outlier tests before held-out storm scoring.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- 2026-12-28 17:24 UTC • T2 scouting → testing. Registered six same-platform scenes and locked two transfer panels before retrieving pixels.
