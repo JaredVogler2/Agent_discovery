@@ -1,0 +1,6 @@
+2007 group 0 92 84 0 0
+2007 group 1 77 71 2 0
+2016 group 0 cut 0 n 106 covered 106 mean width 0.0
+2016 group 0 cut 0 n 106 covered 106 mean width 0.0
+2016 group 1 cut 2 n 104 covered 104 mean width 575.2115384615385
+2016 group 1 cut 0 n 104 covered 99 mean width 130.98076923076923

@@ -226,3 +226,5 @@
 - 2026-12-28 16:11 UTC • O4 scouting → testing. Registered fixed cohorts and threshold sensitivity before outcome inspection.
 - 2026-12-28 16:11 UTC • O1 testing → review. Development selected 86 runs. Overlap in all independent control brackets. Three open threshold decisions retained.
 - 2026-12-28 16:12 UTC • O2 testing → review. Independent exhaustive gap filling reproduced 2007 primary cutoffs before 2016 scoring.
+- 2026-12-28 16:13 UTC • O4 testing → review. Independent recursion recovered 1.1371 for the Arizona peak before inspection of the primary analysis. New Mexico not yet scored.
+- Independent lead O2 primary check matched later cruise results. Registered exact feasible sets on observed panels.
