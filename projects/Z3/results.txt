@@ -1,0 +1,17 @@
+complete 288-label days 0 3956
+sampled 15735 daily eligible 3826 day exclusions Counter({'incomplete': 130}) min tie distances cdb [1.0559588190517388e-06, 0.00019512792459863704]
+within main ('n', 15735) ('bad', 13) ('high', 568) ('cap05', 332) ('cap1', 196) ('cap15', 99) ('ruled_out', 1570) ('truth', 0) ('truth_cap', 0)
+sites>=500 11 sites>=5 dates 8
+within next ('n', 15735) ('bad', 14) ('high', 672) ('cap05', 392) ('cap1', 227) ('cap15', 127) ('ruled_out', 1570) ('truth', 0) ('truth_cap', 0)
+sites>=500 11 sites>=5 dates 8
+within fine ('n', 15735) ('bad', 13) ('high', 568) ('cap05', 332) ('cap1', 196) ('cap15', 99) ('ruled_out', 1494) ('truth', 0) ('truth_cap', 0)
+sites>=500 11 sites>=5 dates 8
+within wide ('n', 15735) ('bad', 13) ('high', 568) ('cap05', 332) ('cap1', 196) ('cap15', 99) ('ruled_out', 1566) ('truth', 0) ('truth_cap', 0)
+sites>=500 11 sites>=5 dates 8
+within one ('n', 15735) ('bad', 11) ('high', 570) ('cap05', 334) ('cap1', 198) ('cap15', 101) ('ruled_out', 0) ('truth', 0) ('truth_cap', 0)
+sites>=500 11 sites>=5 dates 8
+sites retaining 5 dates across models 8
+daily main ('n', 3826) ('bad', 0) ('high', 22) ('cap05', 22) ('cap1', 20) ('cap15', 20) ('ruled_out', 1) ('truth', 486) ('truth_cap', 239)
+daily whole ('n', 3826) ('bad', 0) ('high', 16) ('cap05', 16) ('cap1', 16) ('cap15', 16) ('ruled_out', 0) ('truth', 486) ('truth_cap', 239)
+daily extra ('n', 3826) ('bad', 0) ('high', 37) ('cap05', 35) ('cap1', 34) ('cap15', 32) ('ruled_out', 289) ('truth', 486) ('truth_cap', 239)
+sites retaining 5 dates across models 1

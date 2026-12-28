@@ -546,3 +546,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:22 UTC • AB1 testing → review. Vandermonde and independent quadrature checks agreed.
 - 2026-12-28 19:22 UTC • AA4 testing → review. Pair and group counts reproduce independently.
 - All 80 offline suites at 89d2c86 passed in fresh clones (Y1 and Z1 together and the remaining 78 together). Additional Y2 passed 115744a. R3 emitted a seawater package deprecation warning.
+- 2026-12-28 19:23 UTC • Z3 testing → review. Independent sufficient tests explain all 196 nominal calls. Only three met the initial shortcut.
+- Additional offline suites AA4 and AB1 passed together at b3870ac.

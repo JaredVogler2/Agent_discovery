@@ -1,0 +1,15 @@
+fine mean width 0.578454
+main mean width 0.576264
+next mean width 0.569647
+one mean width 0.816715
+wide mean width 0.576338
+extra mean width 0.579858
+main mean width 0.830777
+whole mean width 0.913934
+incompatible based on top 30 alone 11 on all lower limits 13
+high L10 193 low L10
+        site        stamp   eq  p10  p95       c1
+dolphinsbarn 201511120005 6390 5624 4512 0.663712
+dolphinsbarn 201511160605 6513 6009 4695 0.542686
+dolphinsbarn 201511171805 7639 6926 5817 0.644662
+joint 195
