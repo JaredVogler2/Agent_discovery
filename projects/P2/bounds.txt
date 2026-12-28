@@ -1,0 +1,9 @@
+max discrepancy 4.309053114326389e-15
+Kieserite 18 0 0
+Jarosite 0 0 0
+Carnallite 6 0 0
+Thenardite 3 5 0
+Halite 3 5 0
+Celestite 3 5 0
+Gypsum 4 14 0
+Neutral 5 0 0

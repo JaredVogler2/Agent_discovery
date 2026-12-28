@@ -260,3 +260,5 @@
 - 2026-12-28 16:31 UTC • P1 review → testing. Registered fourth-order patch argument after straight path and chain checks.
 - 2026-12-28 16:31 UTC • Q1 testing → review. Primary search negative, no open gaps. Registered alternate shared marine uncertainty model prior to further testing.
 - Q1 post hoc annual interval sweep verified connectivity on all 27,341 events and cells for real terrestrial readings in the registered range under the primary outer bands.
+- 2026-12-28 16:33 UTC • P1 testing → review. Positive local lower bound at critical coefficient after relaxation. Finite-cell claim only.
+- Replaced P2 transfer tables captured mid-regeneration in 2e89044 with full eight-mixture outputs and integer verification. Use the complete files together.

@@ -1,0 +1,6 @@
+inner 15*a**2/2 - 9*a*b - 12*a*c + 7*a + 27*b**2/2 + 6*b + 18*c**2 + 2*c + 1
+outer 27*b**2/2 + 18*c**2
+moment -8*a - 21*b + 2*c + 2151/2
+matrix Matrix([[15, -9, -12], [-9, 27, 0], [-12, 0, 36]]) leading minors [15, 324, 7776]
+local minimizer {a: 7/12, b: 3/4, c: 1/12}
+lower 4283/4 1070.75 trial 34511/32 1078.46875

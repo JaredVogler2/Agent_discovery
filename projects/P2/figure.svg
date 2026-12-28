@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="852" height="534" viewBox="0 0 852 534">
+<rect width="852" height="534" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="24" y="35" fill="#1b3146" font-size="22" text-anchor="start">Where the wavelength models reverse the mineral ranking</text>
+<text x="24" y="63" fill="#1b3146" font-size="15" text-anchor="start">Shared shifts favor diopside while independent shifts favor actinolite.</text>
+<path d="M25.000 95 L60.000 95" stroke="#00665f" stroke-width="8"/>
+<text x="69" y="100" fill="#00665f" font-size="15" text-anchor="start">Fixed bounds, verified interval</text>
+<circle cx="387.000" cy="95" r="3.6" fill="#b1411d"/>
+<text x="400" y="100" fill="#b1411d" font-size="15" text-anchor="start">Transformed bounds, reversing grid points</text>
+<path d="M161.000 127 L161.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="161.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">0</text>
+<path d="M241.000 127 L241.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="241.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">5</text>
+<path d="M321.000 127 L321.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="321.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">10</text>
+<path d="M401.000 127 L401.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="401.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">15</text>
+<path d="M481.000 127 L481.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="481.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">20</text>
+<path d="M561.000 127 L561.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="561.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">25</text>
+<path d="M641.000 127 L641.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="641.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">30</text>
+<path d="M721.000 127 L721.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="721.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">35</text>
+<path d="M801.000 127 L801.000 465" stroke="#dbe1e6" stroke-width="1"/>
+<text x="801.0" y="488" fill="#1b3146" font-size="14" text-anchor="middle">40</text>
+<text x="24" y="153" fill="#1b3146" font-size="15" text-anchor="start">Kieserite</text>
+<path d="M161.000 149 L801.000 149" stroke="#e8edf1" stroke-width="1"/>
+<path d="M432.750 144 L433.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M433.000 144 L449.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M449.000 144 L465.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M465.000 144 L481.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M481.000 144 L497.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M497.000 144 L513.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M513.000 144 L529.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M529.000 144 L545.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M545.000 144 L561.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M561.000 144 L577.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M577.000 144 L593.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M593.000 144 L609.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M609.000 144 L625.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M625.000 144 L641.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M641.000 144 L657.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M657.000 144 L665.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M665.000 144 L673.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M673.000 144 L681.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M681.000 144 L685.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M685.000 144 L689.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M689.000 144 L693.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M693.000 144 L697.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M697.000 144 L699.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M699.000 144 L701.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M701.000 144 L703.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M703.000 144 L705.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M705.000 144 L706.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M706.000 144 L707.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M707.000 144 L708.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M708.000 144 L709.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M709.000 144 L710.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M710.000 144 L710.600 144" stroke="#00665f" stroke-width="8"/>
+<path d="M710.500 144 L711.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M711.000 144 L711.600 144" stroke="#00665f" stroke-width="8"/>
+<path d="M711.500 144 L712.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M712.000 144 L712.600 144" stroke="#00665f" stroke-width="8"/>
+<path d="M712.500 144 L712.850 144" stroke="#00665f" stroke-width="8"/>
+<path d="M712.750 144 L713.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.000 144 L713.350 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.250 144 L713.475 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.375 144 L713.600 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.500 144 L713.725 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.625 144 L713.850 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.750 144 L713.975 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.875 144 L714.038 144" stroke="#00665f" stroke-width="8"/>
+<path d="M713.938 144 L714.100 144" stroke="#00665f" stroke-width="8"/>
+<path d="M714.000 144 L714.162 144" stroke="#00665f" stroke-width="8"/>
+<path d="M714.062 144 L714.225 144" stroke="#00665f" stroke-width="8"/>
+<text x="24" y="195" fill="#1b3146" font-size="15" text-anchor="start">Jarosite</text>
+<path d="M161.000 191 L801.000 191" stroke="#e8edf1" stroke-width="1"/>
+<text x="24" y="237" fill="#1b3146" font-size="15" text-anchor="start">Carnallite</text>
+<path d="M161.000 233 L801.000 233" stroke="#e8edf1" stroke-width="1"/>
+<path d="M515.000 228 L517.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M517.000 228 L521.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M521.000 228 L529.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M529.000 228 L545.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M545.000 228 L561.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M561.000 228 L577.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M577.000 228 L593.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M593.000 228 L609.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M609.000 228 L611.100 228" stroke="#00665f" stroke-width="8"/>
+<path d="M611.000 228 L611.350 228" stroke="#00665f" stroke-width="8"/>
+<path d="M24.000 253 L808.000 253" stroke="#bfcbd6" stroke-width="1"/>
+<text x="24" y="279" fill="#1b3146" font-size="15" text-anchor="start">Thenardite</text>
+<path d="M161.000 275 L801.000 275" stroke="#e8edf1" stroke-width="1"/>
+<path d="M446.500 270 L447.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M447.000 270 L449.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M449.000 270 L465.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M465.000 270 L481.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M481.000 270 L489.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M489.000 270 L493.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M493.000 270 L494.100 270" stroke="#00665f" stroke-width="8"/>
+<path d="M494.000 270 L494.600 270" stroke="#00665f" stroke-width="8"/>
+<path d="M494.500 270 L494.850 270" stroke="#00665f" stroke-width="8"/>
+<circle cx="609.000" cy="281" r="3.6" fill="#b1411d"/>
+<circle cx="625.000" cy="281" r="3.6" fill="#b1411d"/>
+<circle cx="641.000" cy="281" r="3.6" fill="#b1411d"/>
+<circle cx="657.000" cy="281" r="3.6" fill="#b1411d"/>
+<circle cx="673.000" cy="281" r="3.6" fill="#b1411d"/>
+<text x="24" y="321" fill="#1b3146" font-size="15" text-anchor="start">Halite</text>
+<path d="M161.000 317 L801.000 317" stroke="#e8edf1" stroke-width="1"/>
+<path d="M446.500 312 L447.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M447.000 312 L449.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M449.000 312 L465.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M465.000 312 L481.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M481.000 312 L489.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M489.000 312 L493.100 312" stroke="#00665f" stroke-width="8"/>
+<path d="M493.000 312 L493.600 312" stroke="#00665f" stroke-width="8"/>
+<path d="M493.500 312 L493.850 312" stroke="#00665f" stroke-width="8"/>
+<circle cx="609.000" cy="323" r="3.6" fill="#b1411d"/>
+<circle cx="625.000" cy="323" r="3.6" fill="#b1411d"/>
+<circle cx="641.000" cy="323" r="3.6" fill="#b1411d"/>
+<circle cx="657.000" cy="323" r="3.6" fill="#b1411d"/>
+<circle cx="673.000" cy="323" r="3.6" fill="#b1411d"/>
+<text x="24" y="363" fill="#1b3146" font-size="15" text-anchor="start">Celestite</text>
+<path d="M161.000 359 L801.000 359" stroke="#e8edf1" stroke-width="1"/>
+<path d="M475.750 354 L476.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M476.000 354 L477.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M477.000 354 L481.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M481.000 354 L497.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M497.000 354 L513.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M513.000 354 L521.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M521.000 354 L525.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M525.000 354 L526.100 354" stroke="#00665f" stroke-width="8"/>
+<path d="M526.000 354 L526.600 354" stroke="#00665f" stroke-width="8"/>
+<circle cx="673.000" cy="365" r="3.6" fill="#b1411d"/>
+<circle cx="689.000" cy="365" r="3.6" fill="#b1411d"/>
+<circle cx="705.000" cy="365" r="3.6" fill="#b1411d"/>
+<circle cx="721.000" cy="365" r="3.6" fill="#b1411d"/>
+<circle cx="737.000" cy="365" r="3.6" fill="#b1411d"/>
+<path d="M24.000 379 L808.000 379" stroke="#bfcbd6" stroke-width="1"/>
+<text x="24" y="405" fill="#1b3146" font-size="15" text-anchor="start">Gypsum</text>
+<path d="M161.000 401 L801.000 401" stroke="#e8edf1" stroke-width="1"/>
+<path d="M398.000 396 L399.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M399.000 396 L401.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M401.000 396 L417.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M417.000 396 L433.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M433.000 396 L449.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M449.000 396 L457.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M457.000 396 L458.100 396" stroke="#00665f" stroke-width="8"/>
+<path d="M458.000 396 L458.350 396" stroke="#00665f" stroke-width="8"/>
+<circle cx="593.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="609.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="625.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="641.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="657.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="673.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="689.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="705.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="721.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="737.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="753.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="769.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="785.000" cy="407" r="3.6" fill="#b1411d"/>
+<circle cx="801.000" cy="407" r="3.6" fill="#b1411d"/>
+<text x="24" y="447" fill="#1b3146" font-size="15" text-anchor="start">Neutral</text>
+<path d="M161.000 443 L801.000 443" stroke="#e8edf1" stroke-width="1"/>
+<path d="M548.250 438 L548.600 438" stroke="#00665f" stroke-width="8"/>
+<path d="M548.500 438 L549.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M549.000 438 L553.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M553.000 438 L561.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M561.000 438 L577.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M577.000 438 L593.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M593.000 438 L609.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M609.000 438 L625.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M625.000 438 L633.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M633.000 438 L634.100 438" stroke="#00665f" stroke-width="8"/>
+<path d="M634.000 438 L634.350 438" stroke="#00665f" stroke-width="8"/>
+<text x="481" y="518" fill="#1b3146" font-size="15" text-anchor="middle">Added component (% of synthetic blend)</text>
+</g></svg>
