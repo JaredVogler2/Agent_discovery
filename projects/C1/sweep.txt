@@ -1,0 +1,2 @@
+max gaps: {(3, 'any'): 4, (4, 'any'): 6, (4, 'within'): 4, (5, 'any'): 8, (5, 'within'): 6, (6, 'any'): 10, (6, 'within'): 8, (7, 'any'): 12, (7, 'within'): 10, (8, 'any'): 14, (8, 'within'): 12}
+summary: {'samples': 16402, 'classes': 29836, 'witnesses': 97702, (10, 'false bins'): 32, (10, 'affected classes'): 32, (100, 'false bins'): 4482, (100, 'affected classes'): 2350, (10, 'threshold classes'): 24639, 'new gaps': 2944}

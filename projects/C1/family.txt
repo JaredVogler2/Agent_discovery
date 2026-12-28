@@ -1,0 +1,4 @@
+family, positive release, multiple possible first entries, bin misses, q= 100 6
+first by T,N,b,u,share,lo,H,bin: 122 18 3 7 2 2 98 4 endpoints: [68, 100] 1462
+family, positive release, multiple possible first entries, bin misses, q= 10 31
+first by T,N,b,u,share,lo,H,bin: 17 4 2 5 1 1 11 16 endpoints: [9, 13] 39
