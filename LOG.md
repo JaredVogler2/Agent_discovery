@@ -297,3 +297,4 @@
 - 2026-12-28 16:53 UTC • R3 scouting → testing. Registered separate primary, replication and seasonal checks before reading profiles.
 - All 48 selected ratios satisfy the sufficient profile condition for connected gap ranges. Constructed a disconnected example under a different day.
 - 2026-12-28 16:53 UTC • R1 testing → review. Panel and intervals received before investigator summaries.
+- 2026-12-28 16:53 UTC • R2 scouting → testing. Registered arithmetic bounds and held-out utility rows before inspecting outcomes.
