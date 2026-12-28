@@ -1,0 +1,7 @@
+# Independent control-envelope audit
+
+2026-12-28 UTC. Lead read the main protocol, source header and first two records only. No investigator outputs or numerical test results seen. Rebuild the fixed runs and J,T,E for the main boxes. Check A via a separate one-step position and velocity formulation. No reserved track analysis before the development checkpoint.
+
+For acceleration bounded by A over one time step, let d be velocity change and r displacement minus mean endpoint velocity. Predict the exact relation |d|≤A and 4A|r|≤A²−d² for A>0. For a fixed integral d the largest r comes from +A followed by −A and the opposite order minimizes it. Convex interpolation fills the interval. Equivalently require 4|r|+2td≤(1+t²)A for −1≤t≤1. The endpoint constraints already imply |d|≤A and the family also works at A=0.
+
+Independently minimize A imposing tangents t=j/32 for integers −32 through 32. This gives a lower estimate, and multiplying it by 1+1/4096 leaves enough slack for every omitted tangent by nearest-grid approximation of d/A. Use a separate discrete second-difference linear program for E. Require predicted ordering and overlap with investigator intervals up to 10⁻⁵ absolute tolerance. The independent calculations use floating-point optimization and do not themselves supply exact rational certificates. Report all disagreements. Repeat for the reserved years only after the initial checkpoint.
