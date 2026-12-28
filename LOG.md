@@ -549,3 +549,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:23 UTC • Z3 testing → review. Independent sufficient tests explain all 196 nominal calls. Only three met the initial shortcut.
 - Additional offline suites AA4 and AB1 passed together at b3870ac.
 - Z3 passed clean replay at 3412844, bringing coverage to all 84 offline suites across the recorded clean snapshots. Lead also checked the first source ZIP hash and A-weighted field order against the published header.
+- 2026-12-28 19:24 UTC • AB1 review → reviewed. Clean clone b3870ac and independent quadrature agree on timing ambiguity.
+- 2026-12-28 19:24 UTC • AB2 reserve → scouting. Next ranked question assigned to prior.
