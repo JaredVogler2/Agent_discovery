@@ -324,3 +324,5 @@
 - B3 proof review and detector-free rate checks agreed. H8 integrated all direct phase cases and separately checked a finite lens. Added replay for H8, B3 and R4.
 - 2026-12-28 17:10 UTC • H8 review → reviewed. The five-point finite criterion failed. Direct integral and one-row lens diagnostics agreed. Worker rerun matched.
 - 2026-12-28 17:10 UTC • S1 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 17:10 UTC • R4 review → reviewed. Replay passed 4b4cd02. 66 of 192 synthetic settings exceeded criterion, measured proxy depends on rounding.
+- 2026-12-28 17:10 UTC • S3 reserve → scouting. Next ranked question assigned to scout_a.
