@@ -311,3 +311,5 @@
 - 2026-12-28 16:59 UTC • H8 reserve → scouting. Next ranked question assigned to prior.
 - Added a linked selection of findings, evidence limits and next tests. Clean replay of R1, R2 and R3 passed at 5f69eeb using the pinned oceanography packages.
 - 2026-12-28 17:00 UTC • B3 held → reserve. Revised design uses matched attenuation before the nonlinear readout. The single-readout ambiguity remains a control.
+- 2026-12-28 17:01 UTC • R2 review → reviewed. The finite algorithm matched 25,935 small cases. Core replay 5f69eeb and independent verification of 2,324 allocations passed.
+- 2026-12-28 17:01 UTC • B3 reserve → scouting. Next ranked question assigned to scout_b.

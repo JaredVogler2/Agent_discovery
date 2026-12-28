@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[R2 · Repeated outages](projects/R2/draft.md)|The category totals tightened the upper bound for repeated eight-hour interruptions by at least one percentage point in 105 of 581 eligible utility reports.|[Reproduction](projects/R2/README.md) · [Proof](projects/R2/proof.md) · [Review](projects/R2/review.md)|
 |[R1 · Bridge inspection timing](projects/R1/manuscript.md)|Only 19 early Ohio records passed the strict screen. Pennsylvania’s apparent difference vanished under one model of unknown inspection days.|[Reproduction](projects/R1/README.md) · [Review](projects/R1/review.md)|
 |[R3 · Shipboard density](projects/R3/README.md)|The predicted timing conflict failed. On two casts every modeled delay that removed an apparent inversion created another.|[Data](projects/R3/sources.md) · [Review](projects/R3/review.md)|
 |[P4 · Seismic timing](projects/P4/draft.md)|Reordering the same synthetic events under linear clock drift gives an extreme sensitivity ratio asymptotic to e mᵐ for m nonreference stations on the specified network.|[Reproduction](projects/P4/README.md) · [Proof](projects/P4/proof.md) · [Review](projects/P4/review.md)|

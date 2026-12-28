@@ -42,7 +42,7 @@ suites={
     'P4':'exact sweep stress touch=touch.txt asymptotic predict=predict.txt domino_check=domino_check.txt figure',
     'Q2':'stations study independent=independent.txt crossing=crossing.txt finite=finite.txt figure',
     'R1':'screen analyze audit precision=precision.txt independent=independent.txt figure=figure.svg',
-    'R2':'tiny=tiny.txt study=results.txt independent=independent.txt oracle=oracle.txt annual=annual.txt witnesses',
+    'R2':'tiny=tiny.txt study=results.txt independent=independent.txt oracle=oracle.txt annual=annual.txt witnesses figure',
     'R3':'solver study:18=roundtrip18.txt study:20=roundtrip20.txt study:21=roundtrip21.txt check_density:18=review18.txt check_density:20=review20.txt check_density:21=review21.txt',
     'H7':'generate test lead_check=lead_check.txt figure',
     'O1':'synthetic=synthetic.txt analyze:development=development.txt analyze:reserved=reserved.txt control:2016=control2016.csv control:2020=control2020.csv compare:development compare:reserved endpoints=endpoints.txt endpoint_check verify=verify.txt figure',
