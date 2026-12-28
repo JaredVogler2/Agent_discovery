@@ -142,3 +142,5 @@
 - Added four reserve candidates from prior study limitations. Candidate scores are provisional until screening.
 - Clean 6c51cb7 reproduction passed for L1, L2 initial study and K2 precision. Archived L2 paths.
 - 2026-12-28 15:17 UTC • A3 scouting → testing. Registered pooled-effect ambiguity test before enumeration.
+- 2026-12-28 15:18 UTC • L2 review → reviewed. All destination unions matched. The original prescribed path had no discrepancy. An expanded grid search found defective routes.
+- 2026-12-28 15:18 UTC • M1 reserve → scouting. Next ranked question assigned to prior.
