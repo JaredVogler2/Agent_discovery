@@ -490,3 +490,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:46 UTC • W3 testing → review. Offset attaining pairs passed all settings.
 - 2026-12-28 18:48 UTC • V3 review → reviewed. Clean V3 replay at 09afe6e matched. Three months force 3.29% error under fixed slopes and intercepts.
 - 2026-12-28 18:48 UTC • AA1 reserve → scouting. Next ranked question assigned to scout_a.
+- Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
