@@ -450,3 +450,4 @@
 - 2026-12-28 18:22 UTC • S2 testing → review. Independent terminal check found three negative signs at terminal speed among the three peak reversals.
 - 2026-12-28 18:23 UTC • Y3 review → reviewed. Clean replay, rational signs and interval basis checks passed. Vibration rejection raises noise relative to an unconstrained fit.
 - 2026-12-28 18:23 UTC • V2 reserve → scouting. Next ranked question assigned to scout_a.
+- Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
