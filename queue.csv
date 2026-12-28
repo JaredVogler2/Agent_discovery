@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-H2,1,testing,scout_b,projects/H2/raw.csv.gz,,Check asymmetric continuous cases and rotate in prior for review,4/4/5/5,How much battery capacity is invisible after averaging net load within time bins?
+H2,1,testing,scout_b,projects/H2/continuous.csv,,Test faster algorithm against quadratic baseline,4/4/5/5,How much battery capacity is invisible after averaging net load within time bins?
 G3a,2,analysis,scout_a,projects/G3a/inputs/years.csv,,Recompute slopes independently using retained categories,4/3/5/5,Can unknown rain on missing days reverse a common trend in annual longest dry spells even after fixing annual wet-day totals?
 C1,3,review,prior,projects/C1/raw.csv.gz,,Independent review by scout_a then compare all proofs,4/3/4/5,Can rounded Lorenz tables identify finite Gini extrema?
 H4,4,reserve,,scouting.md,,Compare exact Gaussian displacement integrals to a grid-aligned start control.,4/3/4/5,Can digitization mimic scale-dependent particle diffusivity?
