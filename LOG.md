@@ -538,3 +538,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:14 UTC • AB1 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 19:14 UTC • Z3 scouting → testing. Freeze rounding conventions and count gates before examining sound scores.
 - Z3 lead registered a direct sorted-witness check before outcome counts.
+- 2026-12-28 19:16 UTC • AA4 scouting → testing. Register matched axial signatures and shear limits before tests.
