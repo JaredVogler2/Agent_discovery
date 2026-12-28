@@ -280,3 +280,4 @@
 - 2026-12-28 16:43 UTC • P3 testing → review. Registered follow-up on the 48 eligible primary records. Lead prefix checks passed all subsets on synthetic panel.
 - 2026-12-28 16:44 UTC • Q2 testing → review. Independent circle and four-site calculations reproduce opposite ranking for unrestricted affine motion.
 - 2026-12-28 16:45 UTC • Q2 review → testing. Registered after verifying primary ordering, before crossover and finite-length tests.
+- 2026-12-28 16:45 UTC • P4 testing → review. Held-out reconstruction agreed on every registered schedule and small enumeration extrema.
