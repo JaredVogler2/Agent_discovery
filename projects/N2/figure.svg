@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="644" viewBox="0 0 880 644">
+<title>Changes in required stage drift as flow tolerance varies</title>
+<rect width="880" height="644" fill="white"/>
+<text x="22" y="34" font-family="DejaVu Sans,sans-serif" font-size="23" fill="#183242" text-anchor="start" font-weight="700">How much vertical change is unavoidable?</text>
+<text x="22" y="61" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#183242" text-anchor="start" font-weight="400">Minimum rate in feet per day, allowing ±0.02 ft of stage error. Vertical dashed line marks ±5% flow.</text>
+<text x="28" y="97" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#183242" text-anchor="start" font-weight="700">A    Primary flood seasons · free deformation F</text>
+<line x1="97.00" y1="288.00" x2="797.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="293" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.000</text>
+<line x1="97.00" y1="231.00" x2="797.00" y2="231.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="236" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.050</text>
+<line x1="97.00" y1="174.00" x2="797.00" y2="174.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="179" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.100</text>
+<line x1="97.00" y1="117.00" x2="797.00" y2="117.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="122" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.150</text>
+<line x1="97.00" y1="117.00" x2="97.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">3</text>
+<line x1="197.00" y1="117.00" x2="197.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="197.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">4</text>
+<line x1="297.00" y1="117.00" x2="297.00" y2="288.00" stroke="#183242" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="297.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">5</text>
+<line x1="397.00" y1="117.00" x2="397.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="397.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">6</text>
+<line x1="497.00" y1="117.00" x2="497.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="497.0000000000001" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">7</text>
+<line x1="597.00" y1="117.00" x2="597.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">8</text>
+<line x1="697.00" y1="117.00" x2="697.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="697.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">9</text>
+<line x1="797.00" y1="117.00" x2="797.00" y2="288.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="797.0" y="308" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">10</text>
+<text x="514" y="97" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ad4215" text-anchor="start" font-weight="700">Vicksburg 2011</text>
+<line x1="97.00" y1="127.98" x2="306.72" y2="127.98" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="306.72" y1="127.98" x2="306.72" y2="279.37" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="306.72" cy="127.98" r="3" fill="#ad4215"/>
+<line x1="306.72" y1="279.37" x2="325.63" y2="279.37" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="325.63" y1="279.37" x2="325.63" y2="288.00" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="325.63" cy="279.37" r="3" fill="#ad4215"/>
+<line x1="325.63" y1="288.00" x2="797.00" y2="288.00" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<text x="665" y="97" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#085f83" text-anchor="start" font-weight="700">Rulo 2011</text>
+<line x1="97.00" y1="214.34" x2="771.36" y2="214.34" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<line x1="771.36" y1="214.34" x2="771.36" y2="219.06" stroke="#085f83" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="771.36" cy="214.34" r="3" fill="#085f83"/>
+<line x1="771.36" y1="219.06" x2="794.44" y2="219.06" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<line x1="794.44" y1="219.06" x2="794.44" y2="230.57" stroke="#085f83" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="794.44" cy="219.06" r="3" fill="#085f83"/>
+<line x1="794.44" y1="230.57" x2="797.00" y2="230.57" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<text x="28" y="358" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#183242" text-anchor="start" font-weight="700">B    Selected preceding year · Omaha 2010</text>
+<line x1="97.00" y1="549.00" x2="797.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="554" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.000</text>
+<line x1="97.00" y1="492.00" x2="797.00" y2="492.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="497" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.008</text>
+<line x1="97.00" y1="435.00" x2="797.00" y2="435.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="440" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.016</text>
+<line x1="97.00" y1="378.00" x2="797.00" y2="378.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="82" y="383" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="end" font-weight="400">0.024</text>
+<line x1="97.00" y1="378.00" x2="97.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="97.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">3</text>
+<line x1="197.00" y1="378.00" x2="197.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="197.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">4</text>
+<line x1="297.00" y1="378.00" x2="297.00" y2="549.00" stroke="#183242" stroke-width="1.3" stroke-dasharray="4 4"/>
+<text x="297.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">5</text>
+<line x1="397.00" y1="378.00" x2="397.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="397.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">6</text>
+<line x1="497.00" y1="378.00" x2="497.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="497.0000000000001" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">7</text>
+<line x1="597.00" y1="378.00" x2="597.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="597.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">8</text>
+<line x1="697.00" y1="378.00" x2="697.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="697.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">9</text>
+<line x1="797.00" y1="378.00" x2="797.00" y2="549.00" stroke="#d9e5e9" stroke-width="1" stroke-dasharray="none"/>
+<text x="797.0" y="569" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">10</text>
+<text x="514" y="358" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#ad4215" text-anchor="start" font-weight="700">Common shift C</text>
+<line x1="97.00" y1="390.76" x2="106.71" y2="390.76" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="106.71" y1="390.76" x2="106.71" y2="408.59" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="106.71" cy="390.76" r="3" fill="#ad4215"/>
+<line x1="106.71" y1="408.59" x2="154.14" y2="408.59" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="154.14" y1="408.59" x2="154.14" y2="456.83" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="154.14" cy="408.59" r="3" fill="#ad4215"/>
+<line x1="154.14" y1="456.83" x2="364.38" y2="456.83" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="364.38" y1="456.83" x2="364.38" y2="461.31" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="364.38" cy="456.83" r="3" fill="#ad4215"/>
+<line x1="364.38" y1="461.31" x2="463.67" y2="461.31" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="463.67" y1="461.31" x2="463.67" y2="483.89" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="463.67" cy="461.31" r="3" fill="#ad4215"/>
+<line x1="463.67" y1="483.89" x2="474.57" y2="483.89" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="474.57" y1="483.89" x2="474.57" y2="490.31" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="474.57" cy="483.89" r="3" fill="#ad4215"/>
+<line x1="474.57" y1="490.31" x2="732.41" y2="490.31" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<line x1="732.41" y1="490.31" x2="732.41" y2="541.71" stroke="#ad4215" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="732.41" cy="490.31" r="3" fill="#ad4215"/>
+<line x1="732.41" y1="541.71" x2="797.00" y2="541.71" stroke="#ad4215" stroke-width="4" stroke-dasharray="none"/>
+<text x="665" y="358" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#085f83" text-anchor="start" font-weight="700">Free F</text>
+<line x1="97.00" y1="451.56" x2="112.40" y2="451.56" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<line x1="112.40" y1="451.56" x2="112.40" y2="464.34" stroke="#085f83" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="112.40" cy="451.56" r="3" fill="#085f83"/>
+<line x1="112.40" y1="464.34" x2="154.14" y2="464.34" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<line x1="154.14" y1="464.34" x2="154.14" y2="490.31" stroke="#085f83" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="154.14" cy="464.34" r="3" fill="#085f83"/>
+<line x1="154.14" y1="490.31" x2="732.41" y2="490.31" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<line x1="732.41" y1="490.31" x2="732.41" y2="541.71" stroke="#085f83" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="732.41" cy="490.31" r="3" fill="#085f83"/>
+<line x1="732.41" y1="541.71" x2="797.00" y2="541.71" stroke="#085f83" stroke-width="2.5" stroke-dasharray="8 3"/>
+<text x="447" y="605" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#183242" text-anchor="middle" font-weight="700">Relative discharge tolerance on each side (%)</text>
+<text x="447" y="631" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#183242" text-anchor="middle" font-weight="400">At each drop the higher rate still applies at the boundary. The two Omaha rates coincide after 6.78% (rounded).</text>
+</svg>

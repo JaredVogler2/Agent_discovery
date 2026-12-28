@@ -34,6 +34,9 @@ suites={
     'L3':'checks pulse=pulse.txt fractional=fraction.txt synthetic_check short_check pulse_figure analyze=results.txt fractional:--field=field_fits.txt field_compare guards guard_figure',
     'M2':'inputs checks independent figure',
     'B4':'models test_welch supremum figure lead_check=lead_check.txt bound_check=bound_check.txt',
+    'N1':'simulate study lead_check=lead_check.txt ellipse_input ellipse lead_ellipse=lead_ellipse.txt compare figure',
+    'N2':'pair synthetic=synthetic.txt analyze=results.txt tolerance=sweep.txt figure family_check field_review compare_visits check_witnesses',
+    'M4':'small=checks.txt apply=counts.txt independent gap_check=gap_check.txt figure audit=audit.txt subset_check=subset.txt',
 }
 
 def replay(root,name):

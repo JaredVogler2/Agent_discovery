@@ -39,3 +39,5 @@ The runner creates an isolated local clone pinned to the current commit and exec
 The B1, D1 and E1 suites run their original shell scripts, which additionally use POSIX sh, sed and sha256sum. The J2 suite includes the independent holdout and missing-data calculations.
 
 B4 also requires mpmath 1.3.0 and SymPy 1.14.0.
+
+M4 uses the [pinned solver packages](projects/M4/requirements.txt). Its automatic replay checks archived witnesses and negative decisions. To regenerate the Boolean search from scratch see [M4](projects/M4/README.md).

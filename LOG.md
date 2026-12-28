@@ -189,6 +189,7 @@
 - Registered N1 anisotropy extension on new seed. All 28 archived suites passed concurrent offline replay at 53fb7be with no tracked changes.
 - Registered a post hoc universal bit-gap proof and proposed 15-vertex sharpness example after the M4 application.
 - Proved the sharp three-bit penalty for unequal intervals. All 1,023 surviving hub pairs fail with four symbols. Investigator checked the lead proof.
-- Lead checked every directional N1 witness numerically after seeing the extension, and derived the diameter obstruction independently from the stated equations.
+- Lead checked every directional N1 witness numerically after seeing the extension, and checked the supplied diameter obstruction argument.
 - Registered a separate finite input check of the remaining shared-generator negative in M4.
 - Archived M4 exact cost results and timeout history for clean replay. Panel 460 subset check in progress.
+- Archived the N1 and N2 field and simulation drafts for replay. M4 independent finite subset check rejected a 16-symbol solution using 1,187 sampled inputs.
