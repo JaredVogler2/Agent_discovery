@@ -292,3 +292,4 @@
 - 2026-12-28 16:50 UTC • R3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 16:51 UTC • P4 review → reviewed. Clean replay including figure passed 4c96387. Independent interpolation confirms asymptotic ratio. All capped boundary cases resolved.
 - 2026-12-28 16:51 UTC • R2 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 16:51 UTC • R1 scouting → testing. Registered releases and minimum transport discrepancy before reading outcomes.
