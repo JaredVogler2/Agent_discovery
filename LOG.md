@@ -580,3 +580,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:45 UTC • AD2 reserve → scouting. Next ranked question assigned to prior.
 - AC4 • Independent RMS lower envelope and rational volume checks support the radial comparison. Directional sensitivity remains open.
 - 2026-12-28 19:46 UTC • AD1 scouting → testing. Freeze exact profile cases and error tests.
+- 2026-12-28 19:48 UTC • AD2 scouting → testing. Registered before numerical integration.
