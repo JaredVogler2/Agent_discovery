@@ -303,3 +303,4 @@
 - 2026-12-28 16:56 UTC • R3 review → testing. Endurance 18 primary failure confirmed. Investigator saw lead finding before running own primary calculation. Registered methods unchanged.
 - 2026-12-28 16:56 UTC • R2 testing → review. Registered finite exact follow-up. Nominal discrepancy resolved by whole-account flooring at row 248.
 - 2026-12-28 16:57 UTC • R3 testing → review. All primary casts had equal local and shared removal counts. Independent breakpoint evaluation agrees.
+- 2026-12-28 16:57 UTC • R1 testing → review. One 2018 code exception restored eligibility under an alternate screen. Small timing perturbation reduced but did not erase Pennsylvania discrepancy.
