@@ -23,7 +23,7 @@ for filename in sorted(tracked):
             if str(target) not in tracked and not target.is_dir():
                 raise ValueError((path,href))
             links+=1
-    if path.name in ('SHA256SUMS','checksums.sha256','inputs.sha256'):
+    if path.name in ('SHA256SUMS','checksums.sha256','inputs.sha256','checksums.txt'):
         for line in path.read_text().splitlines():
             if not line:
                 continue
