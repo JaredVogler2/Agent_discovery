@@ -150,3 +150,4 @@
 - 2026-12-28 15:21 UTC • M1 scouting → testing. Registered full graph test design. Registered A3 practical sign-bound follow-up separately.
 - 2026-12-28 15:22 UTC • M1 testing → review. scout_b received protocol and graph instances.
 - Independently reproduced 8,424 translating pulse profiles and 810 handoffs. 1994 Australian transect matched on all 828 available readings in a preliminary cross-check.
+- Clean replay identified an uncommitted L3 import dependency. Included the shared run classifier and unit checks. Archived A3 bound inputs for independent verification.
