@@ -1,0 +1,9 @@
+('extra', -1) 16 max error 19/66 gap-only 391/1320 formula misses 16 gap-only misses 16
+('extra', 0) 16 max error 4/75 gap-only 9/200 formula misses 14 gap-only misses 13
+('extra', 1) 16 max error 19/234 gap-only 341/4680 formula misses 16 gap-only misses 16
+('main', 2) 9226 max error 0 gap-only 1/8 formula misses 0 gap-only misses 7203
+('main', 3) 8506 max error 0 gap-only 0 formula misses 0 gap-only misses 0
+('main', 4) 3571 max error 0 gap-only 7/136 formula misses 0 gap-only misses 2907
+2 separate 1 shared 67/68 difference -1/68
+3 separate 18/17 shared 18/17 difference 0
+4 separate 37/34 shared 149/136 difference 1/136
