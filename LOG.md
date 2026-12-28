@@ -369,3 +369,4 @@
 - 2026-12-28 17:31 UTC • U1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:32 UTC • T3 scouting → screened. Two archive inventories lack per-cycle input acceptance metadata. No forecast outcomes tested.
 - 2026-12-28 17:32 UTC • U3 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 17:32 UTC • U1 scouting → testing. Registered companion harmonic prediction and slip controls.
