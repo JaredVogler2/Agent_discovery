@@ -1,0 +1,13 @@
+any orientation upper 0.796895
+n 512 x ray witness (0.688723, 0.70647)
+T 0.0 0.807579 refinement 0.807579
+T 0.0005 0.798336 refinement 0.798923
+T 0.001 0.789071 refinement 0.790244
+T 0.005 0.714636 refinement 0.720502
+weaker location, conservative lower 0.0
+n 4096 x ray witness (0.696385, 0.698807)
+T 0.0 0.817547 refinement 0.817547
+T 0.0005 0.808305 refinement 0.808892
+T 0.001 0.79904 refinement 0.800213
+T 0.005 0.724605 refinement 0.730471
+weaker location, conservative lower 0.0
