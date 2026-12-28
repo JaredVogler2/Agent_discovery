@@ -388,3 +388,5 @@
 - 2026-12-28 17:41 UTC • V1 scouting → testing. Registered artificial missing-ring challenge and site-deletion controls.
 - 2026-12-28 17:42 UTC • K4 testing → review. An explicit joint threshold separates all simulated directions at the smaller shift budget and none at the larger.
 - 2026-12-28 17:43 UTC • V1 testing → testing. 1760 lacked coverage, so development remains incomplete. Independent 1820 reconstruction agrees. Register stronger omission test before confirmation.
+- 2026-12-28 17:44 UTC • U3 review → reviewed. All 180 comparison values agreed. Conditional results do not transfer to the later half alone.
+- 2026-12-28 17:44 UTC • L4 reserve → scouting. Next ranked question assigned to scout_b.
