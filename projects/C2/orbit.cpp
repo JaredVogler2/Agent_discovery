@@ -59,5 +59,5 @@ void inputs(int i,int low){
     for(int j=0;j<k;j++)cout<<n[j]<<' ';
     cout<<L<<' '<<aligned<<' '<<best<<' '<<visits<<'\n';
 }
-int main(){for(k=2;k<=4;k++)inputs(0,2);}
+int main(){for(k=2;k<=4;k++)inputs(0,2);return 0;}
 
