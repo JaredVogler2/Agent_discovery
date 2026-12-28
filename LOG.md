@@ -131,3 +131,4 @@
 - 2026-12-28 15:07 UTC • L1 testing → review. scout_b received protocol and raw hourly subset.
 - 2026-12-28 15:08 UTC • L2 scouting → testing. Registered before enumeration or terrain outcomes.
 - Registered L1 temporal check with the 2024 edge set fixed before inspecting 2025 reports.
+- 2026-12-28 15:09 UTC • L3 scouting → testing. Registered before SST study panel inspection.

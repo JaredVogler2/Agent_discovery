@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 L1,1,review,scout_a,projects/L1/protocol.md,,Compare independent network alignment,4/4/4/5,Can reciprocal power interchange reports identify a one-hour reporting slip even when metering losses are unknown?
 L2,2,testing,prior,projects/L2/protocol.md,,Check joint drainage reachability and slope conditions,4/3/4/5,Can a raster certify drainage connectivity when every elevation lies within a stated vertical tolerance and local slope limit?
-L3,3,scouting,scout_b,projects/L3/assignment.md,,Screen moving thermal fronts and marine heatwaves,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
+L3,3,testing,scout_b,projects/L3/protocol.md,,Check coastal transects and translation controls,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
 A3,4,reserve,,projects/A/notes.md,,Compare exact interval extrema to all admissible reconstructed contingency tables.,3/2/5/4,Can publication rounding reverse the sign of an inverse variance meta-analysis?
 B4,5,reserve,,projects/B/notes.md,,Integrate the detrended Welch kernel for two narrow lines over relative phase.,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
 C2,6,reserve,,projects/C1/scout.md,,Bound second moment at fixed daily trips.,3/2/5/4,Can rounded headways conceal excess waiting time?
