@@ -1,0 +1,3 @@
+station,url,archive_sha256,selected_sha256,profiles
+USM00072357,https://www.ncei.noaa.gov/pub/data/igra/data/data-y2d/USM00072357-data-beg2026.txt.zip,565e3bb7be995d1ccaee9de4b8e8bacf1103757945371c4593839893a09005d8,afebba37c490adcf169c5b9a683a5df3af62d66738397758a1b0a60bf2d923be,90
+USM00072451,https://www.ncei.noaa.gov/pub/data/igra/data/data-y2d/USM00072451-data-beg2026.txt.zip,5d46268d95c763338a0ee2c1417c92696b10128ee5ada224d059429f1bd80aef,41599c31fc1fad19ebb7c7953017ba62f38e3f063779e1219256a30f7e75bb60,90
