@@ -1,0 +1,7 @@
+setting,low,n,K,S,abs
+main,0,92,0,0,0
+main,1,77,2,0,30
+fine,0,92,0,0,0
+fine,1,77,2,1,29
+strict,0,100,0,0,0
+strict,1,69,3,0,43

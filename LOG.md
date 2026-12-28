@@ -225,3 +225,4 @@
 - Lead independent O1 control check selected 86 development tracks. Reserved years unscored.
 - 2026-12-28 16:11 UTC • O4 scouting → testing. Registered fixed cohorts and threshold sensitivity before outcome inspection.
 - 2026-12-28 16:11 UTC • O1 testing → review. Development selected 86 runs. Overlap in all independent control brackets. Three open threshold decisions retained.
+- 2026-12-28 16:12 UTC • O2 testing → review. Independent exhaustive gap filling reproduced 2007 primary cutoffs before 2016 scoring.

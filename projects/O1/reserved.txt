@@ -1,0 +1,38 @@
+block SIDs eligible points overlap fully_overlapping reserved 108 65 1483 1054 0
+exclusions {'basin': 214, 'type': 18, 'timing': 3424, 'duplicate': 0, 'agency': 653, 'flag': 515, 'grade': 667, 'latitude': 0} offgrid 0
+main steps Counter({8: 59, 64: 5, 32: 1})
+threshold Counter({'yes': 39, 'no': 21, 'open': 5}) retained 39
+material Counter({'no': 64, 'yes': 1}) retained 1
+continuous Counter({'no': 64, 'yes': 1}) retained 1
+largest lower A 2021248N12141 1.2043284532148273 upper across tracks 1.2097186709375
+largest lower A-T 2022221N24149 0.07253886010439045 upper across tracks 0.0750000201171875
+largest lower A-E 2022221N24149 0.07253886010439045 upper across tracks 0.0750000201171875
+tokyo steps Counter({8: 58, 64: 5, 32: 1, 16: 1})
+threshold Counter({'yes': 60, 'open': 4, 'no': 1}) retained 39
+material Counter({'no': 57, 'yes': 8}) retained 0
+continuous Counter({'no': 49, 'yes': 16}) retained 1
+largest lower A 2020244N25146 1.3012448132760972 upper across tracks 1.3066666728125
+largest lower A-T 2022299N11134 0.20078553873506313 upper across tracks 0.2085925941015625
+largest lower A-E 2022299N11134 0.20078553873506313 upper across tracks 0.2085925941015625
+jtwc steps Counter({8: 65})
+threshold Counter({'yes': 60, 'no': 5}) retained 39
+material Counter({'no': 59, 'yes': 6}) retained 0
+continuous Counter({'no': 47, 'yes': 18}) retained 1
+largest lower A 2021280N14137 1.7400921659014157 upper across tracks 1.74814815171875
+largest lower A-T 2022221N24149 0.3509145044687104 upper across tracks 0.364261182890625
+largest lower A-E 2022221N24149 0.3509145044687104 upper across tracks 0.364261182890625
+wide20 steps Counter({8: 63, 64: 2})
+threshold Counter({'no': 47, 'yes': 16, 'open': 2}) retained 16
+material Counter({'no': 65}) retained 0
+continuous Counter({'no': 65}) retained 0
+largest lower A 2021248N12141 0.6 upper across tracks 0.60000001421875
+largest lower A-T 2020244N25146 0.05455999996268131 upper across tracks 0.05512823125
+largest lower A-E 2020244N25146 0.014559999962681305 upper across tracks 0.01512823125
+wide40 steps Counter({8: 64, 64: 1})
+threshold Counter({'no': 61, 'yes': 3, 'open': 1}) retained 3
+material Counter({'no': 65}) retained 0
+continuous Counter({'no': 65}) retained 0
+largest lower A 2020239N13134 0.3466666666666667 upper across tracks 0.3466666798046875
+largest lower A-T 2021204N21146 0.016527040208820083 upper across tracks 0.016587999249131943
+largest lower A-E 2021204N21146 0.0025173657643756393 upper across tracks 0.0025783376177309783
+omissions 2022221N24149 12 material Counter({'no': 12}) gap range 0.0 0.0750000201171875
