@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[K4 · Unresolved stellar pairs](projects/K4/manuscript.md)|In 288 synthetic calibration cases, a 0.0003 pixel shift allowance permitted both host explanations. A 0.0001 pixel allowance ruled out exact overlap under the model.|[Reproduction](projects/K4/README.md) · [Joint threshold](projects/K4/review.md)|
 |[U3 · Vacancy snapshots](projects/U3/draft.md)|Limiting reuse of monthly vacancy counts raised the minimum share of hires outside both snapshots by five points in three industries over 2016–25. None cleared that threshold in 2021–25.|[Reproduction](projects/U3/README.md) · [Review](projects/U3/review.md)|
 |[U1 · Bearing harmonics](projects/U1/draft.md)|Companion harmonics correctly resolved eight of 14 ambiguous higher-load race signals with no wrong calls. Fundamentals resolved 12.|[Reproduction](projects/U1/README.md) · [Review](projects/U1/review.md)|
 |[T2 · Canopy averaging](projects/T2/manuscript.md)|Averaging order changed a seasonal score by at least 0.02 in 155 of 874 eligible 400 m cells. None showed the predicted strong reversal.|[Reproduction](projects/T2/README.md) · [Review](projects/T2/review.md)|
