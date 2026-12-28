@@ -1,0 +1,4 @@
+period,gap,n,both,one,neither,fraction_both,test
+2001-03,seven,22604,21075,826,703,0.9323571049371793,pass
+2004-05,seven,386,suppressed,suppressed,suppressed,suppressed,fail
+2004-05,other,13783,12950,479,354,0.9395632300660234,pass

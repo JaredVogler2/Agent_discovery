@@ -1,0 +1,6 @@
+period,gap,n,both,one,neither,fraction_both,test
+2006-11,seven,1142,suppressed,suppressed,suppressed,suppressed,fail
+2006-11,other,39326,36037,1741,1548,0.9163657631083761,pass
+2006-11,zero,12663,12119,348,196,0.957040195846166,descriptive
+2006-11,eight,15875,15026,619,230,0.9465196850393701,descriptive
+2006-11,remainder,10788,8892,774,1122,0.8242491657397107,descriptive
