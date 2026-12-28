@@ -467,3 +467,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:33 UTC • Z2 testing → testing. Tangent exponent independently checked. Registered determinant comparison after simulation.
 - 2026-12-28 18:33 UTC • U2 testing → testing. Original holdout failed the coverage requirement. Separate earlier result agrees. Registered spacing diagnostic.
 - 2026-12-28 18:33 UTC • Z2 testing → testing. Registered separate modulus exponent after reviewing equal-amplitude tangent examples.
+- 2026-12-28 18:34 UTC • V2 review → reviewed. Clean calculation replay passed. One 2023 endpoint correction left midpoint comparisons unchanged.
+- 2026-12-28 18:34 UTC • V3 reserve → scouting. Next ranked question assigned to scout_a.

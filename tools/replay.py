@@ -8,7 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
-    'V2':'validate=checks.txt evaluate=evaluation.txt independent=independent.txt precision=precision.txt carry_check=carry_check.txt vintage=vintage.txt',
+    'V2':'validate=checks.txt evaluate=evaluation.txt independent=independent.txt precision=precision.txt carry_check=carry_check.txt vintage=vintage.txt figure',
     'S2':'catalog=catalog.txt figure',
     'Y3':'synthetic certificate=certificate.txt analysis independent=independent.txt dual=dual.txt figure',
     'Q4':'orbit=results.txt independent=independent.txt figure',
