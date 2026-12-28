@@ -1,0 +1,3 @@
+maximum absolute differences on 140 pairs of diameters
+4.857173859192016e-11
+4.4444444444444444e-11

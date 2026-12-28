@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-AB2,1,testing,prior,projects/AB2/protocol.md,,Check dispersion ambiguity and reference calibration,3/3/4/4,How far apart can glass stress estimates be at three measured colors when the stress optic coefficient has uncertain dispersion?
+AB2,1,review,prior,projects/AB2/review.md,,Replay optical design calculations,3/3/4/4,How far apart can glass stress estimates be at three measured colors when the stress optic coefficient has uncertain dispersion?
 AB3,2,testing,scout_b,projects/AB3/protocol.md,,Check storm kinetic energy rankings under shared gauge constraints,4/3/3/4,When does a collocated rain gauge resolve an erosivity ranking between storms with size-dependent drop losses?
 AE1,3,scouting,scout_a,projects/AE1/assignment.md,,Screen Pacific flood rankings under rate caps,4/3/4/4,Can an hourly flood-duration ranking disagree with the full six-minute ranking for every rate-limited completion of missing records?
 AC3,4,reserve,,scouting.md,,Compare synchronous and staggered strokes under periodic momentum balance and nonlinear drag. Test phase rankings across admissible force curves.,3/3/4/4,Can stroke phasing that minimizes shell speed variation increase propulsion work at fixed mean speed?

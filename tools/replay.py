@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'AB2':'solve=summary.txt independent compare=comparison.txt band=band.txt figure',
     'AC2':'',
     'Z3':'',
     'AB1':'test independent=independent.txt timing=timing.txt smooth=smooth.txt quadrature=quadrature.txt figure',
