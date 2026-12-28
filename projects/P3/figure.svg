@@ -1,0 +1,114 @@
+<svg width="860" height="585" viewBox="0 0 860 585" xmlns="http://www.w3.org/2000/svg">
+<rect width="860" height="585" fill="white"/><g font-family="DejaVu Sans,sans-serif">
+<text x="25" y="33" fill="#1a3047" font-size="22" text-anchor="start">A    Same PV and battery ratings, different recovery</text>
+<text x="25" y="62" fill="#1a3047" font-size="15" text-anchor="start">Four hypothetical 50 MW AC inverter branches behind a 200 MW export limit</text>
+<text x="266" y="101" fill="#1a3047" font-size="15" text-anchor="middle">65 MW DC</text>
+<path d="M266 111L266 232" fill="none" stroke="#dfe6ec" stroke-width="2"/>
+<text x="381" y="101" fill="#1a3047" font-size="15" text-anchor="middle">65 MW DC</text>
+<path d="M381 111L381 232" fill="none" stroke="#dfe6ec" stroke-width="2"/>
+<text x="496" y="101" fill="#1a3047" font-size="15" text-anchor="middle">65 MW DC</text>
+<path d="M496 111L496 232" fill="none" stroke="#dfe6ec" stroke-width="2"/>
+<text x="611" y="101" fill="#1a3047" font-size="15" text-anchor="middle">65 MW DC</text>
+<path d="M611 111L611 232" fill="none" stroke="#dfe6ec" stroke-width="2"/>
+<text x="25" y="101" fill="#1a3047" font-size="15" text-anchor="start">PV per branch</text>
+<text x="748" y="101" fill="#1a3047" font-size="15" text-anchor="middle">Shifted energy</text>
+<text x="25" y="150" fill="#1a3047" font-size="16" text-anchor="start">Even allocation</text>
+<rect x="213" y="129" width="106" height="32" fill="#edf1f5"/>
+<rect x="213" y="129" width="26.5" height="32" fill="#006956"/>
+<text x="279" y="150" fill="#1a3047" font-size="15" text-anchor="middle">12.5 MW</text>
+<rect x="328" y="129" width="106" height="32" fill="#edf1f5"/>
+<rect x="328" y="129" width="26.5" height="32" fill="#006956"/>
+<text x="394" y="150" fill="#1a3047" font-size="15" text-anchor="middle">12.5 MW</text>
+<rect x="443" y="129" width="106" height="32" fill="#edf1f5"/>
+<rect x="443" y="129" width="26.5" height="32" fill="#006956"/>
+<text x="509" y="150" fill="#1a3047" font-size="15" text-anchor="middle">12.5 MW</text>
+<rect x="558" y="129" width="106" height="32" fill="#edf1f5"/>
+<rect x="558" y="129" width="26.5" height="32" fill="#006956"/>
+<text x="624" y="150" fill="#1a3047" font-size="15" text-anchor="middle">12.5 MW</text>
+<text x="748" y="151" fill="#006956" font-size="20" text-anchor="middle">110 MWh</text>
+<text x="25" y="216" fill="#1a3047" font-size="16" text-anchor="start">Concentrated</text>
+<rect x="213" y="195" width="106" height="32" fill="#edf1f5"/>
+<rect x="213" y="195" width="106.0" height="32" fill="#b14a26"/>
+<text x="266" y="216" fill="white" font-size="15" text-anchor="middle">50 MW</text>
+<rect x="328" y="195" width="106" height="32" fill="#edf1f5"/>
+<rect x="328" y="195" width="0.0" height="32" fill="#b14a26"/>
+<text x="381" y="216" fill="#1a3047" font-size="15" text-anchor="middle">0 MW</text>
+<rect x="443" y="195" width="106" height="32" fill="#edf1f5"/>
+<rect x="443" y="195" width="0.0" height="32" fill="#b14a26"/>
+<text x="496" y="216" fill="#1a3047" font-size="15" text-anchor="middle">0 MW</text>
+<rect x="558" y="195" width="106" height="32" fill="#edf1f5"/>
+<rect x="558" y="195" width="0.0" height="32" fill="#b14a26"/>
+<text x="611" y="216" fill="#1a3047" font-size="15" text-anchor="middle">0 MW</text>
+<text x="748" y="217" fill="#b14a26" font-size="20" text-anchor="middle">27.5 MWh</text>
+<text x="25" y="260" fill="#1a3047" font-size="14" text-anchor="start">Colored bars show battery power per branch. Both layouts have 50 MW and 200 MWh of storage.</text>
+<path d="M25 281L830 281" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="25" y="317" fill="#1a3047" font-size="22" text-anchor="start">B    How many rating sets allow a gap of at least 20%?</text>
+<text x="25" y="344" fill="#1a3047" font-size="15" text-anchor="start">2025 tightly coupled sample, 48 records. The chart enlarges the upper end of the cap range.</text>
+<text x="61" y="514.0" fill="#1a3047" font-size="14" text-anchor="end">0</text>
+<path d="M80.0 509.0L779.9999999999999 509.0" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="61" y="483.5" fill="#1a3047" font-size="14" text-anchor="end">5</text>
+<path d="M80.0 478.5L779.9999999999999 478.5" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="61" y="453.0" fill="#1a3047" font-size="14" text-anchor="end">10</text>
+<path d="M80.0 448.0L779.9999999999999 448.0" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="61" y="422.5" fill="#1a3047" font-size="14" text-anchor="end">15</text>
+<path d="M80.0 417.5L779.9999999999999 417.5" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="61" y="392.0" fill="#1a3047" font-size="14" text-anchor="end">20</text>
+<path d="M80.0 387.0L779.9999999999999 387.0" fill="none" stroke="#d8dfe5" stroke-width="1"/>
+<text x="80.0" y="535" fill="#1a3047" font-size="15" text-anchor="middle">80</text>
+<text x="254.99999999999977" y="535" fill="#1a3047" font-size="15" text-anchor="middle">85</text>
+<text x="429.99999999999994" y="535" fill="#1a3047" font-size="15" text-anchor="middle">90</text>
+<text x="604.9999999999997" y="535" fill="#1a3047" font-size="15" text-anchor="middle">95</text>
+<text x="779.9999999999999" y="535" fill="#1a3047" font-size="15" text-anchor="middle">100</text>
+<path d="M80.0 509.0L303.8541666666667 509.0" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M303.8541666666667 509.0L303.8541666666667 502.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M303.8541666666667 502.9L303.8541666666667 502.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M303.8541666666667 502.9L303.8541666666667 496.8" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M303.8541666666667 496.8L322.6666666666664 496.8" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M322.6666666666664 496.8L322.6666666666664 490.7" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M322.6666666666664 490.7L335.2083333333332 490.7" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M335.2083333333332 490.7L335.2083333333332 484.6" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M335.2083333333332 484.6L422.2222222222221 484.6" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M422.2222222222221 484.6L422.2222222222221 478.5" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M422.2222222222221 478.5L432.91666666666663 478.5" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M432.91666666666663 478.5L432.91666666666663 472.4" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M432.91666666666663 472.4L447.6166666666666 472.4" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M447.6166666666666 472.4L447.6166666666666 466.3" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M447.6166666666666 466.3L495.33333333333303 466.3" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M495.33333333333303 466.3L495.33333333333303 460.2" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M495.33333333333303 460.2L496.23749999999984 460.2" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M496.23749999999984 460.2L496.23749999999984 454.1" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M496.23749999999984 454.1L523.8619791666665 454.1" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M523.8619791666665 454.1L523.8619791666665 448.0" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M523.8619791666665 448.0L548.4166666666663 448.0" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M548.4166666666663 448.0L548.4166666666663 441.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M548.4166666666663 441.9L554.6613106490231 441.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M554.6613106490231 441.9L554.6613106490231 435.8" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M554.6613106490231 435.8L562.9999999999997 435.8" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M562.9999999999997 435.8L562.9999999999997 429.7" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M562.9999999999997 429.7L623.2291666666665 429.7" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M623.2291666666665 429.7L623.2291666666665 423.6" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M623.2291666666665 423.6L629.9666666666664 423.6" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M629.9666666666664 423.6L629.9666666666664 417.5" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M629.9666666666664 417.5L688.1249999999999 417.5" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M688.1249999999999 417.5L688.1249999999999 411.4" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M688.1249999999999 411.4L698.6133333333331 411.4" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M698.6133333333331 411.4L698.6133333333331 405.3" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M698.6133333333331 405.3L720.5273437499999 405.3" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M720.5273437499999 405.3L720.5273437499999 399.2" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M720.5273437499999 399.2L723.313063976097 399.2" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M723.313063976097 399.2L723.313063976097 393.1" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M723.313063976097 393.1L738.8541666666665 393.1" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M738.8541666666665 393.1L738.8541666666665 387.0" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M738.8541666666665 387.0L766.8749999999998 387.0" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M766.8749999999998 387.0L766.8749999999998 380.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M766.8749999999998 380.9L766.8749999999998 380.9" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M766.8749999999998 380.9L766.8749999999998 374.8" fill="none" stroke="#006956" stroke-width="3"/>
+<path d="M766.8749999999998 374.8L779.9999999999999 374.8" fill="none" stroke="#006956" stroke-width="3"/>
+<circle cx="429.99999999999994" cy="478.5" r="5" fill="#b14a26"/>
+<text x="441.99999999999994" y="498.5" fill="#b14a26" font-size="16" text-anchor="start">5</text>
+<circle cx="604.9999999999997" cy="429.7" r="5" fill="#b14a26"/>
+<text x="616.9999999999997" y="449.7" fill="#b14a26" font-size="16" text-anchor="start">13</text>
+<circle cx="779.9999999999999" cy="374.8" r="5" fill="#b14a26"/>
+<text x="791.9999999999999" y="378.8" fill="#b14a26" font-size="16" text-anchor="start">22</text>
+<text x="430" y="568" fill="#1a3047" font-size="16" text-anchor="middle">Shared export limit (% of PV AC nameplate)</text>
+</g></svg>

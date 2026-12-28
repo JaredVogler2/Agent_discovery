@@ -1,0 +1,5 @@
+rows 48
+at100 at95 at90 throughout95 22 13 5 13
+nonempty 22
+fail_single_top 0
+max LP discrepancy 5.684341886080802e-14

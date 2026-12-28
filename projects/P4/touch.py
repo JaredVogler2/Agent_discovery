@@ -2,7 +2,7 @@
 import csv
 from design import Q,matrix,schedule
 from scipy.optimize import linprog
-from sympy import Matrix, eye
+from sympy import Matrix
 
 def close(m,t,P,B,lo,hi):
     A=matrix(m,t)
