@@ -33,3 +33,4 @@
 - 2026-12-28 14:22 UTC • C1 scouting → testing. Registered interval-bound hypotheses before computing new partitions.
 - 2026-12-28 14:23 UTC • H2 testing → testing. Archived unit traces and registered continuous extension.
 - 2026-12-28 14:23 UTC • G3a testing → analysis. NOAA inputs archived. Assigned scout_b to review G3a before resuming H2.
+- Registered an exploratory G3a calendar-origin sensitivity check on already observed station years, separate from the primary predictions.

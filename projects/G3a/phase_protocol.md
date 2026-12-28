@@ -1,0 +1,7 @@
+# G3a · Follow-up on calendar alignment
+
+2026-12-28 UTC. Post hoc design motivated by the contrast in the two 10-day masks. The entire input series and the primary offsets are known. No results for the other origins were computed before this plan. This is sensitivity analysis on the same observations and emphatically cannot serve as independent confirmation.
+
+Hold each station's eligible year panel, threshold 1 mm, true annual wet-day count, nonwrapping run statistic and trend method fixed. For every p=0..364 hide (p+j d) modulo 365 at j=0..9 with d=1 or d=36. Keep any day 366. The same p and d apply each year. Wrap only the selection of missing offsets. There is no wrap in the run statistic. This makes each of the first 365 days missing exactly ten times in each design. It balances marginal day exposure, including seasonal position. Report the 356 origins p=0..355 separately for d=1 to assess splitting the block across the ends.
+
+For each station report the number of origins whose constrained slope bounds strictly include both signs and the mean width in days per decade for each design. Predict more ambiguous origins for d=36 than d=1 for at least five stations, and greater mean width for d=36 for all six. A tie does not count as greater. Require exact recovery of the preexisting primary and clustered limits at their specified origins. Show all exceptions. No inferential tests, probabilistic claims about real gap processes or independent replication claims. Archive all per-origin exact bounds.
