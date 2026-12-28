@@ -1,0 +1,45 @@
+six Counter({'none': 183, 'BC': 27})
+all 27
+edits 36 68 107
+share 0.0375391 0.1169065 0.1493384
+BC 27
+edits 36 68 107
+share 0.0375391 0.1169065 0.1493384
+omit 1 20 80.0
+omit 2 20 79.5
+omit 3 21 66
+omit 4 21 68
+omit 5 20 67.0
+omit 6 12 79.5
+omit 7 12 94.0
+omit 8 6 36.0
+omit 9 6 36.0
+omit 10 24 79.5
+pooled Counter({'none': 152, 'BC': 44, 'CB': 14})
+all 58
+edits 3 39 107
+share 0.003708282 0.05072619 0.1587902
+BC 44
+edits 5 40 107
+share 0.005643341 0.06435076 0.1587902
+CB 14
+edits 3 4.5 10
+share 0.003708282 0.006225545 0.0125
+omit 1 36 38.0
+omit 2 34 40.0
+omit 3 46 39.0
+omit 4 41 40
+omit 5 30 52.5
+omit 6 32 40.0
+omit 7 33 10
+omit 8 24 23.0
+omit 9 24 23.0
+omit 10 48 40.0
+overlap Counter({('none', 'none'): 152, ('BC', 'BC'): 27, ('none', 'BC'): 17, ('none', 'CB'): 14})
+paired margin difference (pooled minus six) Counter({0: 22, -1: 1, 12: 1, 15: 1, 1: 1, 5: 1})
+six withhold depth 10 only Counter({('none', 'none'): 137, ('none', 'BC'): 46, ('BC', 'BC'): 27})
+pooled withhold depth 10 only Counter({('none', 'none'): 100, ('none', 'BC'): 50, ('BC', 'BC'): 44, ('CB', 'CB'): 14, ('none', 'CB'): 2})
+five withhold depth 10 only Counter({('BC', 'BC'): 109, ('none', 'none'): 101})
+three withhold depth 10 only Counter({('BC', 'BC'): 127, ('none', 'none'): 54, ('CB', 'CB'): 29})
+six new by next depth [(8, 18), (9, 28)]
+pooled new by next depth [(5, 2), (6, 1), (8, 21), (9, 28)]

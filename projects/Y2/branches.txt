@@ -1,0 +1,1 @@
+max determinant residual 2.9226621123257246e-14 uniform error cents 1.3454391316022603e-11

@@ -1,0 +1,4 @@
+six stable BC/CB 27 0 variable 49 switches 0 lengths [5, 6]
+pooled stable BC/CB 44 14 variable 56 switches 0 lengths [6, 7]
+five stable BC/CB 109 0 variable 4 switches 0 lengths [7]
+three stable BC/CB 127 29 variable 6 switches 0 lengths [8]

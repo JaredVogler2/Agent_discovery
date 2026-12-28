@@ -8,6 +8,8 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'Y1':'original synthetic=synthetic.txt field color=color.txt history=history.txt summarize=summaries.txt independent=independent.txt peaks=peaks.txt prefix=prefix.txt figure',
+    'Z1':'design certify sample independent=independent.txt figure',
     'X3':'design events=results.txt stress=stress.txt independent=independent.txt repeated=repeated.txt repeated_check figure',
     'AA3':'synthetic=synthetic.txt analyze:dev=dev-results.txt attribution:dev=dev-attribution.txt independent:dev-base-0.csv:dev-base-20.csv:dev-base-40.csv:dev-record-0.csv:dev-record-40.csv:dev-shift-0.csv:dev-shift-40.csv:dev-fine-0.csv:dev-fine-40.csv=independent-dev.txt analyze:transfer=transfer-results.txt attribution:transfer=transfer-attribution.txt independent:transfer-base-0.csv:transfer-base-20.csv:transfer-base-40.csv:transfer-record-0.csv:transfer-record-40.csv:transfer-shift-0.csv:transfer-shift-40.csv:transfer-fine-0.csv:transfer-fine-40.csv=independent-transfer.txt figure',
     'X2':'generate check response=results.txt independent=independent.txt eccentric=eccentric.txt finite=finite.txt verify=verification.txt figure',
