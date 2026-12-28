@@ -495,3 +495,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:49 UTC • AA3 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 18:49 UTC • W2 review → reviewed. Worker clean main replay matched 12 hashes. Lead verified discrete witnesses. Historical search replay ongoing.
 - 2026-12-28 18:49 UTC • X2 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 18:50 UTC • AA1 scouting → testing. Protocol frozen before synthetic tests.
+- Clean clone 09afe6e passed V3, W3 and W2 including historical search. W2 main replay with figure also passed bb2aa66.
