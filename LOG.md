@@ -298,3 +298,4 @@
 - All 48 selected ratios satisfy the sufficient profile condition for connected gap ranges. Constructed a disconnected example under a different day.
 - 2026-12-28 16:53 UTC • R1 testing → review. Panel and intervals received before investigator summaries.
 - 2026-12-28 16:53 UTC • R2 scouting → testing. Registered arithmetic bounds and held-out utility rows before inspecting outcomes.
+- 2026-12-28 16:55 UTC • R3 testing → review. Independent Endurance-18 computation found six baseline inversions on nine casts and no local-versus-shared gap. Later cruises not scored by lead.
