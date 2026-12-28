@@ -1,0 +1,11 @@
+bins 1008 maximum distance outside LP bracket 6.008515907041101e-11
+maximum absolute bin differences 1.6305628177670783e-06 1.9688044619048384e-06
+maximum absolute integrated differences 4.442267368459962e-07 8.33741961345778e-07
+first 180 and 270                    0             1
+normal                            
+180     1.397112e-07  2.782337e-07
+270     1.393320e-08  3.753305e-07
+base S width, paired median, count strictly larger 0.052737362832977905 0.016820143120946648 10
+minus S width, paired median, count strictly larger 0.05141321909090725 0.02152075105338715 11
+mixed S width, paired median, count strictly larger 0.05692403886546325 0.01667807527138235 10
+plus S width, paired median, count strictly larger 0.0539235068507759 0.011578381603631702 9

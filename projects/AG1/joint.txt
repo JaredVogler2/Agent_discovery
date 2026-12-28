@@ -1,0 +1,8 @@
+status Counter({'Solved': 2837, 'AlmostSolved': 187})
+max gaps, errors [1.12305451e-06 1.43661192e-07] over threshold [1 0]
+max nesting error 0
+marginal overlaps 3 joint both signs 3 overlap resolved at .001 0
+width ratio min median max 0.6750463928372047 0.8843553821585592 0.9969147872820123
+selected overlap rows [[-0.03751832 -0.01773909  0.01712447  0.04806726  0.05240819  0.73177932]
+ [-0.04068441 -0.03949329 -0.01364182  0.01359484  0.01727713  0.91591992]
+ [-0.05476078 -0.05459293 -0.01914947  0.01068071  0.01163649  0.98307725]]
