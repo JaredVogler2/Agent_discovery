@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 L3,1,testing,scout_b,projects/L3/protocol.md,,Check coastal transects and translation controls,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
-A3,2,testing,scout_a,projects/A3/protocol.md,,Check synthetic integer study ambiguity,3/2/5/4,Can publication rounding reverse the sign of an inverse variance meta-analysis?
+A3,2,review,scout_a,projects/A3/protocol.md,,Review exact signed effect construction and minimality,3/2/5/4,Can publication rounding reverse the sign of an inverse variance meta-analysis?
 M1,3,scouting,prior,projects/M1/assignment.md,,Screen compulsory drainage destinations,4/4/4/5,Can a single uncertain terrain avoid all optional downhill destinations simultaneously?
 M2,4,reserve,,scouting.md,,Construct indistinguishable profiles with identical extrema and endpoint power. Seek a sharp deficiency bound under linear ramp and finite response constraints.,4/3/4/5,Which within-bin measurements certify ramp-constrained battery reserve?
 M4,5,reserve,,scouting.md,,Compare contiguous codebooks to arbitrary partitions in small domains. Require a guarantee for all compatible dates.,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?

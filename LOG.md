@@ -144,3 +144,5 @@
 - 2026-12-28 15:17 UTC • A3 scouting → testing. Registered pooled-effect ambiguity test before enumeration.
 - 2026-12-28 15:18 UTC • L2 review → reviewed. All destination unions matched. The original prescribed path had no discrepancy. An expanded grid search found defective routes.
 - 2026-12-28 15:18 UTC • M1 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 15:18 UTC • A3 testing → review. prior received only raw tables, protocol and column meanings.
+- Clean e156644 reproduced L2 route classification and all L1 holdout checks. All four final two-year OISST extracts obtained from NCEI. Remaining years in progress.
