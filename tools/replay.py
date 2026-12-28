@@ -33,6 +33,8 @@ suites={
     'M1':'grid=grid.txt reduction sat_check=sat.txt diameter=diameter.txt diameter_audit=diameter_audit.txt figure review_graph',
     'L3':'checks pulse=pulse.txt fractional=fraction.txt synthetic_check short_check pulse_figure analyze=results.txt fractional:--field=field_fits.txt field_compare guards guard_figure',
     'M2':'inputs checks independent figure',
+    'H6':'inputs check independent classcheck corrected tight figure',
+    'C2':'phase.cpp=phases.csv analyze=results.txt extension=extension.txt figure orbit.cpp=orbit.txt orbit_summary=orbit_summary.txt sparse.cpp=sparse.txt',
     'B4':'models test_welch supremum figure lead_check=lead_check.txt bound_check=bound_check.txt',
     'N1':'simulate study lead_check=lead_check.txt ellipse_input ellipse lead_ellipse=lead_ellipse.txt compare figure',
     'N2':'pair synthetic=synthetic.txt analyze=results.txt tolerance=sweep.txt figure family_check field_review compare_visits check_witnesses',
@@ -48,7 +50,12 @@ def replay(root,name):
         folder,_,module=script.partition('/')
         directory=base/folder if module else base
         program,*args=(module or folder).split(':')
-        blob=check_output([sys.executable,'-B',program+'.py',*args],cwd=directory)
+        if program.endswith('.cpp'):
+            binary=root.parent/(name+'-'+program[:-4])
+            run(['g++','-std=c++17','-O3',program,'-o',binary],cwd=directory,check=True)
+            blob=check_output([binary],cwd=directory)
+        else:
+            blob=check_output([sys.executable,'-B',program+'.py',*args],cwd=directory)
         if fixture and blob!=(directory/fixture).read_bytes():
             raise RuntimeError(f'{name} {task} stdout differs from fixture')
     run(['git','diff','--exit-code','--stat','HEAD','--','.'],cwd=base,check=True)

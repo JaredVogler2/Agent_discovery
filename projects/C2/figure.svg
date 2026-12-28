@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="632" viewBox="0 0 860 632">
+<title>Two hourly timetables with 2, 3 and 5 trips per line</title>
+<rect width="860" height="632" fill="white"/>
+<text x="30" y="36" font-family="DejaVu Sans,sans-serif" font-size="24" fill="#132f47" text-anchor="start" font-weight="700">One shared departure can reduce the average wait</text>
+<text x="30" y="62" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#455e71" text-anchor="start" font-weight="400">Dots mark departures. Triangle height gives the remaining wait in minutes at each arrival time.</text>
+<text x="116" y="136" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">2 trips / h</text>
+<line x1="132" y1="131" x2="792" y2="131" stroke="#bbccd4"/>
+<circle cx="132" cy="131" r="5" fill="#17648c"/>
+<circle cx="462" cy="131" r="5" fill="#17648c"/>
+<text x="116" y="158" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">3 trips / h</text>
+<line x1="132" y1="153" x2="792" y2="153" stroke="#bbccd4"/>
+<circle cx="132" cy="153" r="5" fill="#17648c"/>
+<circle cx="352" cy="153" r="5" fill="#17648c"/>
+<circle cx="572" cy="153" r="5" fill="#17648c"/>
+<text x="116" y="180" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">5 trips / h</text>
+<line x1="132" y1="175" x2="792" y2="175" stroke="#bbccd4"/>
+<circle cx="132" cy="175" r="5" fill="#17648c"/>
+<circle cx="264" cy="175" r="5" fill="#17648c"/>
+<circle cx="396" cy="175" r="5" fill="#17648c"/>
+<circle cx="528" cy="175" r="5" fill="#17648c"/>
+<circle cx="660" cy="175" r="5" fill="#17648c"/>
+<text x="30" y="104" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17648c" text-anchor="start" font-weight="700">A   All three lines coincide at minute 0</text>
+<text x="792" y="104" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#17648c" text-anchor="end" font-weight="700">Mean wait   4 min 20 s</text>
+<text x="116" y="299" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">0</text>
+<line x1="132" y1="295" x2="792" y2="295" stroke="#cbd9e1"/>
+<text x="116" y="257" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">6</text>
+<line x1="132" y1="253" x2="792" y2="253" stroke="#cbd9e1"/>
+<text x="116" y="215" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">12</text>
+<line x1="132" y1="211" x2="792" y2="211" stroke="#cbd9e1"/>
+<path d="M132 295 V211 L264 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M264 295 V239 L352 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M352 295 V267 L396 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M396 295 V253 L462 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M462 295 V253 L528 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M528 295 V267 L572 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M572 295 V239 L660 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<path d="M660 295 V211 L792 295 Z" fill="#17648c" fill-opacity=".18" stroke="#17648c" stroke-width="1.6"/>
+<text x="132" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">0</text>
+<text x="242" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">10</text>
+<text x="352" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">20</text>
+<text x="462" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">30</text>
+<text x="572" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">40</text>
+<text x="682" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">50</text>
+<text x="792" y="315" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">60</text>
+<text x="116" y="401" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">2 trips / h</text>
+<line x1="132" y1="396" x2="792" y2="396" stroke="#bbccd4"/>
+<circle cx="132" cy="396" r="5" fill="#ae461b"/>
+<circle cx="462" cy="396" r="5" fill="#ae461b"/>
+<text x="116" y="423" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">3 trips / h</text>
+<line x1="132" y1="418" x2="792" y2="418" stroke="#bbccd4"/>
+<circle cx="132" cy="418" r="5" fill="#ae461b"/>
+<circle cx="352" cy="418" r="5" fill="#ae461b"/>
+<circle cx="572" cy="418" r="5" fill="#ae461b"/>
+<text x="116" y="445" font-family="DejaVu Sans,sans-serif" font-size="14" fill="#455e71" text-anchor="end" font-weight="400">5 trips / h</text>
+<line x1="132" y1="440" x2="792" y2="440" stroke="#bbccd4"/>
+<circle cx="198" cy="440" r="5" fill="#ae461b"/>
+<circle cx="330" cy="440" r="5" fill="#ae461b"/>
+<circle cx="462" cy="440" r="5" fill="#ae461b"/>
+<circle cx="594" cy="440" r="5" fill="#ae461b"/>
+<circle cx="726" cy="440" r="5" fill="#ae461b"/>
+<text x="30" y="369" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ae461b" text-anchor="start" font-weight="700">B   Separate pairs coincide at minutes 0 and 30</text>
+<text x="792" y="369" font-family="DejaVu Sans,sans-serif" font-size="17" fill="#ae461b" text-anchor="end" font-weight="700">Mean wait   4 min 44 s</text>
+<text x="116" y="564" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">0</text>
+<line x1="132" y1="560" x2="792" y2="560" stroke="#cbd9e1"/>
+<text x="116" y="522" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">6</text>
+<line x1="132" y1="518" x2="792" y2="518" stroke="#cbd9e1"/>
+<text x="116" y="480" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="end" font-weight="400">12</text>
+<line x1="132" y1="476" x2="792" y2="476" stroke="#cbd9e1"/>
+<path d="M132 560 V518 L198 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M198 560 V476 L330 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M330 560 V546 L352 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M352 560 V490 L462 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M462 560 V490 L572 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M572 560 V546 L594 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M594 560 V476 L726 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<path d="M726 560 V518 L792 560 Z" fill="#ae461b" fill-opacity=".18" stroke="#ae461b" stroke-width="1.6"/>
+<text x="132" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">0</text>
+<text x="242" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">10</text>
+<text x="352" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">20</text>
+<text x="462" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">30</text>
+<text x="572" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">40</text>
+<text x="682" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">50</text>
+<text x="792" y="580" font-family="DejaVu Sans,sans-serif" font-size="13" fill="#455e71" text-anchor="middle" font-weight="400">60</text>
+<text x="462" y="608" font-family="DejaVu Sans,sans-serif" font-size="15" fill="#132f47" text-anchor="middle" font-weight="700">Arrival time within the repeating hour (minutes)</text>
+</svg>

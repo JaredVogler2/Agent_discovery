@@ -41,3 +41,4 @@ The B1, D1 and E1 suites run their original shell scripts, which additionally us
 B4 also requires mpmath 1.3.0 and SymPy 1.14.0.
 
 M4 uses the [pinned solver packages](projects/M4/requirements.txt). Its automatic replay checks archived witnesses and negative decisions. To regenerate the Boolean search from scratch see [M4](projects/M4/README.md).
+C2 uses GNU g++ 14.2.0 for C++17 binaries compiled in the temporary replay folder.

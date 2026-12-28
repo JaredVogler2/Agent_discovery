@@ -1,0 +1,4 @@
+original cases states connected 1330 489114 21374
+family base scaled positive 190 83 40
+fresh cases states connected 590 194508 16746
+family base scaled positive 590 0 124
