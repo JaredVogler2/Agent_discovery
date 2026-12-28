@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AE1 · California gauges](projects/AE1/report.md)|Inconclusive. Six gauges exceeded their 2025 limits and no pair qualified that year.|[Replay](projects/AE1/README.md) · [Review](projects/AE1/review.md)|
 |[AB3 · Rain gauges](projects/AB3/manuscript.md)|Each pair fits a two-sided correction within 18.04%. One calibration for 20 Jülich days needs 21.0033%.|[Replay](projects/AB3/README.md) · [Review](projects/AB3/review.md)|
 |[AB2 · Glass stress](projects/AB2/manuscript.md)|Error and wavelength spacing change which extra reading most reduces stress ambiguity in a synthetic model.|[Replay](projects/AB2/README.md) · [Review](projects/AB2/review.md)|
 |[AC2 · Yaw measurements](projects/AC2/draft.md)|Three events preserve worst-case discrimination in a two-height model. Separate positive and negative thresholds erase discrimination.|[Replay](projects/AC2/README.md) · [Review](projects/AC2/review.md)|

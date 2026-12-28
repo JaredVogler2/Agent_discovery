@@ -1,5 +1,7 @@
 # AE1 · Pacific water-level rankings with missing six-minute readings
 
+**Inconclusive.** Fifteen eligible pair-years in 2024 and none in 2025 fell below the minimum coverage requirement. See the [results and timing diagnostic](report.md) and [independent review](review.md).
+
 [Protocol](protocol.md) · [Derivation](proof.md) · [Source log](sources.md)
 
 ## Reproduce from the archived grids
@@ -8,6 +10,8 @@ Use Python 3.12.14 with pandas 2.2.3 and NumPy 2.3.5 for the independent check. 
 
 ```sh
 python3 -B panel.py
+python3 -B audit.py > audit.txt
+python3 -B violations.py > violations.txt
 python3 -B verify.py > verify.txt
 python3 -B analyze.py > results.txt
 python3 -B independent.py > independent.txt
