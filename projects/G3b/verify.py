@@ -113,7 +113,7 @@ if __name__=='__main__':
         L,U,r=bounds(h,k)
         x,y=[[h*j for j in z] for z in complementary(k,r)]
         assert certify(x,y,N,h,N)==L
-        assert L<=D<=S<=U and 2*D<N
+        assert L<=D<=S==U and 2*D<N
         strict+=U < N-(k-1)*h-ceildiv(N,k)
         ambiguous+=L<U
         short_gain+=D<S

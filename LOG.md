@@ -81,3 +81,5 @@
 - Remote checkout 6c85697 reproduced H1, H3 and G3b computations and reviewer checks without a tracked diff. Included both H3 panels and H1 figure. Added four candidates after agency metadata checks.
 - 2026-12-28 14:45 UTC • H1 review → reviewed. Sharp shared readiness bounds reproduced on both queue rules.
 - 2026-12-28 14:45 UTC • K1 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 14:45 UTC • G3b review → reviewed. Independent enumeration matched all 30 designs.
+- 2026-12-28 14:45 UTC • G1a reserve → scouting. Next ranked question assigned to scout_b.

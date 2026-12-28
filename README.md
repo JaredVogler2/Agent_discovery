@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[G3b · Material voids](projects/G3b/draft.md)|Even complete cyclic pair counts allow largest gaps differing by almost half the period. Short lags permit larger differences in 10 of 30 tested designs.|[Reproduction](projects/G3b/reproduce.md) · [Review](projects/G3b/review.md)|
 |[H1 · Rail transfers](projects/H1/manuscript.md)|Shared release times can force extra missed departures. Sharp upper bounds depend on boarding priority. Tested on synthetic schedules.|[Reproduction](projects/H1/README.md) · [Review](projects/H1/review.md)|
 |[J2 · Coastal gauges](projects/J2/README.md)|Inconclusive. Neither the primary comparison nor the 2025 validation met the registered coverage requirement. Exploratory reversals were sensitive to sampling offset.|[Review](projects/J2/review.md) · [Full-year bounds](projects/J2/gaps.md)|
 |[G2R1 · Parallax visits](projects/G2R1/draft.md)|For two repeating annual observation times the worst loss of information occurs with missed visits concentrated in one season or split as evenly as possible.|[Reproduction](projects/G2R1/reproduce.md) · [Review](projects/G2R1/review.md)|
