@@ -71,3 +71,5 @@
 - 2026-12-28 14:38 UTC • H3 scouting → testing. Registered baseline rank prediction before temperature observations.
 - 2026-12-28 14:39 UTC • G3b scouting → testing. Registered pair correlation and void contrast test.
 - 2026-12-28 14:39 UTC • H1 scouting → testing. Registered cohort and boarding bounds.
+- J2 clean checkout 4fd6f2d reproduced all 24 holdout rows and verified all listed hashes without changes.
+- 2026-12-28 14:41 UTC • H3 testing → review. prior received original inputs. Registered second panel before retrieval.
