@@ -512,3 +512,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:59 UTC • X2 review → reviewed. Clean replay 22b3a73 passed and independent reconstruction confirmed 529 alternatives.
 - 2026-12-28 18:59 UTC • Y1 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 19:00 UTC • AA3 testing → review. All 6450 record counts matched independent scans. Integer bounds confirm both transfer and development results.
+- Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
