@@ -1,0 +1,5 @@
+# Independent primary comparison
+
+The lead used the registered plan and the two preprocessed block files before seeing investigator estimates. Run `python3 -B lead_check.py` with standard Python 3.12. Each block covers six occurrences of each day of the week. Starting from its first occurrence, the six-day anchor selects one index modulo six. Three positions further around the six occurrences is the added date. This follows from 7≡1 (mod 6). The checker directly averages squared differences over all 15 unordered pairs per weekday and uses exact integer scaling and rational sums before printing.
+
+The [output](lead_check.txt) lists years or panels, site-year count, sum of squared changes, expected sum under balanced sampling, and ratio. The development ratio was 0.9939268126 over 1,897 site-years. Withheld 2024 yielded 1.7064766899 over 759. Both agreed with the primary computation within 3×10⁻¹⁵. The prediction required both to exceed one, so it failed. This checks scoring conditional on the selected blocks, without independently verifying the monitor selection, exceptional events or agency calendars.

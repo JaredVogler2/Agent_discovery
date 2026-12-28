@@ -210,3 +210,4 @@
 - 2026-12-28 16:01 UTC • N4 testing → review. Development scores frozen before withheld scoring. Lead receives two raw complete-block panels before conclusions.
 - H6 classwide bound failed 36 of 300 checks. Registered proposed correction on a new grid. Lead independently recomputed both N4 primary statistics before discussion.
 - N4 dependence and selected county checks registered following failed replication. Lead C2 sparse formula and construction matched all 300 expanded inputs.
+- Added lead post-correction H6 proof check and independent C2 and N4 assessments. N4 failed the pooled development prediction despite the positive withheld result.
