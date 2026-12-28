@@ -288,3 +288,5 @@
 - 2026-12-28 16:49 UTC • P3 review → reviewed. Replay passed 6d6dcde. 22 of 48 synthetic 2025 cases met gap criterion at nameplate cap versus five at 90 percent.
 - 2026-12-28 16:49 UTC • R1 reserve → scouting. Next ranked question assigned to prior.
 - P3 and P4 core replay passed at 6d6dcde and Q2 including offline site selection passed at 96cb1cb. Independent clean downloads at a6bfafb reproduced the EIA-860 rating selections, exclusions and hashes and NGL site selection and input hash. P3 summary stdout matched its fixture.
+- 2026-12-28 16:50 UTC • Q2 review → reviewed. Primary ranking reversed under strain. Short-source test failed. Replayed geometry and primary study, including fresh metadata.
+- 2026-12-28 16:50 UTC • R3 reserve → scouting. Next ranked question assigned to scout_a.
