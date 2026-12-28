@@ -66,6 +66,20 @@ In [a masking experiment](projects/L4/draft.md) at twelve airports, retaining th
 
 **Why the comparison matters.** Three bits for the omitted vector’s direction ruled out 493. The [site table](projects/L4/2024/release.txt) shows the magnitude advantage changes sign across sites. Omitting Los Angeles alone reverses that aggregate comparison, since magnitude led there by 42 cases. This is a post hoc check. The experiment uses artificial censoring of known measurements. [Independent verification](projects/L4/review.md)
 
+## 9. Can a camera distinguish flicker faster than its row sampling rate?
+
+The [two-exposure design](projects/W1/draft.md) uses the phase relationship between a light source's fundamental frequency and its second harmonic. Each frame can have its own positive gain. On 1,152 simulated signals between Fourier bins, a decoder that kept intervals around the estimated frequencies retained the true order every time and returned just one order in 1,151 cases at 16 bits. Forcing the peak bin to be exact rejected the truth 974 times. These tests assume a stationary waveform and exclude frequency bands where spectral lines approach one another.
+
+**A simpler variant.** A second exposure lasting one-ninth of a row period can remove the need to measure the interval between frames. That variant gave 4,032 correct unique orders on 4,032 16-bit Fourier-grid simulations under both gain models. The result was selected after comparing four schedules. With fixed conversion gain at 12 bits the same test gave only 1,325 unique orders.
+
+**Next decisive check.** Measure actual row start and integration timing, then test under photon noise, drift and clipping. Commercial cameras may lack the required timing controls. The [technical disclosure](projects/W1/disclosure.md) records public dates and limitations. [Independent checks](projects/W1/review.md) · [Exposure comparisons](projects/W1/schedules.md) · [Search log](projects/W1/sources.md)
+
+## 10. Can two weighting conventions agree yet hide a reversal?
+
+In [the Papunesia word-order sample](projects/Q3/draft.md), subject–object–verb led both when every language counted equally and when each family had total weight one. Changing only the Trans-New Guinea family to total weight one reversed the leader. Its 68 records all had the original leading order. In North America the smallest switch involved three families.
+
+The difference depends on singling out particular families. No permitted rule based only on sampled family size overturned the leader in any of the five regions where the two endpoints agreed, even after one genus-preserving family split or one family merger. These are [sample sensitivity calculations](projects/Q3/review.md), with no implied preferred taxonomy or weighting of speakers.
+
 ## Further candidates
 
 - [Monthly hiring](projects/U3/draft.md) shows why a vacancy seen at one snapshot cannot explain two separate hires in overlapping comparisons. In three industries the lower bound rose by at least five percentage points over 2016–25. None crossed that threshold in 2021–25. The assumed cap on unmatched hires matters.

@@ -148,3 +148,10 @@ These remain research decisions for Jared. All calculations, checks and writing 
 - [Cooling challenge](projects/N3/draft.md). Are independent wetting observations available beside redundant thermometers?
 
 The questions remain open. The calculations, tests and draft text were produced by AI. No human scientific contribution or authorship decision has been added.
+
+## Camera timing and sampling • 2026-12-28 UTC
+
+- [Two-exposure design](projects/W1/disclosure.md). Which available camera can document and control sub-row exposure lengths? Would a calibrated light source and independent timing reference be available for a later hardware test?
+- [Word-order sensitivity](projects/Q3/review.md). Is there an externally justified sampling rule or an independent regional sample to test the targeted reweighting example?
+
+The experimental design, proof, code and manuscripts are AI work. Jared requested the research program. No additional scientific contribution, ownership determination or submission decision has been recorded.
