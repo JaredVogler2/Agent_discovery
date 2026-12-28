@@ -275,3 +275,4 @@
 - 2026-12-28 16:39 UTC • P3 scouting → testing. Generator links reported by EIA. Registered a narrower within-generator test before opening numerical rows.
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - Registered lead P3 fixed-allocation cut and prefix predictions. Q1 network replay passed at 78e5b09 after the earlier b415949 incomplete boundary output was replaced. Fresh-source figure and spread checks also passed.
+- 2026-12-28 16:41 UTC • Q2 scouting → testing. Registered before inspecting station coordinates. Synthetic displacements only.
