@@ -163,3 +163,11 @@ The experimental design, proof, code and manuscripts are AI work. Jared requeste
 - [Fireball reports](projects/S2/draft.md). Are independent speed estimates available at the same point on the trajectory, with documented processing and uncertainty?
 
 These are possible directions for validation. No outreach or spending is authorized. AI generated the research, evaluations and drafts. No new human research contribution has been recorded.
+
+## Calibration and evidence • 2026-12-28 UTC
+
+- [Tube acoustics](projects/W3/manuscript.md). Would the intended instrument allow quarter-wave spacing? If constrained, what measured placement and gain tolerances apply after a microphone swap?
+- [Laser balances](projects/W2/draft.md). Is there a public pulse timing trace independent of thermal response, with the comparator settings recorded?
+- [Heat accounting](projects/V3/draft.md). Would an independent replication prioritize flexible load curves or a new plant panel with fuel quality records?
+
+Optional validation choices only. AI agents produced the calculations and text. No new human contribution recorded.

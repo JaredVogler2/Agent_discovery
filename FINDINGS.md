@@ -123,3 +123,12 @@ The signal model matters. With stable relative gains counterrotation returned al
 
 See [open research decisions](JARED_REVIEW.md) for follow-up questions and the human contribution record.
 
+
+## Acoustic absorption at a single frequency
+
+[The spacing theorem](projects/W3/manuscript.md) gives the largest absorption difference two samples can hide within a specified angular error in measured pressure. With a 30° spacing phase and 0.5° error per run, repeated microphone swaps allow a hidden gap of 0.230. Complementary 30° and 150° spacings give 0.217 if one port is shared and 0.130 around a common midpoint. Quarter wavelength wins when available. Under the lossless model with calibrated gains, swapping achieves the same worst-case bound as knowing the channel phase. [Independent pressure checks](projects/W3/review.md) reproduced the extrema. A conservative allowance for 1 mm placement and 1% gain uncertainty removes the guaranteed advantage.
+
+## Timing and stability checks
+
+- [Thermal diffusivity](projects/W2/draft.md) uses three pitch comparisons from the same heating pulse profile. Joint constraints narrowed ideal intervals by a median 41.16% in 108 simulations. An unmodeled 120 µs shift at the last delay excluded truth in every case, 105 times without an empty interval.
+- [Power plant accounting](projects/V3/draft.md) found no violations of a permissive heat bound across 85 qualifying months. At one plant all 19 months admitted separate exact fits, yet [three months](projects/V3/three_months.txt) force about 3.29% worst error with common residuals at fixed slopes. Separate yearly fits stay within 2%. The cause is unresolved.
