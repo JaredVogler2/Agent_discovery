@@ -152,3 +152,5 @@
 - Independently reproduced 8,424 translating pulse profiles and 810 handoffs. 1994 Australian transect matched on all 828 available readings in a preliminary cross-check.
 - Clean replay identified an uncommitted L3 import dependency. Included the shared run classifier and unit checks. Archived A3 bound inputs for independent verification.
 - Registered M1 diameter and explicit rectangular grid checks after the initial panel. Clean clone 3d117e1 reproduced A3 and L3 synthetic outputs after including the missing import.
+- 2026-12-28 15:27 UTC • A3 review → reviewed. Four-study synthetic sign reversal and heterogeneity bound. Clean 3d117e1 rerun verified core result.
+- 2026-12-28 15:27 UTC • M2 reserve → scouting. Next ranked question assigned to scout_a.

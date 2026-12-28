@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[A3 · Weighted synthesis](projects/A3/manuscript.md)|Four synthetic studies can hide opposite pooled signs despite exact signed differences and both arm totals. A heterogeneity bound limits the size of such reversals.|[Reproduction](projects/A3/README.md) · [Review](projects/A3/review.md) · [Bound](projects/A3/bound-review.md)|
 |[L2 · Downhill connectivity](projects/L2/manuscript.md)|One admissible terrain realizes every possible destination under the model. A specified route can still fail because of constraints outside the route.|[Reproduction](projects/L2/README.md) · [Review](projects/L2/review.md) · [Routes](projects/L2/paths.txt)|
 |[L1 · Interchange reporting](projects/L1/manuscript.md)|Joint detection resisted one label change in 228 of 240 simulated 2025 displacements. Count voting reached 227 and did better after coarsening.|[Reproduction](projects/L1/README.md) · [Review](projects/L1/review.md) · [2025 check](projects/L1/holdout/README.md)|
 |[K2 · Marginal sea ice](projects/K2/draft.md)|Across 320 weighted cases, global area never tightened the concentration bounds. Local area always did, but gains in change direction were limited to narrow brackets in the primary panel.|[Reproduction](projects/K2/README.md) · [Review](projects/K2/review.md) · [Geometry](projects/K2/area-audit.md)|
