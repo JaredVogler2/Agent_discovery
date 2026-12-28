@@ -245,3 +245,4 @@
 - 2026-12-28 16:23 UTC • H7 testing → review. Lead received protocol and proof proposal before outcomes. Independent history checker prepared.
 - H7 independent multiset enumeration matched every one of 617,309 records. Added both routes to clean replay.
 - 2026-12-28 16:24 UTC • P2 scouting → testing. Registered before reading reflectance. Calibration stress test uses synthetic shift ranges.
+- Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
