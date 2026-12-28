@@ -184,3 +184,4 @@
 - 2026-12-28 15:45 UTC • N1 reserve → scouting. Next ranked question assigned to scout_a.
 - N2 primary and independent field filters agree on all 7,326 retained station timestamps and values. Vertical datum information unavailable.
 - Matched all 733 N2 window and scenario bounds to exact feasible solutions and lower certificates. Registered post-result flow tolerance analysis retaining the 2010 control separately.
+- 2026-12-28 15:47 UTC • N1 scouting → testing. Precommitted simulation, anisotropy controls and exact envelope predictions.

@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 M4,1,review,prior,projects/M4/protocol.md,,Cross-check sign code lower bounds,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
 N2,2,review,scout_b,projects/N2/protocol.md,,Independently verify river visit filters and primary rates,4/4/4/5,When can stage and discharge observations rule out every slowly drifting monotone rating curve during a flood?
-N1,3,scouting,scout_a,projects/N1/assignment.md,,Screen tsunami source timing and arrival uncertainty,4/3/4/5,Can tide-gauge arrivals distinguish a delayed second tsunami source from one source with uncertain origin time and speed?
+N1,3,testing,scout_a,projects/N1/protocol.md,,Verify circular model and test simulated arrival records,4/3/4/5,Can tide-gauge arrivals distinguish a delayed second tsunami source from one source with uncertain origin time and speed?
 N4,4,reserve,,scouting.md,,Compare exact sampling calendars on continuous records against balanced weekday subsampling. Hold out monitor-years and group extremes by episode.,4/3/4/4,Can changes in air sampler schedules manufacture a change in weekday particulate pollution contrasts?
 C2,5,reserve,,projects/C1/scout.md,,Bound second moment at fixed daily trips.,3/2/5/4,Can rounded headways conceal excess waiting time?
 H6,6,reserve,,scouting.md,,Compare linear interpolation with a known hiatus in synthetic cores.,4/3/3/4,Can an age-depth hiatus mimic a sedimentation pulse after resampling?
