@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 J1,1,review,scout_a,projects/J1/protocol.md,,Compare independent implementation against reporting model,4/3/4/4,Does magnitude rounding alone shift the inferred completeness threshold after large earthquakes?
-J3,2,scouting,prior,projects/J3/assignment.md,,Screen cancellation effects on carrier delay comparisons,4/3/4/4,Can shifts in cancellation rates reverse a carrier delay ranking at fixed routes?
+J3,2,testing,prior,projects/J3/protocol.md,,Attempt full 2024 reporting archive with common route-months,4/3/4/4,Can shifts in cancellation rates reverse a carrier delay ranking at fixed routes?
 K2,3,scouting,scout_b,projects/K2/assignment.md,,Screen sea ice marginal zone identifiability,4/3/4/4,Can hemispheric sea ice area and extent jointly identify a change in marginal ice coverage across a sensor transition?
 L1,4,reserve,,scouting.md,,"Freeze a balancing-area graph, inject hidden shifts into incident edges and compare joint node alignment against independent pair alignment on held-out weeks.",4/4/4/5,Can reciprocal power interchange reports identify a one-hour reporting slip even when metering losses are unknown?
 L2,5,reserve,,scouting.md,,"Compare path-specific feasibility with whole-surface feasibility on exhaustive small terrains, then test public elevation tiles if available.",4/3/4/5,Can a raster certify drainage connectivity when every elevation lies within a stated vertical tolerance and local slope limit?
