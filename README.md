@@ -2,7 +2,17 @@
 
 [Operating rules](RESEARCH.md) · [Live queue](queue.csv) · [Scouting](scouting.md) · [Transition log](LOG.md)
 
-Current work is tracked in the queue. Earlier studies follow below.
+## Ongoing program
+
+The [queue](queue.csv) records assignments, open tests and prior routes. Three worker slots support parallel studies with a separate lead. Reviews are internal AI checks. The drafts below have been reproduced from a clean clone. Priority and practical significance remain open.
+
+|Study|Strongest result under its assumptions|Checks|
+|---|---|---|
+|[G1 · Survey overlap](projects/G1/manuscript.md)|Conditioning on pooled richness induces a common normalized covariance for distinct comparisons, strictly negative between the two endpoint pool sizes.|[Code and data](projects/G1/README.md) · [Review](projects/G1/review.md)|
+|[G2 · Transit timing](projects/G2/draft.md)|Longer integration can create or resolve an exact alias between proposed transit periods. A finite horizon suffices to decide agreement.|[Reproduction](projects/G2/reproduce.md) · [Review](projects/G2/review.md) · [Horizon](projects/G2/horizon.md)|
+|[G3 · Four-position counts](projects/G3/manuscript.md)|Two constructed binary cycles jointly bound all convex scores at fixed occupancy and transition counts.|[Code and data](projects/G3/README.md) · [Review](projects/G3/review.md) · [Extension](projects/G3/extension-review.md)|
+
+## Earlier investigations
 
 [Cycle 2 studies and reproduction guide](cycle2.md) · [First 24 questions](index.csv) · [Research log](LOG.md) · [Questions for Jared](JARED_REVIEW.md)
 

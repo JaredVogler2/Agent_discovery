@@ -29,3 +29,4 @@
 - 2026-12-28 14:20 UTC • C1 reserve → scouting. Reassigned freed hydrology slot to previous Gini question.
 - 2026-12-28 14:21 UTC • H2 scouting → testing. Registered joint envelope comparison including fractional control.
 - 2026-12-28 14:21 UTC • G3a scouting → testing. Registered six stations and field controls before inspecting observations.
+- Repeated all three studies from clean GitHub clone fcc9c1b including figures, additional tests, G2 and G3 review code, and checksum checks. No tracked differences. Added finite horizon discussion to G2.

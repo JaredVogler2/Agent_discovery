@@ -18,7 +18,7 @@ Put $P=p/\gcd(p,W)$, $Q=q/\gcd(q,W)$ and $c=\gcd(P,Q)$. For a given $w$ the firs
 
 **Theorem 1.** For each $w$ and $0\le k<c$, collect separately the first values for $0\le n<P$, $n\equiv k\pmod c$, and second values for $0\le n<Q$ with the same congruence. Equivalence holds exactly when both sets are singletons in every group and the resulting pairs all lie on a common straight line of finite positive slope.
 
-*Proof.* Two cycle indices modulo $P$ and $Q$ are simultaneously attainable precisely when equal modulo $c$, by the generalized Chinese remainder theorem. Every group is therefore the Cartesian product of the two value sets. A finite positive slope allows no horizontal or vertical pair of distinct points. Conversely the common line maps every observed pair as required. A full scan indexes $P+Q$ individual values per offset, versus $\operatorname{lcm}(P,Q)$ pairs for a direct joint-period scan. This comparison counts indexed values before early termination. Agreement theorems for periodic words offer another approach of the same linear order.
+*Proof.* Two cycle indices modulo $P$ and $Q$ are simultaneously attainable precisely when equal modulo $c$, by the generalized Chinese remainder theorem. Every group is therefore the Cartesian product of the two value sets. A finite positive slope allows no horizontal or vertical pair of distinct points. Conversely the common line maps every observed pair as required. A full scan indexes $P+Q$ individual values per offset, versus $\operatorname{lcm}(P,Q)$ pairs for a direct joint-period scan. This comparison counts indexed values before early termination. The [finite horizon comparison](horizon.md) below applies a classical agreement theorem and gives a competitive alternative of the same linear order.
 
 **Theorem 2 (box-specific, derived after registration).** A nonconstant alias implies $P=Q$.
 
@@ -45,6 +45,12 @@ The [protocol](protocol.md) fixed a finite grid, two competing tests and exact f
 |3|175,493|1,103|0|
 
 There were zero disagreements and zero failures among 21,510 full-mask controls with $e<p$. The group-constancy condition alone admitted 11,733 false positives. Extending from one to two ticks resolved 170 nonconstant aliases into distinguishable pairs and created 72 from distinguishable pairs. The counts were 54 and 48 on nonoverlapping schedules. At three ticks, where the grid excludes $p=2$, 156 nonconstant aliases at one tick became distinguishable and none formed from distinct pairs. Including both extensions gives 66 resolutions and 48 creations with disjoint exposures. No nonconstant alias had unequal reduced periods. In the registered stress example the unshortened grouped scan spans 4,044 individual values against 2,044,234 joint observations. Both reject equivalence. No timing advantage is inferred.
+
+## How many schedule repeats suffice?
+
+The [Fine–Wilf theorem](https://doi.org/10.1090/S0002-9939-1965-0174934-9) gives a sharper baseline than a joint period. A single positive affine transformation matching the first P+Q−c cycles matches forever. At each offset its two sequences agree over this many entries, sufficient to force common period c on the shared prefix. The prefix contains complete periods of both, so it determines all later values. In the stress example this requires at most 4,042 observed pairs. The grouped computation visits 4,044 individual values. Counting these different units cannot establish a speed advantage.
+
+A [separately registered test](horizon-protocol.md) matched the horizon against both algorithms in all 738,080 additional cases. In 1,139 cases a nonconstant alias still present one cycle earlier was resolved at the bound. [Proof, exact examples and results](horizon.md) show worst-case sharpness even for arbitrarily sparse unit-duration events.
 
 ## Limitations and next test
 
