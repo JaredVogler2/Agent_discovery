@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 545" width="850" height="545">
+<rect width="850" height="545" fill="#fff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text fill="#203247" font-size="21" x="24" y="32" text-anchor="start">A    Mean squared change relative to weekday-balanced sampling</text>
+<path d="M227.50000000000003 69L227.50000000000003 260" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="227.50000000000003" y="61" text-anchor="middle">0.8</text>
+<path d="M329.5 69L329.5 260" stroke="#203247" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="329.5" y="61" text-anchor="middle">1.0</text>
+<path d="M431.5 69L431.5 260" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="431.5" y="61" text-anchor="middle">1.2</text>
+<path d="M533.5 69L533.5 260" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="533.5" y="61" text-anchor="middle">1.4</text>
+<path d="M635.5 69L635.5 260" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="635.5" y="61" text-anchor="middle">1.6</text>
+<path d="M737.5 69L737.5 260" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="15" x="737.5" y="61" text-anchor="middle">1.8</text>
+<text fill="#00685e" font-size="15" x="24" y="91" text-anchor="start">2021–23</text>
+<text fill="#203247" font-size="14" x="100" y="91" text-anchor="start">EPA</text>
+<path d="M329.5 86L326.4026744258607 86" stroke="#00685e" stroke-width="3"/>
+<circle cx="326.4026744258607" cy="86" r="5" fill="#00685e"/>
+<text fill="#00685e" font-size="15" x="339.4026744258607" y="91" text-anchor="start">0.994</text>
+<text fill="#00685e" font-size="15" x="24" y="120" text-anchor="start"></text>
+<text fill="#203247" font-size="14" x="100" y="120" text-anchor="start">capped</text>
+<path d="M329.5 115L339.7095725837297 115" stroke="#00685e" stroke-width="3"/>
+<circle cx="339.7095725837297" cy="115" r="5" fill="#00685e"/>
+<text fill="#00685e" font-size="15" x="352.7095725837297" y="120" text-anchor="start">1.020</text>
+<text fill="#00685e" font-size="15" x="24" y="149" text-anchor="start"></text>
+<text fill="#203247" font-size="14" x="100" y="149" text-anchor="start">omit episode</text>
+<path d="M329.5 144L427.92890503225624 144" stroke="#00685e" stroke-width="3"/>
+<circle cx="427.92890503225624" cy="144" r="5" fill="#00685e"/>
+<text fill="#00685e" font-size="15" x="440.92890503225624" y="149" text-anchor="start">1.193</text>
+<text fill="#ac4222" font-size="15" x="24" y="197" text-anchor="start">2024</text>
+<text fill="#203247" font-size="14" x="100" y="197" text-anchor="start">EPA</text>
+<path d="M329.5 192L689.8031118457567 192" stroke="#ac4222" stroke-width="3"/>
+<circle cx="689.8031118457567" cy="192" r="5" fill="#ac4222"/>
+<text fill="#ac4222" font-size="15" x="702.8031118457567" y="197" text-anchor="start">1.706</text>
+<text fill="#ac4222" font-size="15" x="24" y="226" text-anchor="start"></text>
+<text fill="#203247" font-size="14" x="100" y="226" text-anchor="start">capped</text>
+<path d="M329.5 221L377.4560712055088 221" stroke="#ac4222" stroke-width="3"/>
+<circle cx="377.4560712055088" cy="221" r="5" fill="#ac4222"/>
+<text fill="#ac4222" font-size="15" x="390.4560712055088" y="226" text-anchor="start">1.094</text>
+<text fill="#ac4222" font-size="15" x="24" y="255" text-anchor="start"></text>
+<text fill="#203247" font-size="14" x="100" y="255" text-anchor="start">omit episode</text>
+<path d="M329.5 250L394.68646954829757 250" stroke="#ac4222" stroke-width="3"/>
+<circle cx="394.68646954829757" cy="250" r="5" fill="#ac4222"/>
+<text fill="#ac4222" font-size="15" x="407.68646954829757" y="255" text-anchor="start">1.128</text>
+<path d="M24 279L826 279" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="21" x="24" y="313" text-anchor="start">B    High weekend values added by the three-day schedule</text>
+<text fill="#203247" font-size="15" x="24" y="340" text-anchor="start">Sheridan County, 2024   •   PM₂.₅ in µg/m³</text>
+<circle cx="526" cy="335" r="5" fill="#203247"/>
+<text fill="#203247" font-size="15" x="538" y="340" text-anchor="start">both</text>
+<circle cx="628" cy="335" r="5" fill="#ac4222"/>
+<text fill="#203247" font-size="15" x="640" y="340" text-anchor="start">added</text>
+<circle cx="730" cy="335" r="5" fill="#9eaab9"/>
+<text fill="#203247" font-size="15" x="742" y="340" text-anchor="start">neither</text>
+<path d="M75 486L395 486" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="66" y="491" text-anchor="end">0</text>
+<path d="M75 426L395 426" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="66" y="431" text-anchor="end">60</text>
+<path d="M75 366L395 366" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="66" y="371" text-anchor="end">120</text>
+<text fill="#203247" font-size="13" x="75.0" y="506" text-anchor="middle">9</text>
+<circle cx="71.0" cy="481.0" r="3.8" fill="#9eaab9"/>
+<circle cx="79.0" cy="482.4" r="3.8" fill="#9eaab9"/>
+<circle cx="103.0" cy="481.5" r="3.8" fill="#9eaab9"/>
+<circle cx="111.0" cy="480.6" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="139.0" y="506" text-anchor="middle">11</text>
+<circle cx="135.0" cy="478.8" r="3.8" fill="#203247"/>
+<circle cx="143.0" cy="477.0" r="3.8" fill="#203247"/>
+<circle cx="167.0" cy="476.3" r="3.8" fill="#9eaab9"/>
+<circle cx="175.0" cy="475.0" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="203.0" y="506" text-anchor="middle">13</text>
+<circle cx="199.0" cy="448.7" r="3.8" fill="#9eaab9"/>
+<circle cx="207.0" cy="435.4" r="3.8" fill="#9eaab9"/>
+<circle cx="231.0" cy="356.3" r="3.8" fill="#ac4222"/>
+<circle cx="239.0" cy="357.0" r="3.8" fill="#ac4222"/>
+<text fill="#203247" font-size="13" x="267.0" y="506" text-anchor="middle">15</text>
+<circle cx="263.0" cy="457.3" r="3.8" fill="#9eaab9"/>
+<circle cx="271.0" cy="459.8" r="3.8" fill="#9eaab9"/>
+<circle cx="295.0" cy="479.2" r="3.8" fill="#9eaab9"/>
+<circle cx="303.0" cy="479.6" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="331.0" y="506" text-anchor="middle">17</text>
+<circle cx="327.0" cy="477.2" r="3.8" fill="#203247"/>
+<circle cx="335.0" cy="478.2" r="3.8" fill="#203247"/>
+<circle cx="359.0" cy="469.8" r="3.8" fill="#9eaab9"/>
+<circle cx="367.0" cy="469.5" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="395.0" y="506" text-anchor="middle">19</text>
+<circle cx="391.0" cy="467.2" r="3.8" fill="#9eaab9"/>
+<circle cx="399.0" cy="467.9" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="15" x="235" y="531" text-anchor="middle">July</text>
+<path d="M440 486L760 486" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="431" y="491" text-anchor="end">0</text>
+<path d="M440 426L760 426" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="431" y="431" text-anchor="end">60</text>
+<path d="M440 366L760 366" stroke="#dee2e6" stroke-width="1"/>
+<text fill="#203247" font-size="13" x="431" y="371" text-anchor="end">120</text>
+<text fill="#203247" font-size="13" x="440.0" y="506" text-anchor="middle">3</text>
+<circle cx="436.0" cy="481.4" r="3.8" fill="#203247"/>
+<circle cx="444.0" cy="481.8" r="3.8" fill="#203247"/>
+<circle cx="456.0" cy="477.8" r="3.8" fill="#9eaab9"/>
+<circle cx="464.0" cy="479.0" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="480.0" y="506" text-anchor="middle">5</text>
+<circle cx="476.0" cy="455.3" r="3.8" fill="#9eaab9"/>
+<circle cx="484.0" cy="467.8" r="3.8" fill="#9eaab9"/>
+<circle cx="496.0" cy="400.5" r="3.8" fill="#ac4222"/>
+<circle cx="504.0" cy="410.7" r="3.8" fill="#ac4222"/>
+<text fill="#203247" font-size="13" x="520.0" y="506" text-anchor="middle">7</text>
+<circle cx="516.0" cy="441.1" r="3.8" fill="#9eaab9"/>
+<circle cx="524.0" cy="441.1" r="3.8" fill="#9eaab9"/>
+<circle cx="536.0" cy="426.0" r="3.8" fill="#9eaab9"/>
+<circle cx="544.0" cy="433.0" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="560.0" y="506" text-anchor="middle">9</text>
+<circle cx="556.0" cy="434.1" r="3.8" fill="#203247"/>
+<circle cx="564.0" cy="434.1" r="3.8" fill="#203247"/>
+<circle cx="576.0" cy="415.4" r="3.8" fill="#9eaab9"/>
+<circle cx="584.0" cy="421.3" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="600.0" y="506" text-anchor="middle">11</text>
+<circle cx="596.0" cy="475.9" r="3.8" fill="#9eaab9"/>
+<circle cx="604.0" cy="474.1" r="3.8" fill="#9eaab9"/>
+<circle cx="616.0" cy="431.8" r="3.8" fill="#ac4222"/>
+<circle cx="624.0" cy="419.8" r="3.8" fill="#ac4222"/>
+<text fill="#203247" font-size="13" x="640.0" y="506" text-anchor="middle">13</text>
+<circle cx="636.0" cy="457.3" r="3.8" fill="#9eaab9"/>
+<circle cx="644.0" cy="439.1" r="3.8" fill="#9eaab9"/>
+<circle cx="656.0" cy="427.7" r="3.8" fill="#9eaab9"/>
+<circle cx="664.0" cy="413.1" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="680.0" y="506" text-anchor="middle">15</text>
+<circle cx="676.0" cy="427.8" r="3.8" fill="#203247"/>
+<circle cx="684.0" cy="420.5" r="3.8" fill="#203247"/>
+<circle cx="696.0" cy="452.6" r="3.8" fill="#9eaab9"/>
+<circle cx="704.0" cy="448.2" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="13" x="720.0" y="506" text-anchor="middle">17</text>
+<circle cx="716.0" cy="478.6" r="3.8" fill="#9eaab9"/>
+<circle cx="724.0" cy="478.2" r="3.8" fill="#9eaab9"/>
+<circle cx="736.0" cy="482.0" r="3.8" fill="#ac4222"/>
+<circle cx="744.0" cy="482.4" r="3.8" fill="#ac4222"/>
+<text fill="#203247" font-size="13" x="760.0" y="506" text-anchor="middle">19</text>
+<circle cx="756.0" cy="481.8" r="3.8" fill="#9eaab9"/>
+<circle cx="764.0" cy="481.6" r="3.8" fill="#9eaab9"/>
+<text fill="#203247" font-size="15" x="600" y="531" text-anchor="middle">October</text>
+</g></svg>

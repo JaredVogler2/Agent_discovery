@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 N4,1,review,prior,projects/N4/protocol.md,,Score withheld 2024 and compare independent reconstruction,4/3/4/4,Can changes in air sampler schedules manufacture a change in weekday particulate pollution contrasts?
-O1,2,scouting,scout_b,projects/O1/assignment.md,,Screen cyclone-track acceleration under rounding,4/4/4/5,Can a cyclone track force acceleration despite position rounding?
+O1,2,testing,scout_b,projects/O1/protocol.md,,Test certified joint acceleration bounds and fixed agency panels,4/4/4/5,Can a cyclone track force acceleration despite position rounding?
 O2,3,scouting,scout_a,projects/O2/assignment.md,,Screen sparse oxygen casts against withheld depth profiles,4/3/4/5,Can the thickness of a subsurface oxygen minimum be certified from sparse bottle casts?
 O4,4,reserve,,scouting.md,,Hold climate fixed while resampling cohorts from complete records. Compare matched trees with standard chronologies at held-out sites.,4/3/4/4,Can uneven tree-ring replication mimic sudden changes in drought synchrony across forests?
 H7,5,reserve,,scouting.md,,Enumerate unit histories under minimum turnaround.,3/3/4/4,How tightly can synthetic daily bed occupancy and discharge counts bound repeat occupancy?

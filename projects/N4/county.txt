@@ -1,0 +1,8 @@
+all Counter({('1 HOUR', 'None', '170'): 350, ('24-HR BLK AVG', 'None', '170'): 350, ('1 HOUR', 'None', '209'): 60, ('24-HR BLK AVG', 'None', '209'): 60, ('1 HOUR', 'Included', '170'): 10, ('24-HR BLK AVG', 'Included', '170'): 10})
+unique matched days 420
+hours Counter({'24': 273, '23': 103, '22': 39, '21': 4, '20': 1})
+largest absolute difference 0.09583300000000006
+over35 Counter({('1 HOUR', 'None', '170'): 12, ('24-HR BLK AVG', 'None', '170'): 12, ('1 HOUR', 'Included', '170'): 10, ('24-HR BLK AVG', 'Included', '170'): 10})
+unique matched days 22
+hours Counter({'24': 19, '23': 3})
+largest absolute difference 0.09583299999999895
