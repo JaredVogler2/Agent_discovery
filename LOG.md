@@ -85,3 +85,4 @@
 - 2026-12-28 14:45 UTC • G1a reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 14:45 UTC • H3 review → reviewed. Both station panels reproduced and all four hidden cases vanished with inclusive comparison.
 - 2026-12-28 14:45 UTC • G2R2 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 • Clean checkout 50e4576 verified updated G3b tests and figures with no diff. Registered a lead follow-up on the same G3b conjecture, using the known primary results.
