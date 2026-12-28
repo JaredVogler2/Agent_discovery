@@ -1,0 +1,2 @@
+north cells 136192 ocean 67403 outside pole 66935 common 66935 km2 37216592 cell range 383 664
+south cells 104912 ocean 83019 outside pole 83019 common 83019 km2 46994346 cell range 444 651
