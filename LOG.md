@@ -300,3 +300,4 @@
 - 2026-12-28 16:53 UTC • R2 scouting → testing. Registered arithmetic bounds and held-out utility rows before inspecting outcomes.
 - 2026-12-28 16:55 UTC • R3 testing → review. Independent Endurance-18 computation found six baseline inversions on nine casts and no local-versus-shared gap. Later cruises not scored by lead.
 - 2026-12-28 16:55 UTC • R1 review → testing. Primary failed. Lead independently reconstructed all 5143 strict intervals and exact transport distances. Follow-up frozen.
+- 2026-12-28 16:56 UTC • R3 review → testing. Endurance 18 primary failure confirmed. Investigator saw lead finding before running own primary calculation. Registered methods unchanged.
