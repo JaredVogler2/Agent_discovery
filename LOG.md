@@ -338,3 +338,4 @@
   - H8 “pixel lattice disk digitization merge probability orientation touching binary segmentation discrete geometry”
   - B3 “nonlinear decay equal amplitude threshold time attenuation damping unknown detector gain calibration”
 - These results included [interval-censored data](https://doi.org/10.32469/10355/7009), [power outage analysis](https://doi.org/10.36227/techrxiv.19738768.v1), [CTD sensing](https://doi.org/10.23919/oceans.2013.6741068), [binary digitization](https://doi.org/10.1007/978-3-540-39966-7_7) already cited by H8 and [coupled oscillator damping](https://doi.org/10.1007/s11071-025-11869-8). Reservoir results were mostly unrelated subsurface simulation. B3 alternate patent search routes remained inaccessible.
+- Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
