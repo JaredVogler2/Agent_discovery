@@ -497,3 +497,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:49 UTC • X2 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 18:50 UTC • AA1 scouting → testing. Protocol frozen before synthetic tests.
 - Clean clone 09afe6e passed V3, W3 and W2 including historical search. W2 main replay with figure also passed bb2aa66.
+- AA1 independent reciprocal contrasts found first crossings at five thousandths for the fixed quartet and six for evenly spaced targets. Awaiting primary comparison.
