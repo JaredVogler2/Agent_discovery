@@ -387,3 +387,4 @@
 - 2026-12-28 17:40 UTC • K4 testing → testing. Independent cross-product calculation agreed on both calibrated masks. Register waveform check after primary outcomes.
 - 2026-12-28 17:41 UTC • V1 scouting → testing. Registered artificial missing-ring challenge and site-deletion controls.
 - 2026-12-28 17:42 UTC • K4 testing → review. An explicit joint threshold separates all simulated directions at the smaller shift budget and none at the larger.
+- 2026-12-28 17:43 UTC • V1 testing → testing. 1760 lacked coverage, so development remains incomplete. Independent 1820 reconstruction agrees. Register stronger omission test before confirmation.

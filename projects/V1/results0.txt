@@ -1,0 +1,36 @@
+FRAME 1760
+controls 51 26
+full Counter({'0': 34, 'other': 15, 'tie': 1, '1': 1}) Counter({'0': 26})
+short Counter({'0': 38, 'other': 11, '1': 2}) Counter({'0': 26})
+gap Counter({'0': 26, 'other': 25}) Counter({'0': 20, 'other': 6})
+ungapped Counter({'0': 302, 'other': 245, '1': 205, 'tie': 2})
+all 754 26 29 gap Counter({'0': 623, 'other': 94, '1': 32, 'tie': 5}) position 112
+false 245 23 28 gap Counter({'0': 201, 'other': 44}) position 30
+tree 158 23 23 gap Counter({'0': 129, 'other': 29}) position 17
+site 78 15 21 gap Counter({'0': 61, 'other': 17}) position 7
+both 78 15 21 gap Counter({'0': 61, 'other': 17}) position 7
+central
+all 286 26 11 gap Counter({'0': 278, 'other': 8}) position 37
+false 155 21 11 gap Counter({'0': 147, 'other': 8}) position 24
+tree 104 20 11 gap Counter({'0': 96, 'other': 8}) position 14
+site 52 13 11 gap Counter({'0': 46, 'other': 6}) position 6
+both 52 13 11 gap Counter({'0': 46, 'other': 6}) position 6
+best {'frame': '1760', 'site': 'az621', 'tree': 'FR-014', 'q': '10', 'ungapped': '7', 'tree_stable': '1', 'site_stable': '1', 'radius': '13', 'gap': '0', 'position': '0'}
+FRAME 1820
+controls 86 42
+full Counter({'0': 57, 'other': 24, 'tie': 3, '1': 2}) Counter({'0': 42})
+short Counter({'0': 56, 'other': 29, '1': 1}) Counter({'0': 42})
+gap Counter({'other': 55, '0': 30, '1': 1}) Counter({'0': 25, 'other': 17})
+ungapped Counter({'other': 652, '1': 299, '0': 260, 'tie': 7})
+all 1218 42 29 gap Counter({'0': 1039, 'other': 153, '1': 25, 'tie': 1}) position 209
+false 652 41 29 gap Counter({'0': 552, 'other': 99, 'tie': 1}) position 101
+tree 528 41 29 gap Counter({'0': 447, 'other': 80, 'tie': 1}) position 84
+site 304 39 29 gap Counter({'0': 238, 'other': 65, 'tie': 1}) position 47
+both 304 39 29 gap Counter({'0': 238, 'other': 65, 'tie': 1}) position 47
+central
+all 462 42 11 gap Counter({'0': 423, 'other': 38, 'tie': 1}) position 70
+false 352 39 11 gap Counter({'0': 315, 'other': 36, 'tie': 1}) position 61
+tree 290 39 11 gap Counter({'0': 254, 'other': 35, 'tie': 1}) position 52
+site 168 33 11 gap Counter({'0': 134, 'other': 33, 'tie': 1}) position 30
+both 168 33 11 gap Counter({'0': 134, 'other': 33, 'tie': 1}) position 30
+best {'frame': '1820', 'site': 'az619', 'tree': 'DG-016', 'q': '16', 'ungapped': '9', 'tree_stable': '1', 'site_stable': '1', 'radius': '42', 'gap': '9', 'position': '0'}
