@@ -1,0 +1,1 @@
+5120 {'first': 1792, 'lower cubic': 14, 'lower tangent': 139, 'measure': 240, 'second': 2384, 'support cube': 271, 'upper chord': 274, 'upper cubic': 6}

@@ -1,0 +1,5 @@
+# Internal checks
+
+[The initial audit](independent.py) used projective determinants, including exact pressure nodes and delay differences sampled by Sobol points. [Both designs](independent.txt) reached the predicted minima. The [offset extension](offset_check.py) uses local phases at both displaced midpoints and checks the maximum across four runs. [All 280 settings](offset_check.txt) attain the claimed values within numerical tolerance.
+
+For the offset bound, the product of the two candidate norms averaged over spacings is bounded by Cauchy–Schwarz. For each candidate the opposing cosine terms leave at most the contribution cos θ sin |q| times the modulus in the average. In the sign-flipped determinant average, opposite rotations leave a factor cos q, at least sin θ throughout the stated interval. The imaginary-axis pair with sign opposite q saturates the norm bound. The argument depends on known displacement and matched gains. Per-world displacement changes invalidate the cancellation. The audit covers modeled pressures only.

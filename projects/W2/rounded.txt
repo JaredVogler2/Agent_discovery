@@ -1,0 +1,3 @@
+12 max steps 100000 max endpoint gap 1.41166306 median gain 0.03710937 median outer width 2.83301053 misses 0
+16 max steps 100000 max endpoint gap 1.04166236 median gain 0.05850014 median outer width 2.4755353 misses 0
+20 max steps 100000 max endpoint gap 1.53073019 median gain 7.28e-06 median outer width 2.23018428 misses 0

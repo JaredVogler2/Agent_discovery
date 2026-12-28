@@ -1,0 +1,2 @@
+3670352 pressure pairs checked per design, all minima within 1e-10
+9175320 offset pairs including 280 attaining pairs, all within tolerance

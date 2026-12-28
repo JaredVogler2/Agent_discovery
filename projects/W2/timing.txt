@@ -1,0 +1,4 @@
+normal covered 108 tighter 0 median width 3.516312
+shifted covered 108 tighter 0 median width 3.869458
+control False 1.4583333333333333 4.423076923076923
+control True 2.5 4.423076923076923

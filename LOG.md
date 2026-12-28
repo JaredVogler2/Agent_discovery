@@ -485,3 +485,6 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:42 UTC • V3 testing → testing. No crossings in 85 eligible months. Independent dual solution agrees. Registered residual follow-up.
 - 2026-12-28 18:43 UTC • W3 testing → testing. Independent pressure-pair check agreed on both minima. Registered shared-port extension.
 - 2026-12-28 18:43 UTC • W2 testing → testing. Ideal audit found 41.16% median narrowing but 105 silent shifted exclusions. Registered bracket and timing follow-up.
+- 2026-12-28 18:46 UTC • V3 testing → review. Monthly dual and fixed fit agree.
+- 2026-12-28 18:46 UTC • W2 testing → review. Independent discrete measures verified for all inner endpoints.
+- 2026-12-28 18:46 UTC • W3 testing → review. Offset attaining pairs passed all settings.

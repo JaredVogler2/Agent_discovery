@@ -1,0 +1,5 @@
+# Internal checks
+
+The [independent calculation](independent.py) reconstructs the two nodes via the monic quadratic orthogonal to 1 and z. It verifies their weights and moments, then projects by two linear programs. [The audit](independent.txt) confirms the ideal median reduction and the 105 silent exclusions. A shared gate shift translates both edges. Their difference cannot increase, which explains why a duration constraint survives elimination of the shift.
+
+After seeing the endpoint results, the lead built a separate [discrete support test](grid.py) without the corner criterion. Start with 33 support points and bisect next to positive weights. Each LP minimizes the largest bracket violation over probability weights. Recheck the moments after normalization. [All 1,944 gate witnesses](grid.txt) pass within 1e−10. This checks feasibility numerically, without certifying discarded regions. Failure on a grid would be inconclusive. The revised search used known outcomes. Neither this audit nor the exact small-grid controls validate a physical instrument.
