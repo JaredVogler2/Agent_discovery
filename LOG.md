@@ -228,3 +228,4 @@
 - 2026-12-28 16:12 UTC • O2 testing → review. Independent exhaustive gap filling reproduced 2007 primary cutoffs before 2016 scoring.
 - 2026-12-28 16:13 UTC • O4 testing → review. Independent recursion recovered 1.1371 for the Arizona peak before inspection of the primary analysis. New Mexico not yet scored.
 - Independent lead O2 primary check matched later cruise results. Registered exact feasible sets on observed panels.
+- Registered O1 boundary witness checks on 21 previously unresolved strict threshold comparisons. Original decisions preserved.
