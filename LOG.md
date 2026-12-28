@@ -435,3 +435,4 @@
 - 2026-12-28 18:11 UTC • X1 testing → testing. Independent calculation matched regular cases. Registered a continuous bound on the same panels.
 - 2026-12-28 18:13 UTC • W1 review → reviewed. All simulation checks replayed. One-ninth exposure resolves nine orders in the ideal model. Hardware and patentability remain open.
 - 2026-12-28 18:13 UTC • S2 reserve → scouting. Next ranked question assigned to scout_b.
+- Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
