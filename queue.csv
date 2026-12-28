@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-X3,1,testing,scout_a,projects/X3/repeated-plan.md,,Bound repeated robust reversals under finite error,3/3/4/4,Can two gradients agree on peak order yet allow a reversal between them under uncertain pump delay?
+X3,1,review,scout_a,projects/X3/review.md,,Replay repeated bounds and optimized schedules,3/3/4/4,Can two gradients agree on peak order yet allow a reversal between them under uncertain pump delay?
 Y1,2,testing,scout_b,projects/Y1/protocol.md,,Test recoding margins and ambiguity on synthetic and Nelson counts,3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?
 Y2,3,scouting,prior,projects/Y2/assignment.md,,Screen bore warming and open tone holes,3/3/4/4,Can changing open tone holes distinguish nonuniform bore warming from a uniform tuning adjustment?
 Z1,4,reserve,,scouting.md,,Characterize remaining scale and shear ambiguity under rotations with common scanner calibration. Test synthetic pairs and require physical provenance before attributing deformation.,3/3/4/4,Can two scans of the same historical sheet separate scanner distortion from directional paper shrinkage?

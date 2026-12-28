@@ -1,0 +1,3 @@
+# Internal review
+
+The [lead calculation](independent.py) used adaptive quadrature with direct root solving and optimization of three hold values on a grid. It [matches](independent.txt) the affine and Lipschitz results at all five variation budgets. The endpoint caps and interpolation constraints in the proof establish sharpness between grid points. The original assumptions allow a clock that never arrives if its rate has finite integral. The note handles this explicitly. In the follow-up the [investigator](repeated_check.py) checked the lead recurrence by optimizing durations and holds jointly, then reviewed the telescoping proof. Agreement is numerical for the independent fits. The directed integer brackets use only square roots rounded outwards.
