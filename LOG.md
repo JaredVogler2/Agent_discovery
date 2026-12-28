@@ -157,3 +157,5 @@
 - All 8,280 Australian overlap values agreed after checking duplicate ERDDAP boundaries. All 772 graph classifications checked by lead with separate shortest-path code. Offline replay of 20 suites at 3d117e1 completed without tracked changes.
 - Offline replay utility now includes 21 tested suites. The additional A3 suite reproduced at 98bcaf3.
 - 2026-12-28 15:29 UTC • M2 scouting → testing. Registered after prior-art screen and before testing.
+- 2026-12-28 15:32 UTC • M1 review → reviewed. Diameter criterion and computational checks independently reproduced. General graph hardness does not establish grid hardness.
+- 2026-12-28 15:32 UTC • M4 reserve → scouting. Next ranked question assigned to prior.
