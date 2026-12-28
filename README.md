@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AD2 · Aperture design](projects/AD2/manuscript.md)|Two simulated designs reversed both eye-level rankings despite matching three horizontal readings.|[Replay](projects/AD2/README.md) · [Review](projects/AD2/review.md)|
 |[AC4 · Sprinkler collectors](projects/AC4/manuscript.md)|A three-direction group detects a modeled transverse spray missed by a single ray. Field validation remains open.|[Replay](projects/AC4/README.md) · [Review](projects/AC4/review.md) · [Disclosure](projects/AC4/disclosure.md)|
 |[AD1 · Diffraction](projects/AD1/draft.md)|A repeated order bounds directional strain variance in a convolution model. Equal peak breadths can hide opposite rankings.|[Replay](projects/AD1/README.md) · [Review](projects/AD1/review.md)|
 |[AC3 · Stroke timing](projects/AC3/manuscript.md)|Speed variance and hull drag power selected the same delay in all 135 modeled settings. Acceleration differed in 26.|[Replay](projects/AC3/README.md) · [Review](projects/AC3/review.md)|

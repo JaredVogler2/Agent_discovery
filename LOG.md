@@ -590,3 +590,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:53 UTC • AE2 reserve → scouting. Next ranked question assigned to scout_b.
 - Added AG1 through AG3 after wave schema and literature checks. Candidate scores are provisional until screening.
 - 2026-12-28 19:55 UTC • AD3 scouting → testing. Freeze exact and field tests before scoring.
+- 2026-12-28 19:56 UTC • AD2 review → reviewed. Clean ccbed01 replay passed. Reversals in two of seven designs. A near-zero explains one warning.
+- 2026-12-28 19:56 UTC • AG1 reserve → scouting. Next ranked question assigned to prior.
