@@ -54,6 +54,18 @@ For simulated pairs separated by a quarter pixel, two candidate stars can yield 
 
 [Manuscript](projects/K4/manuscript.md) · [Joint threshold](projects/K4/review.md) · [Registered test](projects/K4/drift-plan.md)
 
+## 7. Can line selection preserve a temperature signal through uncertain extinction?
+
+For the [specified thermal mixture model](projects/M3/manuscript.md), wavelength order can protect the full log-flux distance to a single temperature. If the difference between two extinction curves changes direction at most r times, each endpoint energy must alternate with each interior energy over a subsequence of at least r+3 lines to guarantee this for the full curve class. For a narrower class such as power laws, the test is sufficient.
+
+**Practical limit.** The registered 1.5–2.8 μm hydrogen panel fell short. The largest protected distance at the primary flux floor was 0.0211 against a target above 0.10. Extending the interval on the same catalog gave 0.2914, but nearby lines can blend. These are simulations. [Review and deletion checks](projects/M3/review.md) · [Sources](projects/M3/sources.md)
+
+## 8. What should a wind summary keep when low speeds are omitted?
+
+In [a masking experiment](projects/L4/draft.md) at twelve airports, retaining the prevailing sector ruled out 30 of 853 possible turns beyond 45° in 2023, missing the 5% target. In 2024 at the same sites it ruled out 41 of 820. Three bits for the magnitude of the omitted vector sum relative to its maximum ruled out 514, beating the prevailing sector at every site.
+
+**Why the comparison matters.** Three bits for the omitted vector’s direction ruled out 493. The [site table](projects/L4/2024/release.txt) shows the magnitude advantage changes sign across sites. Omitting Los Angeles alone reverses that aggregate comparison, since magnitude led there by 42 cases. This is a post hoc check. The experiment uses artificial censoring of known measurements. [Independent verification](projects/L4/review.md)
+
 ## Further candidates
 
 - [Monthly hiring](projects/U3/draft.md) shows why a vacancy seen at one snapshot cannot explain two separate hires in overlapping comparisons. In three industries the lower bound rose by at least five percentage points over 2016–25. None crossed that threshold in 2021–25. The assumed cap on unmatched hires matters.

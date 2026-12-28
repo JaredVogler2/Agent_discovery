@@ -140,3 +140,11 @@ The AI team developed the additional proofs and tests. No additional human resea
 - [Tree dating](projects/V1/review.md). Which independently dated specimens have a documented missing ring and sufficient references beyond their own site?
 
 These remain research decisions for Jared. All calculations, checks and writing to date are AI work. No scientific authorship or inventorship has been assigned.
+
+## Follow-up observations • 2026-12-28 UTC
+
+- [Hydrogen line selection](projects/M3/manuscript.md). Which spectra have measured resolution and line-spread functions near 2.8 μm for a blending test?
+- [Wind masking](projects/L4/review.md). Which data products could preserve a three-bit magnitude field and provide an independent station panel?
+- [Cooling challenge](projects/N3/draft.md). Are independent wetting observations available beside redundant thermometers?
+
+The questions remain open. The calculations, tests and draft text were produced by AI. No human scientific contribution or authorship decision has been added.
