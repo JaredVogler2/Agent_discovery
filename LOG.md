@@ -168,3 +168,4 @@
 - 2026-12-28 15:35 UTC • B4 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 15:36 UTC • M4 scouting → testing. Registered coding tests before enumeration. M2 passed clean replay at dbc88ad.
 - Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
+- Added L3 to the offline runner, including the exploratory guard calculation. Both five-day pulse fits fail when four days are added to both ends.

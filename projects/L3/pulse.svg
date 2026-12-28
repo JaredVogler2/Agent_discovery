@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="650" viewBox="0 0 960 650">
+<title>Persistent mean heating from four-day pulses and ambiguous delay inference</title>
+<g font-family="DejaVu Sans, sans-serif" fill="#132d3f">
+<rect x="0" y="0" width="960" height="650" rx="3" fill="white"/>
+<text x="30" y="38" text-anchor="start" font-size="26" font-weight="700">Ten days above threshold, four days per cell</text>
+<text x="30" y="68" text-anchor="start" font-size="17" font-weight="400">Cells warm in sequence. The mean passes when at least two cells are hot.</text>
+<rect x="765" y="53" width="17" height="17" rx="3" fill="#d85328"/>
+<text x="790" y="67" text-anchor="start" font-size="15" font-weight="400">Hot</text>
+<rect x="835" y="53" width="17" height="17" rx="3" fill="#e3edf2"/>
+<text x="860" y="67" text-anchor="start" font-size="15" font-weight="400">Cool</text>
+<text x="88" y="103" text-anchor="end" font-size="14" font-weight="400">Day</text>
+<text x="139" y="103" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<rect x="110" y="112" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="110" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="110" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="110" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="110" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="110" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="197" y="103" text-anchor="middle" font-size="13" font-weight="400">1</text>
+<rect x="168" y="112" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="168" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="168" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="168" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="168" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="168" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="255" y="103" text-anchor="middle" font-size="13" font-weight="400">2</text>
+<rect x="226" y="112" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="226" y="143" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="226" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="226" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="226" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="226" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="313" y="103" text-anchor="middle" font-size="13" font-weight="400">3</text>
+<rect x="284" y="112" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="284" y="143" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="284" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="284" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="284" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="284" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="371" y="103" text-anchor="middle" font-size="13" font-weight="400">4</text>
+<rect x="342" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="342" y="143" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="342" y="174" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="342" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="342" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="342" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="429" y="103" text-anchor="middle" font-size="13" font-weight="400">5</text>
+<rect x="400" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="400" y="143" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="400" y="174" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="400" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="400" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="400" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="487" y="103" text-anchor="middle" font-size="13" font-weight="400">6</text>
+<rect x="458" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="458" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="458" y="174" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="458" y="205" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="458" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="458" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="545" y="103" text-anchor="middle" font-size="13" font-weight="400">7</text>
+<rect x="516" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="516" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="516" y="174" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="516" y="205" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="516" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="516" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="603" y="103" text-anchor="middle" font-size="13" font-weight="400">8</text>
+<rect x="574" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="574" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="574" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="574" y="205" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="574" y="236" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="574" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="661" y="103" text-anchor="middle" font-size="13" font-weight="400">9</text>
+<rect x="632" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="632" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="632" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="632" y="205" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="632" y="236" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="632" y="267" width="55" height="28" rx="3" fill="#e3edf2"/>
+<text x="719" y="103" text-anchor="middle" font-size="13" font-weight="400">10</text>
+<rect x="690" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="690" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="690" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="690" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="690" y="236" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="690" y="267" width="55" height="28" rx="3" fill="#d85328"/>
+<text x="777" y="103" text-anchor="middle" font-size="13" font-weight="400">11</text>
+<rect x="748" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="748" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="748" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="748" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="748" y="236" width="55" height="28" rx="3" fill="#d85328"/>
+<rect x="748" y="267" width="55" height="28" rx="3" fill="#d85328"/>
+<text x="835" y="103" text-anchor="middle" font-size="13" font-weight="400">12</text>
+<rect x="806" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="806" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="806" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="806" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="806" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="806" y="267" width="55" height="28" rx="3" fill="#d85328"/>
+<text x="893" y="103" text-anchor="middle" font-size="13" font-weight="400">13</text>
+<rect x="864" y="112" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="864" y="143" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="864" y="174" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="864" y="205" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="864" y="236" width="55" height="28" rx="3" fill="#e3edf2"/>
+<rect x="864" y="267" width="55" height="28" rx="3" fill="#d85328"/>
+<text x="98" y="131.84" text-anchor="end" font-size="14" font-weight="400">Cell 0</text>
+<text x="98" y="162.84" text-anchor="end" font-size="14" font-weight="400">Cell 1</text>
+<text x="98" y="193.84" text-anchor="end" font-size="14" font-weight="400">Cell 2</text>
+<text x="98" y="224.84" text-anchor="end" font-size="14" font-weight="400">Cell 3</text>
+<text x="98" y="255.84" text-anchor="end" font-size="14" font-weight="400">Cell 4</text>
+<text x="98" y="286.84000000000003" text-anchor="end" font-size="14" font-weight="400">Cell 5</text>
+<rect x="110" y="308" width="55" height="26" rx="3" fill="#d4d5d9"/>
+<rect x="168" y="308" width="55" height="26" rx="3" fill="#d4d5d9"/>
+<rect x="226" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="284" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="342" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="400" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="458" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="516" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="574" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="632" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="690" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="748" y="308" width="55" height="26" rx="3" fill="#15776f"/>
+<rect x="806" y="308" width="55" height="26" rx="3" fill="#d4d5d9"/>
+<rect x="864" y="308" width="55" height="26" rx="3" fill="#d4d5d9"/>
+<text x="98" y="327" text-anchor="end" font-size="15" font-weight="400">Mean</text>
+<text x="110" y="362" text-anchor="start" font-size="15" font-weight="400">The same pulses started together exceed the threshold for four days.</text>
+<text x="30" y="414" text-anchor="start" font-size="23" font-weight="700">Ordered arrivals alone cannot establish constant speed</text>
+<text x="110" y="453" text-anchor="start" font-size="18" font-weight="700">Fractional delay fits</text>
+<text x="142" y="487" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<rect x="110" y="496" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="110" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="110" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="207" y="487" text-anchor="middle" font-size="13" font-weight="400">1</text>
+<rect x="175" y="496" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="175" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="175" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="272" y="487" text-anchor="middle" font-size="13" font-weight="400">2</text>
+<rect x="240" y="496" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="240" y="528" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="240" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="337" y="487" text-anchor="middle" font-size="13" font-weight="400">3</text>
+<rect x="305" y="496" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="305" y="528" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="305" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="402" y="487" text-anchor="middle" font-size="13" font-weight="400">4</text>
+<rect x="370" y="496" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="370" y="528" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="370" y="560" width="62" height="29" rx="3" fill="#d85328"/>
+<text x="98" y="516.48" text-anchor="end" font-size="14" font-weight="400">Cell 0</text>
+<text x="98" y="548.48" text-anchor="end" font-size="14" font-weight="400">Cell 1</text>
+<text x="98" y="580.48" text-anchor="end" font-size="14" font-weight="400">Cell 2</text>
+<text x="110" y="619" text-anchor="start" font-size="16" font-weight="400">2 &lt; delay &lt; 3 days per cell</text>
+<text x="575" y="453" text-anchor="start" font-size="18" font-weight="700">No constant delay fits</text>
+<text x="607" y="487" text-anchor="middle" font-size="13" font-weight="400">0</text>
+<rect x="575" y="496" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="575" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="575" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="672" y="487" text-anchor="middle" font-size="13" font-weight="400">1</text>
+<rect x="640" y="496" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="640" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="640" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="737" y="487" text-anchor="middle" font-size="13" font-weight="400">2</text>
+<rect x="705" y="496" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="705" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="705" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="802" y="487" text-anchor="middle" font-size="13" font-weight="400">3</text>
+<rect x="770" y="496" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="770" y="528" width="62" height="29" rx="3" fill="#d85328"/>
+<rect x="770" y="560" width="62" height="29" rx="3" fill="#e3edf2"/>
+<text x="867" y="487" text-anchor="middle" font-size="13" font-weight="400">4</text>
+<rect x="835" y="496" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="835" y="528" width="62" height="29" rx="3" fill="#e3edf2"/>
+<rect x="835" y="560" width="62" height="29" rx="3" fill="#d85328"/>
+<text x="563" y="516.48" text-anchor="end" font-size="14" font-weight="400">Cell 0</text>
+<text x="563" y="548.48" text-anchor="end" font-size="14" font-weight="400">Cell 1</text>
+<text x="563" y="580.48" text-anchor="end" font-size="14" font-weight="400">Cell 2</text>
+<text x="575" y="619" text-anchor="start" font-size="16" font-weight="400">A common duration is impossible</text>
+</g></svg>

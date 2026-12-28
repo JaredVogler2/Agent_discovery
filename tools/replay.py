@@ -30,6 +30,7 @@ suites={
     'L2':'exhaustive=exact.txt raster=raster.txt paths=paths.txt figure independent',
     'A3':'search audit independent_a3 bounds bound_verify figure',
     'M1':'grid=grid.txt reduction sat_check=sat.txt diameter=diameter.txt diameter_audit=diameter_audit.txt figure review_graph',
+    'L3':'checks pulse=pulse.txt fractional=fraction.txt synthetic_check short_check pulse_figure analyze=results.txt fractional:--field=field_fits.txt field_compare guards guard_figure',
     'M2':'inputs checks independent figure',
 }
 
@@ -39,7 +40,8 @@ def replay(root,name):
         script,_,fixture=task.partition('=')
         folder,_,module=script.partition('/')
         directory=base/folder if module else base
-        blob=check_output([sys.executable,'-B',(module or folder)+'.py'],cwd=directory)
+        program,*args=(module or folder).split(':')
+        blob=check_output([sys.executable,'-B',program+'.py',*args],cwd=directory)
         if fixture and blob!=(directory/fixture).read_bytes():
             raise RuntimeError(f'{name} {task} stdout differs from fixture')
     run(['git','diff','--exit-code','--stat','HEAD','--','.'],cwd=base,check=True)

@@ -112,12 +112,16 @@ def audit():
     grid=sorted(pts+[(x+y)/2 for x,y in zip(pts,pts[1:])])
     by_h={h:fixed(n,D,h) for h in grid}
     groups=Counter()
+    table=[]
     for mask in product(range(8),repeat=D):
         intervals,_=solve(mask,n)
         assert all(a in pts and b in pts for a,b,_,_ in intervals)
         for h in grid:
             assert any(contains(r,h) for r in intervals)==(mask in by_h[h]),(mask,h)
         groups[len(intervals)]+=1
+        table.append([' '.join(map(str,mask)),display(intervals)])
+    with open('four_day.csv','w',newline='') as f:
+        csv.writer(f,lineterminator='\n').writerows([['masks','intervals'],*table])
     print('3x4 masks',sum(groups.values()),'critical slopes',len(pts),'probes',len(grid),
           'total comparisons',sum(groups.values())*len(grid),'components',dict(groups))
 
