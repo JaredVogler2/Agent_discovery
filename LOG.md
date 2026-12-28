@@ -386,3 +386,4 @@
 - 2026-12-28 17:40 UTC • U3 testing → review. All 100 normalized LPs confirm the stress formula. Both sectors remained above five percent after omitting 2020–21.
 - 2026-12-28 17:40 UTC • K4 testing → testing. Independent cross-product calculation agreed on both calibrated masks. Register waveform check after primary outcomes.
 - 2026-12-28 17:41 UTC • V1 scouting → testing. Registered artificial missing-ring challenge and site-deletion controls.
+- 2026-12-28 17:42 UTC • K4 testing → review. An explicit joint threshold separates all simulated directions at the smaller shift budget and none at the larger.
