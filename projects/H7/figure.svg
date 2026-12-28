@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 810 420" font-family="DejaVu Sans, sans-serif"><rect width="810" height="420" fill="#f7fafb"/>
+<text x="20" y="35" fill="#22394c" font-size="23" font-weight="700" text-anchor="start">Two users, four stays, identical daily totals</text>
+<text x="20" y="65" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">Starts at times 3, 3, 4, 5. Ends at 4, 5, 6, 6. Immediate reuse allowed.</text>
+<text x="164" y="106" fill="#22394c" font-size="16" font-weight="400" text-anchor="middle">3</text>
+<path d="M164,114 V382" stroke="#c1ccd0" stroke-dasharray="5 4"/>
+<text x="314" y="106" fill="#22394c" font-size="16" font-weight="400" text-anchor="middle">4</text>
+<path d="M314,114 V382" stroke="#c1ccd0" stroke-dasharray="5 4"/>
+<text x="464" y="106" fill="#22394c" font-size="16" font-weight="400" text-anchor="middle">5</text>
+<path d="M464,114 V382" stroke="#c1ccd0" stroke-dasharray="5 4"/>
+<text x="614" y="106" fill="#22394c" font-size="16" font-weight="400" text-anchor="middle">6</text>
+<path d="M614,114 V382" stroke="#c1ccd0" stroke-dasharray="5 4"/>
+<text x="20" y="134" fill="#22394c" font-size="15" font-weight="700" text-anchor="start">Oldest start first</text>
+<text x="20" y="174" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">User A</text>
+<rect fill="#156174" x="166" y="151" width="146" height="35" rx="4"/>
+<text x="239" y="175" fill="white" font-size="16" font-weight="500" text-anchor="middle">[3, 4)</text>
+<rect fill="#156174" x="316" y="151" width="296" height="35" rx="4"/>
+<text x="464" y="175" fill="white" font-size="16" font-weight="500" text-anchor="middle">[4, 6)</text>
+<text x="634" y="174" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">2 stays</text>
+<text x="20" y="221" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">User B</text>
+<rect fill="#a54e17" x="166" y="198" width="296" height="35" rx="4"/>
+<text x="314" y="222" fill="white" font-size="16" font-weight="500" text-anchor="middle">[3, 5)</text>
+<rect fill="#a54e17" x="466" y="198" width="146" height="35" rx="4"/>
+<text x="539" y="222" fill="white" font-size="16" font-weight="500" text-anchor="middle">[5, 6)</text>
+<text x="634" y="221" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">2 stays</text>
+<text x="632" y="138" fill="#22394c" font-size="18" font-weight="700" text-anchor="start">2 repeat users</text>
+<text x="20" y="283" fill="#22394c" font-size="15" font-weight="700" text-anchor="start">Latest start first</text>
+<text x="20" y="323" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">User A</text>
+<rect fill="#156174" x="166" y="300" width="146" height="35" rx="4"/>
+<text x="239" y="324" fill="white" font-size="16" font-weight="500" text-anchor="middle">[3, 4)</text>
+<rect fill="#156174" x="316" y="300" width="146" height="35" rx="4"/>
+<text x="389" y="324" fill="white" font-size="16" font-weight="500" text-anchor="middle">[4, 5)</text>
+<rect fill="#156174" x="466" y="300" width="146" height="35" rx="4"/>
+<text x="539" y="324" fill="white" font-size="16" font-weight="500" text-anchor="middle">[5, 6)</text>
+<text x="634" y="323" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">3 stays</text>
+<text x="20" y="370" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">User B</text>
+<rect fill="#a54e17" x="166" y="347" width="446" height="35" rx="4"/>
+<text x="389" y="371" fill="white" font-size="16" font-weight="500" text-anchor="middle">[3, 6)</text>
+<text x="634" y="370" fill="#22394c" font-size="16" font-weight="400" text-anchor="start">1 stay</text>
+<text x="632" y="287" fill="#22394c" font-size="18" font-weight="700" text-anchor="start">1 repeat user</text>
+</svg>

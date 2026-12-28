@@ -1,0 +1,4 @@
+gap,margins,histograms,stack_errors,priority_errors,fifo_errors,histogram_errors,total_P,feasible_P,repeat_errors,fifo_repeat,tighter,tighter_feasible,no_gap_repeat,no_gap_feasible
+0,87073,290085,0,0,10698,0,488033,233233,0,12167,400960,146160,0,0
+1,87073,187733,0,0,2814,0,488033,178990,0,3241,400960,91917,68269,14026
+2,87073,139491,0,0,0,0,488033,139491,0,0,400960,52418,101056,7314
