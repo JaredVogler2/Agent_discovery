@@ -14,3 +14,7 @@
 - Google Patents XHR attempted `"homometric" "diffraction"`, `"two-point correlation" "microstructure" "void"` and `"homometric" "void"`. All returned HTTP 503. No patent or rights assessment.
 
 The complement and common-motif operations are elementary. Potential priority attaches to an extremal statement, especially the comparison of the short-lag and full-signature maxima. Music-theory and discrete-tomography searches are incomplete.
+
+## Follow-up, 2026-12-28 UTC
+
+SciSpace query “What bounds are known for largest circular gap differences of homometric cyclic point sets with a minimum spacing, including Z-related sets and the diameter of residues modulo that spacing?” returned [Quantitative Instability of Homometric Sets on Cyclic Groups](https://scispace.com/papers/quantitative-instability-of-homometric-sets-on-cyclic-groups-c85grk64b53f). The indexed abstract compares dihedral distance and third-order correlation discrepancy among homometric sets. Our statistic concerns maximum spacings under hard-core constraints. Abstract screening cannot establish priority.
