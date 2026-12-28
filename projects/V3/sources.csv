@@ -1,0 +1,4 @@
+url,bytes,sha256
+https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_eia__entity_plants.parquet,989820,9e6c55bb2af2d508bb11b1db4372b1a0c38f7c6d8cc4ee3432adfe13b7381897
+https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_eia923__monthly_generation_fuel.parquet,46731038,81f9366fafa211f2ddb525f54e544e4769fa1d7f21fa813aa937d6df4a858909
+https://s3.us-west-2.amazonaws.com/pudl.catalyst.coop/stable/core_epa__assn_eia_epacamd.parquet,190296,6b67a8e695385da527bc66716f929997749d64ac1af54fe12a2457cb20a6f196

@@ -479,3 +479,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:38 UTC • U2 review → reviewed. The original holdout failed coverage. The older sample cleared the bound only under stronger variance assumptions. Aggregate replay passed.
 - 2026-12-28 18:38 UTC • W3 reserve → scouting. Next ranked question assigned to prior.
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- 2026-12-28 18:40 UTC • V3 testing → testing. Independent regression verified the 10-unit calibration before held-out scores.
