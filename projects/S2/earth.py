@@ -70,10 +70,14 @@ def check(lhs,rhs):
         assert lhs[a]-EPS<=rhs[a]<=rhs[b]<=lhs[b]+EPS,(lhs,rhs)
 
 def vector_corners(v,lat,lon,h,outer):
+    actual=[]
     for phi,lamb,z,vx,vy,vz in product(lat,lon,h,*v):
         rho,r=single(phi,z)
         speed=hypot(vx-OMEGA*rho*sin(radians(lamb)),vy+OMEGA*rho*cos(radians(lamb)),vz)
-        check(outer,mechanics((speed,speed),(r,r)))
+        m=mechanics((speed,speed),(r,r))
+        check(outer,m)
+        actual.append(m["high"])
+    return min(actual),max(actual)
 
 def free_corners(v,lat,h,outer):
     for phi,z,s,sgn in product(lat,h,v,(-1,1)):

@@ -31,7 +31,8 @@ def evaluate(row):
     else:
         data.update(nominal='',nominal_low='',raw='',upward='')
     main=vector(v,lat,lon,h)
-    vector_corners(v,lat,lon,h,main)
+    min_corner,max_corner=vector_corners(v,lat,lon,h,main)
+    data.update(min_corner=min_corner,max_corner=max_corner)
     lit_lat=box(phi,width(row['lat']))
     literal=vector([box(float(t),width(t)) for t in vv],lit_lat,box(lam,width(row['lon'])),
                    box(float(row['alt']),.15+width(row['alt'])) if complete else h)
