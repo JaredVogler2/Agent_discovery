@@ -412,3 +412,4 @@
 - 2026-12-28 17:56 UTC • W1 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 17:56 UTC • M3 review → reviewed. Clean replay and catalog checks passed. Primary distance prediction failed despite the wavelength order guarantee.
 - 2026-12-28 17:56 UTC • O3 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 17:56 UTC • N3 testing → review. Both frozen rules scored 392 rows before key disclosure.

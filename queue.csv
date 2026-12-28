@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-N3,1,testing,scout_a,projects/N3/challenge.sha256,,Score shuffled cases with the frozen detector before disclosure,3/3/4/4,Can radiation and precipitation records distinguish a wet sensor bias from genuine cooling at rain onset?
+N3,1,review,scout_a,projects/N3/predictions.sha256,,"Verify all paired cases, then release the key and evaluate",3/3/4/4,Can radiation and precipitation records distinguish a wet sensor bias from genuine cooling at rain onset?
 W1,2,scouting,scout_b,projects/W1/assignment.md,,Screen rolling shutter illumination ambiguities,4/3/4/4,Can two exposure times rule out every wrong illumination frequency compatible with row and frame timing in a rolling shutter camera?
 O3,3,scouting,prior,projects/O3/assignment.md,,Screen historical wind and heading geometry,3/3/4/4,Can a runway closure leave no heading covering an entire range of uncertain wind vectors?
 Q3,4,reserve,,scouting.md,,"Compute exact tipping points between language and family weighting, condition on geography, and test stability under plausible splits and mergers of families. Exclude population prevalence claims.",3/3/4/4,How many language families must change sampling weight to overturn a dominant word order within a region?
