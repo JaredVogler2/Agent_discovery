@@ -1,0 +1,1 @@
+134 center selected 66 max_clock_error 1.691355389077387e-16 minimum_scaled_slope 0.4124503623695308 max_residual 3.910191503585846e-21

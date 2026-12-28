@@ -1,0 +1,7 @@
+# Internal checks
+
+A [separate scalar calculation](independent.py) solves Kepler's equation by bracketing, computes declination and hour angle, and projects onto the tilted plane. It agrees with the saved shadow coordinates to 1e−8 mm and [reproduces](independent.txt) both original counts and worst 600 s discrepancies.
+
+For the [finite extension](finite-plan.md), the lead applied the compensating polar rotation first. At 600 s translating the alternative tip by the negative midrange of each component error minimizes the maximum absolute error per component. At 1800 s [a local fit](finite.py) changes the dial orientation by an additional rotation vector in radians, applied on the left in the compensated dial frame, and varies all three tip coordinates in millimetres. Each [witness](finite.csv) uses one pose and tip for all six shadows. The reported radius is half the largest component discrepancy after rounding the parameters. The two alternatives meet at the coordinate midpoint. No optimality is required. A [separate Rodrigues reconstruction](verify.py) checked the [saved values](verification.txt).
+
+All 260 eligible half-hour cases admit a radius below .008 mm. For 251 the radius is at most .005 mm. This result permits unknown pose and tip, omits the anchor and plumb measurements, and uses ideal rays. It concerns the existence of ambiguous observations, with no stochastic claim about a typical measured shadow. Eligibility differs between the two time shifts.

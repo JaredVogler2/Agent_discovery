@@ -1,0 +1,5 @@
+circle 600 135 135 96
+circle 1800 130 130 126
+ellipse 600 134 134 97
+ellipse 1800 130 130 125
+largest absolute discrepancy mm 5.06e-11

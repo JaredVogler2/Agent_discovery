@@ -1,0 +1,7 @@
+1973 https://doi.glamos.ch/data/inventory/inventory_sgi1973_r1976.zip 69a13fde7b142dd29b2f07a6bf5a4923750b502661995ca518e992a591e86145
+1973 records ids excess blank repairs 3051 2732 319 0 0
+2010 https://doi.glamos.ch/data/inventory/inventory_sgi2010_r2010.zip ddaec55b5acda778477e0f516dd22c2507e78ade36a3a586ea9657375587c312
+2010 records ids excess blank repairs 1999 1441 558 0 0
+dev base overlaps 0 0
+dev fine overlaps 0 0
+dev shift overlaps 0 0

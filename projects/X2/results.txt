@@ -1,0 +1,17 @@
+circle eligible 135 of 162 ambiguous 134 anchor 135
+finite gap min/median/max mm 0.012536853 0.024729729 0.10060993
+frozen gap max 4.997543774415775e-60
+exact solves 135 maxima clock_error=1.5005e-52 pose_error=1.5182e-56 tip_error=1.0342e-55 fit_error=1.2368e-55
+free min/median/max mm/s 8.615486e-08 1.110753e-06 6.42001e-06
+plumb min/median/max mm/s 0.0001988899 0.002080939 0.01271668
+anchor min/median/max mm/s 0.002970574 0.003899562 0.008727126
+frozen min/median/max mm/s 1.734723e-18 1.040834e-17 5.551115e-17
+plumb/free anchor/free 1873.45 3510.74
+ellipse eligible 134 of 162 ambiguous 133 anchor 134
+finite gap min/median/max mm 0.012143788 0.024733756 0.10029842
+frozen gap max 4.989078399268053e-60
+free min/median/max mm/s 8.113665e-08 1.079489e-06 6.785773e-06
+plumb min/median/max mm/s 0.0001985832 0.002111019 0.01272863
+anchor min/median/max mm/s 0.002943111 0.003898163 0.008727524
+frozen min/median/max mm/s 3.469447e-18 1.040834e-17 4.857226e-17
+plumb/free anchor/free 1955.57 3611.12
