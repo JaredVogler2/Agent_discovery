@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="314" viewBox="0 0 800 314">
+<rect width="800" height="314" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#20354b">
+<text x="24" y="29" text-anchor="start" font-size="21">A published Gini of 0.04 fails the 2% share constraint</text>
+<rect x="80.0" y="48" width="213.33333333333334" height="206" fill="#e2f1ec"/>
+<text x="186.66666666666669" y="71" text-anchor="middle" font-size="18">0.03</text>
+<text x="80.0" y="277" text-anchor="middle" font-size="14">0.025</text>
+<rect x="293.33333333333326" y="48" width="213.33333333333334" height="206" fill="#f6e5cf"/>
+<text x="399.99999999999994" y="71" text-anchor="middle" font-size="18">0.04</text>
+<text x="293.33333333333326" y="277" text-anchor="middle" font-size="14">0.035</text>
+<rect x="506.6666666666667" y="48" width="213.33333333333334" height="206" fill="#e2f1ec"/>
+<text x="613.3333333333334" y="71" text-anchor="middle" font-size="18">0.05</text>
+<text x="506.6666666666667" y="277" text-anchor="middle" font-size="14">0.045</text>
+<text x="720" y="277" text-anchor="middle" font-size="14">0.055</text>
+<text x="400" y="303" text-anchor="middle" font-size="16">Unrounded Gini H / 2196</text>
+<text x="96" y="105" text-anchor="start" font-size="15">Lowest share rounds to 2%</text>
+<circle cx="207.26168791742566" cy="121" r="4" fill="#156755"/>
+<circle cx="518.1299332119004" cy="121" r="4" fill="#156755"/>
+<circle cx="537.5591985428052" cy="121" r="4" fill="#156755"/>
+<text x="207.26168791742566" y="143" text-anchor="middle" font-size="14">68</text>
+<text x="527.8445658773528" y="143" text-anchor="middle" font-size="14">100, 102</text>
+<text x="96" y="198" text-anchor="start" font-size="15">Without the share constraint</text>
+<circle cx="90.68609593199757" cy="214" r="4" fill="#156755"/>
+<circle cx="148.97389192471167" cy="214" r="4" fill="#156755"/>
+<circle cx="168.40315725561624" cy="214" r="4" fill="#156755"/>
+<circle cx="187.83242258652092" cy="214" r="4" fill="#156755"/>
+<circle cx="207.26168791742566" cy="214" r="4" fill="#156755"/>
+<circle cx="343.26654523375845" cy="214" r="4" fill="#156755"/>
+<circle cx="420.98360655737696" cy="214" r="4" fill="#156755"/>
+<circle cx="459.8421372191865" cy="214" r="4" fill="#156755"/>
+<circle cx="479.2714025500912" cy="214" r="4" fill="#156755"/>
+<circle cx="498.7006678809956" cy="214" r="4" fill="#b24117"/>
+<circle cx="518.1299332119004" cy="214" r="4" fill="#156755"/>
+<circle cx="537.5591985428052" cy="214" r="4" fill="#156755"/>
+<circle cx="556.9884638737099" cy="214" r="4" fill="#156755"/>
+<circle cx="576.4177292046145" cy="214" r="4" fill="#156755"/>
+<circle cx="654.1347905282331" cy="214" r="4" fill="#156755"/>
+<circle cx="673.5640558591377" cy="214" r="4" fill="#156755"/>
+<circle cx="712.4225865209472" cy="214" r="4" fill="#156755"/>
+<text x="498.7006678809956" y="237" text-anchor="middle" font-size="14">98</text>
+</g></svg>

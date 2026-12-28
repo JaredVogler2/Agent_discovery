@@ -43,3 +43,5 @@
 - 2026-12-28 14:28 UTC • G3a drafting → reviewed. All 875 annual rows, 30 slopes and 4,380 alignment cases reran cleanly. C1 and H2 reviews and additional checks also reproduced at 8ef490f.
 - 2026-12-28 14:28 UTC • J2 reserve → scouting. Added four lead questions and assigned highest-ranked coastal sampling question.
 - 2026-12-28 14:28 UTC • H2 testing → drafting. Fast solver matches both grids and 135 fractional controls. Clean replication pending.
+- 2026-12-28 14:29 UTC • C1 drafting → reviewed. C1 proof and all three checks integrated.
+- 2026-12-28 14:29 UTC • H4 reserve → scouting. Assigned the next ranked physical measurement study.

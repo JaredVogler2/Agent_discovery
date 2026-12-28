@@ -30,3 +30,11 @@ The new proofs, tests, reviews and manuscripts were produced by AI agents. No ad
 The revised brief sets the ongoing program, prioritizes parallel investigation and requests checkpointing. This is recorded as program direction. Scientific work remains AI-generated unless specifically documented otherwise.
 
 Open decisions for Jared include which observatory cadence is most useful, whether seasonal survey summaries have a documented sampling design and whether wet-day counts should span calendar boundaries. Studies proceed with explicit assumptions.
+
+### Follow-up decisions • 2026-12-28
+
+- Storage. Does the intended use allow initial charge to depend on the realized dispatch, or must the same initial reserve work for every trace? These correspond to different worst-case quantities.
+- Precipitation. Which stations have independent annual wet-day counts even when daily values are lost? The current test simulated retention of this information.
+- Inequality. Which administrative releases preserve exact population size, integer units, rounding conventions and total counts?
+
+The new mathematical hypotheses, code, NOAA checks and drafts are AI contributions. No additional human scientific contribution has been reported.
