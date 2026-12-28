@@ -60,18 +60,6 @@ def pierce(masks):
             break
     return best
 
-def lower_profiles(lo):
-    n=len(lo)
-    vals=[]
-    for seq in geometry(n)[0]:
-        profile=[None]*n
-        level=lo[seq[0]]
-        for i in seq:
-            level=max(level,lo[i])
-            profile[i]=level
-        vals.append(profile)
-    return vals
-
 def witness(lo,hi,hits):
     order=geometry(len(lo))[0]
     fitted=[max(hi)+1]*len(lo)

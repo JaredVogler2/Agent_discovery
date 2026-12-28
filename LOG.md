@@ -189,3 +189,4 @@
 - Registered N1 anisotropy extension on new seed. All 28 archived suites passed concurrent offline replay at 53fb7be with no tracked changes.
 - Registered a post hoc universal bit-gap proof and proposed 15-vertex sharpness example after the M4 application.
 - Proved the sharp three-bit penalty for unequal intervals. All 1,023 surviving hub pairs fail with four symbols. Investigator checked the lead proof.
+- Lead checked every directional N1 witness numerically after seeing the extension, and derived the diameter obstruction independently from the stated equations.

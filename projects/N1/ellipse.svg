@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 970 414">
+<rect width="970" height="414" fill="white"/>
+<g font-family="sans-serif" fill="#15304e">
+<text x="25" y="38" font-size="25" font-weight="680" text-anchor="start">When travel speed depends on direction</text>
+<text x="25" y="65" font-size="16" font-weight="400" text-anchor="start">Exclusions of one origin in the second synthetic experiment, with 24 equally spaced receivers</text>
+<text x="250" y="106" font-size="17" font-weight="600" text-anchor="start">One true origin · 400 trials</text>
+<path d="M250 119 v218" stroke="#d1d9dd"/>
+<text x="250" y="357" font-size="12" font-weight="400" text-anchor="middle">0%</text>
+<path d="M320 119 v218" stroke="#d1d9dd"/>
+<text x="320" y="357" font-size="12" font-weight="400" text-anchor="middle">25%</text>
+<path d="M390 119 v218" stroke="#d1d9dd"/>
+<text x="390" y="357" font-size="12" font-weight="400" text-anchor="middle">50%</text>
+<path d="M460 119 v218" stroke="#d1d9dd"/>
+<text x="460" y="357" font-size="12" font-weight="400" text-anchor="middle">75%</text>
+<path d="M530 119 v218" stroke="#d1d9dd"/>
+<text x="530" y="357" font-size="12" font-weight="400" text-anchor="middle">100%</text>
+<text x="220" y="144" font-size="16" font-weight="400" text-anchor="end">Radial ±20 s</text>
+<rect x="250" y="127" width="229.600" height="23" fill="#af4825"/>
+<text x="485.6" y="144" font-size="14" font-weight="600" text-anchor="start">328</text>
+<text x="220" y="188" font-size="16" font-weight="400" text-anchor="end">Radial ±140 s</text>
+<rect x="250" y="171" width="0.000" height="23" fill="#af4825"/>
+<text x="256.0" y="188" font-size="14" font-weight="600" text-anchor="start">0</text>
+<text x="220" y="232" font-size="16" font-weight="400" text-anchor="end">Elliptical ±20 s</text>
+<rect x="250" y="215" width="0.000" height="23" fill="#af4825"/>
+<text x="256.0" y="232" font-size="14" font-weight="600" text-anchor="start">0</text>
+<text x="220" y="276" font-size="16" font-weight="400" text-anchor="end">Diameter test ±20 s</text>
+<rect x="250" y="259" width="0.000" height="23" fill="#af4825"/>
+<text x="256.0" y="276" font-size="14" font-weight="600" text-anchor="start">0</text>
+<text x="220" y="320" font-size="16" font-weight="600" text-anchor="end">Either test ±20 s</text>
+<rect x="250" y="303" width="0.000" height="23" fill="#af4825"/>
+<text x="256.0" y="320" font-size="14" font-weight="600" text-anchor="start">0</text>
+<text x="623" y="106" font-size="17" font-weight="600" text-anchor="start">Two true origins · 1,200 trials</text>
+<path d="M623 119 v218" stroke="#d1d9dd"/>
+<text x="623" y="357" font-size="12" font-weight="400" text-anchor="middle">0%</text>
+<path d="M693 119 v218" stroke="#d1d9dd"/>
+<text x="693" y="357" font-size="12" font-weight="400" text-anchor="middle">25%</text>
+<path d="M763 119 v218" stroke="#d1d9dd"/>
+<text x="763" y="357" font-size="12" font-weight="400" text-anchor="middle">50%</text>
+<path d="M833 119 v218" stroke="#d1d9dd"/>
+<text x="833" y="357" font-size="12" font-weight="400" text-anchor="middle">75%</text>
+<path d="M903 119 v218" stroke="#d1d9dd"/>
+<text x="903" y="357" font-size="12" font-weight="400" text-anchor="middle">100%</text>
+<rect x="623" y="127" width="268.333" height="23" fill="#04776d"/>
+<text x="897.3333333333333" y="144" font-size="14" font-weight="600" text-anchor="start">1150</text>
+<rect x="623" y="171" width="127.633" height="23" fill="#04776d"/>
+<text x="756.6333333333333" y="188" font-size="14" font-weight="600" text-anchor="start">547</text>
+<rect x="623" y="215" width="168.467" height="23" fill="#04776d"/>
+<text x="797.4666666666667" y="232" font-size="14" font-weight="600" text-anchor="start">722</text>
+<rect x="623" y="259" width="140.000" height="23" fill="#04776d"/>
+<text x="769.0" y="276" font-size="14" font-weight="600" text-anchor="start">600</text>
+<rect x="623" y="303" width="192.267" height="23" fill="#04776d"/>
+<text x="821.2666666666667" y="320" font-size="14" font-weight="600" text-anchor="start">824</text>
+<text x="25" y="393" font-size="14" font-weight="400" text-anchor="start">The diameter test assumes the origin is at least half the array radius from center. All data are simulated.</text>
+</g></svg>

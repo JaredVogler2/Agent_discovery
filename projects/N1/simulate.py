@@ -13,12 +13,12 @@ N=24
 def point(r,t):
     return (r*cos(t),r*sin(t))
 
-def experiment():
-    rng=Random(7802026)
+def experiment(seed=7802026,singles=1000,pairs=250):
+    rng=Random(seed)
     gauges=[point(150,tau*i/N) for i in range(N)]
     scene=0
     for deg,delay in [(0,0),*product(SEPARATIONS,DELAYS)]:
-        for _ in range(250 if deg else 1000):
+        for _ in range(pairs if deg else singles):
             theta=rng.random()*tau
             axis=rng.random()*tau
             shift=rng.randint(-600,600)
