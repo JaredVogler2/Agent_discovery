@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[P3 · Solar storage](projects/P3/manuscript.md)|For 22 of 48 tightly coupled rating sets the modeled recovery gap reached 20% when export capacity equaled inverter nameplate. Five met the criterion at 90% capacity.|[Reproduction](projects/P3/README.md) · [Cut formula](projects/P3/cut.md)|
 |[Q1 · Radiocarbon dating](projects/Q1/draft.md)|Pairwise compatibility guaranteed a common correction under the full independent error bands. With shared marine errors a synthetic counterexample depended on assuming same-age pairs.|[Reproduction](projects/Q1/README.md) · [Review](projects/Q1/review.md)|
 |[P1 · Vacancy stability](projects/P1/draft.md)|Two synthetic models agree on bulk vibrations and fixed vacancy forces but disagree on vacancy stability. In one geometry three vacancies destabilize a lattice where two remain stable.|[Reproduction](projects/P1/README.md) · [Proof](projects/P1/proof.md) · [Review](projects/P1/review.md)|
 |[P2 · Mineral matching](projects/P2/manuscript.md)|No extra labels appeared on 12 unblended specimens. Synthetic mixture rankings reversed even with a flat contaminant and changed with the assumed brightness bounds.|[Reproduction](projects/P2/README.md) · [Review](projects/P2/review.md)|

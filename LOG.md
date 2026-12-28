@@ -285,3 +285,5 @@
 - 2026-12-28 16:46 UTC • Q2 testing → review. 20 km source failed ordering reversal while 40 and 80 km retained it. Independent primary estimates agree.
 - 2026-12-28 16:47 UTC • P4 testing → review. Independent product estimate and integer schedules support leading constant e.
 - Added automated input hash and empty evidence checks after detecting intermediate table writes. Added Q2 geometry selection to offline replay. Supplemented title searches and noted open engineering questions.
+- 2026-12-28 16:49 UTC • P3 review → reviewed. Replay passed 6d6dcde. 22 of 48 synthetic 2025 cases met gap criterion at nameplate cap versus five at 90 percent.
+- 2026-12-28 16:49 UTC • R1 reserve → scouting. Next ranked question assigned to prior.
