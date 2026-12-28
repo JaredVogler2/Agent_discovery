@@ -46,7 +46,7 @@ suites={
     'R3':'solver study:18=roundtrip18.txt study:20=roundtrip20.txt study:21=roundtrip21.txt check_density:18=review18.txt check_density:20=review20.txt check_density:21=review21.txt',
     'R4':'grid=grid.txt tangent=tangent.txt analytic=analytic.txt observed:calibrate=calibration.txt observed:test=observed.txt proxy_check=proxy_check.txt figure',
     'H8':'window direct finite summary=summary.txt area_check=area_check.txt lens_check figure',
-    'B3':'grid=grid.txt decay=drift.txt small=small.txt check=check.txt figure',
+    'B3':'grid=grid.txt decay=drift.txt verify small=small.txt check=check.txt figure',
     'H7':'generate test lead_check=lead_check.txt figure',
     'O1':'synthetic=synthetic.txt analyze:development=development.txt analyze:reserved=reserved.txt control:2016=control2016.csv control:2020=control2020.csv compare:development compare:reserved endpoints=endpoints.txt endpoint_check verify=verify.txt figure',
     'O4':'analyze:az=az-results.txt analyze:nm=nm-results.txt analyze:co=co-results.txt analyze:ut=ut-results.txt smooth:co=co-smooth.txt smooth:ut=ut-smooth.txt lead_check:az=az-lead.txt lead_check:nm=nm-lead.txt lead_check:co=co-lead.txt lead_check:ut=ut-lead.txt population=population.txt figure=figure.svg',

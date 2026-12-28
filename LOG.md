@@ -326,3 +326,5 @@
 - 2026-12-28 17:10 UTC • S1 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 17:10 UTC • R4 review → reviewed. Replay passed 4b4cd02. 66 of 192 synthetic settings exceeded criterion, measured proxy depends on rounding.
 - 2026-12-28 17:10 UTC • S3 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 17:11 UTC • B3 review → reviewed. Reopened design passed numerical checks at 4b4cd02. Tight obstruction proof reviewed. All 96 endpoints separately bracketed.
+- 2026-12-28 17:11 UTC • K3 reserve → scouting. Next ranked question assigned to scout_b.
