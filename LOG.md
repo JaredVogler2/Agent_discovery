@@ -212,3 +212,4 @@
 - N4 dependence and selected county checks registered following failed replication. Lead C2 sparse formula and construction matched all 300 expanded inputs.
 - Added lead post-correction H6 proof check and independent C2 and N4 assessments. N4 failed the pooled development prediction despite the positive withheld result.
 - C2 archived full analysis, extension and proofs for clean replay. H6 replay command added.
+- H6 corrected analysis archived with failed claims intact. EPA source audit matched 15,868 blocks. Adding a separate 18-hour minimum removed two blocks without changing the decision.
