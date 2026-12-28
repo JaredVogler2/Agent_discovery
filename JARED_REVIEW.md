@@ -194,3 +194,6 @@ No external consultation, instrument work or filing undertaken. Research and cod
 - [Jülich rainfall](projects/AB3/manuscript.md). Which independent sites have public maintenance records and overlapping drop spectra and weighing gauges? An instrument change or documented cleaning could help interpret the four influential dates.
 - [Glass stress](projects/AB2/manuscript.md). Is a characterized material with repeated stress-optic measurements across the visible spectrum available for transfer testing? The model currently treats wavelength and reference load as exact.
 - [Yaw measurements](projects/AC2/draft.md). Are there public paired wake angles and independent vane calibrations with recorded trigger thresholds for each direction? Without those checks the three-event result remains conditional.
+
+- [Collector geometry](projects/AC4/disclosure.md). Are there public two-dimensional spray maps with simultaneous discharge and calibration records accurate enough for a directional test? At 10 mm central depth the primary tolerance is just 0.005 mm. The public design record predates any physical validation.
+- [Diffraction](projects/AD1/draft.md). Is there an independently calibrated upper bound on how much out-of-window signal contributes to the second moments? Without it, observed support alone cannot justify the low-frequency guarantee.

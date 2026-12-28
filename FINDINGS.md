@@ -166,3 +166,11 @@ The [Jülich rainfall study](projects/AB3/manuscript.md) tested 20 days with bot
 
 - [Optical stress](projects/AB2/manuscript.md). At .0025 cycles error, adding a color to a closely spaced set reduces worst-case stress ambiguity by 2.12 MPa more than the best reference measurement. With widely spaced colors the reference wins by 4.62 MPa. Both comparisons reverse at .010 cycles.
 - [Wind-turbine alignment](projects/AC2/proof.md). Three trigger events suffice to preserve the worst-case separation of two bias hypotheses for any finite schedule in the stated reset model. Sometimes no two suffice. Independent positive and negative dead-band widths can erase discrimination.
+
+## Can twelve collectors reveal a directional spray?
+
+In the [irrigation model](projects/AC4/manuscript.md), an uneven spray can reproduce every circular collector reading along one ray. A transverse lobe cancels across each disk. Ten collectors at different radii plus two forming a three-direction group at 3 m can bound that lobe if its radial peak is between 2 and 4 m. The [design disclosure](projects/AC4/disclosure.md) gives the geometry. The [independent check](projects/AC4/review.md) bounds minimum distribution uniformity above .802 for the three-direction layout. The single-ray readings admit a pattern below .788. The comparison assumes identical heads, a single angular harmonic and extremely small reading errors. It has no field validation.
+
+## Peak breadth and strain
+
+The [diffraction study](projects/AD1/draft.md) found no exact breadth collision with opposite certified signs in its original 441 cases. A [separate construction](projects/AD1/breadth-plan.md) gives continuous unimodal peaks with identical integral breadths and opposite strain rankings. The [independent audit](projects/AD1/review.md) used exact rational enclosures to check the Fourier decisions on discrete data. Unknown tails and changing specimen-size contributions remain important limitations.
