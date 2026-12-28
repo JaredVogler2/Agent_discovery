@@ -1,0 +1,8 @@
+length lists aggregates eligible looser_than_alphabet
+0 1 1 1 0
+1 12 12 0 0
+2 144 71 20 9
+3 1728 280 28 72
+4 20736 837 213 310
+5 248832 2068 832 944
+account assignments 950750

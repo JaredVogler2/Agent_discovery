@@ -1,0 +1,9 @@
+# R2 follow-up | Exact finite attainability
+
+After the first results, the finite witness left gaps of one or two accounts in several rows. We seek a sharp finite answer under the same ledger model, with arbitrary nonnegative integer counts and real durations. The first results remain unchanged.
+
+Analytical exploration suggests a direct solution. Use integer count intersection n, excess intersection x, threshold excess g=T−5. Sweep x modulo g, separating point residues and open intervals, including support changes and exact multiples. At fixed residue write x=qg+r. Each cell count is affine in n, and each floor of excess divided by g has the same slope in q. The total shortfall in long records should depend only on n−q and the residue class. Seek a constant number of arithmetic operations independent of ledger size, proving attainability and handling exact multiples when shorter records need strictly positive excess.
+
+For an independent exact oracle, enumerate every total table and every cellwise designated count, then test 2×2 real excess feasibility by intersection of scalar intervals, checking open endpoints at unmarked records. Use all total counts C=0..5, both label count margins 0..C and integer total excess minutes X=0..8, both excess margins 0..X. Include infeasible and zero cases, T=7. Compare maximum long count and feasibility. Test all 581 nominal eligible 2024 rows across four registered thresholds, quantifying any improvement in the split upper bound, with exact certificates. Preserve nominal assumptions and rounding sensitivity separately. No post hoc headline threshold revisions.
+
+Reject the sharp formula on any mismatch or missing proof. Report if the simple finite upper bound is already exact across the ledger sample. Report algebraic operation costs separately from bit complexity.

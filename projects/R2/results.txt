@@ -1,0 +1,11 @@
+rows 971 unique utilities 908 unique ID-state 971 repeated pairs 0
+eligible=581, margins=17, missing=371, rounding=2
+CAIDI flags=0, rows_flagged=0, rows_tested=712, tests=2000
+C>N 399
+C>12N 0
+ordinary median pct 0.001123 max pct 0.145985
+cap12 median pct 4.510588 max pct 74.584422
+T 120 MED=236, exact=543, loss=84, nomF=267, nomP=210, tie=261, tightF=267, tightP=209, wideF=258, wideP=190 median_pp 3.917261 0.0
+T 240 MED=268, exact=505, loss=21, nomF=483, nomP=207, tie=292, tightF=483, tightP=205, wideF=481, wideP=200 median_pp 23.303135 0.0
+T 480 MED=136, exact=464, loss=9, nomF=535, nomP=105, tie=436, tightF=534, tightP=105, wideF=531, wideP=101 median_pp 38.923659 0.0
+T 720 MED=88, exact=438, loss=6, nomF=553, nomP=67, tie=487, tightF=553, tightP=67, wideF=553, wideP=65 median_pp 45.597115 0.0
