@@ -420,3 +420,4 @@
 - 2026-12-28 18:01 UTC • O3 testing → testing. Verified primary MSE comparison and registered follow-up on the same data.
 - 2026-12-28 18:01 UTC • Q3 scouting → testing. Registered genealogical weighting and sensitivity checks before tabulation.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- 2026-12-28 18:03 UTC • O3 testing → review. Independent quadrature agrees. Simpler tie resolution beat the bin estimate. Only two contact cases have tighter joint bounds.
