@@ -89,3 +89,4 @@
 - Pretest correction to the plan. Subtracting 2h(r−1) from h(k+r) gives h(k+2−r), correcting the one-unit slip in the largest-gap formula before running any grid. The stated δ and prediction are unchanged.
 - 2026-12-28 14:47 UTC • K1 scouting → testing. Registered soil temperature harmonic test before retrieval.
 - 2026-12-28 14:47 UTC • G1a scouting → testing. Registered phenology test with aggregate-only archiving.
+- 2026-12-28 14:48 UTC • G2R2 scouting → testing. Registered unknown monotone sensor response study.

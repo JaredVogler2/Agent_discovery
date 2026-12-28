@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 K1,1,testing,prior,projects/K1/protocol.md,,Compare held-out rainy weeks with inserted timing offsets,4/4/4/5,Can a common diffusion model for diurnal and semidiurnal soil temperatures distinguish rain-driven changes from a sensor timing offset?
 G1a,2,testing,scout_b,projects/G1a/protocol.md,,Test visit timing under uncertain flowering endpoints,4/3/4/4,Can uneven seasonal sampling reverse the sign of a species' estimated phenological shift even after correcting for monthly effort?
-G2R2,3,scouting,scout_a,projects/G2R2/assignment.md,,Screen lag identifiability under a triangular sweep,4/3/4/4,Metrology. Can a triangular heater sweep distinguish sensor lag from static calibration curvature without knowing gain?
+G2R2,3,testing,scout_a,projects/G2R2/protocol.md,,Check sampled thermal lag compatibility intervals,4/3/4/4,Metrology. Can a triangular heater sweep distinguish sensor lag from static calibration curvature without knowing gain?
 J1,4,reserve,,scouting.md,,Pair preregistered synthetic catalogs under fixed detection with public magnitude histograms from matched periods.,4/3/4/4,Does magnitude rounding alone shift the inferred completeness threshold after large earthquakes?
 J3,5,reserve,,scouting.md,,Bound cancellations as censored late trips with explicit loss thresholds on common route-months.,4/3/4/4,Can shifts in cancellation rates reverse a carrier delay ranking at fixed routes?
 K2,6,reserve,,scouting.md,,Derive sharp area bounds for a fixed concentration band and compare against preselected gridded months with common masks.,4/3/4/4,Can hemispheric sea ice area and extent jointly identify a change in marginal ice coverage across a sensor transition?
