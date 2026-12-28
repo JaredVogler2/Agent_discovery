@@ -164,3 +164,5 @@
 - 2026-12-28 15:33 UTC • L3 testing → review. All 59900 site dates present. Lead computed field results independently before discussion.
 - Precommitted selected Australian window checks after primary analysis. Prior independently reproduced M2 integer counts and paired traces. M1 passed offline replay at 1e8863f.
 - Lead cross-checked all L3 daily margins and 2,453 event records. M2 passed independent integer checks. Archive draft for remote replay.
+- 2026-12-28 15:35 UTC • M2 review → reviewed. Sharp synthetic reserve gap checked independently by state propagation.
+- 2026-12-28 15:35 UTC • B4 reserve → scouting. Next ranked question assigned to scout_a.
