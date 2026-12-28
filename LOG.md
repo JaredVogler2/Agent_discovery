@@ -221,3 +221,5 @@
 - 2026-12-28 16:08 UTC • N4 review → reviewed. Prediction failed in development. All EPA blocks matched. Clean replay 727b8bc passed.
 - 2026-12-28 16:08 UTC • O4 reserve → scouting. Next ranked question assigned to prior.
 - Received trimmed IBTrACS panel and registered independent control model before seeing outcomes. Reserved seasons remain unscored.
+- 2026-12-28 16:10 UTC • O2 scouting → testing. Registered before oxygen values inspected.
+- Lead independent O1 control check selected 86 development tracks. Reserved years unscored.
