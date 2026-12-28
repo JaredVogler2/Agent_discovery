@@ -124,3 +124,4 @@
 - Clean remote clone bf150e6 reproduced J3 primary analysis, J1 figure and hashes, K2 masked histograms from cached digest-checked inputs, K2 analysis and both geodesic audits.
 - 2026-12-28 15:06 UTC • J3 review → reviewed. Eight primary reversals. Neither omission-stable pair repeated in 2025. Clean e9f88e1 matched primary checks.
 - 2026-12-28 15:06 UTC • L2 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 15:06 UTC • L1 scouting → testing. Registered before inspection of hourly reports.

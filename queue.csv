@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 K2,1,review,scout_b,projects/K2/protocol.md,,Compare independent concentration bounds on released histograms,4/3/4/4,Can hemispheric sea ice area and extent jointly identify a change in marginal ice coverage across a sensor transition?
-L1,2,scouting,scout_a,projects/L1/assignment.md,,Screen reciprocal power exchange reports,4/4/4/5,Can reciprocal power interchange reports identify a one-hour reporting slip even when metering losses are unknown?
+L1,2,testing,scout_a,projects/L1/protocol.md,,Check reciprocal interchange alignment on 2024 EIA data,4/4/4/5,Can reciprocal power interchange reports identify a one-hour reporting slip even when metering losses are unknown?
 L2,3,scouting,prior,projects/L2/assignment.md,,Screen drainage under bounded terrain errors,4/3/4/5,Can a raster certify drainage connectivity when every elevation lies within a stated vertical tolerance and local slope limit?
 L3,4,reserve,,scouting.md,,Derive duration bounds under fixed translation and test against frozen coastal tiles with a stationary-front control.,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
 A3,5,reserve,,projects/A/notes.md,,Compare exact interval extrema to all admissible reconstructed contingency tables.,3/2/5/4,Can publication rounding reverse the sign of an inverse variance meta-analysis?
