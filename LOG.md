@@ -557,3 +557,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:25 UTC • AC2 reserve → scouting. Next ranked question assigned to scout_a.
 - Added AE1 and AE2 after metadata and model checks. Candidate scores are provisional until screening.
 - 2026-12-28 19:27 UTC • AC2 scouting → testing. Registered error margins and uncertainty controls before evaluating examples.
+- 2026-12-28 19:30 UTC • AB2 scouting → testing. Frozen before optical branch tests.
+- 2026-12-28 19:30 UTC • AB3 scouting → testing. Registered before simulation.

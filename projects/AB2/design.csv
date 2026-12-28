@@ -1,0 +1,11 @@
+parameter,values
+close,575 589.3 605
+spread,450 589.3 650
+epsilon,0.0025 0.001 0.005 0.010
+S,80
+pivot,589.3
+factor,90
+rho,0.03
+beta,0.025
+reference,10 20 30 40 50 60 70 80
+extra_range_step,405 700 5
