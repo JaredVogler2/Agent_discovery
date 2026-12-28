@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[J2 · Coastal gauges](projects/J2/README.md)|Inconclusive. Neither the primary comparison nor the 2025 validation met the registered coverage requirement. Exploratory reversals were sensitive to sampling offset.|[Review](projects/J2/review.md) · [Full-year bounds](projects/J2/gaps.md)|
 |[G2R1 · Parallax visits](projects/G2R1/draft.md)|For two repeating annual observation times the worst loss of information occurs with missed visits concentrated in one season or split as evenly as possible.|[Reproduction](projects/G2R1/reproduce.md) · [Review](projects/G2R1/review.md)|
 |[H4 · Pixel rounding](projects/H4/manuscript.md)|An exact histogram test checks scaling compatibility. Identical recorded pairs can still hide distinct latent motion.|[Reproduction](projects/H4/README.md) · [Review](projects/H4/review.md)|
 |[H2 · Battery telemetry](projects/H2/draft.md)|When cyclic dispatch is known only through energy totals, one common initial charge can require twice the capacity of trace-specific initial charges.|[Reproduction](projects/H2/reproduce.md) · [Proof](projects/H2/proof.md) · [Review](projects/H2/review.md)|

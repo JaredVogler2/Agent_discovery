@@ -65,3 +65,5 @@
 - 2026-12-28 14:37 UTC • G3b reserve → scouting. Next ranked materials route assigned.
 - 2026-12-28 14:37 UTC • H4 drafting → reviewed. H4 simulated observables and checksums reproduced on clean clone ae27615.
 - 2026-12-28 14:37 UTC • H1 reserve → scouting. Next ranked transport route assigned.
+- 2026-12-28 14:38 UTC • J2 drafting → inconclusive. Both coverage requirements failed. The lead separately verified all 24 holdout contrasts.
+- 2026-12-28 14:38 UTC • H3 reserve → scouting. Assigned highest-ranked remaining climate question.
