@@ -27,3 +27,5 @@
 - 2026-12-28 14:20 UTC • G3a reserve → scouting. Reassigned freed forest slot immediately.
 - 2026-12-28 14:20 UTC • G3 drafting → reviewed. G3 reviewed including independent extension check.
 - 2026-12-28 14:20 UTC • C1 reserve → scouting. Reassigned freed hydrology slot to previous Gini question.
+- 2026-12-28 14:21 UTC • H2 scouting → testing. Registered joint envelope comparison including fractional control.
+- 2026-12-28 14:21 UTC • G3a scouting → testing. Registered six stations and field controls before inspecting observations.
