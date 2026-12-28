@@ -203,3 +203,4 @@
 - N1, N2 and M4 passed offline checks at f436f7b, bringing tested suites to 31. C2 screening shifted from simple headway boxes to periodic routes sharing a stop.
 - 2026-12-28 15:57 UTC • C2 scouting → testing. Registered periodic line counts, rounding conventions and phase controls before tests.
 - 2026-12-28 15:57 UTC • H6 scouting → testing. Fixed synthetic geometries and phase tests before computation.
+- 2026-12-28 15:58 UTC • N4 scouting → testing. Registered both panels before opening concentration records.
