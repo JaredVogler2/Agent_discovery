@@ -1,0 +1,3 @@
+# Follow-up on the single unresolved 1.5 comparison
+
+After inspecting all 427 bounds, case 780 spans 1.499440092 to 1.500000101. The positive score at its upper endpoint suggests that bisection padding alone obscures a strict result. Retain the original panel and scores. Use the lower bound on the independent cost from the integer audit and test the 32-interval feasible grid at 1.4999999 times that lower bound rounded down. Predict a positive grid score exceeding the integer error budget of 16 units. If that fails, retain the original unresolved result. This targeted follow-up does not replace the registered counts.
