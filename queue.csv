@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-Y1,1,testing,scout_b,projects/Y1/protocol.md,,Test recoding margins and ambiguity on synthetic and Nelson counts,3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?
+Y1,1,testing,scout_b,projects/Y1/extension.md,,"Check primary table flags, type selection and restricted edits",3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?
 Y2,2,testing,prior,projects/Y2/protocol.md,,Test cooling profile inequalities and multiple lengths,3/3/4/4,Can changing open tone holes distinguish nonuniform bore warming from a uniform tuning adjustment?
 Z1,3,scouting,scout_a,projects/Z1/assignment.md,,Screen paper distortion under scanner rotations,3/3/4/4,Can two scans of the same historical sheet separate scanner distortion from directional paper shrinkage?
 Z3,4,reserve,,scouting.md,,"Derive sharp bounds on energy above the mean plus a fixed offset with rounded percentiles. Enforce meter range, timing convention and a separate background cap for source claims.",3/3/4/4,Do published average and percentile sound levels force an intermittent source to supply most acoustic energy?

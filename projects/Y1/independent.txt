@@ -1,0 +1,2 @@
+pooled False states [(0, 183), (1, 27)] one edit possible/forced [((False, False), 27)]
+pooled True states [(0, 152), (1, 44), (2, 14)] one edit possible/forced [((False, False), 58)]
