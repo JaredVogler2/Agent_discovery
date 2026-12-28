@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[Q1 · Radiocarbon dating](projects/Q1/draft.md)|Pairwise compatibility guaranteed a common correction under the full independent error bands. With shared marine errors a synthetic counterexample depended on assuming same-age pairs.|[Reproduction](projects/Q1/README.md) · [Review](projects/Q1/review.md)|
 |[P1 · Vacancy stability](projects/P1/draft.md)|Two synthetic models agree on bulk vibrations and fixed vacancy forces but disagree on vacancy stability. In one geometry three vacancies destabilize a lattice where two remain stable.|[Reproduction](projects/P1/README.md) · [Proof](projects/P1/proof.md) · [Review](projects/P1/review.md)|
 |[P2 · Mineral matching](projects/P2/manuscript.md)|No extra labels appeared on 12 unblended specimens. Synthetic mixture rankings reversed even with a flat contaminant and changed with the assumed brightness bounds.|[Reproduction](projects/P2/README.md) · [Review](projects/P2/review.md)|
 |[H7 · Repeat users](projects/H7/draft.md)|Daily totals and the number of users give sharp bounds on repeat use when endpoints can be paired freely. All 617,309 synthetic records matched.|[Reproduction](projects/H7/README.md) · [Review](projects/H7/review.md)|
