@@ -1,0 +1,25 @@
+boundary maximum absolute discrepancy 1.1421432e-05
+boundary maximum relative discrepancy 7.3866404e-06
+equilibrium maximum absolute discrepancy 4.9954652e-11
+equilibrium maximum relative discrepancy 7.7944451e-10
+equilibrium unbounded with two readings 14
+equilibrium best improvement versus side
+at least 5 percent 7 max 0.20493368207857032
+fixed_P unbounded with two readings 6
+fixed_P best improvement versus side
+at least 5 percent 11 max 0.21448141101993412
+fixed_Y unbounded with two readings 0
+fixed_Y best improvement versus side
+at least 5 percent 1 max 0.053141278427270566
+error 0.005 max compromise 1.0214811700632869
+closest near-optimal cutoff boundary 0.00035555569179757107
+closest near-optimal cutoff equilibrium 3.264931480573274e-05
+largest mutual cost 1.0214811700632869
+error 0.02 max compromise 1.0214811700632869
+closest near-optimal cutoff boundary 0.0004104642473647946
+closest near-optimal cutoff equilibrium 3.264931480573274e-05
+largest mutual cost 1.0214811700632869
+error 0.05 max compromise 1.0214811700632866
+closest near-optimal cutoff boundary 0.0005119053304725174
+closest near-optimal cutoff equilibrium 3.264931480573274e-05
+largest mutual cost 1.0214811700632866

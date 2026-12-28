@@ -1,0 +1,2 @@
+covered arcs 38 max inside deviation 3.702949280537382e-09 min outside gain 0.00012352020319950086
+max absolute center offset from side in degrees 11.243955377377063

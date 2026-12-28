@@ -1,0 +1,4 @@
+rows 4032 max modulus 0.9927644453141662 minimum separation 0.28375802965982616
+maximum absolute discrepancies 2.7402687496902445e-06
+largest excursion outside envelope 0
+max aggregate discrepancy 5.901631394411577e-07

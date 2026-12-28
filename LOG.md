@@ -603,3 +603,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 20:06 UTC • AG1 testing → review. Independent numerical checks support the paired-median failure and preserve all three reversible overlap cases.
 - 2026-12-28 20:07 UTC • AE2 review → reviewed. Clean replay 1707ebb passed. All 33 ratios and fixed-coupling inverse checks archived. Geometric model only.
 - 2026-12-28 20:07 UTC • AH1 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 20:08 UTC • AF1 testing → review. Primal polygon and harmonic extension agree. Predicted two-model conflict absent.
