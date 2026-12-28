@@ -58,7 +58,7 @@ The [primary plan](protocol.md) crossed three size laws, three central instrumen
 | Includes asymmetric H | 225 | 120 | 120 | 120 | 110 |
 | All, L=2 or L=1 and R=1 | 441 | 252 | 252 | 252 | 220 |
 
-The breadth proxy ranked 49 of the 252 unequal cases incorrectly and broke 182 of 189 ties. The unguarded-in-model log diagnostic ranked every unequal case correctly but broke 186 ties at each frequency using a numerical zero tolerance of 10⁻⁹. Neither should be read as a certificate. No two factorial cases had the same three breadths and opposing certified contrasts. **The factorial collision prediction failed.** The separate two-order example did exhibit such a collision, but its discrete profiles include separated components.
+The breadth proxy ranked 49 of the 252 unequal cases incorrectly and broke 182 of 189 ties. The sign of the log diagnostic ranked every unequal case correctly but broke 186 ties at each frequency using a numerical zero tolerance of 10⁻⁹. Neither should be read as a certificate. No two factorial cases had the same three breadths and opposing certified contrasts. **The factorial collision prediction failed.** The separate two-order example did exhibit such a collision, but its discrete profiles include separated components.
 
 ## Continuous counterexample following the failed prediction
 
@@ -70,7 +70,7 @@ P and Q agree at 0 and ±1. Their other masses occur after dilation at distances
 
 ![Continuous profiles for opposite strain rankings with identical breadths](figure.png)
 
-*Figure 1. The two solid and dashed profiles in each panel have equal areas and heights. Differences in their shoulders and tails retain information lost by the breadth.*
+*Figure 1. The solid and dashed profiles in each panel have equal areas and heights. Differences in their shoulders and tails retain information lost by the breadth.*
 
 ## Scope
 

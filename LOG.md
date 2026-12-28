@@ -582,3 +582,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:46 UTC • AD1 scouting → testing. Freeze exact profile cases and error tests.
 - 2026-12-28 19:48 UTC • AD2 scouting → testing. Registered before numerical integration.
 - 2026-12-28 19:51 UTC • AD1 testing → review. Rational audit agrees on 2670 comparisons. No breadth collision on original panel.
+- 2026-12-28 19:52 UTC • AD1 review → reviewed. Clean replay 0c39060 passed. Primary breadth collision absent. Continuous follow-up demonstrated opposite contrasts.
+- 2026-12-28 19:52 UTC • AD3 reserve → scouting. Next ranked question assigned to scout_a.
