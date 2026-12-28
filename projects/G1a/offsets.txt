@@ -1,0 +1,4 @@
+same Counter({'total': 140, 'reverse': 1, 'undefined': 0, 'robust': 0}) different Counter({'total': 2380, 'reverse': 110, 'robust': 95, 'undefined': 0})
+robust by start year Counter({2005: 95})
+minimum offset 1
+interior 70 other year 0
