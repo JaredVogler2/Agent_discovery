@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AF1 · Drop contact angles](projects/AF1/draft.md)|On a circle the optimal third reading is near 32.45° at normalized error .02 under the boundary model. Under equilibrium a third reading adds nothing.|[Replay](projects/AF1/README.md) · [Review](projects/AF1/review.md)|
 |[AG1 · Wave power](projects/AG1/manuscript.md)|Measured buoy harmonics left a median south-facing uncertainty of 5.27% of selected-band power. The predicted paired difference failed.|[Replay](projects/AG1/README.md) · [Review](projects/AG1/review.md)|
 |[AE2 · Ribbon bending](projects/AE2/draft.md)|A six-by-four pair preserves axial response even with coupled bends while modeled shear limits differ by 7.54°.|[Replay](projects/AE2/README.md) · [Review](projects/AE2/review.md) · [Disclosure](projects/AE2/disclosure.md)|
 |[AD3 · Fossil sampling](projects/AD3/draft.md)|Accounting for overlapping intervals changed one nominal call among 1,640 ordered pairs. None survived Holm correction.|[Replay](projects/AD3/README.md) · [Review](projects/AD3/review.md)|
