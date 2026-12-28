@@ -1,0 +1,10 @@
+2024 https://aqs.epa.gov/aqsweb/airdata/daily_88101_2024.zip 409c2d884935bd0a4099d640b7c526ecb0af1d3aac049697e34c2f9f69dbe91d
+sites 759 {'POCs': 994, 'POCs_0': 23, 'POCs_1': 41, 'POCs_2': 48, 'POCs_3': 66, 'POCs_4': 97, 'POCs_5': 157, 'POCs_6': 212, 'POCs_7': 211, 'POCs_8': 139, 'accepted_rows': 303224, 'blocks': 4709, 'continuous': 330883, 'records': 740924}
+1 HOUR |  | Excluded | Micrograms/cubic meter (LC) | 15
+1 HOUR |  | Included | Micrograms/cubic meter (LC) | 19295
+1 HOUR |  | None | Micrograms/cubic meter (LC) | 316038
+24 HOUR | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 1130
+24 HOUR | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 56616
+24-HR BLK AVG | PM25 24-hour 2012 | Excluded | Micrograms/cubic meter (LC) | 15
+24-HR BLK AVG | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 19051
+24-HR BLK AVG | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 311832

@@ -207,3 +207,4 @@
 - 2026-12-28 16:00 UTC • C2 testing → review. Lead initial checker missed the next trip from a simultaneous departure. Corrected and enforced total gaps and wait bounds. All 2015 maxima agreed. Registered sparse and two-trip extensions.
 - 2026-12-28 16:00 UTC • H6 testing → review. Prior received synthetic design before results. Initial direction separation failed.
 - H6 class-wide interpolation analysis and post hoc example registered after seeing the failed grid prediction.
+- 2026-12-28 16:01 UTC • N4 testing → review. Development scores frozen before withheld scoring. Lead receives two raw complete-block panels before conclusions.

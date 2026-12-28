@@ -1,0 +1,30 @@
+2021 https://aqs.epa.gov/aqsweb/airdata/daily_88101_2021.zip c3f876f8cd898c3bd921db45e1a2dd39c52ed7f5bb48e82a600066a434f6afd4
+sites 587 {'POCs': 1079, 'POCs_0': 36, 'POCs_1': 40, 'POCs_2': 57, 'POCs_3': 87, 'POCs_4': 144, 'POCs_5': 194, 'POCs_6': 228, 'POCs_7': 198, 'POCs_8': 95, 'accepted_rows': 320911, 'blocks': 3408, 'continuous': 350220, 'records': 790468}
+1 HOUR |  | Excluded | Micrograms/cubic meter (LC) | 21
+1 HOUR |  | Included | Micrograms/cubic meter (LC) | 109180
+1 HOUR |  | None | Micrograms/cubic meter (LC) | 246451
+24 HOUR | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 1142
+24 HOUR | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 64692
+24-HR BLK AVG | PM25 24-hour 2012 | Excluded | Micrograms/cubic meter (LC) | 21
+24-HR BLK AVG | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 107629
+24-HR BLK AVG | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 242591
+2022 https://aqs.epa.gov/aqsweb/airdata/daily_88101_2022.zip 82f5035943a447f8edebf1f0b3f774e08b81a250a86295871a8574726d6b2f94
+sites 635 {'POCs': 1175, 'POCs_0': 23, 'POCs_1': 36, 'POCs_2': 58, 'POCs_3': 88, 'POCs_4': 168, 'POCs_5': 206, 'POCs_6': 222, 'POCs_7': 219, 'POCs_8': 155, 'accepted_rows': 355653, 'blocks': 3755, 'continuous': 386940, 'records': 863466}
+1 HOUR |  | Excluded | Micrograms/cubic meter (LC) | 14
+1 HOUR |  | Included | Micrograms/cubic meter (LC) | 131026
+1 HOUR |  | None | Micrograms/cubic meter (LC) | 261407
+24 HOUR | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 1297
+24 HOUR | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 63452
+24-HR BLK AVG | PM25 24-hour 2012 | Excluded | Micrograms/cubic meter (LC) | 14
+24-HR BLK AVG | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 129466
+24-HR BLK AVG | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 257474
+2023 https://aqs.epa.gov/aqsweb/airdata/daily_88101_2023.zip 4b40502e8147419643a1120c666c4aa952633094f21f65475844172bcc78833b
+sites 675 {'POCs': 1316, 'POCs_0': 43, 'POCs_1': 54, 'POCs_2': 114, 'POCs_3': 184, 'POCs_4': 232, 'POCs_5': 203, 'POCs_6': 215, 'POCs_7': 181, 'POCs_8': 90, 'accepted_rows': 355811, 'blocks': 3996, 'continuous': 381186, 'records': 847162}
+1 HOUR |  | Excluded | Micrograms/cubic meter (LC) | 139
+1 HOUR |  | Included | Micrograms/cubic meter (LC) | 102167
+1 HOUR |  | None | Micrograms/cubic meter (LC) | 284270
+24 HOUR | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 1467
+24 HOUR | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 59700
+24-HR BLK AVG | PM25 24-hour 2012 | Excluded | Micrograms/cubic meter (LC) | 138
+24-HR BLK AVG | PM25 24-hour 2012 | Included | Micrograms/cubic meter (LC) | 100949
+24-HR BLK AVG | PM25 24-hour 2012 | None | Micrograms/cubic meter (LC) | 280237
