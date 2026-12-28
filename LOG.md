@@ -53,3 +53,6 @@
 - 2026-12-28 14:31 UTC • G2R1 reserve → scouting. Reassigned network slot to astrometry.
 - Additional SciSpace and Crossref check located close prior work on missing precipitation traces. Narrowed interpretation accordingly. Verified every station-origin effect through separate local subset enumeration.
 - 2026-12-28 14:32 UTC • H4 testing → review. H4 evidence ready and review assigned.
+- 2026-12-28 14:33 UTC • J2 testing → testing. No primary pair-year met the registered complete-day criterion. Registered follow-up at hourly resolution.
+- 2026-12-28 14:33 UTC • G2R1 scouting → testing. Registered astrometric robustness tests.
+- 2026-12-28 14:33 UTC • H4 review → drafting. Independent population review and clean simulation reproduction passed at 7fc177f. H2 and origin audit also passed.
