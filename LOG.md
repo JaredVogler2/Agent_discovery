@@ -601,3 +601,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 20:04 UTC • AE2 testing → review. All 33 ratios agree in signed histories. Least squares verified r=2 mechanics.
 - Added AH1 through AH3 after archive and literature checks. Candidate scores are provisional until screening.
 - 2026-12-28 20:06 UTC • AG1 testing → review. Independent numerical checks support the paired-median failure and preserve all three reversible overlap cases.
+- 2026-12-28 20:07 UTC • AE2 review → reviewed. Clean replay 1707ebb passed. All 33 ratios and fixed-coupling inverse checks archived. Geometric model only.
+- 2026-12-28 20:07 UTC • AH1 reserve → scouting. Next ranked question assigned to scout_b.
