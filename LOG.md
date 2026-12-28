@@ -240,3 +240,5 @@
 - 2026-12-28 16:20 UTC • H7 scouting → testing. Registered complete synthetic enumeration before testing. O1 and O4 passed offline replay at e2c6dd8.
 - 2026-12-28 16:21 UTC • O4 review → reviewed. Original magnitude failed. Transfer confirmed direction reversal and lower RMS. Clean calculations passed e2c6dd8.
 - 2026-12-28 16:21 UTC • P2 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 16:23 UTC • O1 review → reviewed. Three material gaps at reporting precision, none at wider errors. Numerical replay passed e2c6dd8.
+- 2026-12-28 16:23 UTC • P1 reserve → scouting. Next ranked question assigned to scout_b.

@@ -24,3 +24,12 @@ After possibly negating the entire coordinate problem, take a positive global ab
 ## Exact threshold follow-up
 
 After seeing the 21 reported equalities the lead wrote [a separate direct integrator](endpoint_check.py). Run `python3 -B endpoint_check.py` after generating the endpoint file. For each initially open run and box selection the checker reconstructs every input interval, finds a triple forcing at least 1/5, checks every acceleration and infers initial speed from the first displacement. Advancing position and speed by constant-acceleration equations in steps of 1/64 reaches every witness position exactly using rational arithmetic. The check covered all 21, including three development and five reserved main cases. Hence none of these examples exceeds the strict threshold.
+
+A second Crossref title screen on 2026-12-28 UTC requested the first six bibliographic matches per query.
+
+- interpolation intervals second derivative minimal norm spline noisy data near interpolation Schoenberg
+- smooth selection set valued functions real line divided differences interval derivatives
+- interpolation imprecise data minimal curvature error perfect splines W infinity
+- interpolation inequalities bounded second derivative error intervals curve fitting Chebyshev splines
+
+The metadata included [Minimal-norm-derivative spline function in interpolation and approximation](https://doi.org/10.3103/s0278641908040031) and [Perfect splines and Hermite-Birkhoff interpolation](https://doi.org/10.1016/0021-9045(79)90047-9). Titles alone leave open whether the interval statement is known. See the [investigator search](sources.md) for the exact-value precedent.

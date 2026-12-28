@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[O1 · Cyclone latitude bounds](projects/O1/draft.md)|The joint minimum acceleration is at most twice the best triple bound. Three tracks met both gap criteria. None did under wider error boxes.|[Reproduction](projects/O1/README.md) · [Review](projects/O1/control-review.md) · [Proof](projects/O1/proof.md)|
 |[O4 · Tree-ring synchrony](projects/O4/manuscript.md)|The predicted 25% peak failed in Arizona and New Mexico. In Colorado and Utah, changing how ties count turned a peak into a trough.|[Reproduction](projects/O4/README.md) · [Review](projects/O4/review.md) · [RMS](projects/O4/population.md)|
 |[O2 · Sparse oxygen profiles](projects/O2/draft.md)|Targeting the longest low run cut mean interval width from 575 to 131 dbar with 99/104 later profiles covered. Linear residual intervals were narrower and missed more.|[Reproduction](projects/O2/README.md) · [Review](projects/O2/review.md)|
 |[N4 · Air-sampling schedules](projects/N4/manuscript.md)|Periodic schedules changed weekday contrasts on unchanged records. Extra error versus matched random sampling failed to replicate across panels.|[Reproduction](projects/N4/README.md) · [Scoring](projects/N4/review.md) · [Source audit](projects/N4/panel-review.md)|
