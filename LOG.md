@@ -49,3 +49,5 @@
 - 2026-12-28 14:29 UTC • H2 drafting → reviewed. Reproduced fast solver at 3a3bafb. Manuscript and proof archived.
 - 2026-12-28 14:29 UTC • G1b reserve → scouting. Assigned next ranked network question.
 - 2026-12-28 14:30 UTC • H4 scouting → testing. Registered digitized diffusion comparison.
+- 2026-12-28 14:31 UTC • G1b scouting → screened. Prior formulas already imply the proposed return-variance mechanism. No graph sweep performed.
+- 2026-12-28 14:31 UTC • G2R1 reserve → scouting. Reassigned network slot to astrometry.

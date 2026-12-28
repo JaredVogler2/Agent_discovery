@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[H2 · Battery telemetry](projects/H2/draft.md)|When cyclic dispatch is known only through energy totals, one common initial charge can require twice the capacity of trace-specific initial charges.|[Reproduction](projects/H2/reproduce.md) · [Proof](projects/H2/proof.md) · [Review](projects/H2/review.md)|
 |[C1 · Integer Gini coefficients](projects/C1/manuscript.md)|Rounded cumulative shares can rule out apparently feasible Gini values. The draft gives a sharp gap bound and a sufficient rounding threshold.|[Reproduction](projects/C1/README.md) · [Review](projects/C1/review.md) · [Extra checks](projects/C1/boxes.md)|
 |[G3a · Missing precipitation](projects/G3a/manuscript.md)|With annual wet-day totals held fixed, ten dispersed artificial gaps per year left both dry-spell trend signs possible at six US airports. One specified block did so at none.|[Reproduction](projects/G3a/README.md) · [Source audit](projects/G3a/source-audit.md) · [Review](projects/G3a/review.md)|
 |[G1 · Survey overlap](projects/G1/manuscript.md)|Conditioning on pooled richness induces a common normalized covariance for distinct comparisons, strictly negative between the two endpoint pool sizes.|[Code and data](projects/G1/README.md) · [Review](projects/G1/review.md)|
