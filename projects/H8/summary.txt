@@ -1,0 +1,20 @@
+Direct cases 28 phases 7168 mismatch,invalid,near [0, 0, 0]
+Minimum distance to margin cutoff 1.1256561238792706e-05
+1 8 model (1.0, 'oblique', '2') frozen (0.39999999999999925, 'oblique', '2') blur max width 0.19921875
+1 32 model (1.0, 'oblique', '-2') frozen (0.39999999999999925, 'oblique', '-2') blur max width 0.1103515625
+1 128 model (0.9599609375, 'oblique', '-2') frozen (0.6804547123477142, 'diagonal', '1.2') blur max width 0.04296875
+1 512 model (0.759765625, 'oblique', '-1.2') frozen (0.74765625, 'axis', '2') blur max width 0.01806640625
+1 2048 model (0.19580078125, 'oblique', '-1.2') frozen (0.9, 'axis', '2') blur max width 0.0068359375
+2 2048 model (0.1956787109375, 'oblique', '-1.2') frozen (0.9, 'axis', '2') blur max width 0.0042724609375
+32 13
+max width inner (0.05198815120106856, ('oblique', '1.2'))
+max width blur (0.07277701437740491, ('oblique', '1.2'))
+128 13
+max width inner (0.02863804580665069, ('oblique', '0.8'))
+max width blur (0.04002179876120998, ('oblique', '0.8'))
+2048 40
+max width inner (0.0033649680916773006, ('oblique', '-2'))
+max width blur (0.004493867102016824, ('oblique', '0.8'))
+largest doubled-grid distance inner (0.00146484375, ('diagonal', '0'))
+largest doubled-grid distance outer (0.00146484375, ('diagonal', '0.4'))
+largest doubled-grid distance blur (0.001348604697770539, ('diagonal', '0'))

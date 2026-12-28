@@ -321,3 +321,4 @@
 - 2026-12-28 17:06 UTC • B3 testing → review. Independent elimination reproduced 96 numerical bounds. Registered perturbed examples for a smaller certificate.
 - 2026-12-28 17:07 UTC • R4 testing → review. Rational tangent enclosures resolved 66 of 192 above threshold, 126 below. Descriptive counts sensitive to rounding.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- B3 proof review and detector-free rate checks agreed. H8 integrated all direct phase cases and separately checked a finite lens. Added replay for H8, B3 and R4.
