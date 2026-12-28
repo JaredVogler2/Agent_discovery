@@ -305,3 +305,5 @@
 - 2026-12-28 16:57 UTC • R3 testing → review. All primary casts had equal local and shared removal counts. Independent breakpoint evaluation agrees.
 - 2026-12-28 16:57 UTC • R1 testing → review. One 2018 code exception restored eligibility under an alternate screen. Small timing perturbation reduced but did not erase Pennsylvania discrepancy.
 - Verified all 2324 R2 proposed ledgers by direct arithmetic, including strict positivity. Added R1, R2 and R3 computation replay.
+- 2026-12-28 16:59 UTC • R3 review → reviewed. Joint prediction failed on both cruises. Two repairs necessarily add a new inversion. Clean replay 5f69eeb.
+- 2026-12-28 16:59 UTC • R4 reserve → scouting. Next ranked question assigned to scout_a.
