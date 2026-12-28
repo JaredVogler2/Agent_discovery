@@ -457,3 +457,7 @@
 - 2026-12-28 18:26 UTC • Z2 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 18:29 UTC • U2 testing → testing. Seven-day coverage collapsed in 2004. Froze development and registered separate early transfer.
 - 2026-12-28 18:29 UTC • V2 testing → testing. Primary failed without 2022. Registered precision sensitivity on the same prices.
+
+### Replay audit • 2026-12-28 UTC
+
+All 66 listed offline suites passed together at 1118104, with single-threaded OpenBLAS and three concurrent suite workers. R3 emitted a seawater deprecation warning. The two additions passed separately, Y3 at 1b53001 and the updated S2 at 34c4dd3. The separate Q1 calibration download replay passed at e35a101. EFN normalized hashes, four reports and two derived tables matched from fresh downloads at 47d75b9 and from a cached replay at 34c4dd3. These tests check numerical reproducibility. External scientific review is pending.
