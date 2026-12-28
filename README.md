@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[N3 · Temperature disagreement](projects/N3/draft.md)|The blinded rain test located 97 of 98 synthetic 0.30 °C shifts and flagged two common shifts. At 0.15 °C post-only scoring did better.|[Reproduction](projects/N3/README.md) · [Review](projects/N3/review.md)|
 |[M3 · Thermal mixtures](projects/M3/manuscript.md)|Wavelength order preserves model separation under specified extinction differences. The primary 2.8 μm window failed the practical separation test.|[Reproduction](projects/M3/README.md) · [Review](projects/M3/review.md)|
 |[L4 · Wind direction](projects/L4/draft.md)|In 2024 the original prevailing sector ruled out 41 of 820 possible turns after simulated censoring. Three bits describing omitted resultant magnitude ruled out 514.|[Reproduction](projects/L4/README.md) · [Review](projects/L4/review.md)|
 |[V1 · Missing tree rings](projects/V1/draft.md)|One artificial omission shifted a start from 1895 to 1898. Removing any 56 of 85 reference trees preserved the wrong date. One development frame lacked coverage.|[Reproduction](projects/V1/README.md) · [Review](projects/V1/review.md)|
