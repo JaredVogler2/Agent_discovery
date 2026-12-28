@@ -314,3 +314,4 @@
 - 2026-12-28 17:01 UTC • R2 review → reviewed. The finite algorithm matched 25,935 small cases. Core replay 5f69eeb and independent verification of 2,324 allocations passed.
 - 2026-12-28 17:01 UTC • B3 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 17:01 UTC • H8 scouting → testing. Registered large-radius bounds and direct small disk integration under prescribed pixel shifts.
+- 2026-12-28 17:02 UTC • R4 scouting → testing. Registered endpoint experiments and sampling comparison before outcome inspection.
