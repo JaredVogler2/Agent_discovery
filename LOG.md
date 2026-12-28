@@ -567,3 +567,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:36 UTC • AC3 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 19:37 UTC • AE1 scouting → testing. Seven calibration years independently checked. All pass coverage.
 - 2026-12-28 19:38 UTC • AC3 scouting → testing. Fixed before periodic integration.
+- Added AF1 through AF3 after Crossref screening. Candidate scores are provisional until screening.
