@@ -1,0 +1,2 @@
+small Counter({'sat': 2250, 'packing': 447, 'dual': 40, 'ladder': 29})
+panels Counter({'sat': 352, 'packing': 195, 'dual': 32, 'ladder': 15})

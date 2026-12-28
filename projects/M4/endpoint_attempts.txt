@@ -1,0 +1,27 @@
+small Counter({('p', True): 1125, ('c', True): 1125, ('c', False): 380, ('p', False): 136})
+unresolved 54 c 4 10 unsat unknown
+unresolved 57 c 4 10 unsat unknown
+unresolved 96 c 4 10 unsat unknown
+unresolved 99 c 4 10 unsat unknown
+unresolved 117 p 4 10 unknown unknown
+unresolved 117 p 4 60 unknown unknown
+unresolved 118 p 3 10 unsat unknown
+unresolved 162 c 4 10 unsat unknown
+unresolved 165 c 4 10 unsat unknown
+unresolved 168 c 4 10 unsat unknown
+unresolved 171 c 4 10 unsat unknown
+unresolved 174 c 4 10 unsat unknown
+unresolved 231 c 4 10 unsat unknown
+unresolved 237 c 4 10 unsat unknown
+unresolved 318 c 4 10 unsat unknown
+unresolved 321 c 4 10 unsat unknown
+unresolved 333 p 4 10 unknown unknown
+unresolved 333 p 4 60 unsat unknown
+unresolved 342 c 5 10 unsat unknown
+unresolved 343 c 4 10 unsat unknown
+unresolved 345 c 5 10 unsat unknown
+unresolved 346 c 4 10 unsat unknown
+unresolved 357 p 5 10 unknown unknown
+unresolved 375 c 4 10 unsat unknown
+unresolved 378 c 4 10 unsat unknown
+unresolved 387 p 4 10 unknown unknown

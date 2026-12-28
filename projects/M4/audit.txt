@@ -1,0 +1,9 @@
+proof modes Counter({'sat': 352, 'packing': 195, 'dual': 32, 'ladder': 15})
+path 50000 {'n': 80, 'private': 335, 'p': 221, 'c': 291, 'p_gain': 36, 'c_gain': 36, 'saves': 78, 'p_less_c': 70}
+path 100000 {'n': 80, 'private': 255, 'p': 160, 'c': 228, 'p_gain': 35, 'c_gain': 34, 'saves': 73, 'p_less_c': 68}
+path 250000 {'n': 80, 'private': 150, 'p': 91, 'c': 152, 'p_gain': 21, 'c_gain': 27, 'saves': 56, 'p_less_c': 61}
+complete 50000 {'n': 80, 'private': 335, 'p': 253, 'c': 315, 'p_gain': 38, 'c_gain': 22, 'saves': 66, 'p_less_c': 61}
+complete 100000 {'n': 80, 'private': 255, 'p': 188, 'c': 247, 'p_gain': 36, 'c_gain': 19, 'saves': 59, 'p_less_c': 57}
+complete 250000 {'n': 80, 'private': 150, 'p': 110, 'c': 159, 'p_gain': 28, 'c_gain': 20, 'saves': 40, 'p_less_c': 48}
+all Counter({'private': 1480, 'c': 1392, 'p': 1023, 'n': 480, 'saves': 372, 'p_less_c': 365, 'p_gain': 194, 'c_gain': 158})
+earlier Counter({('sat', '-'): 296, ('unsat', 'unsat'): 213, ('unsat', 'unknown'): 21, ('unknown', 'unknown'): 5})

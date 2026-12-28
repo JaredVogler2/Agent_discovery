@@ -191,3 +191,4 @@
 - Proved the sharp three-bit penalty for unequal intervals. All 1,023 surviving hub pairs fail with four symbols. Investigator checked the lead proof.
 - Lead checked every directional N1 witness numerically after seeing the extension, and derived the diameter obstruction independently from the stated equations.
 - Registered a separate finite input check of the remaining shared-generator negative in M4.
+- Archived M4 exact cost results and timeout history for clean replay. Panel 460 subset check in progress.
