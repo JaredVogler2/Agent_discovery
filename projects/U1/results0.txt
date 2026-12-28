@@ -1,0 +1,25 @@
+files 26 Counter({'ok': 20, 'signal': 5, 'unavailable': 1}) zero background 0
+eligible shared correct wrong correct_I correct_O doubled_calls fundamental_correct fundamental_wrong larger_correct larger_wrong larger_shared_correct
+main 0B 3 0 0 0 0 0 0 0 0 0 3 0
+main 0R 5 4 3 0 1 2 0 4 0 5 0 4
+main 1B 3 0 0 0 0 0 0 0 0 0 3 0
+main 1R 9 8 8 0 2 6 0 6 0 9 0 8
+main B 6 0 0 0 0 0 0 0 0 0 6 0
+main I 4 4 3 0 3 0 0 4 0 4 0 4
+main O 10 8 8 0 0 8 0 6 0 10 0 8
+main ball 6 0 0 0 0 0 0 0 0 0 6 0
+main race 14 12 11 0 3 8 0 10 0 14 0 12
+halfband ball 6 0 0 0 0 0 0 0 0 0 6 0
+halfband race 14 12 11 0 3 8 1 10 0 14 0 12
+wideband ball 6 0 0 0 0 0 0 0 0 0 6 0
+wideband race 14 12 11 0 3 8 0 10 0 14 0 12
+halfbin ball 6 0 0 0 0 0 0 0 0 0 6 0
+halfbin race 14 12 11 0 3 8 0 11 0 14 0 12
+twobin ball 6 0 0 0 0 0 0 0 0 0 6 0
+twobin race 14 12 11 0 3 8 0 10 0 14 0 12
+ratio4 ball 6 3 0 2 0 0 0 0 2 0 6 0
+ratio4 race 14 12 9 1 3 6 0 9 0 14 0 12
+ratio8 ball 6 0 0 0 0 0 0 0 0 0 6 0
+ratio8 race 14 11 9 0 2 7 0 11 0 14 0 11
+m2 ball 6 0 0 0 0 0 0 0 0 0 6 0
+m2 race 14 12 11 0 3 8 0 10 0 14 0 12

@@ -13,7 +13,7 @@ CACHE=Path('scratch')
 CACHE.mkdir(exist_ok=True)
 
 def read(url):
-    return subprocess.check_output(['curl','-fsSL','--retry','3','--max-time','60',url])
+    return subprocess.check_output(['curl','--http1.1','--retry-all-errors','-fsSL','--retry','3','--max-time','60',url])
 
 def data(record):
     load,i,label,url=record

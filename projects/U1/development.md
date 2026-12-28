@@ -1,0 +1,5 @@
+# Development checkpoint
+
+The full 0 and 1 hp table was retried after partial HTTP/2 transfer failures with HTTP/1.1. Before primary scoring the lead had indicated 10 shared anchors and 9 calls on the incomplete first download. The full development data give 12 shared of 14 eligible races, 11 correct calls, zero wrong. No ball controls called at threshold six. At threshold four, two false ball calls and one wrong race. No settings changed. The unanchored larger fundamental identified all eligible races but also called all ball controls. Keep the predetermined comparison. The 0.5% slip sensitivity gave a doubled-line call, consistent with the possible boundary exception.
+
+Five 0 hp files are too short at 48 kHz. ID 174 uses prefix 173. File 175 has two drive-end arrays (175 and 217). The latter's prefix matches a held-out label but no signal value was examined or used. Exclude 175 as mandated. No held-out table requests or tests before this checkpoint. Follow the same exclusions on holdout.

@@ -374,3 +374,4 @@
 - 2026-12-28 17:33 UTC • U1 testing → testing. Table count corrected before signal acquisition. All decision thresholds unchanged.
 - 2026-12-28 17:34 UTC • T2 review → reviewed. Fresh directory replay matched. The averaging order changed scores but none of 874 cells had the predicted strong reversal.
 - 2026-12-28 17:34 UTC • K4 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 17:34 UTC • U1 testing → testing. Freeze 26 development records and exact bin checks. Twelve shared anchors and eleven correct companion calls.

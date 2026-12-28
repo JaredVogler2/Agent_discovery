@@ -1,0 +1,3 @@
+# Peak compatibility checks
+
+The [independent calculation](independent.py) represents all frequencies in FFT bins, so the shaft frequency is RPM/15 and the registered error is one bin. Starting with the development peaks and run metadata, it intersects rational carrier bands separately under the two hypotheses. Each result gives file ID, label, anchor bin and the surviving hypotheses for companion, doubled and fundamental tests. IO means ambiguous. The script shares the extracted peaks with the primary analysis. The initial input cache was incomplete, so the check was repeated on the final [development panel](independent0.txt). Twelve anchors were shared, 11 resolved correctly with the proposed pair and none resolved by the doubled pair.
