@@ -576,3 +576,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:43 UTC • AD1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 19:43 UTC • AC4 scouting → testing. Registered before sprinkler tests.
 - 2026-12-28 19:44 UTC • AC3 testing → review. All 153 checks agree after correcting reference stroke indexing. Primary prediction failed.
+- 2026-12-28 19:45 UTC • AC3 review → reviewed. Clean 750af6e replay passed. Primary disagreement absent in 135 cells. Mathematical example limited to synthetic motion.
+- 2026-12-28 19:45 UTC • AD2 reserve → scouting. Next ranked question assigned to prior.
