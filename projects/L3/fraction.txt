@@ -1,0 +1,3 @@
+3x4 masks 4096 critical slopes 25 probes 49 total comparisons 200704 components {1: 301, 2: 30, 0: 3765}
+3x5 {('all', 'total'): 810, ('all', 'real'): 126, ('all', 'integer'): 54, ('all', 'east'): 63, ('all', 'none'): 684, ('ordered', 'total'): 150, ('ordered', 'real'): 60, ('ordered', 'integer'): 20, ('ordered', 'none'): 90, ('ordered', 'east'): 30, ('all', 'west'): 63, ('ordered', 'west'): 30}
+ordered first real-only and impossible {0: ((1, 1, 1, 2, 4), [0, 0, 'none', '', '']), 1: ((1, 1, 2, 2, 6), [0, 1, 'east', '(2,3)', '-1|2|5/2'])}

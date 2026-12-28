@@ -148,3 +148,5 @@
 - Clean e156644 reproduced L2 route classification and all L1 holdout checks. All four final two-year OISST extracts obtained from NCEI. Remaining years in progress.
 - Registered fractional pulse test before enumeration. A3 independent lower bound and integer construction checks archived.
 - 2026-12-28 15:21 UTC • M1 scouting → testing. Registered full graph test design. Registered A3 practical sign-bound follow-up separately.
+- 2026-12-28 15:22 UTC • M1 testing → review. scout_b received protocol and graph instances.
+- Independently reproduced 8,424 translating pulse profiles and 810 handoffs. 1994 Australian transect matched on all 828 available readings in a preliminary cross-check.
