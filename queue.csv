@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-R1,1,review,prior,projects/R1/protocol.md,,Independently screen anonymous bridge sequences and compare matching,4/3/4/5,Can changes in bridge inspection intervals account for an apparent change in time to first poor deck rating?
+R1,1,testing,prior,projects/R1/precision-plan.md,,Check month precision and coding discontinuity,4/3/4/5,Can changes in bridge inspection intervals account for an apparent change in time to first poor deck rating?
 R3,2,review,scout_a,projects/R3/protocol.md,,Confirm primary results before scoring two other cruises,4/3/4/5,Can shipboard sampling depth errors explain density inversions at water-mass boundaries without overturning?
 R2,3,testing,scout_b,projects/R2/protocol.md,,Check labeled service interruption marginals,4/3/4/4,What share of customers must have experienced repeated outages if annual utility reports include interruption duration and frequency but omit individual histories?
 R4,4,reserve,,scouting.md,,"Combine a nonlinear storage curve, bounded inflows, tailwater effects and turbine capacity. Certify safe and unsafe synthetic schedules and test against publicly observed subdaily extrema before operational interpretation.",4/3/3/5,Can a reservoir satisfy its daily downstream releases without ever crossing a minimum generation head between observations?
