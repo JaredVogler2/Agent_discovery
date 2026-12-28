@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-T2,1,testing,prior,projects/T2/moment-plan.md,,Evaluate ambiguity under fixed means and second moments,4/3/4/4,Can a map of apparent seasonal canopy loss arise from a nonlinear vegetation retrieval applied before spatial averaging?
+T2,1,review,prior,projects/T2/review.md,,Replay all 874 bounds and the 220-cell moment study,4/3/4/4,Can a map of apparent seasonal canopy loss arise from a nonlinear vegetation retrieval applied before spatial averaging?
 U1,2,testing,scout_a,projects/U1/protocol.md,,Evaluate development bearing files before opening the two higher loads,4/3/4/4,Can two fault locations remain indistinguishable in a bearing envelope spectrum after adding an independently measured shaft speed?
 U3,3,scouting,scout_b,projects/U3/assignment.md,,Check whether multi-month vacancy constraints add information,4/3/4/4,What minimum share of hires must come from vacancies absent at both adjacent monthly snapshots under bounded withdrawals?
 K4,4,reserve,,scouting.md,,Inject synthetic blends at fixed sky positions through rotated pixel masks and compare joint flux and centroid phase with single-source controls.,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?

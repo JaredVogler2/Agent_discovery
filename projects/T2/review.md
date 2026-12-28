@@ -1,0 +1,9 @@
+# Independent checks
+
+Before receiving site results the lead used [a second implementation](lead.py) on the same arrays and response coefficients. It combines normalization with the first layer before scoring each cell. The final intercept cancels in differences. [Valley](valley-lead.txt) and [transfer](transfer-lead.txt) outputs agree with the study for eligible counts, changes of at least 0.02 due to order, both strong reversal counts, original and corrected mean absolute errors, and maximum mixing overshoot. The script does not independently verify atmospheric corrections or geographic interpretation.
+
+## Full coverage at fixed two-date moments
+
+Timing clarification for the [extension](upper-plan.md). When the plan was committed, the every-fourth-cell run was still writing data. The archived interim file at a5ebac2 contained 154 of 220 rows. The statement about its maximum referred to the rows then available. The final subset reached 0.0029251. All primary outcomes were known. The additional 654 cells had no previous D4 results.
+
+Let y be the vector of raw two-date response differences and h the changes in unit pixel weights. Every quadratic polynomial p of the 16 reflectances satisfies h·p=0 under the joint moment constraint. Thus |h·y|/n ≤ Σ|y−p|/n since |h|≤1. The independent [calculation](upper.py) fits by least squares for speed and uses mean absolute residual for the bound. It evaluates all 874 eligible cells. Only Iowa row 300 column 380 required refinement. A least absolute deviation fit there gave 0.0049810162, with the feasible perturbation agreeing to within 10⁻⁷. All [numerical bounds](upper.csv) are below 0.005, including that close case. The other bounds can exceed the true optima. This check covers the unclipped response on the given support and allows changes in weights only.
