@@ -419,3 +419,4 @@
 - 2026-12-28 18:00 UTC • W1 scouting → testing. Registered exact collisions and quantization simulation.
 - 2026-12-28 18:01 UTC • O3 testing → testing. Verified primary MSE comparison and registered follow-up on the same data.
 - 2026-12-28 18:01 UTC • Q3 scouting → testing. Registered genealogical weighting and sensitivity checks before tabulation.
+- Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
