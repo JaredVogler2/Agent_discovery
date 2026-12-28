@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[S3 · Ocean front timing](projects/S3/draft.md)|Widening a simulated front reversed the apparent lag in 134 of 2,489 centered masks. The strongest example moved from −7 to +6 pixel transit times.|[Reproduction](projects/S3/README.md) · [Review](projects/S3/review.md)|
 |[B3 · Oscillator damping](projects/B3/draft.md)|If ordered timing boxes contradict the decay model, three matches suffice to show it at known gain and four with uncertain gain. Both bounds are sharp.|[Reproduction](projects/B3/README.md) · [Proof](projects/B3/proof.md) · [Review](projects/B3/review.md)|
 |[R4 · Reservoir sampling](projects/R4/draft.md)|In 66 of 192 synthetic cases, endpoint checks missed an interior constraint by the chosen volume criterion. Hourly data supplied a separate sampling check.|[Reproduction](projects/R4/README.md) · [Review](projects/R4/review.md)|
 |[H8 · Particle images](projects/H8/manuscript.md)|The large-radius formula predicted a merger for every grid shift in one case. At radius 2,048 the finite bounds were 80.45–80.72%.|[Reproduction](projects/H8/README.md) · [Review](projects/H8/review.md)|
