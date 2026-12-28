@@ -1,0 +1,1 @@
+3670352 pressure pairs checked per design, all minima within 1e-10

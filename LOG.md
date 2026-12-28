@@ -483,3 +483,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:40 UTC • W2 scouting → testing. Registered range recovery, finite precision and hidden latency stress before numerical tests.
 - 2026-12-28 18:41 UTC • W3 scouting → testing. Registered exact angular bounds and gain and geometry controls before outcomes.
 - 2026-12-28 18:42 UTC • V3 testing → testing. No crossings in 85 eligible months. Independent dual solution agrees. Registered residual follow-up.
+- 2026-12-28 18:43 UTC • W3 testing → testing. Independent pressure-pair check agreed on both minima. Registered shared-port extension.
