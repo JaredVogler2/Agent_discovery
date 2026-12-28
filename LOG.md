@@ -223,3 +223,4 @@
 - Received trimmed IBTrACS panel and registered independent control model before seeing outcomes. Reserved seasons remain unscored.
 - 2026-12-28 16:10 UTC • O2 scouting → testing. Registered before oxygen values inspected.
 - Lead independent O1 control check selected 86 development tracks. Reserved years unscored.
+- 2026-12-28 16:11 UTC • O4 scouting → testing. Registered fixed cohorts and threshold sensitivity before outcome inspection.
