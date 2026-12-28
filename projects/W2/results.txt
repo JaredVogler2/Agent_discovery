@@ -1,0 +1,8 @@
+0 108 median widths 3.023909 3.018708 1.697960 joint reduction min median max 0.273930 0.411632 0.537255 nonpositive lower [0 0 0]
+12 108 median widths 3.032965 3.025756 2.981210 joint reduction min median max 0.000000 0.019962 0.138475 nonpositive lower [0 0 0]
+16 108 median widths 3.024501 3.019240 2.701521 joint reduction min median max 0.038039 0.117600 0.216929 nonpositive lower [0 0 0]
+20 108 median widths 3.023940 3.018727 2.232275 joint reduction min median max 0.109820 0.263910 0.446839 nonpositive lower [0 0 0]
+static [[[0. 0.]
+  [0. 0.]
+  [0. 0.]]]
+drift Counter({('one', 'inside'): 108, ('separate', 'inside'): 108, ('joint', 'excluded'): 105, ('joint', 'empty'): 3})

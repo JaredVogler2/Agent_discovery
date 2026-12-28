@@ -1,0 +1,3 @@
+normal 108 0 0 0.41163188
+shifted 108 3 105 -
+static 1 0 0 -
