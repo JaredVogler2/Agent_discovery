@@ -410,3 +410,5 @@
 - 2026-12-28 17:56 UTC • N3 testing → testing. Crossville passed hourly validation with 98 matched pairs. Key withheld until predictions are frozen.
 - 2026-12-28 17:56 UTC • L4 review → reviewed. Both annual panels passed clean replay. Independent projection checks matched the 2024 summary comparisons.
 - 2026-12-28 17:56 UTC • W1 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 17:56 UTC • M3 review → reviewed. Clean replay and catalog checks passed. Primary distance prediction failed despite the wavelength order guarantee.
+- 2026-12-28 17:56 UTC • O3 reserve → scouting. Next ranked question assigned to prior.
