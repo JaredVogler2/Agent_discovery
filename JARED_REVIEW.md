@@ -171,3 +171,12 @@ These are possible directions for validation. No outreach or spending is authori
 - [Heat accounting](projects/V3/draft.md). Would an independent replication prioritize flexible load curves or a new plant panel with fuel quality records?
 
 Optional validation choices only. AI agents produced the calculations and text. No new human contribution recorded.
+
+## Follow-up evidence • 2026-12-28 UTC
+
+- [Swiss glacier identities](projects/AA3/manuscript.md). Which tracking decision requires one-to-one matching? Is there a verified split and merge history to test a less restrictive rule?
+- [Pottery groups](projects/Y1/draft.md). Are catalogue notes available for the three marked counts on Nelson's page 166?
+- [Shadow clocks](projects/X2/draft.md). Does a target archive include independent vertical references or externally timed shadows?
+- [Falling spheres](projects/AA1/draft.md). Is a public calibration series available that constrains the speed dependence of confinement at fixed radius?
+
+These are research choices for future validation. AI agents conducted the analyses and drafts. No new human contribution recorded.

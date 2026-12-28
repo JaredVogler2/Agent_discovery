@@ -531,3 +531,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:11 UTC • Z3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 19:11 UTC • Y1 review → reviewed. Worker reproduced 16 hashes. Lead verified source marks and all 85 possible minima by 510 MILPs. Repository replay in progress.
 - 2026-12-28 19:11 UTC • AA4 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 19:12 UTC • Y2 testing → review. Six simultaneous overlaps persisted under an early smooth cooling front.

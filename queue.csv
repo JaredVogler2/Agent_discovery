@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-Y2,1,testing,prior,projects/Y2/smoothing-plan.md,,Test whether discontinuous cooling is essential,3/3/4/4,Can changing open tone holes distinguish nonuniform bore warming from a uniform tuning adjustment?
+Y2,1,review,prior,projects/Y2/review.md,,Replay ideal and side-hole acoustic calculations,3/3/4/4,Can changing open tone holes distinguish nonuniform bore warming from a uniform tuning adjustment?
 Z3,2,scouting,scout_a,projects/Z3/assignment.md,,Screen sound level percentile constraints,3/3/4/4,Do published average and percentile sound levels force an intermittent source to supply most acoustic energy?
 AA4,3,scouting,scout_b,projects/AA4/assignment.md,,Screen weave extension and shear locking,3/3/4/4,Can several woven geometries agree on warp and weft extension curves yet predict distinct shear locking angles?
 AB1,4,reserve,,scouting.md,,Compare equal-brightness times under a shared unknown monotone response and bounded limb profile. Test wedge versus curved valleys with finite integration.,3/3/4/4,Can two lunar valleys with different shapes separate a solar radius shift from an unknown common detector response in eclipse bead recordings?

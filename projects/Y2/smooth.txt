@@ -1,0 +1,7 @@
+maximum slab error 9.594385251787685e-05
+junction 10 min -2.4793352135379205 nonpositive 10 overlap 0
+junction 20 min -2.366848312743833 nonpositive 8 overlap 0
+junction 40 min -2.1592532706213934 nonpositive 7 overlap 0
+early 10 min -1.658411954982572 nonpositive 10 overlap 4
+early 20 min -1.6685034766981877 nonpositive 10 overlap 6
+early 40 min -1.7277562948669036 nonpositive 8 overlap 0

@@ -132,3 +132,19 @@ See [open research decisions](JARED_REVIEW.md) for follow-up questions and the h
 
 - [Thermal diffusivity](projects/W2/draft.md) uses three pitch comparisons from the same heating pulse profile. Joint constraints narrowed ideal intervals by a median 41.16% in 108 simulations. An unmodeled 120 µs shift at the last delay excluded truth in every case, 105 times without an empty interval.
 - [Power plant accounting](projects/V3/draft.md) found no violations of a permissive heat bound across 85 qualifying months. At one plant all 19 months admitted separate exact fits, yet [three months](projects/V3/three_months.txt) force about 3.29% worst error with common residuals at fixed slopes. Separate yearly fits stay within 2%. The cause is unresolved.
+
+## When glacier IDs imply a disappearance on persistent ice
+
+[Swiss glacier matching](projects/AA3/manuscript.md) compared three GLAMOS inventories. On a 20 m grid, the best one-to-one match leaves **23.89 km²** of shared ice outside the matched glacier in 1973–2010 and **13.96 km²** in 2010–2016. The calculation gives each point independent freedom to change labels within 40 m along both axes in both maps. Halving grid spacing changed each share by less than .003 percentage points. A [separate scanline calculation and integer checks](projects/AA3/review.md) verified occupancy and optimization.
+
+Counting those cells as physical retreat would confound identity changes with disappearance of mapped ice. Parent links that allow multiple descendants capture much of the first-period relationship. The comparisons share the middle inventory and do not establish a trend. [GLAMOS credits and CC BY 4.0 data](projects/AA3/credits.md).
+
+## Why a single pottery fragment matters
+
+[Nelson's 1916 table](projects/Y1/sources.md) shows three question marks absent from a modern numerical version. In the [six-type analysis](projects/Y1/draft.md), withholding the single questioned Biscuit fragment at the deepest level raised the number of four-level groups with a definite order for the middle pair from **27 to 73 of 210**. All 27 retained their direction. Reversing any of the original 27 required at least 36 unrestricted recodings. Thus a large reversal cost among eligible groups says little about which groups become eligible. The groups overlap and exact ordering rules are strong assumptions. This does not date the site or determine how to classify the fragment.
+
+## What survives measurement error?
+
+- [Shadow clocks](projects/X2/draft.md). Six ideal shadow observations at matched sidereal phases can identify a clock offset. With unknown dial orientation and tip position, 251 of 260 eligible synthetic cases admit an alternative half an hour away within ±.005 mm of a common set of observations. These are constructed examples with [independently verified poses](projects/X2/review.md).
+- [Falling spheres](projects/AA1/review.md). In an inverse drag model a four-speed design comes within about 1% of the best possible exponent threshold in either direction. Allowing a small speed-dependent model discrepancy hides even a 1% exponent change. Feasibility in an instrument remains open.
+- [Repeated order changes](projects/X3/repeated.md). Under a specified monotone slope constraint the largest hold error allowing k complete excursions scales as (1−log 2)/(2k). The proof supplies exact finite bounds and integer enclosures for selected k through 1000. The model is dimensionless.
