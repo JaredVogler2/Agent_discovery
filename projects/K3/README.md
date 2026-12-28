@@ -2,6 +2,8 @@
 
 [Report](draft.md) · [Methods](method.md) · [Independent checks](review.md) · [Sources](sources.md)
 
+Under two imposed geographic gradients, removing a fitted plane raised subspace recovery from 109/576 to 333/576. None of the gradient cases passed the residual threshold. Unperturbed, the same method qualified 175 of 300 decisions, all correct but concentrated in seven blocks.
+
 This benchmark adds known offsets to USGS minute data. A physical delay affecting every component at a station is indistinguishable from a timestamp shift with the same waveform. Decisions refer only to the injected changes relative to the published records. No observatory clock fault is alleged.
 
 ## Reproduction

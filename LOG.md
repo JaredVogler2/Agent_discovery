@@ -359,3 +359,5 @@
 - P1 • Additional lead review of the existing proof registered in [uniform-plan.md](projects/P1/uniform-plan.md). All three worker assignments continue.
 - 2026-12-28 17:27 UTC • T2 testing → testing. Valley outputs frozen. Independent implementation agrees on 69 affected cells of 393 and no strong reversals.
 - 2026-12-28 17:27 UTC • K3 testing → review. Held-out unperturbed classifications independently confirmed from USGS inputs.
+- 2026-12-28 17:28 UTC • K3 review → reviewed. Clean replay passed. Geographic projection improved injected recovery under gradients but no gradient calls qualified.
+- 2026-12-28 17:28 UTC • T3 reserve → scouting. Next ranked question assigned to scout_b.
