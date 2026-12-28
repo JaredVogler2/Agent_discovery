@@ -22,6 +22,8 @@ python3 -B follow.py
 python3 -B check.py > "$tmp/boundary.txt"
 cmp "$tmp/boundary.txt" boundary.txt
 python3 -B spread.py
+python3 -B witness_check.py
+python3 -B figure.py
 git diff --exit-code HEAD --stat -- .
 echo 'Q1 checked'
 

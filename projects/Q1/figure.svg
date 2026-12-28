@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 626" font-family="DejaVu Sans, sans-serif" fill="#193346"><rect width="900" height="626" fill="#fbfaf7"/>
+<text x="25" y="35" font-size="23" font-weight="700" text-anchor="start">The same synthetic dates under three uncertainty models</text>
+<text x="25" y="63" font-size="15" font-weight="400" text-anchor="start">Each bar shows possible corrections for one stratum. A vertical line must meet all three.</text>
+<text x="25" y="102" font-size="17" font-weight="700" text-anchor="start">A    Mean curves only · no joint value</text>
+<path d="M146.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M233.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M320.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M407.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M494.0 116 v91" stroke="#465e69" stroke-dasharray="4 3"/>
+<path d="M581.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M668.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M755.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M842.0 116 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="25" y="135" font-size="15" font-weight="400" text-anchor="start">1040 / 1591</text>
+<rect x="477.035" y="124" width="128.267" height="14" fill="#156375"/>
+<text x="25" y="165" font-size="15" font-weight="400" text-anchor="start">1145 / 1723</text>
+<rect x="375.91200000000003" y="154" width="73.68319999999994" height="14" fill="#b75421"/>
+<rect x="539.124" y="154" width="168.72199999999998" height="14" fill="#b75421"/>
+<text x="25" y="195" font-size="15" font-weight="400" text-anchor="start">1260 / 1768</text>
+<rect x="317.39" y="184" width="193.4150322580645" height="14" fill="#30518a"/>
+<rect x="477.035" y="117" width="33.770032258064475" height="89" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="25" y="264" font-size="17" font-weight="700" text-anchor="start">B    Independent curve errors · ΔR = 0 works</text>
+<path d="M146.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M233.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M320.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M407.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M494.0 278 v91" stroke="#465e69" stroke-dasharray="4 3"/>
+<path d="M581.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M668.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M755.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<path d="M842.0 278 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="25" y="297" font-size="15" font-weight="400" text-anchor="start">1040 / 1591</text>
+<rect x="369.9221818181818" y="286" width="346.3106181818182" height="14" fill="#156375"/>
+<text x="25" y="327" font-size="15" font-weight="400" text-anchor="start">1145 / 1723</text>
+<rect x="266.582" y="316" width="577.158" height="14" fill="#b75421"/>
+<text x="25" y="357" font-size="15" font-weight="400" text-anchor="start">1260 / 1768</text>
+<rect x="190.19600000000003" y="346" width="426.75239999999997" height="14" fill="#30518a"/>
+<path d="M494.0 278 v91" stroke="#111" stroke-width="3"/>
+<text x="25" y="426" font-size="17" font-weight="700" text-anchor="start">C    Shared marine error · exclusion even in the enlarged set</text>
+<path d="M146.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="146.0" y="556" font-size="14" font-weight="400" text-anchor="middle">-200</text>
+<path d="M233.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="233.0" y="556" font-size="14" font-weight="400" text-anchor="middle">-150</text>
+<path d="M320.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="320.0" y="556" font-size="14" font-weight="400" text-anchor="middle">-100</text>
+<path d="M407.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="407.0" y="556" font-size="14" font-weight="400" text-anchor="middle">-50</text>
+<path d="M494.0 440 v91" stroke="#465e69" stroke-dasharray="4 3"/>
+<text x="494.0" y="556" font-size="14" font-weight="400" text-anchor="middle">0</text>
+<path d="M581.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="581.0" y="556" font-size="14" font-weight="400" text-anchor="middle">50</text>
+<path d="M668.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="668.0" y="556" font-size="14" font-weight="400" text-anchor="middle">100</text>
+<path d="M755.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="755.0" y="556" font-size="14" font-weight="400" text-anchor="middle">150</text>
+<path d="M842.0 440 v91" stroke="#d2dadd" stroke-dasharray="4 3"/>
+<text x="842.0" y="556" font-size="14" font-weight="400" text-anchor="middle">200</text>
+<text x="25" y="459" font-size="15" font-weight="400" text-anchor="start">1040 / 1591</text>
+<rect x="474.32218181818183" y="448" width="137.5106181818182" height="14" fill="#156375"/>
+<text x="25" y="489" font-size="15" font-weight="400" text-anchor="start">1145 / 1723</text>
+<rect x="370.98199999999997" y="478" width="87.03480000000002" height="14" fill="#b75421"/>
+<rect x="529.844" y="478" width="209.49599999999998" height="14" fill="#b75421"/>
+<text x="25" y="519" font-size="15" font-weight="400" text-anchor="start">1260 / 1768</text>
+<rect x="294.596" y="508" width="217.9524" height="14" fill="#30518a"/>
+<rect x="474.32218181818183" y="441" width="38.22621818181818" height="89" fill="none" stroke="#111" stroke-width="1.8"/>
+<text x="25" y="590" font-size="15" font-weight="400" text-anchor="start">Left labels give terrestrial / marine readings. Horizontal axis in radiocarbon years.</text>
+<text x="25" y="614" font-size="15" font-weight="400" text-anchor="start">A and B use ΔR. C uses D = ΔR + 60v. Outlines mark the overlap of the first and third strata.</text>
+</svg>

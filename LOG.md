@@ -269,3 +269,4 @@
 - 2026-12-28 16:37 UTC • P3 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 16:37 UTC • P1 review → reviewed. Numerical and polynomial checks passed. Complete replay at 34e1327. Exact instability threshold for synthetic potentials.
 - 2026-12-28 16:37 UTC • P4 reserve → scouting. Next ranked question assigned to scout_b.
+- Independent spread substitution passed all 12 Q1 rows. P1 numerical and figure replay passed 34e1327. P2 complete offline replay passed a33394d including independent blend calculations.
