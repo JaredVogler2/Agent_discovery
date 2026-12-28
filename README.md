@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[W1 · Camera timing](projects/W1/draft.md)|The two-frame decoder retained truth in 1,152 off-grid simulations with 1,151 singletons at 16 bits. Shorter exposures can remove timing dependence in the ideal model.|[Disclosure](projects/W1/disclosure.md) · [Replay](projects/W1/README.md) · [Review](projects/W1/review.md)|
 |[Q3 · Word order](projects/Q3/draft.md)|Reweighting one family reversed the Papunesia sample leader. No allowed size-only rule did so even after one family split or merger.|[Replay](projects/Q3/README.md) · [Review](projects/Q3/review.md)|
 |[O3 · Angular coverage](projects/O3/manuscript.md)|Averaging rounding errors cut squared error by 58.6% for 185 synthetic contact cases. Infinitesimal tie resolution did slightly better.|[Replay](projects/O3/README.md) · [Review](projects/O3/review.md)|
 |[N3 · Temperature disagreement](projects/N3/draft.md)|The blinded rain test located 97 of 98 synthetic 0.30 °C shifts and flagged two common shifts. At 0.15 °C post-only scoring did better.|[Reproduction](projects/N3/README.md) · [Review](projects/N3/review.md)|
