@@ -1,0 +1,9 @@
+main q width drift split double common
+1 10 discriminated 0 0 0 0 0 0 0
+1 maxima 0.0 0.0 0.0 0.0 0.0 0.0 0.0
+2 100 discriminated 10 50 14 2 0 0 0
+2 maxima 0.275 0.275 0.3 0.275 0.0 0.15 0.125
+3 1000 discriminated 390 750 438 54 0 0 0
+3 maxima 0.275 0.275 0.3 0.275 0.0 0.15 0.125
+4 10000 discriminated 6310 8750 6698 974 0 0 0
+4 maxima 0.275 0.275 0.3 0.275 0.0 0.15 0.125

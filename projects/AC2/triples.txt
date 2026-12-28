@@ -1,0 +1,3 @@
+old [(1, 76), (2, 183), (3, 126)]
+new signed [(2, 2), (3, 58)] maximal 60
+new absolute [(2, 1), (3, 59)] maximal 0

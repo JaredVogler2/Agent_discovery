@@ -1,0 +1,41 @@
+records 11110 unique event subsets 385
+main [Fraction(0, 1), Fraction(1, 120), Fraction(3, 250), Fraction(1, 40), Fraction(7, 250), Fraction(6, 125), Fraction(3, 40), Fraction(19, 250), Fraction(23, 250), Fraction(17, 120), Fraction(113, 750), Fraction(7, 40), Fraction(9, 50), Fraction(11, 40)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 74 above .2 10 maximizers 10 max 11/40
+3 zero 346 above .2 390 maximizers 390 max 11/40
+4 zero 1562 above .2 6310 maximizers 6310 max 11/40
+known_q [Fraction(0, 1), Fraction(11, 40)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 50 above .2 50 maximizers 50 max 11/40
+3 zero 250 above .2 750 maximizers 750 max 11/40
+4 zero 1250 above .2 8750 maximizers 8750 max 11/40
+known_d [Fraction(0, 1), Fraction(1, 310), Fraction(5, 198), Fraction(3, 110), Fraction(1, 30), Fraction(7, 165), Fraction(41, 830), Fraction(9, 110), Fraction(31, 330), Fraction(17, 165), Fraction(7, 58), Fraction(17, 110), Fraction(161, 990), Fraction(13, 70), Fraction(21, 110), Fraction(23, 110), Fraction(59, 250), Fraction(23, 90), Fraction(11, 40), Fraction(91, 330), Fraction(281, 990), Fraction(47, 165), Fraction(19, 66), Fraction(289, 990), Fraction(3, 10)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 74 above .2 14 maximizers 2 max 3/10
+3 zero 334 above .2 438 maximizers 270 max 3/10
+4 zero 1490 above .2 6698 maximizers 5102 max 3/10
+drift [Fraction(0, 1), Fraction(1, 40), Fraction(7, 250), Fraction(11, 40)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 90 above .2 2 maximizers 2 max 11/40
+3 zero 766 above .2 54 maximizers 54 max 11/40
+4 zero 6306 above .2 974 maximizers 974 max 11/40
+extra [Fraction(0, 1), Fraction(1, 1500), Fraction(1, 40), Fraction(3, 100), Fraction(1, 8)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 90 above .2 0 maximizers 10 max 1/8
+3 zero 574 above .2 0 maximizers 390 max 1/8
+4 zero 3234 above .2 0 maximizers 6310 max 1/8
+double [Fraction(0, 1), Fraction(1, 60), Fraction(7, 195), Fraction(1, 20), Fraction(4, 65), Fraction(3, 20)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 90 above .2 0 maximizers 10 max 3/20
+3 zero 538 above .2 0 maximizers 390 max 3/20
+4 zero 2778 above .2 0 maximizers 6310 max 3/20
+asymmetric [Fraction(0, 1)]
+1 zero 10 above .2 0 maximizers 10 max 0
+2 zero 100 above .2 0 maximizers 100 max 0
+3 zero 1000 above .2 0 maximizers 1000 max 0
+4 zero 10000 above .2 0 maximizers 10000 max 0
+((1, -4), (1, 4)) 0
+((1, 4), (-1, 4)) 0
+((1, 4), (-1, -4)) 11/40
+((1, -4), (1, 4), (-1, 0)) 11/40
+maximum criterion failures 0
