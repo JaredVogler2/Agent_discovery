@@ -162,3 +162,4 @@
 - 2026-12-28 15:32 UTC • M2 testing → review. Prior receives baseline traces and protocol before outcomes.
 - Clean remote checkout 02a5d54 reproduced M1 including C++ mesh review and all 13 manifest entries. Added its Python checks to offline replay.
 - 2026-12-28 15:33 UTC • L3 testing → review. All 59900 site dates present. Lead computed field results independently before discussion.
+- Precommitted selected Australian window checks after primary analysis. Prior independently reproduced M2 integer counts and paired traces. M1 passed offline replay at 1e8863f.

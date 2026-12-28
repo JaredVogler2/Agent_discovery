@@ -1,0 +1,20 @@
+Atl 14975 missing 0
+Aus 14975 missing 0
+Cal 14975 missing 0
+Jpn 14975 missing 0
+Atl all mean 0 1 75 0 0 0 0 0 0 0 0
+Atl all mean 10 1 72 0 0 0 0 0 0 0 0
+Atl all pooled 0 1 72 0 0 0 0 0 0 0 0
+Atl all pooled 10 1 70 0 0 0 0 0 0 0 0
+Aus all mean 0 0 59 0 0 0 0 0 0 0 0
+Aus all mean 10 0 58 0 0 0 0 0 0 0 0
+Aus all pooled 0 0 55 0 0 0 0 0 0 0 0
+Aus all pooled 10 0 51 0 0 0 0 0 0 0 0
+Cal all mean 0 0 37 0 0 0 0 0 0 0 0
+Cal all mean 10 0 33 0 0 0 0 0 0 0 0
+Cal all pooled 0 0 34 0 0 0 0 0 0 0 0
+Cal all pooled 10 0 32 0 0 0 0 0 0 0 0
+Jpn all mean 0 0 50 1 0 0 0 0 0 6 0
+Jpn all mean 10 0 37 0 0 0 0 0 0 0 0
+Jpn all pooled 0 0 39 0 0 0 0 0 0 0 0
+Jpn all pooled 10 0 32 0 0 0 0 0 0 0 0
