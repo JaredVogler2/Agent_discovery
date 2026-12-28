@@ -514,3 +514,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:00 UTC • AA3 testing → review. All 6450 record counts matched independent scans. Integer bounds confirm both transfer and development results.
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 19:01 UTC • X3 testing → testing. Single reversal margins matched. Lead will check multiple excursion limit.
+- 2026-12-28 19:02 UTC • AA3 review → reviewed. Clean replay 31a3f91 passed. Base scan and integer certificates agreed. Both primary thresholds met.
+- 2026-12-28 19:02 UTC • Y2 reserve → scouting. Next ranked question assigned to prior.
