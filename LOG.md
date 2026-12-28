@@ -97,3 +97,5 @@
 - Stronger residue proof passed all registered checks. Of 49,999 k values, 25,087 satisfy the resulting sufficient criterion. Remaining full-data cases stay open.
 - 8be3697 clean clone reproduced the two G3b residue scripts, K1 and G1a review code and G2R2 primary study. Registered a lead K1 2025 holdout before inspecting those station files.
 - 2025 K1 holdout met minimum coverage. Primary prediction failed and omission of Arkansas changed the sign. Both implementations agreed. Archived G1a outputs and G2R2 review.
+- 2026-12-28 14:53 UTC • G2R2 review → reviewed. Order interval verified in clean clone d995b55. Precision threshold failed.
+- 2026-12-28 14:53 UTC • J1 reserve → scouting. Next ranked question assigned to scout_a.

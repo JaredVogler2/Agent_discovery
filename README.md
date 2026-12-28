@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[G2R2 · Thermal lag](projects/G2R2/manuscript.md)|Sample order bounds a first-order lag under monotone readout. The best registered simulated ratio was 1.10381, missing the target below 1.10.|[Reproduction](projects/G2R2/README.md) · [Review](projects/G2R2/review.md)|
 |[H3 · Heatwave duration](projects/H3/manuscript.md)|Four station comparisons across two panels reversed at intermediate climate baselines despite agreeing at both endpoints. Counting ties removed all four.|[Reproduction](projects/H3/README.md) · [Audit](projects/H3/source-audit.md) · [Review](projects/H3/review.md)|
 |[G3b · Material voids](projects/G3b/draft.md)|Even complete cyclic pair counts allow largest gaps differing by almost half the period. Short lags permit larger differences in 10 of 30 tested designs.|[Reproduction](projects/G3b/reproduce.md) · [Review](projects/G3b/review.md) · [Extension](projects/G3b/residue.md)|
 |[H1 · Rail transfers](projects/H1/manuscript.md)|Shared release times can force extra missed departures. Sharp upper bounds depend on boarding priority. Tested on synthetic schedules.|[Reproduction](projects/H1/README.md) · [Review](projects/H1/review.md)|
