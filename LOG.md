@@ -177,3 +177,5 @@
 - 2026-12-28 15:40 UTC • B4 testing → review. Direct projections and Welch agree on all 3200 designed reversals and the negative controls.
 - 2026-12-28 15:40 UTC • N2 scouting → testing. Registration before numerical and field tests. Lead checked v1 schema only. Legacy B1 D1 E1 and extended J2 offline checks passed.
 - Registered B4 global bound checks following the primary synthetic tests. No extra frequencies evaluated for this follow-up before registration.
+- 2026-12-28 15:43 UTC • N2 testing → review. Prior received protocol and raw USGS records before outcomes. All 24 requests succeeded.
+- Registered M4 finite reduction before Boolean checks in response to integer solver timeouts. Verified the B4 global bound by exact polynomial expansion.
