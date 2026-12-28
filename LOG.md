@@ -367,3 +367,5 @@
 - T2 • Register [full-panel upper check](projects/T2/upper-plan.md) after the every-fourth-cell diagnostic.
 - 2026-12-28 17:31 UTC • T1 review → reviewed. Carried-inventory bounds reproduced. Neither primary nor follow-up excludes one truck at 916 exceptions.
 - 2026-12-28 17:31 UTC • U1 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 17:32 UTC • T3 scouting → screened. Two archive inventories lack per-cycle input acceptance metadata. No forecast outcomes tested.
+- 2026-12-28 17:32 UTC • U3 reserve → scouting. Next ranked question assigned to scout_b.
