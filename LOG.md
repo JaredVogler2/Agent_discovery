@@ -38,3 +38,5 @@
 - Independently parsed the alternate NOAA CSV distribution. All six G3a station inputs and five excluded year records matched. Hashes and script in projects/G3a.
 - Registered C1 tight-box check on previously unused totals 25 through 28, extending beyond the sampled publication schemas.
 - 2026-12-28 14:26 UTC • H2 testing → testing. Archived continuous control and registered fractional performance study.
+- 2026-12-28 14:26 UTC • C1 review → drafting. Independent review completed and all-box search found no counterexample.
+- 2026-12-28 14:26 UTC • G3a analysis → drafting. G3a independent path check passed. Archived 4,380 origin and station rows.

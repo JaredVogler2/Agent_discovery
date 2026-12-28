@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="410" viewBox="0 0 850 410">
+<rect width="850" height="410" fill="white"/>
+<g font-family="sans-serif" font-size="15" fill="#142f41">
+<text x="24" y="29" font-size="20" font-weight="bold">How often do ten missing days leave the slope sign unresolved?</text>
+<text x="24" y="56">Calendar origins admitting both signs with annual wet-day counts held fixed</text>
+<circle cx="232" cy="83" r="6" fill="#ab4615"/><text x="247" y="88">Clustered</text>
+<circle cx="425" cy="83" r="6" fill="#007577"/><text x="440" y="88">Dispersed</text>
+<path d="M213.0 110V365" stroke="#ced8de"/>
+<text x="213.0" y="390" text-anchor="middle">0</text>
+<path d="M368.0 110V365" stroke="#ced8de"/>
+<text x="368.0" y="390" text-anchor="middle">100</text>
+<path d="M523.0 110V365" stroke="#ced8de"/>
+<text x="523.0" y="390" text-anchor="middle">200</text>
+<path d="M678.0 110V365" stroke="#ced8de"/>
+<text x="678.0" y="390" text-anchor="middle">300</text>
+<path d="M778.75 110V365" stroke="#ced8de"/>
+<text x="778.75" y="390" text-anchor="middle">365</text>
+<text x="24" y="135">Miami</text>
+<circle cx="302.9" cy="130" r="7" fill="#ab4615"/>
+<text x="290.9" y="135" text-anchor="end" fill="#ab4615">58</text>
+<path d="M309.9 130H771.75" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="778.75" cy="130" r="7" fill="#007577"/>
+<text x="790.75" y="135" text-anchor="start" fill="#007577">365</text>
+<text x="24" y="178">Dallas FAA</text>
+<circle cx="213.0" cy="173" r="7" fill="#ab4615"/>
+<text x="201.0" y="178" text-anchor="end" fill="#ab4615">0</text>
+<path d="M220.0 173H750.0500000000001" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="757.0500000000001" cy="173" r="7" fill="#007577"/>
+<text x="769.0500000000001" y="178" text-anchor="start" fill="#007577">351</text>
+<text x="24" y="221">Minneapolis–St Paul</text>
+<circle cx="213.0" cy="216" r="7" fill="#ab4615"/>
+<text x="201.0" y="221" text-anchor="end" fill="#ab4615">0</text>
+<path d="M220.0 216H534.6" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="541.6" cy="216" r="7" fill="#007577"/>
+<text x="553.6" y="221" text-anchor="start" fill="#007577">212</text>
+<text x="24" y="264">Phoenix</text>
+<circle cx="213.0" cy="259" r="7" fill="#ab4615"/>
+<text x="201.0" y="264" text-anchor="end" fill="#ab4615">0</text>
+<path d="M220.0 259H635.35" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="642.35" cy="259" r="7" fill="#007577"/>
+<text x="654.35" y="264" text-anchor="start" fill="#007577">277</text>
+<text x="24" y="307">Seattle–Tacoma</text>
+<circle cx="213.0" cy="302" r="7" fill="#ab4615"/>
+<text x="201.0" y="307" text-anchor="end" fill="#ab4615">0</text>
+<path d="M220.0 302H771.75" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="778.75" cy="302" r="7" fill="#007577"/>
+<text x="790.75" y="307" text-anchor="start" fill="#007577">365</text>
+<text x="24" y="350">New York JFK</text>
+<circle cx="219.2" cy="345" r="7" fill="#ab4615"/>
+<text x="207.2" y="350" text-anchor="end" fill="#ab4615">4</text>
+<path d="M226.2 345H565.6" stroke="#9aaeb9" stroke-width="2"/>
+<circle cx="572.6" cy="345" r="7" fill="#007577"/>
+<text x="584.6" y="350" text-anchor="start" fill="#007577">232</text>
+</g></svg>
