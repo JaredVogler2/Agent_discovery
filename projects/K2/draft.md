@@ -74,6 +74,10 @@ Across δ ≥ 2 the local summary added six primary decisions covering five dist
 
 Equal-cell weighting increased the primary local count at δ = 3 from five to six, and decreased the combined control local count at δ = 8 from three to two. A control local interval touched zero at δ = 9. In the [separate geometry audit](area-audit.md), subdividing projected edges changed 85 rounded weights without changing any of 744 distinct interval sign decisions. These checks concern numerical geometry. Even a small misclassification near a threshold can matter, especially for the August example.
 
+## Reporting precision
+
+A [follow-up](precision.md) tested equal-length codes. Four bits for the local numerator preserved only three of the six extra primary decisions at widths 2–4. Where the target count can be reported directly, four bits for it resolved 64 of 72 primary signs across widths 2–10, compared with 22 using even an exact local numerator.
+
 ## Interpretation and limits
 
 The comparisons hold the number of summaries fixed. The local sum can require precision unavailable in a public bulletin. Cellwise retrieval errors, imputation, rounding of published statistics and spatial constraints on feasible histograms are outside the model. There is no random sample of months, independent replication across widths or statistical test of climate trends. Sign counts are properties of this panel. Global redundancy can reflect the large exterior mass relative to the bracket. The same result need not hold for a small region.

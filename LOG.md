@@ -133,3 +133,4 @@
 - Registered L1 temporal check with the 2024 edge set fixed before inspecting 2025 reports.
 - 2026-12-28 15:09 UTC • L3 scouting → testing. Registered before SST study panel inspection.
 - 2026-12-28 15:10 UTC • L2 testing → review. scout_a received terrain inputs and protocol.
+- Independent precision review agreed. The four-bit local preservation prediction failed. Direct target reporting was substantially more informative when feasible.
