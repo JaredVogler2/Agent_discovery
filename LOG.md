@@ -137,3 +137,5 @@
 - Fixed graph L1 holdout matched 492 independent case checks. Raw joint advantage survived every weekly omission but was concentrated in July. Registered L2 route checks after initial grid failed to yield an obstruction.
 - Registered post hoc count comparator transfer test before measuring it in the 2025 panel. Archived independent terrain assessment.
 - Count voting reduced the apparent joint advantage to one raw displacement and prevailed after rounding on 2025 reports.
+- 2026-12-28 15:15 UTC • L1 review → reviewed. 2025 joint robust score exceeded count voting by only one trial. Clean 6c51cb7 replayed all original and held-out labels.
+- 2026-12-28 15:15 UTC • A3 reserve → scouting. Next ranked question assigned to scout_a.

@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[L1 · Interchange reporting](projects/L1/manuscript.md)|Joint detection resisted one label change in 228 of 240 simulated 2025 displacements. Count voting reached 227 and did better after coarsening.|[Reproduction](projects/L1/README.md) · [Review](projects/L1/review.md) · [2025 check](projects/L1/holdout/README.md)|
 |[K2 · Marginal sea ice](projects/K2/draft.md)|Across 320 weighted cases, global area never tightened the concentration bounds. Local area always did, but gains in change direction were limited to narrow brackets in the primary panel.|[Reproduction](projects/K2/README.md) · [Review](projects/K2/review.md) · [Geometry](projects/K2/area-audit.md)|
 |[J3 · Airline cancellations](projects/J3/manuscript.md)|Eight of 28 paired comparisons reversed under a six-hour cancellation penalty in 2024. Neither pair that survived all individual omissions reversed in 2025.|[Reproduction](projects/J3/README.md) · [Review](projects/J3/review.md) · [2025 test](projects/J3/holdout/README.md)|
 |[J1 · Earthquake catalogs](projects/J1/manuscript.md)|Extra rounding shifted the modal magnitude in 361 of 2,000 simulated catalogs. Three field comparisons allowed either sign but none reversed between the two uniform tie rules across all types.|[Reproduction](projects/J1/README.md) · [Review](projects/J1/review.md) · [Minimum changes](projects/J1/cost-audit.md)|
