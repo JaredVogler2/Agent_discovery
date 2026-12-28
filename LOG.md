@@ -452,3 +452,4 @@
 - 2026-12-28 18:23 UTC • V2 reserve → scouting. Next ranked question assigned to scout_a.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:25 UTC • U2 scouting → testing. Registered paired diary definitions, nonidentifiability and aggregate reporting controls.
+- 2026-12-28 18:25 UTC • V2 scouting → testing. Registered price release eligibility and comparator paths.
