@@ -493,3 +493,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:49 UTC • W3 review → reviewed. Clean replay 09afe6e passed. Centered complementary spacings improve modeled worst-case ambiguity.
 - 2026-12-28 18:49 UTC • AA3 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 18:49 UTC • W2 review → reviewed. Worker clean main replay matched 12 hashes. Lead verified discrete witnesses. Historical search replay ongoing.
+- 2026-12-28 18:49 UTC • X2 reserve → scouting. Next ranked question assigned to scout_b.
