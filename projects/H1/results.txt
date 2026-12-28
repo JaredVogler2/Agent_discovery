@@ -1,0 +1,4 @@
+{'rounded profiles': 52098, 'instances': 225279, 'feasible': 131813, 'strict free': 30756, 'strict fifo': 37524, 'shared rule changes': 30460, 'local improves': 96030}
+maxima (d,M) -> (free,FIFO) [((2, 1), (0, 0)), ((2, 2), (1, 1)), ((2, 3), (2, 2)), ((3, 1), (0, 0)), ((3, 2), (1, 2)), ((3, 3), (2, 4)), ((4, 1), (0, 0)), ((4, 2), (2, 3)), ((4, 3), (4, 5))]
+distinct boarding checks 13667
+36 equality controls passed

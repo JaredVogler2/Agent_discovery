@@ -1,0 +1,5 @@
+Designs 30 orbits 410858 positive classes 5872
+Strict baseline improvements 30 open bounds 10 short exceeds full 10
+Stronger conjecture failures 0 []
+Binary sets 131036 cross-checks 12 max normalized 3/16
+Motif checks 55
