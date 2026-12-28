@@ -1,0 +1,2 @@
+span, efficient span, share, sigma at 1 nm
+0.1496025 0.0742796271 0.496513274 1.03074143e-05

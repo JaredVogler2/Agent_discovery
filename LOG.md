@@ -446,3 +446,4 @@
 - 2026-12-28 18:19 UTC • X1 review → reviewed. All 427 certificates verified by two arithmetic routes. Clean replay including case 780 passed.
 - 2026-12-28 18:19 UTC • U2 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 18:21 UTC • S2 testing → testing. Independent screening matched all three reversals. Registered an additional look at the velocity coverage.
+- 2026-12-28 18:22 UTC • Y3 testing → review. Independent direct fit and interval primal and dual checks agree at N=120.
