@@ -1,0 +1,8 @@
+observed 8 ERS, carry, rounded carry 0.6350397 0.16404504 0.24408625
+wins, lowest omission gain 13 0.39487449
+independent phase critical spacing 0.78974898
+wins, lowest omission gain 10 0.30564218
+observed 7 ERS, carry, rounded carry 0.6350397 0.25067106 0.27980054
+wins, lowest omission gain 12 0.302977
+independent phase critical spacing 0.60595399
+wins, lowest omission gain 10 0.26718064
