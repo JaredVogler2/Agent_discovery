@@ -390,3 +390,4 @@
 - 2026-12-28 17:43 UTC • V1 testing → testing. 1760 lacked coverage, so development remains incomplete. Independent 1820 reconstruction agrees. Register stronger omission test before confirmation.
 - 2026-12-28 17:44 UTC • U3 review → reviewed. All 180 comparison values agreed. Conditional results do not transfer to the later half alone.
 - 2026-12-28 17:44 UTC • L4 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 17:45 UTC • V1 testing → review. The strongest held-out false date survives deletion of any 56 of 85 reference trees. Incomplete development retained.

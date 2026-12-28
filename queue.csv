@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 K4,1,review,prior,projects/K4/review.md,,"Check raw pixel projections, drift and calibration limitations",3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
-V1,2,testing,scout_a,projects/V1/extension.md,,Check later frames and secondary Pearson comparator,4/3/4/4,When dating short tree-ring samples can one missing ring make a false year robust to every single-tree deletion?
+V1,2,review,scout_a,projects/V1/review.md,,Check alternative correlation and replay the exact margins,4/3/4/4,When dating short tree-ring samples can one missing ring make a false year robust to every single-tree deletion?
 L4,3,scouting,scout_b,projects/L4/assignment.md,,Check calm-wind reporting conventions,3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?
 M3,4,reserve,,scouting.md,,Derive feasible temperature ranges under known line strengths and an attenuation family. Compare exact indistinguishable mixtures against multi-band controls.,3/3/4/4,Can spectral lines distinguish an unresolved two-temperature emitter from a single temperature after wavelength-dependent attenuation?
 N3,5,reserve,,scouting.md,,Require separate sensor channels and dry cloudy periods as controls. Blind the injected channel and hold out stations.,3/3/4/4,Can radiation and precipitation records distinguish a wet sensor bias from genuine cooling at rain onset?
