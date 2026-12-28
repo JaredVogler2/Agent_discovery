@@ -129,3 +129,4 @@
 - 2026-12-28 15:06 UTC • L3 reserve → scouting. Next ranked question assigned to scout_b.
 - Clean clone 45bf550 regenerated all 2025 carrier validation tables with matching hashes. Registered reduced-precision K2 controls.
 - 2026-12-28 15:07 UTC • L1 testing → review. scout_b received protocol and raw hourly subset.
+- 2026-12-28 15:08 UTC • L2 scouting → testing. Registered before enumeration or terrain outcomes.
