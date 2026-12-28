@@ -67,3 +67,4 @@
 - 2026-12-28 14:37 UTC • H1 reserve → scouting. Next ranked transport route assigned.
 - 2026-12-28 14:38 UTC • J2 drafting → inconclusive. Both coverage requirements failed. The lead separately verified all 24 holdout contrasts.
 - 2026-12-28 14:38 UTC • H3 reserve → scouting. Assigned highest-ranked remaining climate question.
+- Added archive integrity checks. Corrected an unintended Markdown link in the G3 convex-score expansion. Initial check covered 330 relative links, 41 manifest hashes and nine figures.

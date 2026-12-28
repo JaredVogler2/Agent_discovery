@@ -21,3 +21,11 @@ Keep up to 10 DIFFERENT investigations running concurrently. Ten is a concurrenc
 Source [Goal](Goal) at 2f40a63. Check [queue.csv](queue.csv), remote HEAD, local changes, actual worker state and [log](LOG.md) before restarting. Preserve uncommitted work. [index.csv](index.csv) archives earlier cycles. Only launch confirmation after recording a protocol commit. Reviewers receive raw evidence before interpretation.
 
 The four-agent environment allows a lead and three workers. Ranks prioritize assignments then reserve work. Blank ranks indicate historical or held records. Scores give significance, plausible novelty, feasibility and discriminating power from 1 to 5. Screening scores do not imply originality.
+
+## Repository checks
+
+Run `python3 tools/check_archive.py` from the repository root after staging. It checks the queue, tracked local links, machine-readable checksum manifests and SVG syntax. Use each study's reproduction command separately for computational validation.
+
+The lead can update a single route with `python3 tools/transition.py ID STATUS OWNER EVIDENCE NEXT_ACTION REASON [BLOCKER]`. Use an empty quoted owner when releasing a slot. Keep the resulting LOG.md and queue.csv changes together in the checkpoint. Run `python3 tools/rank_reserve.py` when adding reserve questions. A reviewer can temporarily cover a second route during an exchange. The log names the reviewer and the owner field retains the accountable investigator unless all owners rotate together.
+
+The active goal remains the execution mechanism. Queue entries record assignments and do not themselves launch jobs. On resumption, confirm each worker is live before relying on its previous assignment. Record any gap or accessibility change in the log.
