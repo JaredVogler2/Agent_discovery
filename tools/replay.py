@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'T1':'bound=results.txt backward=backward.txt dual=dual.txt price_check=price_check.txt figure',
     'K3':'replay_phase:dev=dev.txt lead:dev=lead-dev.txt geometry=geometry.txt robust=robust.txt separation=separation.txt replay_phase:test=test.txt lead=lead-test.txt trim=trim.txt figure',
     'S1':'analyze:Iowa analyze:Illinois cumulative:Iowa=Iowa-lead.txt cumulative:Illinois=Illinois-lead.txt certify verify=verified.txt bounds figure',
     'S3':'score=scores.txt certificate=certificate.txt independent=independent.txt figure',
