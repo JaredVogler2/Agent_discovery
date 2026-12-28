@@ -372,3 +372,5 @@
 - 2026-12-28 17:32 UTC • U1 scouting → testing. Registered companion harmonic prediction and slip controls.
 - 2026-12-28 17:33 UTC • T2 testing → review. One cell required refinement. Even that joint moment radius was below 0.005 on the raw response.
 - 2026-12-28 17:33 UTC • U1 testing → testing. Table count corrected before signal acquisition. All decision thresholds unchanged.
+- 2026-12-28 17:34 UTC • T2 review → reviewed. Fresh directory replay matched. The averaging order changed scores but none of 874 cells had the predicted strong reversal.
+- 2026-12-28 17:34 UTC • K4 reserve → scouting. Next ranked question assigned to prior.

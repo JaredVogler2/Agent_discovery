@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[T2 · Canopy averaging](projects/T2/manuscript.md)|Averaging order changed a seasonal score by at least 0.02 in 155 of 874 eligible 400 m cells. None showed the predicted strong reversal.|[Reproduction](projects/T2/README.md) · [Review](projects/T2/review.md)|
 |[T1 · Bike-share fleet](projects/T1/draft.md)|At 120 handlings per hour one truck required 544 exceptions in the continuous relaxation. The budget of 916 prevented exclusion. At half that rate it required 3,898.|[Reproduction](projects/T1/README.md) · [Review](projects/T1/review.md)|
 |[K3 · Magnetic station timing](projects/K3/draft.md)|Removing geographic gradients raised imposed shift recovery from 109 to 333 of 576 gradient cases. None passed the stricter acceptance rule.|[Reproduction](projects/K3/README.md) · [Review](projects/K3/review.md)|
 |[S1 · Corn emergence](projects/S1/manuscript.md)|All 12 season pairs fit a shared delay law. Requiring independence from planting week ruled out five pairs at ±2 points. Additional 5% weighting uncertainty removed the contradictions in the relaxed test.|[Reproduction](projects/S1/README.md) · [Review](projects/S1/review.md)|
