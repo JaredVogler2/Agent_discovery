@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520">
+<rect width="960" height="520" fill="#fff"/>
+<g font-family="sans-serif" fill="#172540">
+<text x="28" y="37" font-size="25" font-weight="650">Signed slips recovered despite any one label substitution</text>
+<text x="28" y="64" font-size="16" font-weight="400">Counts per 40 simulated displacements on 20 balancing authorities in each 2024 week</text>
+<rect x="30" y="84" width="20" height="12" fill="#036e71"/>
+<text x="59" y="96" font-size="14" font-weight="400">Hamming</text>
+<rect x="275" y="84" width="20" height="12" fill="#b15520"/>
+<text x="304" y="96" font-size="14" font-weight="400">Fraction vote</text>
+<rect x="520" y="84" width="20" height="12" fill="#666e86"/>
+<text x="549" y="96" font-size="14" font-weight="400">Count vote (post hoc)</text>
+<text x="110" y="136" font-size="18" font-weight="650">As published</text>
+<path d="M110 154 v315" stroke="#d3dce7"/>
+<text x="104" y="486" font-size="12" font-weight="400">0</text>
+<path d="M185 154 v315" stroke="#d3dce7"/>
+<text x="179" y="486" font-size="12" font-weight="400">10</text>
+<path d="M260 154 v315" stroke="#d3dce7"/>
+<text x="254" y="486" font-size="12" font-weight="400">20</text>
+<path d="M335 154 v315" stroke="#d3dce7"/>
+<text x="329" y="486" font-size="12" font-weight="400">30</text>
+<path d="M410 154 v315" stroke="#d3dce7"/>
+<text x="404" y="486" font-size="12" font-weight="400">40</text>
+<text x="44" y="183" font-size="14" font-weight="400">07-08</text>
+<rect x="110" y="160" width="285.0" height="11" fill="#036e71"/>
+<text x="400.0" y="170" font-size="12" font-weight="400">38</text>
+<rect x="110" y="174" width="285.0" height="11" fill="#b15520"/>
+<text x="400.0" y="184" font-size="12" font-weight="400">38</text>
+<rect x="110" y="188" width="285.0" height="11" fill="#666e86"/>
+<text x="400.0" y="198" font-size="12" font-weight="400">38</text>
+<text x="44" y="235" font-size="14" font-weight="400">08-05</text>
+<rect x="110" y="212" width="300.0" height="11" fill="#036e71"/>
+<text x="415.0" y="222" font-size="12" font-weight="400">40</text>
+<rect x="110" y="226" width="300.0" height="11" fill="#b15520"/>
+<text x="415.0" y="236" font-size="12" font-weight="400">40</text>
+<rect x="110" y="240" width="300.0" height="11" fill="#666e86"/>
+<text x="415.0" y="250" font-size="12" font-weight="400">40</text>
+<text x="44" y="287" font-size="14" font-weight="400">09-02</text>
+<rect x="110" y="264" width="300.0" height="11" fill="#036e71"/>
+<text x="415.0" y="274" font-size="12" font-weight="400">40</text>
+<rect x="110" y="278" width="300.0" height="11" fill="#b15520"/>
+<text x="415.0" y="288" font-size="12" font-weight="400">40</text>
+<rect x="110" y="292" width="292.5" height="11" fill="#666e86"/>
+<text x="407.5" y="302" font-size="12" font-weight="400">39</text>
+<text x="44" y="339" font-size="14" font-weight="400">10-07</text>
+<rect x="110" y="316" width="300.0" height="11" fill="#036e71"/>
+<text x="415.0" y="326" font-size="12" font-weight="400">40</text>
+<rect x="110" y="330" width="300.0" height="11" fill="#b15520"/>
+<text x="415.0" y="340" font-size="12" font-weight="400">40</text>
+<rect x="110" y="344" width="292.5" height="11" fill="#666e86"/>
+<text x="407.5" y="354" font-size="12" font-weight="400">39</text>
+<text x="44" y="391" font-size="14" font-weight="400">11-04</text>
+<rect x="110" y="368" width="255.0" height="11" fill="#036e71"/>
+<text x="370.0" y="378" font-size="12" font-weight="400">34</text>
+<rect x="110" y="382" width="195.0" height="11" fill="#b15520"/>
+<text x="310.0" y="392" font-size="12" font-weight="400">26</text>
+<rect x="110" y="396" width="255.0" height="11" fill="#666e86"/>
+<text x="370.0" y="406" font-size="12" font-weight="400">34</text>
+<text x="44" y="443" font-size="14" font-weight="400">12-02</text>
+<rect x="110" y="420" width="300.0" height="11" fill="#036e71"/>
+<text x="415.0" y="430" font-size="12" font-weight="400">40</text>
+<rect x="110" y="434" width="300.0" height="11" fill="#b15520"/>
+<text x="415.0" y="444" font-size="12" font-weight="400">40</text>
+<rect x="110" y="448" width="300.0" height="11" fill="#666e86"/>
+<text x="415.0" y="458" font-size="12" font-weight="400">40</text>
+<text x="555" y="136" font-size="18" font-weight="650">Rounded to 100 MW</text>
+<path d="M555 154 v315" stroke="#d3dce7"/>
+<text x="549" y="486" font-size="12" font-weight="400">0</text>
+<path d="M630 154 v315" stroke="#d3dce7"/>
+<text x="624" y="486" font-size="12" font-weight="400">10</text>
+<path d="M705 154 v315" stroke="#d3dce7"/>
+<text x="699" y="486" font-size="12" font-weight="400">20</text>
+<path d="M780 154 v315" stroke="#d3dce7"/>
+<text x="774" y="486" font-size="12" font-weight="400">30</text>
+<path d="M855 154 v315" stroke="#d3dce7"/>
+<text x="849" y="486" font-size="12" font-weight="400">40</text>
+<text x="489" y="183" font-size="14" font-weight="400">07-08</text>
+<rect x="555" y="160" width="60.0" height="11" fill="#036e71"/>
+<text x="620.0" y="170" font-size="12" font-weight="400">8</text>
+<rect x="555" y="174" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="184" font-size="12" font-weight="400">0</text>
+<rect x="555" y="188" width="82.5" height="11" fill="#666e86"/>
+<text x="642.5" y="198" font-size="12" font-weight="400">11</text>
+<text x="489" y="235" font-size="14" font-weight="400">08-05</text>
+<rect x="555" y="212" width="112.5" height="11" fill="#036e71"/>
+<text x="672.5" y="222" font-size="12" font-weight="400">15</text>
+<rect x="555" y="226" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="236" font-size="12" font-weight="400">0</text>
+<rect x="555" y="240" width="112.5" height="11" fill="#666e86"/>
+<text x="672.5" y="250" font-size="12" font-weight="400">15</text>
+<text x="489" y="287" font-size="14" font-weight="400">09-02</text>
+<rect x="555" y="264" width="97.5" height="11" fill="#036e71"/>
+<text x="657.5" y="274" font-size="12" font-weight="400">13</text>
+<rect x="555" y="278" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="288" font-size="12" font-weight="400">0</text>
+<rect x="555" y="292" width="97.5" height="11" fill="#666e86"/>
+<text x="657.5" y="302" font-size="12" font-weight="400">13</text>
+<text x="489" y="339" font-size="14" font-weight="400">10-07</text>
+<rect x="555" y="316" width="112.5" height="11" fill="#036e71"/>
+<text x="672.5" y="326" font-size="12" font-weight="400">15</text>
+<rect x="555" y="330" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="340" font-size="12" font-weight="400">0</text>
+<rect x="555" y="344" width="105.0" height="11" fill="#666e86"/>
+<text x="665.0" y="354" font-size="12" font-weight="400">14</text>
+<text x="489" y="391" font-size="14" font-weight="400">11-04</text>
+<rect x="555" y="368" width="75.0" height="11" fill="#036e71"/>
+<text x="635.0" y="378" font-size="12" font-weight="400">10</text>
+<rect x="555" y="382" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="392" font-size="12" font-weight="400">0</text>
+<rect x="555" y="396" width="90.0" height="11" fill="#666e86"/>
+<text x="650.0" y="406" font-size="12" font-weight="400">12</text>
+<text x="489" y="443" font-size="14" font-weight="400">12-02</text>
+<rect x="555" y="420" width="75.0" height="11" fill="#036e71"/>
+<text x="635.0" y="430" font-size="12" font-weight="400">10</text>
+<rect x="555" y="434" width="0.0" height="11" fill="#b15520"/>
+<text x="560.0" y="444" font-size="12" font-weight="400">0</text>
+<rect x="555" y="448" width="90.0" height="11" fill="#666e86"/>
+<text x="650.0" y="458" font-size="12" font-weight="400">12</text>
+<text x="28" y="509" font-size="13" font-weight="400">Dates are month-day in UTC. Source data from U.S. Energy Information Administration, EIA-930.</text>
+</g></svg>

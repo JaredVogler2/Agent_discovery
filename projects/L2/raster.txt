@@ -1,0 +1,12 @@
+3 3 0 {'valid': 190, 'over': 16, 'independent': 188868, 'exact': 188747, 'infeasible': 66, 'recorded_valid': 146, 'recorded': 14098, 'exact_on_recorded_valid': 149203}
+3 3 1 {'valid': 190, 'over': 10, 'independent': 15461, 'exact': 15431, 'infeasible': 66, 'recorded_valid': 146, 'recorded': 146, 'exact_on_recorded_valid': 10906}
+3 10 0 {'recorded_valid': 209, 'recorded': 18711, 'exact_on_recorded_valid': 202957, 'valid': 230, 'over': 10, 'independent': 217512, 'exact': 217482, 'infeasible': 26}
+3 10 1 {'recorded_valid': 209, 'recorded': 331, 'exact_on_recorded_valid': 17292, 'valid': 230, 'over': 6, 'independent': 22354, 'exact': 22331, 'infeasible': 26}
+3 30 0 {'recorded_valid': 255, 'recorded': 24348, 'exact_on_recorded_valid': 231355, 'valid': 255, 'over': 0, 'independent': 231355, 'exact': 231355, 'infeasible': 1}
+3 30 1 {'recorded_valid': 255, 'recorded': 1667, 'exact_on_recorded_valid': 29659, 'valid': 255, 'over': 0, 'independent': 29659, 'exact': 29659, 'infeasible': 1}
+10 3 0 {'valid': 213, 'over': 11, 'independent': 217063, 'exact': 216880, 'recorded_valid': 146, 'recorded': 14098, 'exact_on_recorded_valid': 149504, 'infeasible': 43}
+10 3 1 {'valid': 213, 'over': 34, 'independent': 152887, 'exact': 152083, 'recorded_valid': 146, 'recorded': 146, 'exact_on_recorded_valid': 107456, 'infeasible': 43}
+10 10 0 {'recorded_valid': 209, 'recorded': 18711, 'exact_on_recorded_valid': 212412, 'valid': 240, 'over': 13, 'independent': 239365, 'exact': 239319, 'infeasible': 16}
+10 10 1 {'recorded_valid': 209, 'recorded': 331, 'exact_on_recorded_valid': 149408, 'valid': 240, 'over': 13, 'independent': 169676, 'exact': 169640, 'infeasible': 16}
+10 30 0 {'recorded_valid': 255, 'recorded': 24348, 'exact_on_recorded_valid': 249780, 'valid': 256, 'over': 0, 'independent': 250756, 'exact': 250756}
+10 30 1 {'recorded_valid': 255, 'recorded': 1667, 'exact_on_recorded_valid': 178319, 'valid': 256, 'over': 0, 'independent': 179171, 'exact': 179171}

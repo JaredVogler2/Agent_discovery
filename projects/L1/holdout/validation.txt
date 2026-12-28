@@ -1,0 +1,35 @@
+pairs, passing, nodes, fixed 153 116 20 51
+['AVA', 'AZPS', 'BPAT', 'CHPD', 'CISO', 'GCPD', 'GRID', 'IID', 'IPCO', 'LDWP', 'NEVP', 'NWMT', 'PACE', 'PACW', 'PNM', 'PSEI', 'SRP', 'TEPC', 'WACM', 'WALC']
+07-07 raw null [0, 1, 0, 0] slips 38 36 32 0
+07-07 coarse null [0, 1, 0, 0] slips 36 28 7 0
+08-04 raw null [1, 1, 1, 1] slips 40 40 40 40
+08-04 coarse null [0, 1, 0, 0] slips 34 24 15 0
+09-01 raw null [1, 1, 1, 1] slips 40 40 40 40
+09-01 coarse null [0, 1, 0, 0] slips 36 34 18 0
+10-06 raw null [1, 1, 1, 1] slips 40 40 40 40
+10-06 coarse null [0, 1, 0, 0] slips 38 32 16 0
+11-03 raw null [1, 1, 1, 1] slips 40 40 40 40
+11-03 coarse null [0, 1, 0, 0] slips 34 30 12 0
+12-01 raw null [0, 1, 0, 1] slips 38 38 36 32
+12-01 coarse null [0, 1, 0, 0] slips 32 30 18 0
+raw 240 incident and accuracy counts 1224 1148 1146 236 234 228 192
+coarse 240 incident and accuracy counts 1224 574 571 210 178 86 0
+kind subset n joint local joint_robust local_robust joint_abstain local_abstain
+raw null 6 4 6 4 5 2 0
+raw all 240 236 234 228 192 4 2
+raw visible3 228 228 226 228 192 0 2
+raw without-07-07 200 198 198 196 192 2 0
+raw without-08-04 200 196 194 188 152 4 2
+raw without-09-01 200 196 194 188 152 4 2
+raw without-10-06 200 196 194 188 152 4 2
+raw without-11-03 200 196 194 188 152 4 2
+raw without-12-01 200 198 196 192 160 2 2
+coarse null 6 0 6 0 0 6 0
+coarse all 240 210 178 86 0 30 29
+coarse visible3 92 92 60 86 0 0 29
+coarse without-07-07 200 174 150 79 0 26 22
+coarse without-08-04 200 176 154 71 0 24 21
+coarse without-09-01 200 174 144 68 0 26 27
+coarse without-10-06 200 172 146 70 0 28 23
+coarse without-11-03 200 176 148 74 0 24 25
+coarse without-12-01 200 178 148 68 0 22 27

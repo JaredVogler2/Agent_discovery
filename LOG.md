@@ -134,3 +134,4 @@
 - 2026-12-28 15:09 UTC • L3 scouting → testing. Registered before SST study panel inspection.
 - 2026-12-28 15:10 UTC • L2 testing → review. scout_a received terrain inputs and protocol.
 - Independent precision review agreed. The four-bit local preservation prediction failed. Direct target reporting was substantially more informative when feasible.
+- Fixed graph L1 holdout matched 492 independent case checks. Raw joint advantage survived every weekly omission but was concentrated in July. Registered L2 route checks after initial grid failed to yield an obstruction.

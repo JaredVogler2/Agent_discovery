@@ -1,0 +1,3 @@
+weak {'boxes': 46656, 'valid': 33202, 'surfaces': 329410, 'sources': 232414, 'over': 16088, 'extra_vertices': 27400, 'reachable': 1214876, 'path_local': 10830, 'path_whole': 10830, 'path_over': 0}
+strict {'boxes': 46656, 'valid': 33202, 'surfaces': 329410, 'sources': 232414, 'over': 46728, 'extra_vertices': 64832, 'reachable': 655776}
+mixed {'boxes': 19683, 'valid': 4913, 'surfaces': 226981, 'sources': 49130, 'over': 20628, 'extra_vertices': 48219, 'reachable': 342323}
