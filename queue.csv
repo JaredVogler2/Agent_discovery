@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-W1,1,testing,scout_b,projects/W1/protocol.md,,Test joint clock and exposure alias bounds,4/3/4/4,Can two exposure times rule out every wrong illumination frequency compatible with row and frame timing in a rolling shutter camera?
+W1,1,testing,scout_b,projects/W1/offgrid.md,,Test continuous frequencies on guarded intervals,4/3/4/4,Can two exposure times rule out every wrong illumination frequency compatible with row and frame timing in a rolling shutter camera?
 O3,2,review,prior,projects/O3/review.md,,Archive geometric proofs and test clean replay,3/3/4/4,Can a runway closure leave no heading covering an entire range of uncertain wind vectors?
 Q3,3,testing,scout_a,projects/Q3/protocol.md,,Test regional plurality reversals and size-only rules,3/3/4/4,How many language families must change sampling weight to overturn a dominant word order within a region?
 X1,4,reserve,,scouting.md,,"Bound the minimum correction under shared crease coordinates, preserve face closure and compare independent vertex tolerances with a coupled test on synthetic quadrilaterals.",4/3/4/4,How small a crease angle correction rescues a loop of individually flat-foldable vertices whose folding motions disagree?

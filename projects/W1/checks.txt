@@ -1,0 +1,6 @@
+exposure 32 minimum rational margin 18873/125000 cycles 0.150984
+time 4 minimum rational margin 81243/625000 cycles 0.1299888
+clock boundary collision verified to 1e-10 across 512 row values
+integer frame gap collision verified to 1e-10 across 512 row values
+integer shutters and gap collision verified to 1e-10 across 512 row values
+no second harmonic collision verified to 1e-10 across 512 row values

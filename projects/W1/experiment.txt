@@ -1,0 +1,7 @@
+4032 cases, no false exclusions. Identity errors below 1e-8.
+maximum J and phase errors by upper decade -10 -11
+10 total=4032 abstain=104 joint=1320 harmonic=428 phase=124 unsigned=888
+12 total=4032 abstain=0 joint=3155 harmonic=448 phase=176 unsigned=2255
+16 total=4032 abstain=0 joint=4029 harmonic=448 phase=222 unsigned=3853
+alternate total=4032 abstain=0 joint=3150 harmonic=448 phase=174 unsigned=2251
+sine total=4032 abstain=0 joint=3165 harmonic=448 phase=174 unsigned=2246
