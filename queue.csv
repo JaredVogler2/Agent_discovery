@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-G1,1,review,scout_b,projects/G1/raw.csv.gz,,Independent review then return to investigator,4/4/5/5,Which overlap profiles are feasible on a forest given pooled richness?
-G3,2,review,scout_a,projects/G3/raw.csv,,Independent review then return to investigator,4/4/5/5,Which four-day wet count variances are attainable at fixed run and day counts?
-G2,3,review,prior,projects/G2/evidence.csv.gz,,Independent review then return to investigator,4/3/5/5,Can finite integration create and break aliases under periodic telescope outages?
+G1,1,drafting,scout_a,projects/G1/raw.csv.gz,,"Complete proof, novelty search, limitations and manuscript",4/4/5/5,Which overlap profiles are feasible on a forest given pooled richness?
+G3,2,drafting,prior,projects/G3/raw.csv,,"Complete proof, novelty search, limitations and manuscript",4/4/5/5,Which four-day wet count variances are attainable at fixed run and day counts?
+G2,3,drafting,scout_b,projects/G2/evidence.csv.gz,,"Complete proof, novelty search, limitations and manuscript",4/3/5/5,Can finite integration create and break aliases under periodic telescope outages?
 H2,4,reserve,,scouting.md,,At fixed bin energies and power caps derive sharp maximum cumulative swing and compare to exhaustive discrete traces.,4/4/5/5,How much battery capacity is invisible after averaging net load within time bins?
 G3a,5,reserve,,projects/G3/reserve.md,,Derive exact yearly feasible longest spells via a finite-state recurrence. Compare sharp least-squares slope bounds with unconstrained missing-day assignments on held-out GHCN records after checking quality flags and independent totals.,4/3/5/5,Can unknown rain on missing days reverse a common trend in annual longest dry spells even after fixing annual wet-day totals?
 C1,6,reserve,,projects/C1/scout.md,,Enumerate small integer partitions.,4/3/4/5,Can rounded Lorenz tables identify finite Gini extrema?

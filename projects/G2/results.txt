@@ -1,0 +1,18 @@
+Stress ['7', '9', '1009', '1013', '0', '0', '2', '3', 'D', 'D', '0'] grouped 4044 direct pairs 2044234
+disagreement 0
+unequal reduced 0
+full failure 0
+Counter({'total': 549780, (2, 'D'): 184970, (1, 'D'): 182612, (3, 'D'): 175493, 'full': 21510, 'simple false positive': 11733, (1, 'F'): 3722, (2, 'F'): 1460, (3, 'F'): 1103, (1, 'A'): 258, (2, 'A'): 162, 'nonoverlap AD': 66, 'nonoverlap DA': 48, 'full failure': 0})
+e = 2 rows and columns D F A
+181948 592 72
+2852 840 30
+170 28 60
+e = 3 rows and columns D F A
+172525 801 0
+2812 278 0
+156 24 0
+simple (2, 1, 3, 6, 0, 0, 1, 2)
+nonoverlap AD (2, 1, 3, 6, 0, 0, 1, 2)
+nonoverlap DA (2, 1, 3, 6, 0, 0, 2, 2)
+multiple AD (4, 5, 3, 6, 0, 0, 1, 2)
+multiple DA (4, 5, 3, 6, 0, 0, 2, 2)

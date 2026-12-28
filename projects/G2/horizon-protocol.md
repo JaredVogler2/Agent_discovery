@@ -1,0 +1,7 @@
+# Lead extension • finite mission horizon • 2026-12-28 UTC
+
+Post-primary exploration used the G2 summary. Fine and Wilf's periodic agreement theorem suggests a simpler rival to the common-period scan and the residue test. For the same box assumptions, write P=p/gcd(p,W), Q=q/gcd(q,W), c=gcd(P,Q). After h=P+Q−c full observing cycles, predict that the classification using the finite record agrees with the indefinite one, including flat aliases. Apply periodic agreement at each w with one fixed positive affine transformation. A mismatch falsifies implementation or argument.
+
+Predict sharpness even with nonoverlapping starts and a nonconstant prefix. For W=1, p=10..60, q=p+1, i=j=p−1, d=e=1, a singleton event occurs at p−1 under both models. The next short event occurs at 2p−1. Require agreement as nonconstant aliases until h−1 cycles then distinction at h, for every p.
+
+Fresh grid disjoint from primary by period. Use p=10..14, q=p+1..16, W=2..5, all nonempty masks, all start phases i,j, durations 1 and 2 and exposure 1 and 2, no random inputs. Compare independent prefix classification via exact scaled values against the direct reference and grouped code. Count h−1 classification differences versus indefinite by exposure, including transitions from nonconstant alias to distinction. Report maximum difference in cycles between full common period and h. No empirical rates or speed claims. Label the bound as an application of known theory, and compare both algorithms for novelty. No stellar data.
