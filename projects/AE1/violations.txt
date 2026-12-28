@@ -1,0 +1,2 @@
+by interval end date UTC [('2025-07-30', 24), ('2025-07-31', 14), ('2025-08-01', 1)]
+first and last interval across all dates 2025-07-30T07:54 2025-08-01T16:00

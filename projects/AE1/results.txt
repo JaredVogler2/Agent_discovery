@@ -1,0 +1,8 @@
+eligible [15, 0] gate False
+main 150 possible 100 forced 0 forced at :00 0
+double 150 possible 144 forced 0 forced at :00 0
+free 150 possible 150 forced 0 forced at :00 0
+strict 150 possible 100 forced 0 forced at :00 0
+lower 150 possible 117 forced 0 forced at :00 0
+upper 150 possible 60 forced 0 forced at :00 0
+minimum 150 possible 100 forced 0 forced at :00 0

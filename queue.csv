@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-AE1,1,testing,scout_a,projects/AE1/calibration_caps.csv,,Apply frozen caps to 2024 and 2025,4/3/4/4,Can an hourly flood-duration ranking disagree with the full six-minute ranking for every rate-limited completion of missing records?
+AE1,1,review,scout_a,projects/AE1/review.md,,Replay and archive the inconclusive test,4/3/4/4,Can an hourly flood-duration ranking disagree with the full six-minute ranking for every rate-limited completion of missing records?
 AC3,2,testing,prior,projects/AC3/protocol.md,,Compare staggered stroke energy and variance objectives,3/3/4/4,Can stroke phasing that minimizes shell speed variation increase propulsion work at fixed mean speed?
 AC4,3,scouting,scout_b,projects/AC4/assignment.md,,Screen irrigation uniformity estimates,4/3/3/4,Can staggering catch cans certify low-quarter irrigation uniformity when the radial spray profile is known only through finite collector averages?
 AD1,4,reserve,,scouting.md,,Use a common convolution kernel with bounded angular changes. Compare integral breadth and low-frequency transform ratios on indistinguishable reference profiles and a withheld reflection.,4/3/3/4,Can paired diffraction standards at different angles separate anisotropic strain from an uncertain instrument width without prescribing a peak shape?

@@ -1,0 +1,5 @@
+independent phase comparisons 1050
+newly forced phases 0 pair-years 0
+same orientation retained {}
+2024 eligible stations 6 unrestricted gaps 2711 ambiguous 1902 twice cap 2230
+2025 eligible stations 1 unrestricted gaps 41 ambiguous 1 twice cap 4

@@ -1,0 +1,2 @@
+projection tests 21816 incompatible 4644 distinct nonempty length-4 pattern sets 80
+joint calls 12800
