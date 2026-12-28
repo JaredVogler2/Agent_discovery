@@ -1,0 +1,7 @@
+# Are the end schedules exceptional? • 2026-12-28 UTC
+
+Exploratory motivation from the known primary result. The lead has seen the original early and late schedules. No intermediate origin outcomes have been inspected. Use only [the first study's](protocol.md) eligible aggregate endpoint boxes, calendar, head model and monthly weighting. For each of the ten consecutive pairs consider all 16×16 ordered schedule choices. A schedule starts at day j=1,…,16 in each month, then visits on j+7 and j+14. No visits after the 30th. Count each ordered assignment once. Exclude the four corner assignments in each year pair from fresh counts, retaining them for regression checks. Do not use the weekly-like schedules.
+
+Compute exact midpoint-based sign reversals versus the full midpoint calendar, then require strict opposition of source-uncertainty intervals for a robust reversal. Check for undefined denominators and report them. Use the existing ratio routine, and verify sampled midpoint estimates by direct sums over a separate 92-day count array. Require agreement at all original corners. Failure invalidates the analysis.
+
+Predict at least one fresh robust reversal with both starts strictly inside 1 and 16. Separately predict at least one fresh robust reversal in a different year pair than 2005–06. Record smallest absolute start offset permitting a robust reversal, including zero, and report same-start and different-start counts separately. All frequencies describe this finite design only. No independent replications, field sampling inference or p-values.

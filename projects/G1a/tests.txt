@@ -1,0 +1,10 @@
+Six days 27783 ordered trials 5036 observed classes
+Four days 18375 ordered box trials 2790 allow zero sampled exposure
+flip 2005 late early 0.5294429421878415 -5.363622013382181 [-30.63483819437657, 28.80344806283405]
+robust 2005 late early 0.5294429421878415 -5.363622013382181 [0.5025754556570374, 1.0455950666619034, -5.408772969705599, -5.149628774736021]
+ False Counter({'total': 20, 'defined': 20, 'exact eligible': 20, 'tighter': 20, 'identified': 2, 'reverse': 1, 'robust': 1, 'tie': 0, 'large': 0})
+ True Counter({'total': 20, 'defined': 20, 'exact eligible': 20, 'tighter': 20, 'identified': 1, 'tie': 0, 'reverse': 0, 'large': 0})
+flip 2005 weekly_late weekly_early 0.5294429421878415 -0.03470465878929792 [-8.267591540863751, 9.549232092922244]
+weekly_ False Counter({'total': 20, 'defined': 20, 'exact eligible': 20, 'tighter': 20, 'identified': 15, 'reverse': 1, 'tie': 0, 'large': 0})
+weekly_ True Counter({'total': 20, 'defined': 20, 'exact eligible': 20, 'tighter': 20, 'identified': 15, 'tie': 0, 'reverse': 0, 'large': 0})
+Matched 48 annual rows against independent checker

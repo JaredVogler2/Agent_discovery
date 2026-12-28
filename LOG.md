@@ -99,3 +99,4 @@
 - 2025 K1 holdout met minimum coverage. Primary prediction failed and omission of Arkansas changed the sign. Both implementations agreed. Archived G1a outputs and G2R2 review.
 - 2026-12-28 14:53 UTC • G2R2 review → reviewed. Order interval verified in clean clone d995b55. Precision threshold failed.
 - 2026-12-28 14:53 UTC • J1 reserve → scouting. Next ranked question assigned to scout_a.
+- Checkout d995b55 reproduced all K1 panels, G2R2 checks, G1a field outputs and figures available at that commit without a diff. Registered G1a schedule sensitivity.
