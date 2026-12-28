@@ -86,3 +86,5 @@
 - 2026-12-28 14:45 UTC • H3 review → reviewed. Both station panels reproduced and all four hidden cases vanished with inclusive comparison.
 - 2026-12-28 14:45 UTC • G2R2 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 • Clean checkout 50e4576 verified updated G3b tests and figures with no diff. Registered a lead follow-up on the same G3b conjecture, using the known primary results.
+- Pretest correction to the plan. Subtracting 2h(r−1) from h(k+r) gives h(k+2−r), correcting the one-unit slip in the largest-gap formula before running any grid. The stated δ and prediction are unchanged.
+- 2026-12-28 14:47 UTC • K1 scouting → testing. Registered soil temperature harmonic test before retrieval.
