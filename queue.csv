@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-AA3,1,testing,prior,projects/AA3/protocol.md,,Test synthetic overlap controls then first Swiss inventory pair,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
+AA3,1,testing,prior,projects/AA3/freeze.md,,Compare 2010 to 2016 and test identity concentration per attribution-plan.md,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
 X2,2,testing,scout_b,projects/X2/eccentric-plan.md,,Check eccentric uniqueness with derivative bounds,3/3/4/4,Can two days of shadow-tip traces identify a tilted dial plane and clock offset without known gnomon inclination?
 X3,3,scouting,scout_a,projects/X3/assignment.md,,Screen gradient peak order under pump delay,3/3/4/4,Can two gradients agree on peak order yet allow a reversal between them under uncertain pump delay?
 Y1,4,reserve,,scouting.md,,"Require an anchored sample with feasible orders. Preserve row totals and bound the minimum edits for possible and forced reversal, testing exact small instances first.",3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?

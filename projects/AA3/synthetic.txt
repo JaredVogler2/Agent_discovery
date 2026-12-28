@@ -1,0 +1,3 @@
+split shifted four columns, mask loss 0, one-to-one loss [40, 20, 0]
+three points, summed credit 5 covered 3
+512 binary and 200 ternary comparisons passed
