@@ -1,0 +1,2 @@
+intervals 8 mixed widths normalized [9.73674316e-06 3.31135723e-03 2.75369737e-02 1.68119631e-01]
+intervals 32 mixed widths normalized [2.10734863e-06 2.08101001e-04 1.82391140e-03 2.26232621e-02]
