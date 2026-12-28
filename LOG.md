@@ -365,3 +365,5 @@
 - P1 • Additional review gives a size-independent local stability estimate in the bond norm. A separate AI reviewer derived the extension estimate and checked the final argument.
 - 2026-12-28 17:30 UTC • T1 testing → review. Carrying station and truck inventory still gives 544 at baseline, but raises the slower-service bound to 3898.
 - T2 • Register [full-panel upper check](projects/T2/upper-plan.md) after the every-fourth-cell diagnostic.
+- 2026-12-28 17:31 UTC • T1 review → reviewed. Carried-inventory bounds reproduced. Neither primary nor follow-up excludes one truck at 916 exceptions.
+- 2026-12-28 17:31 UTC • U1 reserve → scouting. Next ranked question assigned to scout_a.
