@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[L3 · Marine temperature extremes](projects/L3/draft.md)|One of 221 six-cell events lacked a sustained local event. None also passed the mean of local thresholds throughout.|[Reproduction](projects/L3/README.md) · [Field check](projects/L3/field-review.md) · [Model check](projects/L3/synthetic-review.md)|
 |[M2 · Energy for ramped reserve](projects/M2/draft.md)|Under one specified call rule, matching local windows and extrema can hide the full extra ramp energy of 2(H−1)R.|[Reproduction](projects/M2/README.md) · [Review](projects/M2/review.md)|
 |[M1 · Compulsory downhill destinations](projects/M1/manuscript.md)|Diameter at most two characterizes a universal simultaneous minimum for all nonempty source sets under a uniform slope cap.|[Reproduction](projects/M1/README.md) · [Review](projects/M1/review.md)|
 |[A3 · Weighted synthesis](projects/A3/manuscript.md)|Four synthetic studies can hide opposite pooled signs despite exact signed differences and both arm totals. A heterogeneity bound limits the size of such reversals.|[Reproduction](projects/A3/README.md) · [Review](projects/A3/review.md) · [Bound](projects/A3/bound-review.md)|
