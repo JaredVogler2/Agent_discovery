@@ -9,3 +9,9 @@ Write a_j=1/L_j and k=2 log 40. Find λ solving Σ(λ−a_j)₊²/b_j=k. For eve
 Equality holds for w proportional to (λ−a_j)₊/b_j. The [independent script](independent.py) enumerates possible active prefixes and solves the quadratic with decimal arithmetic. This optimizes the stated bound only among weights constant within each chain.
 
 Before receiving the development interpretation, the lead obtained the [aggregate results](independent-dev.txt) for 22,716 pairs. The score difference 0.02969 exceeds 0.02579 by 0.00391. Doubling the variance proxy removes the positive lower limit. The utility diagnostic also shows a first-week excess. The calculation cannot distinguish recording changes from behavior, cohort composition or data processing. Exact seven-day gaps collapse abruptly in 2004, so the early result cannot be generalized by treating the calendar as unchanged.
+
+## Transfer and the coverage failure
+
+None of the 2006–11 chains passed the registered minimum, so there is no primary holdout estimate. The 1,142 date-matched units have an all-unit calendar allowance of 0.6751. Their raw difference cannot isolate a second-week effect. Even using just the published week-one missing count, no more than 202 of 1,142 pairs can have entries in both weeks.
+
+In the [earlier sample](independent-early.txt) the same calculation used 20,137 pairs. Its 0.03173 difference exceeded the combined allowance by 0.00475. Both early and development windows clear the three-window adjusted threshold at the original variance assumption. Both lose the result if the variance proxy doubles. The early comparison was added after the development coverage break was known. It cannot rescue the original two-era prediction.

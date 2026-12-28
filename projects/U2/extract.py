@@ -130,6 +130,8 @@ def baseline(cells,tag):
 
 def main(era):
     ledger,scores,manifest=read(era)
+    from spacing import audit
+    audit(era,ledger,scores)
     if era!='dev':
         counts=Counter()
         for r in ledger.values():
