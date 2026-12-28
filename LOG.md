@@ -469,3 +469,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 18:33 UTC • Z2 testing → testing. Registered separate modulus exponent after reviewing equal-amplitude tangent examples.
 - 2026-12-28 18:34 UTC • V2 review → reviewed. Clean calculation replay passed. One 2023 endpoint correction left midpoint comparisons unchanged.
 - 2026-12-28 18:34 UTC • V3 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 18:34 UTC • Z2 testing → review. Reviewed complex and amplitude bounds. Drift produced 149 wrong decisions among 980 counterrotation calls.
