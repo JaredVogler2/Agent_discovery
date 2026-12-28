@@ -399,3 +399,4 @@
 - 2026-12-28 17:48 UTC • N3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:48 UTC • M3 scouting → testing. Registered extinction envelope theorem and synthetic thermal mixture comparisons.
 - 2026-12-28 17:50 UTC • L4 testing → testing. Independent checks confirm 30 exclusions of 853. Register alternative summaries on inspected data.
+- 2026-12-28 17:51 UTC • N3 scouting → testing. Registered paired weather controls and blinded detection challenge.
