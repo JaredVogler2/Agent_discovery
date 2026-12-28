@@ -328,3 +328,4 @@
 - 2026-12-28 17:10 UTC • S3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:11 UTC • B3 review → reviewed. Reopened design passed numerical checks at 4b4cd02. Tight obstruction proof reviewed. All 96 endpoints separately bracketed.
 - 2026-12-28 17:11 UTC • K3 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 17:12 UTC • S1 scouting → testing. Registered locked weekly reports and lag dependence tests before outcome inspection.

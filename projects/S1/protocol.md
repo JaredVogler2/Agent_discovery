@@ -1,0 +1,27 @@
+# S1 • Does a shared delay require independence from planting week?
+
+28 December 2026. No state outcomes inspected. Checked archive listings, sample May table headers from the target years and survey notes of an unrelated November 2026 issue. Primary use is a test of aggregate crop models under a stated interpretation of the reports. R1 compared two sets of already paired intervals. Here the two cumulative margins within each year are unpaired and can reflect changing reporting weights. We test a restriction on assignment of lags to planting cohorts, without claiming to recover the actual biological process.
+
+## Data lock
+
+National USDA NASS Crop Progress weekly releases dated April–June. Iowa corn, 2018–2021 development. Illinois corn, 2022–2025 locked transfer. Within each state test all six unordered season pairs. Use the named state row in Corn Planted and Corn Emerged tables, percent current and previous week only, dated by reference Sunday. Avoid national estimates, prior-year and historical-average columns. Use first published current-week estimates. Retain revisions from next reports separately. Unavailable cells stay missing, printed dash treated as zero only if explained as zero, absent tables unconstrained. Do not infer zeros or completion from table starts or stops. Check monotonicity, date alignment, report counts, linked revisions and E≤P on shared dates. Require ≥6 numeric weeks at each stage in every season, else fail coverage. Archive extracted factual data, URLs and checksums. Freeze Iowa before extracting Illinois.
+
+## Model
+
+Interpret percentages as two margins of a common unit area per season. Each piece has a planting week i and delay d from 1 to 42 integer days, and emerges in week j. Within-week dates can be chosen freely. Let q=0,…,5 identify elapsed-day ranges 7q+1 through 7q+7. Then j=i+q or i+q+1. Conversely each offset can be realized for one common representative delay 7q+4 by assigning an early or late planting day. Thus equality of weekly-bin masses across seasons suffices for compatibility with some shared exact daily law. This is an existence test. Take planting weeks from seven weeks before the first observed Sunday through one week after the last. Tails are unrestricted past the reporting range and can be pooled at the extremes.
+
+For each fixed absolute tolerance e percentage points place each numeric cumulative estimate inside its [value−e,value+e] band clipped to [0,100]. Use nonnegative variables x(season,i,q,offset) in percent, totaling 100 per season and summing to the same masses m(q) across seasons. Constrain all observed planting and emergence cumulatives. A is this free assignment, allowing dependence between lag and planting week. B is the stronger restriction that the common daily lag law is independent of the planting week in each season. This does not require independence from day within week.
+
+For a rigorous **necessary** test B− add, at each planting observation p and q,
+
+    (p−e)m(q) ≤ 100 sum_{i≤t,offset} x(i,q,offset) ≤ (p+e)m(q).
+
+This relaxation allows separate planting curves within bands per delay. Infeasibility rejects B. Feasibility need not establish B. When feasible also test B+ as a sufficient certificate via an explicitly fixed planting distribution: take reported percentages (running maximum if reversals), piecewise linear interpolation between observations, zero until first and 100 the week after last observed planting value. If that curve violates bands, no witness by this route. Require its exact proportionality in each q. Check one-season feasibility separately so within-season contradictions cannot be mistaken for between-season effects.
+
+## Prediction and falsification
+
+For **each** state panel at least one of the six pairs should admit A at e=0.5 pp but exclude B even at e=2 pp via B−. This would show that a failure of a week-independent common delay model need not imply that no common distribution fits. Both panels and the coverage gate are required. Exhaustive finite comparisons, no p-values or selection of a nominally significant pair. Report all combinations and one-season controls. Any failure defeats the joint prediction. If either season alone fails B− at 2 pp label that pair as an internal conflict. There is no requirement for internal versus cross-season share.
+
+Use linear-program feasibility, report numerical tolerance and check residuals. Estimate minimum common tolerance for A, B− by bisection to ≤0.01 pp (zero possible). Compare B+ at 2 pp. Test sensitivity to (1) revisions by taking the envelope of current and linked next-report values before ±0.5 for A and ±2 for B−, (2) simultaneous additional ±5% multiplicative uncertainty in each such reported percentage before these additive bands, (3) lengthening the window to 56 days, (4) restricting to 8–28 days. For alternative windows use q=0…7 or 1…3 respectively and extend early support as needed. The 5% is a stress test for unstable acreage weights, not a known denominator error or an exact acreage model.
+
+The null laws assume no losses, replacements or reporting lags, no subpopulation discrepancies across margins and compatible acreage weighting. Weather, varieties, geography, replanting, survey judgment, correlated reporting errors, changing denominators or misspecified delay support could yield apparent rejection. No weather attribution, true field-level lag inference or population uncertainty claim. Report any narrower diagnostic advances separately.

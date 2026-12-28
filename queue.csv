@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-S1,1,scouting,prior,projects/S1/assignment.md,,Assess seasonal planting and emergence lag differences,4/3/4/5,Can statewide planting and emergence percentages exclude a common lag distribution across seasons?
+S1,1,testing,prior,projects/S1/protocol.md,,Extract Iowa development margins before opening Illinois,4/3/4/5,Can statewide planting and emergence percentages exclude a common lag distribution across seasons?
 S3,2,scouting,scout_a,projects/S3/assignment.md,,Assess the effect of spatial blending on apparent timing,4/3/4/4,Can spatial blending of a moving ocean front make satellite sea surface temperature appear to lead buoy observations?
 K3,3,scouting,scout_b,projects/K3/assignment.md,,Screen geomagnetic time offsets and induction,4/3/3/4,Can nearby magnetic observatories distinguish local induction from timestamp slips using storm direction changes?
 K4,4,reserve,,scouting.md,,Inject synthetic blends at fixed sky positions through rotated pixel masks and compare joint flux and centroid phase with single-source controls.,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
