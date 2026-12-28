@@ -405,3 +405,4 @@
 - 2026-12-28 17:53 UTC • N3 testing → testing. Gadsden 2023–25 had no valid precipitation. Preserve failure and register earlier window before outcome inspection.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 17:54 UTC • M3 testing → review. Both primary and extension counts agree independently. One turn plus one loss is infeasible at the 1% floor.
+- 2026-12-28 17:55 UTC • N3 testing → testing. Gadsden passed in 2017–19 with 68 pairs. Independent threshold calculation agreed. Freeze before geographic transfer.

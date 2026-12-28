@@ -1,0 +1,12 @@
+year,url,sha256,rows,nonmissing
+2012,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2012/CRNH0203-2012-AL_Gadsden_19_N.txt,09b202d7d24fb28b0e29fac4fa8f453021adb1b3703cb727a719902a943165d5,8784,8752
+2013,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2013/CRNH0203-2013-AL_Gadsden_19_N.txt,33aa33fdfc0914aa9a5006bc8a24871c3731a46f6af9b3598f43857446df8568,8760,8759
+2014,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2014/CRNH0203-2014-AL_Gadsden_19_N.txt,4b2b77320283f937f3f5e404f908efd1e2b4f9d584a5d853f80af56da349b37f,8760,8760
+2015,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2015/CRNH0203-2015-AL_Gadsden_19_N.txt,6da20fc9ad740ea0b02ab8ec040cafeb9bae0e266670bcf87b3f89b1d5aec440,8760,8760
+2016,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2016/CRNH0203-2016-AL_Gadsden_19_N.txt,ab3d46dca0e77dddc360bb4afd7890a67c069ce6b09eed244158d89e3e8fe155,8784,8783
+2017,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2017/CRNH0203-2017-AL_Gadsden_19_N.txt,cc3ade6c95a39711313a8737eb16ffa975d06a95579b24b6bb631a78064e0fc0,8760,8760
+2018,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2018/CRNH0203-2018-AL_Gadsden_19_N.txt,b4ef91e8790d1220b5e17e6cf71037766565e652e3534d48c54af3099602a635,8760,8760
+2019,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2019/CRNH0203-2019-AL_Gadsden_19_N.txt,9e1102685c2944fafc82dc39a32bb57d4d6890c8f081a31a2a7c90aaae3fa329,8760,8759
+2020,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2020/CRNH0203-2020-AL_Gadsden_19_N.txt,eaf1d5eecf7feac14f9b0d12343fe50e471da1703e72e4f14d88f02d04c7592b,8784,5866
+2021,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2021/CRNH0203-2021-AL_Gadsden_19_N.txt,d35db56281a5f4200b2c23966cfd15796394b5bea585ba728db7b9bdd07b8e34,8760,0
+2022,https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2022/CRNH0203-2022-AL_Gadsden_19_N.txt,c7d960aaad7b46d9a766b3cdcb9fa30e2ee2c3f4d3f8f1d23d0775f8cc0bef5d,8760,9

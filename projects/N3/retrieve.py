@@ -24,14 +24,14 @@ def save(name,header,rows):
         w.writerow(header)
         w.writerows(rows)
 
-def get(part):
+def get(part,original=False):
     ident,station=STATIONS[part]
     urls=[]
-    for year in (2023,2024,2025):
+    for year in ((2023,2024,2025) if original else (2017,2018,2019)):
         urls.append(ROOT+f'subhourly01/{year}/CRNS0101-05-{year}-{station}.txt')
         for m in range(4,10):
             urls.append(ROOT+f'gsrn/history/W_GSRN_KWBC_20261101100001_I_{ident}_{year}{m:02d}01000000_{year}{m+1:02d}01000000.csv')
-    with ThreadPoolExecutor(3) as ex:save(f'inputs{part}',['url','sha256'],ex.map(fetch,urls))
+    with ThreadPoolExecutor(3) as ex:save('failed-inputs' if original else f'inputs{part}',['url','sha256'],ex.map(fetch,urls))
     climate={}
     temp={}
     for url in urls:
@@ -50,7 +50,7 @@ def get(part):
                     climate[time]=D(row[8]),D(row[9]),int(row[10]),int(row[11])
     return temp,climate
 
-def validate(part,temp,climate):
+def validate(part,temp,climate,original=False):
     expected=3*183*288
     def valid(x):return x.is_finite() and -40<=x<=55
     report=[]
@@ -77,14 +77,14 @@ def validate(part,temp,climate):
             offset=shift
             best=len(dif)
             passes=med<=D('.15') and min(counts)*100>=best and 5*best>=4*expected
-    save(f'quality{part}',('subtract expected received validated median_diff neq13 neq21 neq32 weather_ok').split(),report)
+    save('failed-quality' if original else f'quality{part}',('subtract expected received validated median_diff neq13 neq21 neq32 weather_ok').split(),report)
     print(report,flush=True)
     assert passes
     if part:
         with open('quality0.csv') as f:assert str(offset)==max(csv.DictReader(f),key=lambda r:int(r['validated']))['subtract']
     return selected
 
-def events(part,records):
+def events(part,records,original=False):
     wet={}
     dry={}
     for t in sorted(records):
@@ -111,10 +111,42 @@ def events(part,records):
             data=[v for h in range(-3,3) for v in records[x+h*DELTA][:3]]
             rows.append([n,kind,x.isoformat(),records[x][3],light,*data])
     print('wet days, matched',len(wet),n,flush=True)
-    save(f'events{part}',['pair','kind','utc','rain_mm','solar_sum3',*FIELDS],rows)
-    save(f'coverage{part}',['date','onset'],[[day,t.isoformat()] for day,(t,_) in sorted(wet.items())])
-    assert n>=25
+    save('failed-events' if original else f'events{part}',['pair','kind','utc','rain_mm','solar_sum3',*FIELDS],rows)
+    save('failed-coverage' if original else f'coverage{part}',['date','onset'],[[day,t.isoformat()] for day,(t,_) in sorted(wet.items())])
+    if original:assert n==0
+    else:assert n>=25
+
+def hourly(part,climate):
+    station=STATIONS[part][1]
+    urls=[ROOT+f'hourly02/{y}/CRNH0203-{y}-{station}.txt' for y in range(2017,2020)]
+    save(f'hourly{part}', ['url','sha256'],map(fetch,urls))
+    n=ok=wet=agree=0
+    for url in urls:
+        for row in (CACHE/Path(url).name).read_text().splitlines():
+            v=row.split()
+            time=v[1]+v[2]
+            if not '04010000'<time[4:]<='10010000':continue
+            h=datetime.strptime(time,'%Y%m%d%H%M')
+            p=D(v[12])
+            if not 0<=p<=1200:continue
+            try:bins=[climate[(h-j*DELTA).strftime('%Y%m%d%H%M')][1] for j in range(12)]
+            except KeyError:continue
+            if not all(0<=v<=100 for v in bins):continue
+            a=sum(bins)
+            correct=abs(a-p)<=D('.1')
+            n+=1
+            ok+=int(correct)
+            if max(a,p)>0:
+                wet+=1
+                agree+=int(correct)
+    print('possible complete agree wet wet_agree',183*24*3,n,ok,wet,agree)
+    assert n>=.9*183*24*3 and ok>=.95*n and wet>=100 and agree>=.90*wet
 
 if __name__=='__main__':
-    part=int(sys.argv[1])
-    events(part,validate(part,*get(part)))
+    if sys.argv[1]=='original':
+        events(0,validate(0,*get(0,True),original=True),True)
+    else:
+        k=int(sys.argv[1])
+        temp,climate=get(k)
+        hourly(k,climate)
+        events(k,validate(k,temp,climate))
