@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AB2 · Glass stress](projects/AB2/manuscript.md)|Error and wavelength spacing change which extra reading most reduces stress ambiguity in a synthetic model.|[Replay](projects/AB2/README.md) · [Review](projects/AB2/review.md)|
 |[AC2 · Yaw measurements](projects/AC2/draft.md)|Three events preserve worst-case discrimination in a two-height model. Separate positive and negative thresholds erase discrimination.|[Replay](projects/AC2/README.md) · [Review](projects/AC2/review.md)|
 |[Z3 · Dublin sound](projects/Z3/draft.md)|196 conditional majority calls in 15,735 sampled records, with 195 surviving five conventions. Three archives were unavailable.|[Replay](projects/Z3/README.md) · [Review](projects/Z3/review.md)|
 |[AA4 · Woven ribbon design](projects/AA4/draft.md)|Two modeled weaves match both extension curves but differ by 7.54° in geometric shear limit.|[Replay](projects/AA4/README.md) · [Review](projects/AA4/review.md) · [Disclosure](projects/AA4/disclosure.md)|

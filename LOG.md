@@ -563,3 +563,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:34 UTC • AC2 review → reviewed. Exact and independent runs agree across seven models. Clean checkout d4dfe60 passed. Conditional three-event theorem only.
 - 2026-12-28 19:34 UTC • AE1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 19:36 UTC • AB2 testing → review. Independent MILP confirms reversal. Spread-band bracket failed.
+- 2026-12-28 19:36 UTC • AB2 review → reviewed. Clean replay f202c1e passed. Both primary rankings invert at higher error. One continuum bracket failed.
+- 2026-12-28 19:36 UTC • AC3 reserve → scouting. Next ranked question assigned to prior.
