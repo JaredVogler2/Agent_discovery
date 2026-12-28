@@ -1,0 +1,39 @@
+two identical profiles [1, 2, 3, 5]
+sharp identical profiles [1, 2, 3, 4, 5]
+two0 2 2 1 1 1 0
+two1 -3 -3 -1 -1 -1 0
+sharp0 -1/9 0 0 0 0 0
+sharp1 1/9 0 0 0 0 0
+full 441 ties 189
+exact_call 252 wrong 0
+call64 252 wrong 0
+call32 252 wrong 0
+call16 224 wrong 0
+exact_wide 252 wrong 0
+wide64 252 wrong 0
+wide32 252 wrong 0
+wide16 220 wrong 0
+breadth_sign 434 wrong 231
+breadth collision groups 0
+symmetric 216 ties 84
+exact_call 132 wrong 0
+call64 132 wrong 0
+call32 132 wrong 0
+call16 114 wrong 0
+exact_wide 132 wrong 0
+wide64 132 wrong 0
+wide32 132 wrong 0
+wide16 114 wrong 0
+breadth_sign 212 wrong 99
+breadth collision groups 0
+asymmetric 225 ties 105
+exact_call 120 wrong 0
+call64 120 wrong 0
+call32 120 wrong 0
+call16 110 wrong 0
+exact_wide 120 wrong 0
+wide64 120 wrong 0
+wide32 120 wrong 0
+wide16 106 wrong 0
+breadth_sign 222 wrong 132
+breadth collision groups 0

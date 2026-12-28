@@ -1,0 +1,5 @@
+independent exact and frequency decisions match on 2670 rows
+breadth_sign [(('tie', 0), 7), (('tie', 1), 182), (('unequal', -1), 49), (('unequal', 1), 203)]
+log64 [(('tie', 0), 3), (('tie', 1), 186), (('unequal', 1), 252)]
+log32 [(('tie', 0), 3), (('tie', 1), 186), (('unequal', 1), 252)]
+log16 [(('tie', 0), 3), (('tie', 1), 186), (('unequal', 1), 252)]

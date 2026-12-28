@@ -1,0 +1,4 @@
+world 0 breadths 4 10 15 20 4
+estimate 1 frequency certificate 0.863480767842 1.15037831712
+world 1 breadths 4 10 15 20 4
+estimate -1 frequency certificate -1.15664367173 -0.862027505681
