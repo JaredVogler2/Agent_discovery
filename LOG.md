@@ -242,3 +242,4 @@
 - 2026-12-28 16:21 UTC • P2 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 16:23 UTC • O1 review → reviewed. Three material gaps at reporting precision, none at wider errors. Numerical replay passed e2c6dd8.
 - 2026-12-28 16:23 UTC • P1 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 16:23 UTC • H7 testing → review. Lead received protocol and proof proposal before outcomes. Independent history checker prepared.
