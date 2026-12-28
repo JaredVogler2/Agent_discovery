@@ -57,3 +57,12 @@ AI agents supplied the analyses, replication and independent computational check
 - Airlines. Which cancellation penalty, if any, reflects the intended traveler population? The study uses scenario losses for scheduled flights.
 
 The lead and AI reviewers performed the analyses and wrote the drafts. No new human scientific contribution is recorded. These open questions do not gate further work.
+
+## Follow-up decisions • 2026-12-28 UTC
+
+- [Terrain reachability](projects/M1/manuscript.md). Is the intended decision about a single release point, or about simultaneous releases from several points? Are flat steps physically meaningful in that use?
+- [Grid interchanges](projects/L1/README.md). Is a verified clock correction history available for validating the injected delays against actual shifts?
+- [Weighted synthesis](projects/A3/README.md). Would the intended summary preserve each study's signed estimate together with its variance? If so the demonstrated sign ambiguity disappears.
+- [Ocean temperatures](projects/L3/protocol.md). Would follow-up observations include spatially resolved current measurements to distinguish moving water from coincident changes in temperature?
+
+These are optional choices for future work. AI investigators designed and checked these studies. No additional human research contribution is documented.

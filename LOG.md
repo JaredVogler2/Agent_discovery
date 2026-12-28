@@ -160,3 +160,4 @@
 - 2026-12-28 15:32 UTC • M1 review → reviewed. Diameter criterion and computational checks independently reproduced. General graph hardness does not establish grid hardness.
 - 2026-12-28 15:32 UTC • M4 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 15:32 UTC • M2 testing → review. Prior receives baseline traces and protocol before outcomes.
+- Clean remote checkout 02a5d54 reproduced M1 including C++ mesh review and all 13 manifest entries. Added its Python checks to offline replay.
