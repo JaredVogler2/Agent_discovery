@@ -1,0 +1,7 @@
+# Exposure alternatives after the two-clock result
+
+2026-12-28 UTC. Lead follow-up after seeing the 4/5 grid and continuous results. Does one actually need the second clock? For α=p/9 with p=1,2,4 each of the nine orders maps to a different fractional exposure. For p=1,2 no fundamental zero occurs for 0<x<1/2. For p=4 the only possible interior zero is x=1/4, already excluded. Thus noiseless signed harmonic identification alone should suffice even with arbitrary frame spacing.
+
+Use 256 rows, all four original clock corners and nine orders, same gains, amplitudes, quantizers, row grid and no clipping. Generate fresh phases in the original nesting order using Python random.Random(971025) drawing two turns per case. Apply identical phases to every schedule. Compare α=4/5, 1/9, 2/9 and 4/9. Implement all schedules by direct cosine integration and apply the original harmonic and joint inequalities. Check every true order for both methods at 10, 12 and 16 bits and all unquantized identities. Failure of coverage rejects that implementation.
+
+Predict 2/9 harmonic alone certifies at least 90% at 16 bits and beats 4/5 joint at 12 bits. Score both separately. Report all schedules, by order, including losses. Equal gain after exposure normalization assumes equal precision in the averaged signal. Also scale the second gain by α/(4/5) before quantization, representing fixed conversion gain for integrated signal. Retain each schedule and compare reversals. No noise or commercially available sensor is assumed. This is a simulation informed by earlier evidence.
