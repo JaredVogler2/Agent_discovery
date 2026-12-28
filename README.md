@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[S1 · Corn emergence](projects/S1/manuscript.md)|All 12 season pairs fit a shared delay law. Requiring independence from planting week ruled out five pairs at ±2 points. Additional 5% weighting uncertainty removed the contradictions in the relaxed test.|[Reproduction](projects/S1/README.md) · [Review](projects/S1/review.md)|
 |[S3 · Ocean front timing](projects/S3/draft.md)|Widening a simulated front reversed the apparent lag in 134 of 2,489 centered masks. The strongest example moved from −7 to +6 pixel transit times.|[Reproduction](projects/S3/README.md) · [Review](projects/S3/review.md)|
 |[B3 · Oscillator damping](projects/B3/draft.md)|If ordered timing boxes contradict the decay model, three matches suffice to show it at known gain and four with uncertain gain. Both bounds are sharp.|[Reproduction](projects/B3/README.md) · [Proof](projects/B3/proof.md) · [Review](projects/B3/review.md)|
 |[R4 · Reservoir sampling](projects/R4/draft.md)|In 66 of 192 synthetic cases, endpoint checks missed an interior constraint by the chosen volume criterion. Hourly data supplied a separate sampling check.|[Reproduction](projects/R4/README.md) · [Review](projects/R4/review.md)|

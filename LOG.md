@@ -348,3 +348,5 @@
 - 2026-12-28 17:19 UTC • T1 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 17:20 UTC • S1 testing → review. An explicit daily construction resolves the remaining Illinois pair. Both source formats agree on 153 state rows.
 - 2026-12-28 17:20 UTC • K3 testing → testing. Development frozen with seven complete blocks over two days. Independent covariance calculation confirms baseline recovery counts.
+- 2026-12-28 17:21 UTC • S1 review → reviewed. All 20 cases classified exactly. Clean checkout passed. Additional multiplicative error removed every rejection by the necessary test.
+- 2026-12-28 17:21 UTC • T2 reserve → scouting. Next ranked question assigned to prior.
