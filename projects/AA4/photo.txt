@@ -1,0 +1,5 @@
+min_deg trellis ratio 0.675306
+max_deg trellis ratio 0.592173
+35 center/end 100.0 158.0 0.632911 ideal apparent angle 36.8286
+50 center/end 101.0 166.0 0.608434 ideal apparent angle 39.036
+70 center/end 101.0 172.0 0.587209 ideal apparent angle 40.9337

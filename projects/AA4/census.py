@@ -1,4 +1,4 @@
-import csv,gzip
+import csv,gzip,io
 import numpy as np
 from itertools import product
 from contact import widths,transitions,lock
@@ -30,7 +30,7 @@ def main():
     T=transitions(X)
     U=transitions(X.transpose(0,2,1))
     best=None
-    with open('layouts.csv','w') as f,open('groups.csv','w') as g:
+    with open('layouts.csv','w') as f,io.StringIO() as g:
         out=csv.writer(f,lineterminator='\n')
         groups=csv.writer(g,lineterminator='\n')
         header='k l signature size min_deg max_deg min_word max_word'.split()
@@ -62,6 +62,8 @@ def main():
                 if best is None or gap>best[0]+1e-9:
                     best=gap,summary
             out.writerow([k,l,len(X),nall,nvar,cvar,maxgap])
+        with open('groups.csv.gz','wb') as archive:
+            archive.write(gzip.compress(g.getvalue().encode(),mtime=0,compresslevel=6))
     with open('pair.csv','w') as f:
         out=csv.writer(f,lineterminator='\n')
         out.writerow(header)

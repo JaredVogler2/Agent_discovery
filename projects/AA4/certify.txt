@@ -1,0 +1,1 @@
+585 layouts with ratio, 63 masks each, rational brackets confirm ordering

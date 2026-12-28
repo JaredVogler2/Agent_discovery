@@ -543,3 +543,6 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:18 UTC • Z3 testing → testing. No complete 288-label days. Original daily test inconclusive.
 - 2026-12-28 19:19 UTC • AA4 testing → testing. Independent enumeration matched the 7.537 degree contrast and selected pair.
 - 2026-12-28 19:20 UTC • AB1 testing → testing. All 32 endpoint witness checks agree. Separate the inflection definition.
+- 2026-12-28 19:22 UTC • AB1 testing → review. Vandermonde and independent quadrature checks agreed.
+- 2026-12-28 19:22 UTC • AA4 testing → review. Pair and group counts reproduce independently.
+- All 80 offline suites at 89d2c86 passed in fresh clones (Y1 and Z1 together and the remaining 78 together). Additional Y2 passed 115744a. R3 emitted a seawater package deprecation warning.

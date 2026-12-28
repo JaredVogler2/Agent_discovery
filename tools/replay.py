@@ -8,6 +8,8 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'AB1':'test independent=independent.txt timing=timing.txt smooth=smooth.txt quadrature=quadrature.txt figure',
+    'AA4':'cells census independent=independent.txt validate=validation.txt rational certify=certify.txt photo=photo.txt figure',
     'Y2':'design=design.txt pressure=pressure.txt independent=independent.txt branches=branches.txt determinant=determinant.txt smooth=smooth.txt figure',
     'Y1':'original synthetic=synthetic.txt field color=color.txt history=history.txt summarize=summaries.txt independent=independent.txt peaks=peaks.txt prefix=prefix.txt figure',
     'Z1':'design certify sample independent=independent.txt figure',
