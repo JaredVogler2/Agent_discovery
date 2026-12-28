@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 X1,1,review,prior,projects/X1/review.md,,Verify replay and inspect manuscript,4/3/4/4,How small a crease angle correction rescues a loop of individually flat-foldable vertices whose folding motions disagree?
-Q4,2,testing,scout_a,projects/Q4/protocol.md,,Test repeat robustness under acceleration,3/3/4/4,Can rounding in mean orbital elements alone change a ground track repeat classification over a month?
+Q4,2,review,scout_a,projects/Q4/review.md,,Check synthetic interval arguments and replay,3/3/4/4,Can rounding in mean orbital elements alone change a ground track repeat classification over a month?
 S2,3,scouting,scout_b,projects/S2/assignment.md,,Screen meteoric entry catalogue resolution,3/3/4/4,How many apparent low-speed atmospheric entries can arise from rounding and incomplete geometry in a meteor catalogue?
 Y3,4,reserve,,scouting.md,,Derive height separation versus noise tradeoff with common spectral zeros. Compare direct gradient fitting on identical synthetic trajectories and a mistuned vibration band.,4/3/4/4,Can a single free-fall record yield two gravity estimates matched for vibration cancellation but separated in effective measurement height?
 U2,5,reserve,,scouting.md,,Check date resolution and randomization first. Derive estimable contrasts controlling calendar and household effects. Reserve years and test against recurring expenses. Report only aggregates.,4/3/3/4,Can staggered diary start dates separate second-week reporting loss from a household spending cycle?
