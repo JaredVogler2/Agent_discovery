@@ -1,0 +1,2 @@
+event pairs 76800 [(-1, 8128), (0, 69), (1, 68603)] shift checks 153600
+feasible ties checked 1066 max discrepancy 8.881784197001252e-16

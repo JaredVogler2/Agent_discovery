@@ -1,0 +1,11 @@
+smooth example 2 changes 4
+smooth example 3 changes 6
+smooth example 9 changes 18
+smooth example 25 changes 50
+plateau switch 0.3386968873384659
+D, capped boundary, uncapped boundary 0.125 2.101619032286646 2.146446609406726
+D, capped boundary, uncapped boundary 0.25 1.994226418007956 2.0
+D, capped boundary, uncapped boundary 0.3386968873384659 1.9180232931306733 1.9180232931306735
+D, capped boundary, uncapped boundary 0.5 1.7928932188134525 1.7928932188134525
+D, capped boundary, uncapped boundary 1 1.5 1.5
+D, capped boundary, uncapped boundary 4 0.5 0.5

@@ -1,0 +1,5 @@
+# Follow-up on repeated reversals
+
+After reviewing the smooth counterexample and the single-excursion margin, test whether a nonzero hold tolerance imposes a sharp finite crossing limit. Retain H(D)=5/2−√D on [1,4], nonnegative nonincreasing holds, Lipschitz bound 1/2 and variation ≤1. Start and finish below the boundary by at least r>0. Require k intervening positive excursions with alternating margins of at least r, hence 2k sign changes or transitions through equality.
+
+Lead conjecture. At x=√D−1 the earliest next positive point is x+2r, and the earliest return is the square root of the squared positive coordinate plus 4r. Iterating k times from zero should give the sharp margin at final coordinate one. Predict k times that margin tends to (1−log 2)/2. Prove the necessity and construct schedules or refute. Check k=1,2,3,5,10,25,100,1000 using rational enclosures or high precision, verify monotonicity and the variation budget, and independently compare small cases with an alternate method. These extensions apply to the specified dimensionless model.
