@@ -1,0 +1,8 @@
+year,url,sha256,bytes
+1992,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1992.nc,aad86fadf43faa6175cbebff3596fdb80545443086742dd2150afb6d26931d91,478244416
+1993,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1993.nc,d429e879678081d16070062d7c8c234e7e847b3f838d964433933505a7137f7c,477350790
+1994,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1994.nc,e82effa1b8de467f121dd34ca8bacbcdc9c55adb64ce4bc7bae92ba75746c578,475602345
+1995,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1995.nc,bcb75357894c6010086cab9f7eab76a330fc6b390a5e62feaf9f9fc00780b055,462106991
+1996,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1996.nc,ea0857ef9d836f725582d34d246783be12341ffc1f94bf133755a3fa72cb7398,477794497
+1997,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1997.nc,aed46d81a34cd578e8330f5a7f7a3c92884519c2d6c85ab7ba61441f8020c43a,474782276
+1998,https://downloads.psl.noaa.gov/Datasets/noaa.oisst.v2.highres/sst.day.mean.1998.nc,48bf60dfa6a916fd6172c1f7373abf72763cf79a6e9ca52f90a1e2c41fe9fc88,476899336

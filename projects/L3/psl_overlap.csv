@@ -1,0 +1,5 @@
+start,end,url,sha256,values,mismatches
+1991,1992,https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21Agg_LonPM180.csv?sst%5B(1991-01-01):1:(1992-12-31)%5D%5B0%5D%5B(-33.875)%5D%5B(152.625):1:(153.875)%5D,901ddd5ce6418adfc10f46418417b59b7999510863306b92498eb790b3b17566,1950,0
+1993,1994,https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21Agg_LonPM180.csv?sst%5B(1993-01-01):1:(1994-12-31)%5D%5B0%5D%5B(-33.875)%5D%5B(152.625):1:(153.875)%5D,3690e546b3cbc9fe1efdf11676914e1d99e54e11ef700aa05a0e49d644132596,1800,0
+1995,1996,https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21Agg_LonPM180.csv?sst%5B(1995-01-01):1:(1996-12-31)%5D%5B0%5D%5B(-33.875)%5D%5B(152.625):1:(153.875)%5D,6c42f3a3a228ce04d7b293086c30bf8226c0acb40fb9742bd3495865115f12c1,2040,0
+1997,1998,https://coastwatch.pfeg.noaa.gov/erddap/griddap/ncdcOisst21Agg_LonPM180.csv?sst%5B(1997-01-01):1:(1998-12-31)%5D%5B0%5D%5B(-33.875)%5D%5B(152.625):1:(153.875)%5D,c49ae14cee0706417d641af1ab219b63e4bf1fe547d3eacf7989e0958f792025,2490,0

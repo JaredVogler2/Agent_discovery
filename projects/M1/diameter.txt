@@ -1,0 +1,13 @@
+rectangle 6 mesh surfaces 91 R [31, 55, 63] I 23 F 23 minimum False
+rectangle 9 mesh surfaces 190 R [439, 511] I 439 F 23 minimum True
+1 0 {'graphs': 1, 'boxes': 3, 'queries': 3, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+2 1 {'graphs': 1, 'boxes': 9, 'queries': 27, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+3 1 {'graphs': 1, 'boxes': 27, 'queries': 189, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+3 2 {'graphs': 3, 'boxes': 81, 'queries': 567, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+4 1 {'graphs': 1, 'boxes': 81, 'queries': 1215, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+4 2 {'graphs': 25, 'boxes': 2025, 'queries': 30375, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+4 3 {'graphs': 12, 'boxes': 972, 'queries': 14580, 'boundary': 24, 'gap': 0, 'no_min': 24, 'singleton_gap': 0, 'singleton_no_min': 0}
+5 1 {'graphs': 1, 'boxes': 243, 'queries': 7533, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+5 2 {'graphs': 367, 'boxes': 89181, 'queries': 2764611, 'boundary': 0, 'gap': 0, 'no_min': 0, 'singleton_gap': 0, 'singleton_no_min': 0}
+5 3 {'graphs': 300, 'boxes': 72900, 'queries': 2259900, 'boundary': 2640, 'gap': 0, 'no_min': 2880, 'singleton_gap': 0, 'singleton_no_min': 0}
+5 4 {'graphs': 60, 'boxes': 14580, 'queries': 451980, 'boundary': 960, 'gap': 0, 'no_min': 1320, 'singleton_gap': 0, 'singleton_no_min': 0}

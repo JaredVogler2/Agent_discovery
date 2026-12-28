@@ -26,10 +26,13 @@ for y in [1991,1993,1995,1997]:
         for stamp,z,lat,lon,v in rows:
             d=date.fromisoformat(stamp[:10])
             if d.year==1991:continue
-            assert y<=d.year<=y+1 and stamp.endswith('T12:00:00Z') and float(z)==0
+            assert (y<=d.year<=y+1 or d==date(y-1,12,31)) and stamp.endswith('T12:00:00Z') and float(z)==0
             j=(float(lon)-152.625)*4
             assert float(lat)==-33.875 and j==int(j) and 0<=j<=5
             key=str(d),int(j)
+            if d.year<y:
+                assert key in seen and Decimal(v)*100==ref[key]
+                continue
             assert key not in seen
             seen.add(key)
             n+=1
