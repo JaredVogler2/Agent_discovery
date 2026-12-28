@@ -1,0 +1,6 @@
+pair difference t**4 + 9*t**2/2
+coefficient of negative gamma 2917*t**6/9 + 324*t**4 + 81*t**2
+quartic moment term 8503057*t**12/486 + 34992*t**10 + 26244*t**8 + 8748*t**6 + 2187*t**4/2
+0 9/2 2189/2
+1/18 0 2153/2
+1/16 -9/16 4297/4
