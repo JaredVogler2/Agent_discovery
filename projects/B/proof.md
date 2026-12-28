@@ -26,3 +26,13 @@ This follows directly by expanding squared norms and subtracting the complete sq
 - The interior restriction matters. At $m=2$ an ordinary record of length at least five with a sole gap at index 1 receives single-gap contributions $-1/2,+1/2$ from starts 0 and 1. At index 2 in a record of length at least six it receives $-1/2,-1/2,+1/2$, leaving a nonzero total even though $P=0$.
 - For a stationary correlated countermodel take $x_i=(-1)^i Z$ with a symmetric random sign $Z$ on an even circle. At $m=2$ consecutive two-sample means vanish before filling. A single interpolated gap reverses one sign and produces strictly positive variance. Adding independent white noise yields a nonzero baseline and still breaks unbiasedness.
 - The result concerns missing *frequency* readings. Interpolating phase and then differencing produces a different linear operator. Nonisolated gaps, acquisition dead time, nonrandom exclusion of outliers and nonconstant variances also lie outside the claim.
+
+For the protocol's hybrid boundary check with ordinary starts but periodic interpolation, use the boundary sum with $a_s$ zero away from each ordinary window, reading neighbor indices and pair distances modulo $N$. This allows missing endpoints by design.
+
+## Extension after protocol · circular moving-average noise
+
+For $x_t=e_t+b e_{t-1}$ with circular unit white innovations and $N>4m$, $m\ge2$, write $u=1+b^2$ and $v=b$ for the marginal variance and lag-one covariance. Define $T$ as the count of gap pairs separated by three steps, and $R(3)$ by the same filter sum as above. Let $C$ be the covariance matrix. The complete expected energy per start is $H=uR(0)+2vR(1)$. In the norm expansion replace each inner product by the bilinear form with matrix $C$. The convolution $Cq_i$ has coefficients $v/2,u/2-v,v-u,u/2-v,v/2$ about index $i$. Hence the single-gap term from twice the cross product is $2[(v-u)R(0)+(u-2v)R(1)+vR(2)]$. Add $(3u/2-2v)R(0)$ from the square. Products $q_i^T C q_j$ at distances two and three are $u/4-v$ and $v/4$ respectively, and vanish at larger distances. The resulting ratio is
+
+$$1+\frac{G[(3m-6)u+2v(R(2)-2R(1))]+2P(u/4-v)R(2)+TvR(3)/2}{NH}.$$
+
+For $m\ge2$, $R(2)-2R(1)=-2m$. Thus correlation can break the cancellation at $m=2$ even for an isolated single gap. The registered sensitivity masks have $T=0$, so their results alone cannot check the last term.

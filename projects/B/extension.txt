@@ -1,0 +1,14 @@
+ordinary window checks 5914
+18 2 5778 energies verified
+18 3 5778 energies verified
+18 4 5778 energies verified
+19 2 9349 energies verified
+19 3 9349 energies verified
+19 4 9349 energies verified
+20 2 15127 energies verified
+20 3 15127 energies verified
+20 4 15127 energies verified
+21 2 24476 energies verified
+21 3 24476 energies verified
+21 4 24476 energies verified
+21 5 24476 energies verified
