@@ -11,3 +11,9 @@ Jared Vogler requested the investigation and specified the repository process th
 The income-table question above is now deferred. For the [frequency study](projects/B/manuscript.md), can Jared identify an accessible copy of Galleani and Sesia's full equations or a public series of complete frequency measurements with documented gap handling? Does the intended application preserve timestamps or just a gap count?
 
 The initial review-file commit 5c51f84 inherited the workspace Git identity Jared Vogler. The AI wrote and pushed it. Later commits use a local agent identity. No additional intellectual contribution from Jared is recorded.
+
+## Second investigation • 2026-12-28 UTC
+
+Are there instrument logs that distinguish linear interpolation of clock phase from interpolation of frequency? Which averaging factors are typically retained in reports? A second possibility is to study seasonal surveys or dry spells. Are there public records with reliable boundary conventions?
+
+The request to repeat the goal came from Jared. The new scientific questions and analyses are AI work. No further human scientific contribution has been recorded.
