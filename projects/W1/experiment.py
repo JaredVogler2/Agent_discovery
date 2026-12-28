@@ -9,14 +9,14 @@ N=256
 orders=range(-4,5)
 def dist(z):
     return abs(z-round(z))
-def clean_rows(case):
+def clean_rows(case,alpha=.8):
     x=case['j']/N
     y=case['n']+x
     z=abs(y)
     rho=case['T']/case['d']
     assert abs(rho-1000.5)<.06
     values=[]
-    for start,duration,gain in [(0.,1.,case['gain1']),(rho,.8,case['gain2'])]:
+    for start,duration,gain in [(0.,1.,case['gain1']),(rho,alpha,case['gain2'])]:
         mid=start+np.arange(N)+duration/2
         w=np.sinc(z*duration)*np.cos(tau*(z*mid+case['phi']))
         w+=case['harm']*np.sinc(2*z*duration)*np.cos(tau*(2*z*mid+case['psi']))
@@ -25,13 +25,13 @@ def clean_rows(case):
     assert 0<a.min()<a.max()<1
     return a
 
-def identity(a,j,y,rho):
+def identity(a,j,y,rho,alpha=.8):
     F=np.fft.fft(a)/N
     A=F[:,j]
     B=F[:,2*j]
     J=B*A.conj()**2/abs(A)**3
     x=j/N
-    u=(.8*y)%1.
+    u=(alpha*y)%1.
     r=abs(J[1]/J[0]-cos(pi*u)/cos(pi*x))
     p=dist(phase(A[1]/A[0])/tau-y*rho-(u-x)/2)
     assert r<1e-8 and p<1e-8,(j,y,r,p)
@@ -42,7 +42,7 @@ def product(A,B,C,e):
     high=(abs(B)+e)*(abs(A)+e)**2*(abs(C)+e)**3
     return raw,max(0,high-abs(raw))+1e-13*high
 
-def lists(rows,eps):
+def lists(rows,eps,alpha=.8):
     F=np.fft.fft(rows)/N
     e=eps+1e-12
     peaks=np.argsort(abs(F[0,1:N//2+1]))+1
@@ -62,7 +62,7 @@ def lists(rows,eps):
     J,P,M=set(),set(),set()
     for n in orders:
         y=n+x
-        u=(.8*y)%1.
+        u=(alpha*y)%1.
         fu=cos(pi*u)
         error=err1*abs(fx)+err2*abs(fu)
         if abs(raw1*fx-raw2*fu)<=error:
