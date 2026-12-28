@@ -400,3 +400,4 @@
 - 2026-12-28 17:48 UTC • M3 scouting → testing. Registered extinction envelope theorem and synthetic thermal mixture comparisons.
 - 2026-12-28 17:50 UTC • L4 testing → testing. Independent checks confirm 30 exclusions of 853. Register alternative summaries on inspected data.
 - 2026-12-28 17:51 UTC • N3 scouting → testing. Registered paired weather controls and blinded detection challenge.
+- 2026-12-28 17:51 UTC • L4 testing → testing. Freeze 2023 results and register temporal transfer before new data.

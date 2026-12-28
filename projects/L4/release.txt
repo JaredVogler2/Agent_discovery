@@ -1,0 +1,52 @@
+site possible full low signed four_0 four_22.5 four_45 four_67.5 eight
+all 853 30 175 85 407 407 409 420 536
+KATL 80 8 22 7 44 41 47 48 57
+KBOS 42 2 8 3 19 19 18 20 23
+KDEN 61 1 12 6 30 29 28 34 38
+KDFW 48 2 16 11 33 33 30 33 39
+KJFK 41 0 9 6 19 22 23 21 26
+KLAX 90 0 10 14 29 31 30 27 37
+KMIA 66 1 14 3 35 32 31 31 45
+KMSP 75 6 20 6 52 45 50 53 61
+KORD 60 3 14 9 30 34 31 35 41
+KPHX 145 2 22 9 50 46 46 52 66
+KSEA 105 2 20 6 51 57 57 50 78
+KSFO 40 3 8 5 15 18 18 16 25
+pairs among count-only possible
+full low 26
+full signed 14
+full four_0 29
+full four_22.5 28
+full four_45 29
+full four_67.5 30
+full eight 30
+low signed 62
+low four_0 173
+low four_22.5 173
+low four_45 173
+low four_67.5 175
+low eight 175
+signed four_0 82
+signed four_22.5 84
+signed four_45 84
+signed four_67.5 85
+signed eight 85
+four_0 four_22.5 361
+four_0 four_45 346
+four_0 four_67.5 366
+four_0 eight 406
+four_22.5 four_45 360
+four_22.5 four_67.5 350
+four_22.5 eight 407
+four_45 four_67.5 360
+four_45 eight 402
+four_67.5 eight 420
+boundary and false exclusions all days
+full 0 0
+low 0 0
+signed 0 0
+four_0 0 0
+four_22.5 0 0
+four_45 0 0
+four_67.5 0 0
+eight 0 0
