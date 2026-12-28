@@ -8,9 +8,9 @@ def near(x):
 def valid(m,a):
     return m>0 and a[0][0]>=-400 and a[-1][1]<=400
 
-def search(w):
-    nominal=compute(0)
-    wide=compute(w) if w else nominal
+def search(w,nominal=None,wide=None):
+    if nominal is None:nominal=compute(0)
+    if wide is None:wide=compute(w) if w else nominal
     dates={x:(c[0][0],c[-1][1]) for x,(c,b) in wide.items() if x in nominal and c[0][0]>lo and c[-1][1]<hi}
     best=None
     gaps=attempts=0
@@ -21,7 +21,10 @@ def search(w):
             l,u=m-z,m-a
             center=correct(nominal[x][1],m)
             if not valid(m,center):continue
-            for offset in (5,10,20):
+            for offset in (20,10,5):
+                # Overlap cannot exceed 2*offset+1. Outer enlargement only reduces edge guards.
+                bound=min(offset+Q(1,2),min(-l,u)-offset+Q(1,2))
+                if bound<=0 or best and bound<-best[0]:continue
                 for firstlow in (False,True):
                     early,late=[],[]
                     for y,(s,e) in dates.items():
