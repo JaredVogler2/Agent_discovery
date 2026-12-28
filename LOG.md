@@ -195,3 +195,5 @@
 - Archived the N1 and N2 field and simulation drafts for replay. M4 independent finite subset check rejected a 16-symbol solution using 1,187 sampled inputs.
 - 2026-12-28 15:56 UTC • M4 review → reviewed. Sharp three-bit ceiling, 960 setting-by-rule costs and independent panel 460 rejection. Clean replay afa001e passed 12 hashes.
 - 2026-12-28 15:56 UTC • N4 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 15:56 UTC • N1 review → reviewed. Synthetic arrivals only. Verified harmonic certificates and clean replay at f436f7b.
+- 2026-12-28 15:56 UTC • H6 reserve → scouting. Next ranked question assigned to scout_a.

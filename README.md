@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[N1 · First arrivals on a ring](projects/N1/draft.md)|Direction-dependent speed produced 799 false exclusions in 1,000 single-origin simulations. A model allowing directional speed passed a separate synthetic check.|[Reproduction](projects/N1/README.md) · [Review](projects/N1/review.md)|
 |[M4 · Reporting change directions](projects/M4/manuscript.md)|Certification costs up to three extra bits over a promised minimum change. It cost more in 365 of 480 ice-report settings.|[Reproduction](projects/M4/README.md) · [Review](projects/M4/review.md) · [Sharp bound](projects/M4/gap-bound.md)|
 |[B4 · Welch peak rankings](projects/B4/draft.md)|Mean removal reversed two low-frequency peaks in both directions on designed signals. Large relative amplification can coincide with vanishing power.|[Reproduction](projects/B4/README.md) · [Review](projects/B4/review.md) · [Bound](projects/B4/bound-review.md)|
 |[L3 · Marine temperature extremes](projects/L3/draft.md)|One of 221 six-cell events lacked a sustained local event. None also passed the mean of local thresholds throughout.|[Reproduction](projects/L3/README.md) · [Field check](projects/L3/field-review.md) · [Model check](projects/L3/synthetic-review.md)|
