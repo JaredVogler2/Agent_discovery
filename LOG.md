@@ -136,3 +136,4 @@
 - Independent precision review agreed. The four-bit local preservation prediction failed. Direct target reporting was substantially more informative when feasible.
 - Fixed graph L1 holdout matched 492 independent case checks. Raw joint advantage survived every weekly omission but was concentrated in July. Registered L2 route checks after initial grid failed to yield an obstruction.
 - Registered post hoc count comparator transfer test before measuring it in the 2025 panel. Archived independent terrain assessment.
+- Count voting reduced the apparent joint advantage to one raw displacement and prevailed after rounding on 2025 reports.

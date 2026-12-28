@@ -20,3 +20,11 @@ sha256sum -c SHA256SUMS
 ```
 
 The [original verifier](../review_check.py) replayed on the combined windows agreed on all four decisions for [492 trials](trials.csv), including controls. See [weekly results](validation.txt) and [checks](review-results.txt). Optional `python3 -B fetch.py` regenerates the 2025 input and source log in a disposable copy. Source files may change. The 2024 subset is read locally. No random draws.
+
+## A simpler comparator
+
+After seeing 2025 joint and local-fraction outcomes, we registered the [count check](count-plan.md) at 6c51cb7 and applied the original exploratory comparator. Restrict signed candidates to those matching a strict majority of available incident labels, then choose the largest number of matches. Ties abstain and an empty set returns null.
+
+Both directional predictions held. Robust successes on raw displacements were 227/240 by count versus 228 joint and 192 by fraction. No single weekly omission gave counts the lead over joint, and omitting August yielded a tie. For rounded reports the count rule led joint 91 to 86. Clean unaltered weeks favored counts 6 to 4 on raw data and 6 to 0 after coarsening. This limits any claim of a general joint advantage. It is an additional check on the same trials.
+
+Run `python3 -B counts.py >counts.txt` after validation. See [weekly totals](weekly.csv) and [omission differences](counts.txt).

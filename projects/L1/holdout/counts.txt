@@ -1,0 +1,20 @@
+raw J 236 leave one out 196 198
+raw L 234 leave one out 194 198
+raw J1 228 leave one out 188 196
+raw L1 192 leave one out 152 192
+raw C 236 leave one out 196 198
+raw C1 227 leave one out 187 195
+raw difference 36 leave one out 4 36
+coarse J 210 leave one out 172 178
+coarse L 178 leave one out 144 154
+coarse J1 86 leave one out 68 79
+coarse L1 0 leave one out 0 0
+coarse C 210 leave one out 172 178
+coarse C1 91 leave one out 73 81
+coarse difference 86 leave one out 68 79
+raw slip {'J': 236, 'L': 234, 'C': 236, 'J1': 228, 'L1': 192, 'C1': 227}
+robust count minus joint after omissions [-1, 0, -1, -1, -1, -1]
+raw null {'J': 4, 'L': 6, 'C': 6, 'J1': 4, 'L1': 5, 'C1': 5}
+coarse slip {'J': 210, 'L': 178, 'C': 210, 'J1': 86, 'L1': 0, 'C1': 91}
+robust count minus joint after omissions [2, 5, 5, 5, 3, 5]
+coarse null {'J': 0, 'L': 6, 'C': 6, 'J1': 0, 'L1': 0, 'C1': 0}
