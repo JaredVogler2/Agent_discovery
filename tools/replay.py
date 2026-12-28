@@ -30,6 +30,7 @@ suites={
     'L2':'exhaustive=exact.txt raster=raster.txt paths=paths.txt figure independent',
     'A3':'search audit independent_a3 bounds bound_verify figure',
     'M1':'grid=grid.txt reduction sat_check=sat.txt diameter=diameter.txt diameter_audit=diameter_audit.txt figure review_graph',
+    'M2':'inputs checks independent figure',
 }
 
 def replay(root,name):

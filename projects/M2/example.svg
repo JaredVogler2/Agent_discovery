@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+<rect width="1000" height="560" fill="#fff"/>
+<g fill="#18324b" font-family="sans-serif">
+<text x="38" y="39" font-size="24" font-weight="650" text-anchor="start">Switching two equal-energy pulses changes the reserve requirement</text>
+<text x="38" y="68" font-size="16" font-weight="400" text-anchor="start">Response and release each take two steps. A one-tick plateau adds one unit of discharge power.</text>
+<text x="65" y="114" font-size="19" font-weight="600" text-anchor="start">Rapid pulse first</text>
+<text x="65" y="139" font-size="16" font-weight="550" text-anchor="start">Required initial energy  44</text>
+<polyline points="65.0,282.0 473.2,282.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="286" font-size="12" font-weight="400" text-anchor="end">-1</text>
+<polyline points="65.0,262.0 473.2,262.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="266" font-size="12" font-weight="400" text-anchor="end">0</text>
+<polyline points="65.0,242.0 473.2,242.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="246" font-size="12" font-weight="400" text-anchor="end">1</text>
+<polyline points="65.0,222.0 473.2,222.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="226" font-size="12" font-weight="400" text-anchor="end">2</text>
+<polyline points="65.0,202.0 473.2,202.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="206" font-size="12" font-weight="400" text-anchor="end">3</text>
+<polyline points="65.0,182.0 473.2,182.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="186" font-size="12" font-weight="400" text-anchor="end">4</text>
+<polyline points="65.0,162.0 473.2,162.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="166" font-size="12" font-weight="400" text-anchor="end">5</text>
+<polyline points="65.0,262.0 68.5,262.0 72.1,262.0 75.7,262.0 79.2,262.0 82.8,262.0 86.3,242.0 89.8,222.0 93.4,202.0 97.0,182.0 100.5,162.0 104.0,182.0 107.6,202.0 111.2,222.0 114.7,242.0 118.2,262.0 121.8,262.0 125.3,262.0 128.9,262.0 132.4,262.0 136.0,262.0 139.6,222.0 143.1,222.0 146.6,222.0 150.2,182.0 153.8,222.0 157.3,222.0 160.8,222.0 164.4,262.0 167.9,262.0 171.5,262.0 175.1,262.0 178.6,262.0 182.1,262.0 185.7,282.0 189.2,282.0 192.8,282.0 196.3,282.0 199.9,282.0 203.4,282.0 207.0,282.0 210.5,282.0 214.1,282.0 217.7,282.0 221.2,282.0 224.8,282.0 228.3,282.0 231.8,282.0 235.4,282.0 238.9,282.0 242.5,282.0 246.0,282.0 249.6,282.0 253.1,282.0 256.7,282.0 260.2,282.0 263.8,282.0 267.4,282.0 270.9,282.0 274.4,282.0 278.0,282.0 281.5,282.0 285.1,282.0 288.6,282.0 292.2,282.0 295.8,282.0 299.3,282.0 302.9,282.0 306.4,282.0 309.9,282.0 313.5,282.0 317.0,282.0 320.6,282.0 324.1,282.0 327.7,282.0 331.2,262.0 334.8,262.0 338.3,262.0 341.9,262.0 345.4,262.0 349.0,262.0 352.6,242.0 356.1,222.0 359.6,202.0 363.2,182.0 366.8,202.0 370.3,222.0 373.8,242.0 377.4,262.0 380.9,262.0 384.5,262.0 388.1,262.0 391.6,262.0 395.1,262.0 398.7,282.0 402.2,282.0 405.8,282.0 409.3,282.0 412.9,282.0 416.4,282.0 420.0,282.0 423.5,282.0 427.1,282.0 430.6,282.0 434.2,282.0 437.8,282.0 441.3,282.0 444.8,282.0 448.4,282.0 451.9,282.0 455.5,262.0 459.0,262.0 462.6,262.0 466.1,262.0 469.7,262.0 473.2,262.0" stroke="#aa4926" stroke-width="2" fill="none"/>
+<text x="65" y="305" font-size="14" font-weight="500" text-anchor="start">Baseline power</text>
+<polyline points="65.0,483.0 473.2,483.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="487.0" font-size="12" font-weight="400" text-anchor="end">0</text>
+<polyline points="65.0,449.0 473.2,449.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="453.0" font-size="12" font-weight="400" text-anchor="end">10</text>
+<polyline points="65.0,415.0 473.2,415.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="419.0" font-size="12" font-weight="400" text-anchor="end">20</text>
+<polyline points="65.0,381.0 473.2,381.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="385.0" font-size="12" font-weight="400" text-anchor="end">30</text>
+<polyline points="65.0,347.0 473.2,347.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="53" y="351.0" font-size="12" font-weight="400" text-anchor="end">40</text>
+<polyline points="65.0,483.0 68.5,483.0 72.1,483.0 75.7,483.0 79.2,483.0 82.8,483.0 86.3,479.6 89.8,472.8 93.4,462.6 97.0,449.0 100.5,432.0 104.0,418.4 107.6,408.2 111.2,401.4 114.7,398.0 118.2,398.0 121.8,398.0 125.3,398.0 128.9,398.0 132.4,398.0 136.0,398.0 139.6,391.2 143.1,384.4 146.6,377.6 150.2,364.0 153.8,357.2 157.3,350.4 160.8,343.6 164.4,343.6 167.9,343.6 171.5,343.6 175.1,343.6 178.6,343.6 182.1,343.6 185.7,347.0 189.2,350.4 192.8,353.8 196.3,357.2 199.9,360.6 203.4,364.0 207.0,367.4 210.5,370.8 214.1,374.2 217.7,377.6 221.2,381.0 224.8,384.4 228.3,387.8 231.8,391.2 235.4,394.6 238.9,398.0 242.5,401.4 246.0,404.8 249.6,408.2 253.1,411.6 256.7,415.0 260.2,418.4 263.8,421.8 267.4,425.2 270.9,428.6 274.4,432.0 278.0,435.4 281.5,438.8 285.1,442.2 288.6,445.6 292.2,449.0 295.8,452.4 299.3,455.8 302.9,459.2 306.4,462.6 309.9,466.0 313.5,469.4 317.0,472.8 320.6,476.2 324.1,479.6 327.7,483.0 331.2,483.0 334.8,483.0 338.3,483.0 341.9,483.0 345.4,483.0 349.0,483.0 352.6,479.6 356.1,472.8 359.6,462.6 363.2,449.0 366.8,438.8 370.3,432.0 373.8,428.6 377.4,428.6 380.9,428.6 384.5,428.6 388.1,428.6 391.6,428.6 395.1,428.6 398.7,432.0 402.2,435.4 405.8,438.8 409.3,442.2 412.9,445.6 416.4,449.0 420.0,452.4 423.5,455.8 427.1,459.2 430.6,462.6 434.2,466.0 437.8,469.4 441.3,472.8 444.8,476.2 448.4,479.6 451.9,483.0 455.5,483.0 459.0,483.0 462.6,483.0 466.1,483.0 469.7,483.0 473.2,483.0" stroke="#aa4926" stroke-width="2" fill="none"/>
+<polyline points="65.0,333.4 473.2,333.4" stroke="#223456" stroke-width="1.6" fill="none"/>
+<text x="65.0" y="503" font-size="12" font-weight="400" text-anchor="middle">0</text>
+<text x="136.0" y="503" font-size="12" font-weight="400" text-anchor="middle">20</text>
+<text x="207.0" y="503" font-size="12" font-weight="400" text-anchor="middle">40</text>
+<text x="278.0" y="503" font-size="12" font-weight="400" text-anchor="middle">60</text>
+<text x="349.0" y="503" font-size="12" font-weight="400" text-anchor="middle">80</text>
+<text x="420.0" y="503" font-size="12" font-weight="400" text-anchor="middle">100</text>
+<text x="473.25" y="503" font-size="12" font-weight="400" text-anchor="middle">115</text>
+<text x="65" y="532" font-size="14" font-weight="500" text-anchor="start">Cumulative withdrawal by tick and required energy</text>
+<text x="553" y="114" font-size="19" font-weight="600" text-anchor="start">Smooth pulse first</text>
+<text x="553" y="139" font-size="16" font-weight="550" text-anchor="start">Required initial energy  42</text>
+<polyline points="553.0,282.0 961.2,282.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="286" font-size="12" font-weight="400" text-anchor="end">-1</text>
+<polyline points="553.0,262.0 961.2,262.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="266" font-size="12" font-weight="400" text-anchor="end">0</text>
+<polyline points="553.0,242.0 961.2,242.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="246" font-size="12" font-weight="400" text-anchor="end">1</text>
+<polyline points="553.0,222.0 961.2,222.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="226" font-size="12" font-weight="400" text-anchor="end">2</text>
+<polyline points="553.0,202.0 961.2,202.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="206" font-size="12" font-weight="400" text-anchor="end">3</text>
+<polyline points="553.0,182.0 961.2,182.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="186" font-size="12" font-weight="400" text-anchor="end">4</text>
+<polyline points="553.0,162.0 961.2,162.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="166" font-size="12" font-weight="400" text-anchor="end">5</text>
+<polyline points="553.0,262.0 556.5,262.0 560.1,262.0 563.6,262.0 567.2,262.0 570.8,262.0 574.3,242.0 577.9,222.0 581.4,202.0 585.0,182.0 588.5,162.0 592.0,182.0 595.6,202.0 599.1,222.0 602.7,242.0 606.2,262.0 609.8,262.0 613.4,262.0 616.9,262.0 620.5,262.0 624.0,262.0 627.5,242.0 631.1,222.0 634.6,202.0 638.2,182.0 641.8,202.0 645.3,222.0 648.9,242.0 652.4,262.0 656.0,262.0 659.5,262.0 663.0,262.0 666.6,262.0 670.1,262.0 673.7,282.0 677.2,282.0 680.8,282.0 684.4,282.0 687.9,282.0 691.5,282.0 695.0,282.0 698.5,282.0 702.1,282.0 705.6,282.0 709.2,282.0 712.8,282.0 716.3,282.0 719.9,282.0 723.4,282.0 727.0,282.0 730.5,282.0 734.0,282.0 737.6,282.0 741.1,282.0 744.7,282.0 748.2,282.0 751.8,282.0 755.4,282.0 758.9,282.0 762.5,282.0 766.0,282.0 769.5,282.0 773.1,282.0 776.6,282.0 780.2,282.0 783.8,282.0 787.3,282.0 790.9,282.0 794.4,282.0 798.0,282.0 801.5,282.0 805.0,282.0 808.6,282.0 812.1,282.0 815.7,282.0 819.2,262.0 822.8,262.0 826.3,262.0 829.9,262.0 833.5,262.0 837.0,262.0 840.5,222.0 844.1,222.0 847.6,222.0 851.2,182.0 854.8,222.0 858.3,222.0 861.8,222.0 865.4,262.0 869.0,262.0 872.5,262.0 876.0,262.0 879.6,262.0 883.1,262.0 886.7,282.0 890.2,282.0 893.8,282.0 897.3,282.0 900.9,282.0 904.5,282.0 908.0,282.0 911.5,282.0 915.1,282.0 918.6,282.0 922.2,282.0 925.8,282.0 929.3,282.0 932.8,282.0 936.4,282.0 940.0,282.0 943.5,262.0 947.0,262.0 950.6,262.0 954.1,262.0 957.7,262.0 961.2,262.0" stroke="#087975" stroke-width="2" fill="none"/>
+<text x="553" y="305" font-size="14" font-weight="500" text-anchor="start">Baseline power</text>
+<polyline points="553.0,483.0 961.2,483.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="487.0" font-size="12" font-weight="400" text-anchor="end">0</text>
+<polyline points="553.0,449.0 961.2,449.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="453.0" font-size="12" font-weight="400" text-anchor="end">10</text>
+<polyline points="553.0,415.0 961.2,415.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="419.0" font-size="12" font-weight="400" text-anchor="end">20</text>
+<polyline points="553.0,381.0 961.2,381.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="385.0" font-size="12" font-weight="400" text-anchor="end">30</text>
+<polyline points="553.0,347.0 961.2,347.0" stroke="#d9e1e5" stroke-width="1" fill="none"/>
+<text x="541" y="351.0" font-size="12" font-weight="400" text-anchor="end">40</text>
+<polyline points="553.0,483.0 556.5,483.0 560.1,483.0 563.6,483.0 567.2,483.0 570.8,483.0 574.3,479.6 577.9,472.8 581.4,462.6 585.0,449.0 588.5,432.0 592.0,418.4 595.6,408.2 599.1,401.4 602.7,398.0 606.2,398.0 609.8,398.0 613.4,398.0 616.9,398.0 620.5,398.0 624.0,398.0 627.5,394.6 631.1,387.8 634.6,377.6 638.2,364.0 641.8,353.8 645.3,347.0 648.9,343.6 652.4,343.6 656.0,343.6 659.5,343.6 663.0,343.6 666.6,343.6 670.1,343.6 673.7,347.0 677.2,350.4 680.8,353.8 684.4,357.2 687.9,360.6 691.5,364.0 695.0,367.4 698.5,370.8 702.1,374.2 705.6,377.6 709.2,381.0 712.8,384.4 716.3,387.8 719.9,391.2 723.4,394.6 727.0,398.0 730.5,401.4 734.0,404.8 737.6,408.2 741.1,411.6 744.7,415.0 748.2,418.4 751.8,421.8 755.4,425.2 758.9,428.6 762.5,432.0 766.0,435.4 769.5,438.8 773.1,442.2 776.6,445.6 780.2,449.0 783.8,452.4 787.3,455.8 790.9,459.2 794.4,462.6 798.0,466.0 801.5,469.4 805.0,472.8 808.6,476.2 812.1,479.6 815.7,483.0 819.2,483.0 822.8,483.0 826.3,483.0 829.9,483.0 833.5,483.0 837.0,483.0 840.5,476.2 844.1,469.4 847.6,462.6 851.2,449.0 854.8,442.2 858.3,435.4 861.8,428.6 865.4,428.6 869.0,428.6 872.5,428.6 876.0,428.6 879.6,428.6 883.1,428.6 886.7,432.0 890.2,435.4 893.8,438.8 897.3,442.2 900.9,445.6 904.5,449.0 908.0,452.4 911.5,455.8 915.1,459.2 918.6,462.6 922.2,466.0 925.8,469.4 929.3,472.8 932.8,476.2 936.4,479.6 940.0,483.0 943.5,483.0 947.0,483.0 950.6,483.0 954.1,483.0 957.7,483.0 961.2,483.0" stroke="#087975" stroke-width="2" fill="none"/>
+<polyline points="553.0,340.2 961.2,340.2" stroke="#223456" stroke-width="1.6" fill="none"/>
+<text x="553.0" y="503" font-size="12" font-weight="400" text-anchor="middle">0</text>
+<text x="624.0" y="503" font-size="12" font-weight="400" text-anchor="middle">20</text>
+<text x="695.0" y="503" font-size="12" font-weight="400" text-anchor="middle">40</text>
+<text x="766.0" y="503" font-size="12" font-weight="400" text-anchor="middle">60</text>
+<text x="837.0" y="503" font-size="12" font-weight="400" text-anchor="middle">80</text>
+<text x="908.0" y="503" font-size="12" font-weight="400" text-anchor="middle">100</text>
+<text x="961.25" y="503" font-size="12" font-weight="400" text-anchor="middle">115</text>
+<text x="553" y="532" font-size="14" font-weight="500" text-anchor="start">Cumulative withdrawal by tick and required energy</text>
+</g></svg>
