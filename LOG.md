@@ -534,3 +534,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:12 UTC • Y2 testing → review. Six simultaneous overlaps persisted under an early smooth cooling front.
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - Both Y1 and Z1 passed clean repository replay 89d2c86, including all 510 opposing order fits and 32 source scenarios.
+- 2026-12-28 19:14 UTC • Y2 review → reviewed. Clean 115744a replay confirmed ideal margin and six smooth loaded counterexamples.
+- 2026-12-28 19:14 UTC • AB1 reserve → scouting. Next ranked question assigned to prior.
