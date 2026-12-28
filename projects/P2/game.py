@@ -33,14 +33,14 @@ with open('reflectance.csv') as f:
     data={(r['role'],r['class']):np.array([float(r[str(i)]) for i in range(2094,2407)]) for r in csv.DictReader(f)}
 labels=sorted(k for role,k in data if role=='template')
 assert len(labels)==12
-print('query,template,fixed,shared,independent')
-for u,v in product(labels,repeat=2):
-    y=data['query',u][channels-2094]
-    x=data['template',v][channels[:,None]-2094+np.arange(-6,7)].T
-    options=[(row,row) for row in x]
-    fixed=game(y,options[6:7])
-    shared=min(game(y,options[j:j+2]) for j in range(12))
-    relaxed=game(y,[(x.min(axis=0),x.max(axis=0))])
-    assert relaxed<=shared+1e-7 and shared<=fixed+1e-7
-    print(u,v,*(f'{z:.9f}' for z in (fixed,shared,relaxed)),sep=',')
-
+if __name__=='__main__':
+    print('query,template,fixed,shared,independent')
+    for u,v in product(labels,repeat=2):
+        y=data['query',u][channels-2094]
+        x=data['template',v][channels[:,None]-2094+np.arange(-6,7)].T
+        options=[(row,row) for row in x]
+        fixed=game(y,options[6:7])
+        shared=min(game(y,options[j:j+2]) for j in range(12))
+        relaxed=game(y,[(x.min(axis=0),x.max(axis=0))])
+        assert relaxed<=shared+1e-7 and shared<=fixed+1e-7
+        print(u,v,*(f'{z:.9f}' for z in (fixed,shared,relaxed)),sep=',')

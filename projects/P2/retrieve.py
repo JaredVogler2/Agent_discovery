@@ -40,12 +40,13 @@ def parse(name, buf):
 if __name__ == '__main__':
     root = Path(sys.argv[1])
     root.mkdir(parents=True, exist_ok=True)
-    with open('selection.csv') as f:
+    prefix = 'transfer-' if len(sys.argv) > 2 else ''
+    with open('transfer.csv' if prefix else 'selection.csv') as f:
         rows = list(csv.DictReader(f))
     names = [AXIS]+[r['filename'] for r in rows]
     with ThreadPoolExecutor(3) as pool:
         files = dict(zip(names, pool.map(fetch, names)))
-    with open('audit.csv', 'w') as log, open('reflectance.csv', 'w') as f:
+    with open(prefix+'audit.csv', 'w') as log, open(prefix+'reflectance.csv', 'w') as f:
         writer, audit = csv.writer(f), csv.writer(log)
         audit.writerow(['name','title','sha256'])
         writer.writerow(['role','class','specimen',*range(2094,2407)])

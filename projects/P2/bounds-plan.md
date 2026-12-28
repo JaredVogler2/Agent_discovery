@@ -1,0 +1,7 @@
+# P2 • Can the constraint box explain neutral reversals?
+
+2026-12-28 UTC. Exploratory diagnostic on the same spectra after discovering that even the neutral 0.5 contaminant reversed a ranking over part of the path. Original and transfer hypotheses both failed. This test cannot change those results.
+
+For α=0,0.01,…,0.40 on every transfer and control mixture, repeat both Diopside vs Actinolite minimax models with gain and slope bounds multiplied by (1−α), and offset bounds multiplied by (1−α) then translated by 0.5α. The neutral fit should give every score exactly (1−α) times its uncontaminated counterpart and zero reversing grid points, a mathematical equivariance check. Require agreement to 1e−6, retaining the original direction tests with margin >1e−6. For real contaminants an equivalent calculation applies the original model to the transformed query (y−0.5α)/(1−α) and scales errors back. Verify equivalence numerically against direct transformed-bound fits to 1e−6. These transformations deliberately hold the neutral reference invariant and do not claim to estimate the instrument calibration.
+
+Prediction beyond the identity is that at least half the original reversing grid points persist for kieserite, and the aggregate count for the three nominally anhydrous contaminants falls by at least half. Require positive original counts. Report counts and overlap for all paths. A failed conjunction rejects this prediction. The grid diagnostic does not establish continuous interval lengths.
