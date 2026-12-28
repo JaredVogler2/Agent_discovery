@@ -455,3 +455,4 @@
 - 2026-12-28 18:25 UTC • V2 scouting → testing. Registered price release eligibility and comparator paths.
 - 2026-12-28 18:26 UTC • S2 review → reviewed. Fresh catalog replay passed. Three paired EFN reversals fell short of five. Fitted speeds can share errors.
 - 2026-12-28 18:26 UTC • Z2 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 18:29 UTC • U2 testing → testing. Seven-day coverage collapsed in 2004. Froze development and registered separate early transfer.
