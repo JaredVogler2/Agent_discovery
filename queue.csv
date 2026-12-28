@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 V1,1,review,scout_a,projects/V1/review.md,,Check alternative correlation and replay the exact margins,4/3/4/4,When dating short tree-ring samples can one missing ring make a false year robust to every single-tree deletion?
-L4,2,scouting,scout_b,projects/L4/assignment.md,,Check calm-wind reporting conventions,3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?
+L4,2,testing,scout_b,projects/L4/protocol.md,,Evaluate prevailing-sector constraints and airport observations,3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?
 M3,3,scouting,prior,projects/M3/assignment.md,,Test spectral line constraints on thermal mixtures,3/3/4/4,Can spectral lines distinguish an unresolved two-temperature emitter from a single temperature after wavelength-dependent attenuation?
 N3,4,reserve,,scouting.md,,Require separate sensor channels and dry cloudy periods as controls. Blind the injected channel and hold out stations.,3/3/4/4,Can radiation and precipitation records distinguish a wet sensor bias from genuine cooling at rain onset?
 O3,5,reserve,,scouting.md,,"Check exact angular coverage on synthetic winds and historical geometry. Descriptive only, outside flight operations.",3/3/4/4,Can a runway closure leave no heading covering an entire range of uncertain wind vectors?
