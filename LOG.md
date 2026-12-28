@@ -188,3 +188,4 @@
 - 2026-12-28 15:49 UTC • N1 testing → review. Independent regeneration matched 336000 synthetic arrival values. Detection, excess and run totals agreed in all 75 settings.
 - Registered N1 anisotropy extension on new seed. All 28 archived suites passed concurrent offline replay at 53fb7be with no tracked changes.
 - Registered a post hoc universal bit-gap proof and proposed 15-vertex sharpness example after the M4 application.
+- Proved the sharp three-bit penalty for unequal intervals. All 1,023 surviving hub pairs fail with four symbols. Investigator checked the lead proof.
