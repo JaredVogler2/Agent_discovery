@@ -199,3 +199,5 @@
 - 2026-12-28 15:56 UTC • H6 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 15:57 UTC • N2 review → reviewed. All 733 combinations verified. Primary model separation failed. Clean replay f436f7b passed.
 - 2026-12-28 15:57 UTC • C2 reserve → scouting. Next ranked question assigned to scout_b.
+- Added four reserve candidates after checking agency documentation. Candidate scores are provisional until screening.
+- N1, N2 and M4 passed offline checks at f436f7b, bringing tested suites to 31. C2 screening shifted from simple headway boxes to periodic routes sharing a stop.

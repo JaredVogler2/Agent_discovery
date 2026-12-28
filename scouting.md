@@ -67,3 +67,14 @@ Agency pages checked on this date. Availability of individual records still need
 |N2|When can stage and discharge observations rule out every slowly drifting monotone rating curve during a flood?|4/4/4/5|Channel shifts can produce apparent hysteresis. [USGS](https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics).|Find the smallest uniform temporal drift consistent with interval measurements. Test looped hydrographs and independently measured discharge. Exclude discharge calculated from the rating curve.|
 |N3|Can radiation and precipitation records distinguish a wet sensor bias from genuine cooling at rain onset?|3/3/4/4|Downdrafts cool nearby sensors together. [USCRN](https://www.ncei.noaa.gov/products/land-based-station/us-climate-reference-network).|Require separate sensor channels and dry cloudy periods as controls. Blind the injected channel and hold out stations.|
 |N4|Can changes in air sampler schedules manufacture a change in weekday particulate pollution contrasts?|4/3/4/4|Wildfires and seasonality affect day contrasts. [EPA](https://www.epa.gov/aqs).|Compare exact sampling calendars on continuous records against balanced weekday subsampling. Hold out monitor-years and group extremes by episode.|
+
+## Sampling geometry and observation histories • 2026-12-28 UTC
+
+The lead verified these official pages. Detailed record requirements remain open. A solar data lead was deferred after HTTP 403 from an NREL address.
+
+|ID|Question|Score|Rival and source|Next test|
+|---|---|---|---|---|
+|O1|Can a cyclone track force acceleration despite position rounding?|4/4/4/5|Rounding can induce apparent turns. [IBTrACS](https://www.ncei.noaa.gov/products/international-best-track-archive).|Compare three-fix minimum acceleration with whole-track fits on reserved storm seasons and check agency overlap.|
+|O2|Can the thickness of a subsurface oxygen minimum be certified from sparse bottle casts?|4/3/4/5|Depth errors and drift can create false extrema. [World Ocean Database](https://www.ncei.noaa.gov/products/world-ocean-database).|Compare interpolation and sharp thickness bounds with withheld dense casts after artificial thinning.|
+|O3|Can a runway closure leave no heading covering an entire range of uncertain wind vectors?|3/3/4/4|Post hoc heading selection may overstate coverage. [FAA chart supplements](https://www.faa.gov/air_traffic/flight_info/aeronav/digital_products/dafd/).|Check exact angular coverage on synthetic winds and historical geometry. Descriptive only, outside flight operations.|
+|O4|Can uneven tree-ring replication mimic sudden changes in drought synchrony across forests?|4/3/4/4|Age trends and changing cohorts induce common signals. [NOAA](https://www.ncei.noaa.gov/products/paleoclimatology).|Hold climate fixed while resampling cohorts from complete records. Compare matched trees with standard chronologies at held-out sites.|

@@ -66,3 +66,13 @@ The lead and AI reviewers performed the analyses and wrote the drafts. No new hu
 - [Ocean temperatures](projects/L3/protocol.md). Would follow-up observations include spatially resolved current measurements to distinguish moving water from coincident changes in temperature?
 
 These are optional choices for future work. AI investigators designed and checked these studies. No additional human research contribution is documented.
+
+## Research choices after independent checks • 2026-12-28 UTC
+
+- [Ice reporting](projects/M4/manuscript.md). Does anyone independently certify that the compared values differ by at least the stated threshold? Which cost should include the public ranges and codebook distribution?
+- [River stages](projects/N2/draft.md). Which station histories document reference changes and defensible measurement tolerances, especially for Vicksburg and Rulo?
+- [First arrivals](projects/N1/draft.md). Are any bounds on distance from the array center available independently of arrival-time order?
+- [Spectra](projects/B4/draft.md). Which instrument exports raw segments, taper and mean-removal settings for a future test?
+- [Reserve](projects/M2/draft.md). Does the relevant dispatch contract require restoration of energy or only a return to baseline power?
+
+The AI team proposed and analyzed these models. No new human scientific contribution or authorization for external action is recorded.
