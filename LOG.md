@@ -413,3 +413,4 @@
 - 2026-12-28 17:56 UTC • M3 review → reviewed. Clean replay and catalog checks passed. Primary distance prediction failed despite the wavelength order guarantee.
 - 2026-12-28 17:56 UTC • O3 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 17:56 UTC • N3 testing → review. Both frozen rules scored 392 rows before key disclosure.
+- 2026-12-28 17:59 UTC • O3 scouting → testing. Registered geometric jump law and historical coarsening comparison.
