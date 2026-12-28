@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-S1,1,review,prior,projects/S1/protocol.md,,Verify Iowa and evaluate frozen Illinois transfer,4/3/4/5,Can statewide planting and emergence percentages exclude a common lag distribution across seasons?
+S1,1,testing,prior,projects/S1/validation-plan.md,,Audit reports and certify integer witnesses,4/3/4/5,Can statewide planting and emergence percentages exclude a common lag distribution across seasons?
 S3,2,testing,scout_a,projects/S3/protocol.md,,Compare mask geometry and apparent front timing,4/3/4/4,Can spatial blending of a moving ocean front make satellite sea surface temperature appear to lead buoy observations?
 K3,3,testing,scout_b,projects/K3/protocol.md,,Evaluate imposed timing slips on development storms,4/3/3/4,Can nearby magnetic observatories distinguish local induction from timestamp slips using storm direction changes?
 T1,4,reserve,,scouting.md,,"First establish time-aligned station capacities. Bound routing needs under truck loading, station changes and depot uncertainty. Require a lower bound robust to reasonable depot flows.",4/3/4/4,What is the smallest relocation fleet consistent with a month of public bicycle-share trips when inventories are unobserved?
