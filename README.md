@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[V3 · Power plant heat accounting](projects/V3/draft.md)|No dispatch bound crossings in 85 months. Three months at one plant require about 3.29% error under fixed residuals.|[Replay](projects/V3/README.md) · [Review](projects/V3/review.md)|
 |[U2 · Spending diaries](projects/U2/manuscript.md)|The seven-day date filter selected few records with purchases in both weeks after 2003. No holdout chain qualified.|[Replay](projects/U2/README.md) · [Review](projects/U2/review.md)|
 |[Z2 · Wheel vibration](projects/Z2/draft.md)|Counterrotation recovered all 1,024 simulated labels with stable gains. Drift caused 149 wrong calls among 980 decisions.|[Design](projects/Z2/design.md) · [Review](projects/Z2/review.md) · [Replay](projects/Z2/README.md)|
 |[V2 · Food price forecasts](projects/V2/draft.md)|The September advantage over frozen January paths reversed when 2022 was omitted. Carrying August prices forward worked best before 2020.|[Replay](projects/V2/README.md) · [Review](projects/V2/review.md)|
