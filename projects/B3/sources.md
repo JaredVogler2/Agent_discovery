@@ -19,3 +19,7 @@
 - Google Patents `"oscillator" "ring down" "threshold" "damping"`, `"attenuator" "decay rate" "nonlinear"`, `"ring down" "attenuation" "damping" "oscillator"` and `"nonlinear damping" "threshold crossing"` returned 503.
 
 Candidate contribution for external review is the exact ordered-box identification and tight obstruction sizes for this decay model. Priority remains uncertain, especially for related results on nonlinear approximation and interval fitting. No patentability or instrument performance claim.
+
+### Additional access test by the lead
+
+On 2026-12-28 UTC the regular Google Patents search for “oscillator ringdown damping attenuation” also returned HTTP 503. Justia and FreePatentsOnline searches for “oscillator ringdown damping” returned 403, as did the PATENTSCOPE entry page. The previous PatentsView query route redirected to the [USPTO transition guide](https://data.uspto.gov/support/transition-guide/patentsview). The [EPO publication server](https://data.epo.org/publication-server/) landing page responded, which did not establish a keyword result. No clearance claim follows.

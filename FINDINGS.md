@@ -34,6 +34,7 @@ With independently variable pointwise errors the original prediction failed. An 
 
 ## Further candidates
 
+- [Oscillator damping](projects/B3/draft.md) identifies sharp contradiction sizes for ordered crossing times. Three matches suffice at known gain and four with gain uncertainty. [The proof](projects/B3/proof.md) assumes one shared strictly increasing detector response. A small gain drift mimicked the weak nonlinear example.
 - [Seismic timing](projects/P4/draft.md) gives an asymptotically sharp effect of event order for a designed network with drifting clocks. Field schedules and drift limits remain open.
 - [Repeat counts](projects/H7/draft.md) characterizes which patterns of repeat use fit daily starts and ends when those endpoints can be paired freely. Independent enumeration matched 617,309 synthetic records. Partial linkage would change the problem.
 - [GNSS layout](projects/Q2/draft.md) shows a station-ranking reversal using real coordinates and simulated motion. The reversal disappears under the shortest tested fault model.

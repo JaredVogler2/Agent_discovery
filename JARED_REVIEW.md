@@ -108,3 +108,11 @@ These questions and the associated calculations were developed by the AI team. N
 - [Density inversions](projects/R3/README.md). Which cruises offer independent sensor response information and repeated profiles at comparable depths?
 
 The AI team prepared the [selected findings](FINDINGS.md) in response to Jared's request for an update. No additional human scientific contribution is inferred.
+
+## Measurement assumptions • 2026-12-28 UTC
+
+- [Oscillators](projects/B3/draft.md). Which instruments can apply a known attenuation before a shared nonlinear detector and independently check gain drift?
+- [Particle imaging](projects/H8/manuscript.md). What pixel response and blur should be tested before interpreting a physical image?
+- [Storage feasibility](projects/R4/draft.md). Which omitted constraints matter most for evaluating the mathematical result beyond the four-block model?
+
+The lead recorded these questions for review. They do not assign authorship or inventorship.

@@ -329,3 +329,12 @@
 - 2026-12-28 17:11 UTC • B3 review → reviewed. Reopened design passed numerical checks at 4b4cd02. Tight obstruction proof reviewed. All 96 endpoints separately bracketed.
 - 2026-12-28 17:11 UTC • K3 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 17:12 UTC • S1 scouting → testing. Registered locked weekly reports and lag dependence tests before outcome inspection.
+- Full 46-suite offline replay at 9d5a370 passed, plus the separate Q1 network replay. The seawater library emitted a deprecation warning during the intentional EOS-80 comparison. H8, R4 and B3 passed at 4b4cd02. B3 passed including interval verification at 0410049.
+- Lead follow-up bibliographic checks on 2026-12-28 UTC used six Crossref titles per query. Metadata alone does not resolve priority.
+  - R1 “bridge deck interval censored deterioration inspection timing transition probability nonparametric”
+  - R2 “CEMI customer outages reliability bounds repeated outages CAIDI SAIDI SAIFI”
+  - R3 “conductivity thermal lag density inversions simultaneous CTD sensor alignment delay salinity spiking”
+  - R4 “reservoir release discretization intraday minimum head turbine robust feasibility”
+  - H8 “pixel lattice disk digitization merge probability orientation touching binary segmentation discrete geometry”
+  - B3 “nonlinear decay equal amplitude threshold time attenuation damping unknown detector gain calibration”
+- These results included [interval-censored data](https://doi.org/10.32469/10355/7009), [power outage analysis](https://doi.org/10.36227/techrxiv.19738768.v1), [CTD sensing](https://doi.org/10.23919/oceans.2013.6741068), [binary digitization](https://doi.org/10.1007/978-3-540-39966-7_7) already cited by H8 and [coupled oscillator damping](https://doi.org/10.1007/s11071-025-11869-8). Reservoir results were mostly unrelated subsurface simulation. B3 alternate patent search routes remained inaccessible.
