@@ -273,3 +273,4 @@
 - 2026-12-28 16:39 UTC • Q1 review → reviewed. Primary negative. Shared error example loses contradiction with ±5 years timing. Clean replay passed 78e5b09, additional figure and witness checks passed c66eb6b.
 - 2026-12-28 16:39 UTC • Q2 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 16:39 UTC • P3 scouting → testing. Generator links reported by EIA. Registered a narrower within-generator test before opening numerical rows.
+- Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
