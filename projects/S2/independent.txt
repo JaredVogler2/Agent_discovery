@@ -1,0 +1,2 @@
+JPL [('complete', 243), ('negative', 1)]
+EFN [(('2017', 'complete'), 345), (('2017', 'negative'), 1), (('2017', 'reversal'), 1), (('2018', 'complete'), 477), (('2018', 'negative'), 2), (('2018', 'reversal'), 2)]
