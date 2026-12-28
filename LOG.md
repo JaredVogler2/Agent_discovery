@@ -553,3 +553,5 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:24 UTC • AB2 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 19:24 UTC • AA4 review → reviewed. Clean b3870ac replay and second enumeration agree. Physical checks pending.
 - 2026-12-28 19:24 UTC • AB3 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 19:25 UTC • Z3 review → reviewed. Clean replay 3412844 passed. Independent witnesses cover all 196 nominal calls. No complete calendar days.
+- 2026-12-28 19:25 UTC • AC2 reserve → scouting. Next ranked question assigned to scout_a.

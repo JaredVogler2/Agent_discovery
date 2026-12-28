@@ -1,0 +1,21 @@
+# Evidence and prior work
+
+All lookups 28 December 2026 UTC. Search limits matter here. A missing hit cannot establish novelty.
+
+## Data and recovery
+
+Dublin City Council, [Ambient Sound Monitoring Network](https://data.smartdublin.ie/dataset/ambient-sound-monitoring-network), fourteen resources ending 2015.zip from the [Smart Dublin package](https://data.smartdublin.ie/api/3/action/package_show?id=ambient-sound-monitoring-network). Credited to Dublin City Council under the catalogue's [Creative Commons Attribution link](http://www.opendefinition.org/licenses/cc-by), no version inferred. The [manifest](sources.csv) gives direct URLs, SHA-256 hashes and counts. Adaptations include selecting dates, timestamps and three summary levels, scaling, lossless compression and calculation of new statistics. No audio.
+
+The first extraction failed on an invalid ZIP. After an explicit invalid-archive branch, further downloads gave the same 181-byte 502 Bad Gateway content at Chancery Park, Mellows Park and Navan Road. Those entries have 181-byte catalogue sizes and a shared SHA-256 beginning d223a267. The [national CKAN search](https://data.gov.ie/api/3/action/package_search?q=ambient-sound-monitoring-network) pointed to those same three URLs. No substitute archive was scored. The other eleven sites meet the prespecified coverage floor. Missing data limit generalization.
+
+## Before fitting
+
+* Crossref top five per query. Searched “noise intermittency ratio energy above Leq plus 3 dB percentiles L10 L90 predicting intermittency ratio road traffic noise”, “sharp bounds environmental noise energy percentiles L10 L90 equivalent energy sound pressure level exceedance intermittency” and “estimating intermittency ratio percentile sound levels environmental soundscape noise L10 LAeq”. Closest title matches concern [urban site classification via IR](https://doi.org/10.3390/s19235136), [event detection and source classification](https://doi.org/10.1515/noise-2024-0014), [baseline level choice](https://doi.org/10.25144/20642) and [road traffic L10 and Leq](https://doi.org/10.25144/24934).
+* arXiv search terms “intermittency ratio noise”, “environmental noise percentile”, “sound levels L10” gave no matching preprints in inspected results. GitHub repository query “noise intermittency ratio” gave no hits. DataCite “environmental sound levels intermittency ratio percentile L10 LAeq” yielded no usable record and timed out on retry. Actual data found through the public noise catalogues above.
+* [Google Patents](https://patents.google.com/) XHR query “sound level energy percentile intermittency ratio noise Leq peak background” returned HTTP 503.
+
+## After counting
+
+Crossref top five for “sharp bounds intermittency ratio LAeq L10 L95 Dublin acoustic energy”, “intermittency ratio a metric short-term temporal variations transportation noise”, “optimal tail expectation bounds quantiles known mean partial information distributions linear programming” and “Dublin noise L10 L95 sound monitoring network 2015 data”. [The original IR paper](https://doi.org/10.1038/jes.2015.56) establishes the motivation and existing energy statistic. The DOI for [Dublin City Noise Monitoring](https://doi.org/10.25144/16307) resolves to a 404 catalogue page, leaving the detailed instrument settings unresolved. Europe PMC first five for “"Intermittency ratio" AND "energy" AND "noise"” concerned exposure or health. arXiv “intermittency ratio environmental noise LAeq”, GitHub repositories “intermittency ratio LAeq” and DataCite “Dublin intermittency ratio environmental sound” returned no hits. Google Patents queries “noise intermittency ratio background L10” and “noise percentile sound level meter” again failed with 503. Patent coverage remains open.
+
+These checks mostly used title and index metadata. The candidate contribution is narrow. It combines a finite equal-bin calculation of sharp bounds with a conditional test on real summary triplets and a measured-bin check on constructed summaries. Energy averaging, percentile constraints, IR and linear optimization are established ideas. None of the inspected titles explicitly reported this combination. Full-text and patent comparisons would be necessary before any priority claim.

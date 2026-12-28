@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[Z3 · Dublin sound](projects/Z3/draft.md)|196 conditional majority calls in 15,735 sampled records, with 195 surviving five conventions. Three archives were unavailable.|[Replay](projects/Z3/README.md) · [Review](projects/Z3/review.md)|
 |[AA4 · Woven ribbon design](projects/AA4/draft.md)|Two modeled weaves match both extension curves but differ by 7.54° in geometric shear limit.|[Replay](projects/AA4/README.md) · [Review](projects/AA4/review.md) · [Disclosure](projects/AA4/disclosure.md)|
 |[AB1 · Eclipse timing](projects/AB1/manuscript.md)|With no lower bound on peak curvature, finite late readings can hide nearly a full transition width of inflection uncertainty.|[Replay](projects/AB1/README.md) · [Review](projects/AB1/review.md)|
 |[Y2 · Warming in acoustic tubes](projects/Y2/manuscript.md)|A 0.927-cent ideal separation disappears in six of 15 loaded layouts for an early smooth thermal front.|[Replay](projects/Y2/README.md) · [Review](projects/Y2/review.md)|
