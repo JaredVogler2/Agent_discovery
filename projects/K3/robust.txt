@@ -1,0 +1,8 @@
+raw 0 radius squared 5/4 radius 1.1180339887 example ((), 'none', 'BOU-1')
+plane 0 radius squared 201955975353595689/733538937370877324 radius 0.5247068909 example ((), 'BSL-1', 'FRD1')
+raw 1 radius squared 3/4 radius 0.8660254038 example ((0, 1), 'none', 'BOU-1')
+plane 1 radius squared 1244577578002255817/7605843227766696912 radius 0.4045174879 example ((0, 8), 'BSL-1', 'FRD1')
+synthetic 1 2250 correct
+raw 2 radius squared 1/4 radius 0.5000000000 example ((0, 1, 2, 3), 'none', 'BOU-1')
+plane 2 radius squared 1325001737079654609/13527657902845572220 radius 0.3129658260 example ((0, 2, 3, 8), 'BSL-1', 'FRD1')
+synthetic 2 31500 correct

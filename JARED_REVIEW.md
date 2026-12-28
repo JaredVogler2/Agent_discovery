@@ -116,3 +116,10 @@ The AI team prepared the [selected findings](FINDINGS.md) in response to Jared's
 - [Storage feasibility](projects/R4/draft.md). Which omitted constraints matter most for evaluating the mathematical result beyond the four-block model?
 
 The lead recorded these questions for review. They do not assign authorship or inventorship.
+
+## Field checks • 2026-12-28 UTC
+
+- [Corn progress](projects/S1/manuscript.md). Are paired planting and emergence dates publicly available with acreage weights and replanting flags?
+- [Ocean fronts](projects/S3/draft.md). Which buoy time series has sufficiently rapid sampling and independently documented front motion to compare against fixed satellite coverage?
+
+AI investigators derived these results. No additional scientific contribution from Jared has been recorded.

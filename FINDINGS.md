@@ -32,7 +32,17 @@ With independently variable pointwise errors the original prediction failed. An 
 
 [Manuscript](projects/Q1/draft.md) · [Proof and checks](projects/Q1/review.md) · [Data and literature](projects/Q1/sources.md)
 
+## 4. Can two corn seasons share a planting-to-emergence delay?
+
+All 12 season pairs in the Iowa and Illinois panels admitted a shared delay distribution per pair that fit the weekly percentages exactly when delay could depend on planting week. Requiring independence from planting week ruled out five pairs at ±2 percentage points. Iowa 2019 already failed alone. The Illinois comparisons of 2023 with 2024 and 2025 each failed only when combined.
+
+The [short proofs](projects/S1/review.md) use reported percentages and integer arithmetic. The findings depend on treating planting and emergence as shares of the same area. An additional 5% multiplicative allowance removed every contradiction in the relaxed test. Field-level dependence and its biological causes remain unknown.
+
+[Manuscript](projects/S1/manuscript.md) · [Source audit](projects/S1/pdf.csv) · [Reproduction](projects/S1/README.md)
+
 ## Further candidates
+
+- [Ocean front timing](projects/S3/draft.md) shows that a centered spatial average can switch from apparently early to apparently late as a simulated front widens. The strongest case moved from −7 to +6 pixel transit times. Real satellite coverage supplied a separate test of sampling patterns only.
 
 - [Oscillator damping](projects/B3/draft.md) identifies sharp contradiction sizes for ordered crossing times. Three matches suffice at known gain and four with gain uncertainty. [The proof](projects/B3/proof.md) assumes one shared strictly increasing detector response. A small gain drift mimicked the weak nonlinear example.
 - [Seismic timing](projects/P4/draft.md) gives an asymptotically sharp effect of event order for a designed network with drifting clocks. Field schedules and drift limits remain open.
