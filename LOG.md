@@ -258,3 +258,4 @@
 - 2026-12-28 16:31 UTC • P2 testing → review. Joint transfer failed. All 246 independent grid checks matched. All nominally anhydrous controls reversed.
 - Full isolated replay of all 38 supported suites at 480ee8d passed, including H7. PYTHONPATH included pinned M4 packages. Registered P2 constraint sensitivity after examining neutral control.
 - 2026-12-28 16:31 UTC • P1 review → testing. Registered fourth-order patch argument after straight path and chain checks.
+- 2026-12-28 16:31 UTC • Q1 testing → review. Primary search negative, no open gaps. Registered alternate shared marine uncertainty model prior to further testing.
