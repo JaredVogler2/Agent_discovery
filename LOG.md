@@ -609,3 +609,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 20:11 UTC • AH1 scouting → testing. Frozen before retrieving soundings.
 - 2026-12-28 20:13 UTC • AF1 review → reviewed. Clean replay 8d12241 and figure checks passed. No two-way model conflict. Normalized inactive arc length 2e.
 - 2026-12-28 20:13 UTC • AG2 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 20:14 UTC • AF2 scouting → testing. Synthetic beam family and comparison grid fixed before numerical tests.
