@@ -197,3 +197,6 @@ No external consultation, instrument work or filing undertaken. Research and cod
 
 - [Collector geometry](projects/AC4/disclosure.md). Are there public two-dimensional spray maps with simultaneous discharge and calibration records accurate enough for a directional test? At 10 mm central depth the primary tolerance is just 0.005 mm. The public design record predates any physical validation.
 - [Diffraction](projects/AD1/draft.md). Is there an independently calibrated upper bound on how much out-of-window signal contributes to the second moments? Without it, observed support alone cannot justify the low-frequency guarantee.
+
+- [Coupled ribbon variant](projects/AE2/disclosure.md). A physical comparison needs separate estimates of bending response per unit width for the two ribbon types. Is a public coupon dataset available to evaluate that assumption before any prototype work?
+- [Matched apertures](projects/AD2/manuscript.md). Are direct diffuse readings with background subtraction available at both eye and workplane locations? Interreflection could change the numerical reversals.

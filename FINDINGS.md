@@ -174,3 +174,11 @@ In the [irrigation model](projects/AC4/manuscript.md), an uneven spray can repro
 ## Peak breadth and strain
 
 The [diffraction study](projects/AD1/draft.md) found no exact breadth collision with opposite certified signs in its original 441 cases. A [separate construction](projects/AD1/breadth-plan.md) gives continuous unimodal peaks with identical integral breadths and opposite strain rankings. The [independent audit](projects/AD1/review.md) used exact rational enclosures to check the Fourier decisions on discrete data. Unknown tails and changing specimen-size contributions remain important limitations.
+
+## A smaller weave with interacting bends
+
+The [coupled-ribbon study](projects/AE2/draft.md) constructs matching repeats for every admissible rational width ratio under a model that weights each ribbon's response linearly by width. A [six-by-four design](projects/AE2/disclosure.md) retains the same 7.54° modeled shear-limit difference as the original six-by-six example. The construction allows bending interactions along one ribbon. Coupling between different ribbons, unequal material response and slipping remain open. Even changing the width weighting can distinguish the curves.
+
+## Sampling and apparent endpoints
+
+The [Seymour Island reanalysis](projects/AD3/draft.md) considers overlapping collection intervals. The more precise conditional tail changed one nominal comparison out of 1,640 ordered pairs. That comparison no longer passed when relative detection odds could differ by a factor of two. No comparison survived the correction for multiple tests, so the result supplies no extinction order.
