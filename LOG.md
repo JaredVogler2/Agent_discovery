@@ -232,3 +232,4 @@
 - Colorado and Utah transfer registered as a new test after both original L≥1.25 predictions failed. Archived primary reviews for O1, O2 and O4.
 - O1 exact rational forward integration and an independent triple lower bound placed all 21 formerly open comparisons exactly on the threshold.
 - Registered O4 deterministic RMS verification after computing transfer ratios for the inclusive and strict rules.
+- Archived O2 exact feasible sets and O4 independent population estimates. Both O4 smoothing ratios agreed with simulation within 1.6 Monte Carlo standard errors.

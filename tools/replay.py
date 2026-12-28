@@ -35,6 +35,7 @@ suites={
     'M2':'inputs checks independent figure',
     'H6':'inputs check independent classcheck corrected tight figure',
     'N4':'analyze:development analyze:holdout lead_check=lead_check.txt dependence=dependence.txt figure=figure.svg',
+    'O2':'bounds=check.txt study:calibrate study:test sets=sets-check.txt figure lead_check:2016=lead_check.txt',
     'C2':'phase.cpp=phases.csv analyze=results.txt extension=extension.txt figure orbit.cpp=orbit.txt orbit_summary=orbit_summary.txt sparse.cpp=sparse.txt',
     'B4':'models test_welch supremum figure lead_check=lead_check.txt bound_check=bound_check.txt',
     'N1':'simulate study lead_check=lead_check.txt ellipse_input ellipse lead_ellipse=lead_ellipse.txt compare figure',
