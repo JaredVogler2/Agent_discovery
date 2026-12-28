@@ -1,0 +1,21 @@
+# P4 | Sparse first arrivals with station drift
+
+Analytical exploration before computation suggested the predictions below. This is a deterministic inverse problem, with no field inference or sampled significance tests. The graph and schedules are designed challenges, so favorable performance cannot estimate typical gains. The entire input specification for independent review follows.
+
+## Question and scope
+
+How much can the order of equally spaced events matter when separating a common slowness change from unknown origins and drifting timing biases? Ordinary differences cancel static biases. Seek sharp minimax noise thresholds and asymptotic schedule sensitivity for a minimally constrained affine model. Rival explanations include geometry, a drift prior and a layer-specific perturbation.
+
+At external campaign day t, synthetic reading at station j is an unrestricted event intercept plus a_j + t b_j plus a first-arrival travel time. Set a_0=b_0=0 by absorbing the reference into origins. Epochs are fixed design indices, not inferred from noisy arrivals. This models additive linear timing trends, ignoring within-event skew. Each event supplies only two picks. Compare two noiseless predictions allowing independent nuisance parameters. Write δ for minimum sup discrepancy in first-minus-second pick differences. Test whether raw per-pick error balls of radius ε can overlap, predicting exact separation iff δ>4ε, with equality allowing overlap.
+
+Use stations 0..m (m≥2). Serialize the 2m+1 oriented pairs as two left (1,0), path (i,i+1) in order i=1..m−1, interior spokes (i,0) for i=2..m−1, two right (m,0). Only the first left event has source B. All others repeat source A. Thus the signal remaining after absorption of the A change in offsets is a single probe of magnitude P, the absolute change in the B-minus-A station 1 minus 0 contrast. L is δ for a unit probe under unrestricted affine biases.
+
+## Predictions and checks
+
+* A unique nonzero contrast up to scale eliminates all affine biases and needs every pair. Dropping any pair loses identifiability. Show this for every permutation of days 1..2m+1 and give a matching primal and dual bound. Check offset-only L=1/2, origin-only L=1 and B=A null.
+* F has left days 1,3, path days 2i, interior days 2i+1, right days 2m,2m+1. R reflects station indices i→m+1−i except 0 when assigning F days, preserving first/second terminal order and keeping B at first left. Predict L_F=1/(5·3^(m−1)−1) and L_R/L_F=2·3^(m−1). Reversing the entire calendar leaves L unchanged.
+* Z alternates lowest then highest unused integers from 1..m−1 to make p_i. Assign left 1,2m+1, path 2p_i, interior 2p_i−1, right 2m−1,2m. Predict L_Z ≤ 1/(m−2)!, and log(max L/min L)/(m log m)→1 over permutations. Seek proof and test all three schedules and calendar reflections exactly for m=2..32,64,128 via annihilator and feasible clock witnesses. Exhaust permutations for m=2..4 and record extrema, counts and first lexicographic witnesses, expecting F and R to miss the global extrema in at least one size. Cross-check extrema via generic exact linear algebra.
+* Place all on the surface in km at x_0=0, x_i=30+4(i−1) for i≥1, A=−30 and B=12. Compare nominal vs 1.01 times all slownesses with (i) direct speed 5 km/s, (ii) fastest direct or head wave for horizontal upper layer depth 3.5 km over speed 6.25 km/s, head time d/v_lower + 2h sqrt(u_upper²−u_lower²), u=1/v. Check branch choices. Predict R separates at ε=1 ms and F fails for both media for m≥6. Challenge physical interpretation by changing only deeper slowness by factor 1.0075 instead. Predict indistinguishability from uniform scaling in the layered case.
+* Stress F,R,Z for m=2..16 in both media with individual relative slope caps 0,1,10,100 ms/day and uncapped. Test whether 1 ms/day restores F separation throughout, and whether 100 reproduces uncapped values. Use numerical LP for positive finite caps with independently checked primal and dual bounds (target width ≤0.00001 ms). Report unresolved cases where a bracket straddles 4ε. A failed auxiliary prediction does not revise the unrestricted theorem.
+
+A failed identity, invalid certificate or counterexample defeats the corresponding claim. Distinguish exact modeled results from numerical tolerances. Recheck prior work against the precise results.
