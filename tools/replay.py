@@ -1,0 +1,71 @@
+"""Replay archived calculations in a temporary checkout, without fetching observations."""
+import argparse
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from subprocess import run, check_output
+from tempfile import TemporaryDirectory
+import sys
+
+# Within each study, run Python files and optionally compare stdout with a fixture.
+suites={
+    'G1':'study followup',
+    'G2':'study summarize=results.txt figure horizon=horizon.txt',
+    'G3':'verify convex figure',
+    'C1':'sweep family boxes figure',
+    'G3a':'study phase figure',
+    'H2':'enumerate_traces check=results.txt check_continuous=continuous.txt test_fast=fast.txt figure',
+    'H4':'experiment figure',
+    'G2R1':'enumerate_sets check=results.txt seasonal=seasonal.txt figure',
+    'J2':'study figure',
+    'G3b':'enumerate_gaps verify=results.txt independent figure residue=residue.txt residue_strong=residue_strong.txt',
+    'H1':'verify=results.txt review_check figure',
+    'H3':'study independent_review figure',
+    'G2R2':'study review_check figure',
+    'K1':'analyze=results.txt review_check figure holdout/validate=validation.txt',
+    'G1a':'field=results.txt verify=tests.txt figure independent_review offsets=offsets.txt',
+    'J1':'study costs independent_review cost_check figure',
+    'J3':'analyze=results.txt sensitivity=exploratory.txt review_check figure holdout/../analyze=results.txt holdout/../sensitivity=omissions.txt holdout/transfer',
+    'K2':'analyze=results.txt review_check figure precision=precision.txt precision_check',
+    'L1':'study check audit figure review_check holdout/validate=validation.txt holdout/independent=review-results.txt holdout/counts=counts.txt',
+    'L2':'exhaustive=exact.txt raster=raster.txt paths=paths.txt figure independent',
+    'A3':'search audit independent_a3 bounds bound_verify figure',
+}
+
+def replay(root,name):
+    base=root/'projects'/name
+    for task in suites[name].split():
+        script,_,fixture=task.partition('=')
+        folder,_,module=script.partition('/')
+        directory=base/folder if module else base
+        blob=check_output([sys.executable,'-B',(module or folder)+'.py'],cwd=directory)
+        if fixture and blob!=(directory/fixture).read_bytes():
+            raise RuntimeError(f'{name} {task} stdout differs from fixture')
+    run(['git','diff','--exit-code','--stat','HEAD','--','.'],cwd=base,check=True)
+    print('ok',name,flush=True)
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('studies',nargs='*',help='Space-separated IDs. Default runs all listed studies.')
+    parser.add_argument('--jobs',default=1,type=int)
+    parser.add_argument('--list',action='store_true')
+    args=parser.parse_args()
+    if args.list:
+        print(' '.join(suites))
+        return
+    names=args.studies or list(suites)
+    if set(names)-suites.keys() or len(set(names))!=len(names) or args.jobs<1:
+        parser.error('Choose distinct supported IDs and a positive job count. See --list.')
+    source=Path(__file__).resolve().parents[1]
+    commit=check_output(['git','rev-parse','HEAD'],cwd=source,text=True).strip()
+    print('commit',commit,flush=True)
+    with TemporaryDirectory() as tmp:
+        root=Path(tmp)/'snapshot'
+        run(['git','clone','-q','--no-hardlinks','--no-checkout',source,root],check=True)
+        run(['git','checkout','-q','--detach',commit],cwd=root,check=True)
+        with ThreadPoolExecutor(args.jobs) as pool:
+            list(pool.map(lambda n:replay(root,n),names))
+        run([sys.executable,'-B','tools/check_archive.py'],cwd=root,check=True)
+        run(['git','diff','--exit-code','--stat','HEAD'],cwd=root,check=True)
+
+if __name__=='__main__':
+    main()

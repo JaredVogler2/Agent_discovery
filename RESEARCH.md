@@ -29,3 +29,9 @@ Run `python3 tools/check_archive.py` from the repository root after staging. It 
 The lead can update a single route with `python3 tools/transition.py ID STATUS OWNER EVIDENCE NEXT_ACTION REASON [BLOCKER]`. Use an empty quoted owner when releasing a slot. Keep the resulting LOG.md and queue.csv changes together in the checkpoint. Run `python3 tools/rank_reserve.py` when adding reserve questions. A reviewer can temporarily cover a second route during an exchange. The log names the reviewer and the owner field retains the accountable investigator unless all owners rotate together.
 
 The active goal remains the execution mechanism. Queue entries record assignments and do not themselves launch jobs. On resumption, confirm each worker is live before relying on its previous assignment. Record any gap or accessibility change in the log.
+
+## Offline computation replay
+
+Use `python3 tools/replay.py --list` for supported IDs. Run `python3 tools/replay.py G1 G3b` for selected suites or `python3 tools/replay.py --jobs 3` for all supported suites. With no job setting execution is sequential. Use Git and CPython 3.12.14. The full suite also uses NumPy 2.3.5 and SciPy 1.17.0.
+
+The runner creates an isolated local clone pinned to the current commit and executes the listed scripts with assertions enabled. It checks recorded stdout fixtures where specified, checks tracked files for changes, and validates repository manifests and links. Uncommitted work is excluded. A pass covers the listed programs. It does not verify every prose statement, remote source, literature search or optional test. Floating-point output can differ across platforms. Use each study's source instructions for upstream reconstruction.

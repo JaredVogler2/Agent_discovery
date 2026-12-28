@@ -1,6 +1,6 @@
 # Agent discovery
 
-[Operating rules](RESEARCH.md) · [Live queue](queue.csv) · [Scouting](scouting.md) · [Transition log](LOG.md)
+[Operating rules](RESEARCH.md) · [Live queue](queue.csv) · [Scouting](scouting.md) · [Transition log](LOG.md) · [Replay studies](RESEARCH.md#offline-computation-replay)
 
 ## Ongoing program
 

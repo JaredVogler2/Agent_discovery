@@ -155,3 +155,4 @@
 - 2026-12-28 15:27 UTC • A3 review → reviewed. Four-study synthetic sign reversal and heterogeneity bound. Clean 3d117e1 rerun verified core result.
 - 2026-12-28 15:27 UTC • M2 reserve → scouting. Next ranked question assigned to scout_a.
 - All 8,280 Australian overlap values agreed after checking duplicate ERDDAP boundaries. All 772 graph classifications checked by lead with separate shortest-path code. Offline replay of 20 suites at 3d117e1 completed without tracked changes.
+- Offline replay utility now includes 21 tested suites. The additional A3 suite reproduced at 98bcaf3.
