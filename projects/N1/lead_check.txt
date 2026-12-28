@@ -1,0 +1,21 @@
+0 [((1, 1), 682), ((2, 1), 588), ((2, 2), 2286), ((3, 2), 336), ((3, 3), 204)]
+0.5 [((1, 1), 2494), ((2, 1), 336), ((2, 2), 1200), ((3, 2), 36), ((3, 3), 30)]
+((False, 20), False, 'multiple') 0
+((False, 20), False, 'excess') 0
+((False, 20), False, 'runs') 0
+((True, 20), False, 'multiple') 799
+((True, 20), False, 'excess') 799
+((True, 20), False, 'runs') 0
+((True, 140), False, 'multiple') 0
+((True, 140), False, 'excess') 0
+((True, 140), False, 'runs') 0
+((False, 20), True, 'multiple') 4938
+((False, 20), True, 'excess') 0
+((False, 20), True, 'runs') 4290
+((True, 20), True, 'multiple') 5741
+((True, 20), True, 'excess') 1432
+((True, 20), True, 'runs') 4310
+((True, 140), True, 'multiple') 2755
+((True, 140), True, 'excess') 0
+((True, 140), True, 'runs') 2001
+primary 2250

@@ -1,0 +1,10 @@
+# Independent first-arrival check
+
+The lead used the protocol and synthetic input file before seeing the investigator's results. From this folder run `python3 -B lead_check.py > lead_check.txt` with Python 3.12.14. Only standard-library code is required. The checker regenerated every simulated second in the 14,000 records, adding the common integer shift after rounding. No disagreement occurred on these 336,000 values. The reordering of rounding and addition alone is unsafe at exact half-integer ties.
+
+For any distance order the earliest nondecreasing times above the lower bounds are their cumulative maxima in that order. Thus one origin can cover precisely the receivers whose cumulative maxima lie below or at their upper limits. This vector can be interpolated linearly between distinct distances, extending constantly at the extremes. A boundary bearing can be perturbed into a neighboring open sector without losing coverage. Breaking a tie only removes possible contributors to a cumulative maximum. The center has a single tied distance and needs no separate candidate.
+
+The checker folds distances in quarter-sector angle units, discards dominated sets of covered receivers and solves an exact recursion on uncovered receivers. At a nonempty state choose the lowest-index unmet receiver and minimize over candidate sources covering it. Every solution must use one of them. This procedure imposes no assumption of contiguous coverage for the chosen sets.
+
+The [counts](lead_counts.csv) give 4,938 isotropic detections among 6,000 two-source scenes versus 4,290 using runs alone. All 2,250 in the specified primary subset were detected. There were zero isotropic false exclusions in 1,000 single-source scenes. Directional distortion changed this to 799 at the 20-second tolerance. Widening to 140 seconds brought the false exclusions back to zero while detecting only 2,755 of 6,000 simulated pairs. The assumptions about travel geometry are consequential. These are simulated counts and provide no estimate for observed tsunamis.
+
