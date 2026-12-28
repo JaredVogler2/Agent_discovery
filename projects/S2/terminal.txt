@@ -1,0 +1,10 @@
+eligible 822
+loc85 [('above', 781), ('below', 27), ('outside', 3), ('overlap', 11)]
+loc75 [('above', 747), ('below', 27), ('outside', 37), ('overlap', 11)]
+initial,peak,end [('+++', 710), ('++-', 82), ('++?', 22), ('+--', 3), ('+?-', 4), ('+??', 1)]
+strictly negative 89
+initial,peak,stress [('+++', 690), ('++-', 72), ('++?', 52), ('+--', 3), ('+?-', 4), ('+??', 1)]
+strictly negative 79
+{'code': 'EN081017_183306', 'initial': '+', 'peak': '-', 'end': '-', 'stress': '-', 'loc85': 'above', 'loc75': 'above'}
+{'code': 'EN270918_215123', 'initial': '+', 'peak': '-', 'end': '-', 'stress': '-', 'loc85': 'above', 'loc75': 'above'}
+{'code': 'EN081018_195513', 'initial': '+', 'peak': '-', 'end': '-', 'stress': '-', 'loc85': 'above', 'loc75': 'above'}

@@ -1,0 +1,7 @@
+# Independent speed screening
+
+Before receiving outcomes, the lead used a [separate calculation](independent.py) on the public JPL extract and locally retrieved EFN rows. Bound changes in radius and distance to the spin axis by altitude error plus 6,700 km times latitude error in radians. This follows by integrating the geodetic latitude derivative, whose norm is the meridian radius of curvature plus height. For JPL add longitude rotation uncertainty to the norm bound after maximizing each velocity component at the central rotational correction. For EFN let rotation point in any direction.
+
+The [aggregate check](independent.txt) found one strict negative under the peak interpretation among 243 complete JPL cases from 2015–25. EFN had three among 822 eligible pairs. All three had positive initial energy across the selected allowances. The registered five-case threshold failed. Both sources report estimates and their populations differ.
+
+The [terminal check](lastcheck.py) uses the equatorial radius plus maximum height to bound both distance and rotational speed from above, a sufficient test for negative energy. In the [three selected cases](lastcheck.txt), each fitted terminal speed remained below escape. Peak height exceeded the height of the final velocity point even with rounding. Under the descending-track assumption, extrapolation beyond the final velocity point cannot account for these three peak values. Errors shared by the fits remain possible.

@@ -1,0 +1,3 @@
+EN081017_183306 zenith<75 True peak higher True peak lower False terminal below escape True
+EN270918_215123 zenith<75 True peak higher True peak lower False terminal below escape True
+EN081018_195513 zenith<75 True peak higher True peak lower False terminal below escape True
