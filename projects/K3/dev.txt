@@ -1,0 +1,9 @@
+dev accepted 7
+radii {'Raw': np.float64(1.118033988749895), 'Plane': np.float64(0.5247068909063562)}
+diversity median 0.5869147428715261
+base F Plane 154 168 1 7 75 75 175
+base F Raw 151 168 1 7 125 125 175
+base S Plane 146 168 1 7 125 125 175
+base S Raw 146 168 1 7 150 150 175
+base V Plane 128 168 2 7 2 2 175
+base V Raw 102 168 5 7 4 5 175
