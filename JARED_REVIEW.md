@@ -46,3 +46,14 @@ The new mathematical hypotheses, code, NOAA checks and drafts are AI contributio
 - Materials. Is a periodic one-dimensional hard-core lattice relevant to an intended measurement, and which lag range is resolved?
 
 AI agents supplied the analyses, replication and independent computational checks. These questions are open and do not delay the program.
+
+### Additional application decisions • 2026-12-28 UTC
+
+- Phenology. Which independent flowering series has an enumerated roster and interval-censored onset and end dates? Do observers record zero activity for every visited plant?
+- Thermal lag. Would a comparison instrument guarantee strictly increasing readout, or can it clip or round? Is timing independently recorded?
+- Soil. Can deliberately synchronized probes at the same locations provide a reference for actual timing errors? No probe was diagnosed as faulty.
+- Earthquakes. Is the unrounded magnitude available with the reference binning policy recorded? The current sensitivity set permits different decisions for events with identical reports.
+- Ice. Is an additional area subtotal for a narrow concentration band available in the intended reporting system? Does a fixed precision limit apply?
+- Airlines. Which cancellation penalty, if any, reflects the intended traveler population? The study uses scenario losses for scheduled flights.
+
+The lead and AI reviewers performed the analyses and wrote the drafts. No new human scientific contribution is recorded. These open questions do not gate further work.

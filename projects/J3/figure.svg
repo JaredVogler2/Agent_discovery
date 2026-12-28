@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="548" viewBox="0 0 960 548">
+<rect width="960" height="548" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#143453">
+<text x="24" y="36" text-anchor="start" font-weight="700" font-size="22">Eight carrier comparisons change sign at a six-hour cancellation loss</text>
+<rect x="25" y="65" width="10" height="10" fill="#135677"/>
+<text x="45" y="75" text-anchor="start" font-weight="400" font-size="15">Completed only</text>
+<circle cx="210" cy="70" r="6" fill="#b94415" stroke="white"/>
+<text x="224" y="75" text-anchor="start" font-weight="400" font-size="15">Six hours</text>
+<path d="M338,70 L380,70" stroke="#dca17b" stroke-width="6"/>
+<text x="391" y="75" text-anchor="start" font-weight="400" font-size="15">Any 3–12 hours per cell, equal weights</text>
+<text x="24" y="113" text-anchor="start" font-weight="700" font-size="15">Pair</text>
+<text x="865" y="113" text-anchor="middle" font-weight="700" font-size="14">Failed omission</text>
+<path d="M135.0,128 L135.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="135.0" y="113" text-anchor="middle" font-weight="400" font-size="14">-15</text>
+<path d="M220.0,128 L220.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="220.0" y="113" text-anchor="middle" font-weight="400" font-size="14">-10</text>
+<path d="M305.0,128 L305.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="305.0" y="113" text-anchor="middle" font-weight="400" font-size="14">-5</text>
+<path d="M390.0,128 L390.0,470" stroke="#607688" stroke-width="2"/>
+<text x="390.0" y="113" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<path d="M475.0,128 L475.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="475.0" y="113" text-anchor="middle" font-weight="400" font-size="14">5</text>
+<path d="M560.0,128 L560.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="560.0" y="113" text-anchor="middle" font-weight="400" font-size="14">10</text>
+<path d="M645.0,128 L645.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="645.0" y="113" text-anchor="middle" font-weight="400" font-size="14">15</text>
+<path d="M730.0,128 L730.0,470" stroke="#dde5e9" stroke-width="1"/>
+<text x="730.0" y="113" text-anchor="middle" font-weight="400" font-size="14">20</text>
+<text x="24" y="153" text-anchor="start" font-weight="700" font-size="16">AA-AS</text>
+<path d="M160.45,148 L412.76,148" stroke="#dca17b" stroke-width="6"/>
+<rect x="410.19" y="143" width="10" height="10" fill="#135677"/>
+<circle cx="313.03" cy="148" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="153" text-anchor="middle" font-weight="400" font-size="15">January</text>
+<text x="24" y="196" text-anchor="start" font-weight="700" font-size="16">AS-B6</text>
+<path d="M411.2,191 L761.41,191" stroke="#dca17b" stroke-width="6"/>
+<rect x="343.6" y="186" width="10" height="10" fill="#135677"/>
+<circle cx="537.2" cy="191" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="196" text-anchor="middle" font-weight="400" font-size="15">January</text>
+<text x="24" y="239" text-anchor="start" font-weight="700" font-size="16">AS-NK</text>
+<path d="M284.89,234 L593.37,234" stroke="#dca17b" stroke-width="6"/>
+<rect x="360.65" y="229" width="10" height="10" fill="#135677"/>
+<circle cx="424.01" cy="234" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="239" text-anchor="middle" font-weight="400" font-size="15">January</text>
+<text x="24" y="282" text-anchor="start" font-weight="700" font-size="16">AS-WN</text>
+<path d="M413.76,277 L616.25,277" stroke="#dca17b" stroke-width="6"/>
+<rect x="368.31" y="272" width="10" height="10" fill="#135677"/>
+<circle cx="485.42" cy="277" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="282" text-anchor="middle" font-weight="400" font-size="15">January</text>
+<text x="24" y="325" text-anchor="start" font-weight="700" font-size="16">B6-NK</text>
+<path d="M248.72,320 L432.51,320" stroke="#dca17b" stroke-width="6"/>
+<rect x="408.66" y="315" width="10" height="10" fill="#135677"/>
+<circle cx="356.02" cy="320" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="325" text-anchor="middle" font-weight="400" font-size="15">None</text>
+<text x="24" y="368" text-anchor="start" font-weight="700" font-size="16">DL-UA</text>
+<path d="M284.88,363 L416.99,363" stroke="#dca17b" stroke-width="6"/>
+<rect x="391.86" y="358" width="10" height="10" fill="#135677"/>
+<circle cx="360.31" cy="363" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="368" text-anchor="middle" font-weight="400" font-size="15">January</text>
+<text x="24" y="411" text-anchor="start" font-weight="700" font-size="16">DL-WN</text>
+<path d="M354.39,406 L444.29,406" stroke="#dca17b" stroke-width="6"/>
+<rect x="375.77" y="401" width="10" height="10" fill="#135677"/>
+<circle cx="395.31" cy="406" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="411" text-anchor="middle" font-weight="400" font-size="15">July</text>
+<text x="24" y="454" text-anchor="start" font-weight="700" font-size="16">UA-WN</text>
+<path d="M365.08,449 L479.14,449" stroke="#dca17b" stroke-width="6"/>
+<rect x="370.74" y="444" width="10" height="10" fill="#135677"/>
+<circle cx="412.51" cy="449" r="6" fill="#b94415" stroke="white"/>
+<text x="865" y="454" text-anchor="middle" font-weight="400" font-size="15">None</text>
+<text x="24" y="500" text-anchor="start" font-weight="400" font-size="15">First carrier minus second, equivalent minutes. Negative values favor the first carrier.</text>
+<text x="24" y="526" text-anchor="start" font-weight="400" font-size="14">All eight survive every single directed-route omission. The last column tests months at six hours.</text>
+</g></svg>

@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="910" height="575" viewBox="0 0 910 575">
+<title>Feasible changes in marginal ice extent between 2007 and 2008</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#152638">
+<text x="25" y="32" font-size="23" text-anchor="start">How much could marginal ice extent have changed?</text>
+<text x="25" y="58" font-size="16" text-anchor="start">2008 minus 2007  /  Million km²  /  Common cutoffs at 15%, 76% and 84%</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M25.000 86 H60.000 V86"/>
+<text x="70" y="91" font-size="15" text-anchor="start">Global ice area</text>
+<path stroke="#00756d" stroke-width="7" d="M240.000 86 H275.000 V86"/>
+<text x="285" y="91" font-size="15" text-anchor="start">Area within 76–83%</text>
+<circle cx="510" cy="86" r="5"/>
+<text x="525" y="91" font-size="15" text-anchor="start">Observed from full grid</text>
+<text x="880" y="91" font-size="14" text-anchor="end">Local sign</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M130.000 109 H130.000 V520"/>
+<text x="130.0" y="548" font-size="14" text-anchor="middle">-1.5</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M240.000 109 H240.000 V520"/>
+<text x="240.0" y="548" font-size="14" text-anchor="middle">-1</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M350.000 109 H350.000 V520"/>
+<text x="350.0" y="548" font-size="14" text-anchor="middle">-0.5</text>
+<path stroke="#415060" stroke-width="1.5" d="M460.000 109 H460.000 V520"/>
+<text x="460.0" y="548" font-size="14" text-anchor="middle">0</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M570.000 109 H570.000 V520"/>
+<text x="570.0" y="548" font-size="14" text-anchor="middle">0.5</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M680.000 109 H680.000 V520"/>
+<text x="680.0" y="548" font-size="14" text-anchor="middle">1</text>
+<path stroke="#e1e4ef" stroke-width="1.5" d="M790.000 109 H790.000 V520"/>
+<text x="790.0" y="548" font-size="14" text-anchor="middle">1.5</text>
+<text x="25" y="140" font-size="15" text-anchor="start">North  Feb</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M394.258 128 H527.454 V128"/>
+<path stroke="#00756d" stroke-width="7" d="M408.801 140 H508.697 V140"/>
+<circle cx="457.103" cy="140" r="5.3" stroke="white"/>
+<text x="880" y="140" font-size="21" text-anchor="end">?</text>
+<text x="25" y="187" font-size="15" text-anchor="start">North  May</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M441.278 175 H621.168 V175"/>
+<path stroke="#00756d" stroke-width="7" d="M465.333 187 H600.250 V187"/>
+<circle cx="532.354" cy="187" r="5.3" stroke="white"/>
+<text x="880" y="187" font-size="21" text-anchor="end">+</text>
+<text x="25" y="234" font-size="15" text-anchor="start">North  Aug</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M436.770 222 H612.933 V222"/>
+<path stroke="#00756d" stroke-width="7" d="M460.114 234 H592.236 V234"/>
+<circle cx="523.642" cy="234" r="5.3" stroke="white"/>
+<text x="880" y="234" font-size="21" text-anchor="end">+</text>
+<text x="25" y="281" font-size="15" text-anchor="start">North  Nov</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M320.916 269 H482.310 V269"/>
+<path stroke="#00756d" stroke-width="7" d="M335.116 281 H456.161 V281"/>
+<circle cx="394.590" cy="281" r="5.3" stroke="white"/>
+<text x="880" y="281" font-size="21" text-anchor="end">−</text>
+<text x="25" y="343" font-size="15" text-anchor="start">South  Feb</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M582.960 331 H677.368 V331"/>
+<path stroke="#00756d" stroke-width="7" d="M590.840 343 H661.647 V343"/>
+<circle cx="627.662" cy="343" r="5.3" stroke="white"/>
+<text x="880" y="343" font-size="21" text-anchor="end">+</text>
+<text x="25" y="390" font-size="15" text-anchor="start">South  May</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M171.313 378 H524.640 V378"/>
+<path stroke="#00756d" stroke-width="7" d="M216.578 390 H481.573 V390"/>
+<circle cx="349.938" cy="390" r="5.3" stroke="white"/>
+<text x="880" y="390" font-size="21" text-anchor="end">?</text>
+<text x="25" y="437" font-size="15" text-anchor="start">South  Aug</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M152.330 425 H601.466 V425"/>
+<path stroke="#00756d" stroke-width="7" d="M203.476 437 H540.327 V437"/>
+<circle cx="375.101" cy="437" r="5.3" stroke="white"/>
+<text x="880" y="437" font-size="21" text-anchor="end">?</text>
+<text x="25" y="484" font-size="15" text-anchor="start">South  Nov</text>
+<path stroke="#9b9fb3" stroke-width="7" d="M329.790 472 H849.193 V472"/>
+<path stroke="#00756d" stroke-width="7" d="M391.310 484 H780.861 V484"/>
+<circle cx="586.063" cy="484" r="5.3" stroke="white"/>
+<text x="880" y="484" font-size="21" text-anchor="end">?</text>
+</g></svg>
