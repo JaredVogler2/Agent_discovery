@@ -1,0 +1,4 @@
+graph,kind,source,index,F,I,cut,reached,height_ticks
+2x3c2,no_min,1,144314,23,23,31,31,24 18 6 23 11 12
+2x3c2,no_min,1,144314,23,23,55,55,24 18 6 30 18 12
+2x3c2,no_min,1,144314,23,23,63,55,24 18 6 30 18 12

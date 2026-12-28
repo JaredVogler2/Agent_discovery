@@ -1,0 +1,5 @@
+2x2c1 boxes 1296 feasible 1058 queries/gaps/no_min [15870, 0, 0]
+2x3c2 no_min 1 144314 [4 3 1 0 1 2] [4 3 1 5 3 2] 23 23
+2x3c2 boxes 262144 feasible 78384 queries/gaps/no_min [548688, 0, 32]
+2x3c5 boxes 262144 feasible 262144 queries/gaps/no_min [1835008, 0, 0]
+1x6c2 boxes 262144 feasible 100382 queries/gaps/no_min [602292, 0, 0]
