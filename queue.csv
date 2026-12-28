@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 L3,1,review,scout_b,projects/L3/protocol.md,,Compare all 48 field tabulations and check exceptional events,4/3/4/4,Can motion of an ocean temperature front alone create a long marine heatwave in an area average while each finer cell stays below the duration threshold?
-M4,2,scouting,prior,projects/M4/assignment.md,,Screen sign guarantees for marginal ice reports,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
+M4,2,testing,prior,projects/M4/protocol.md,,Check arbitrary partitions and interval sign guarantees,3/3/4/5,How few bits suffice to recover the signs of all changes above a specified size in a marginal ice report?
 B4,3,scouting,scout_a,projects/B4/assignment.md,,Screen spectral peak reversals under segment detrending,3/2/5/4,When does mean removal per segment reverse the order of two low-frequency spectral peaks?
 C2,4,reserve,,projects/C1/scout.md,,Bound second moment at fixed daily trips.,3/2/5/4,Can rounded headways conceal excess waiting time?
 H6,5,reserve,,scouting.md,,Compare linear interpolation with a known hiatus in synthetic cores.,4/3/3/4,Can an age-depth hiatus mimic a sedimentation pulse after resampling?

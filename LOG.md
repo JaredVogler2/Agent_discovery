@@ -166,3 +166,4 @@
 - Lead cross-checked all L3 daily margins and 2,453 event records. M2 passed independent integer checks. Archive draft for remote replay.
 - 2026-12-28 15:35 UTC • M2 review → reviewed. Sharp synthetic reserve gap checked independently by state propagation.
 - 2026-12-28 15:35 UTC • B4 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 15:36 UTC • M4 scouting → testing. Registered coding tests before enumeration. M2 passed clean replay at dbc88ad.
