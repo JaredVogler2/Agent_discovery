@@ -1,0 +1,27 @@
+name,title,sha256
+splib07a_Wavelengths_ASD_0.35-2.5_microns_2151_ch.txt,splib07a Record=23: Wavelengths ASD 0.35-2.5 microns 2151 ch,57f67300f64ae49fcb8bf5a967cf097e978317047e13e8baf476e2f62af9a23c
+splib07a_Actinolite_HS116.3B_ASDFRb_AREF.txt,splib07a Record=124: Actinolite HS116.3B          ASDFRb AREF,4c86f8c2a5e02aad4a0b6d87cdbc398343e1758f472faaa8e049428eaffc2b9d
+splib07a_Actinolite_HS22.3B_ASDFRb_AREF.txt,splib07a Record=158: Actinolite HS22.3B           ASDFRb AREF,d73514e40ed636c04931cde45121b9b4991162fa5ed4e51fd530d25b9860104e
+splib07a_Albite_HS143.3B_Plagioclase_ASDFRc_AREF.txt,splib07a Record=338: Albite HS143.3B Plagioclase  ASDFRc AREF,5c32cf8f3b03df8087a908d5bf124e39e852f0053db79856c8692c22af4f04ff
+splib07a_Albite_HS324.3B_Plagioclase_ASDFRc_AREF.txt,splib07a Record=389: Albite HS324.3B Plagioclase  ASDFRc AREF,dc8a61b8d3eca8f9b7d8d49e1edcd5e8d4f119bd0c10f7d971d90a95b692418a
+splib07a_Calcite_GDS304_75-150um_ASDFRb_AREF.txt,splib07a Record=2257: Calcite GDS304 75-150um      ASDFRb AREF,dfeed35733903c5d3c6e2d69e8596ff5d4319769855102b2cfffa17d068c9905
+splib07a_Calcite_WS272_ASDNGa_AREF.txt,splib07a Record=2278: Calcite WS272                ASDNGa AREF,eba41d8fbbd1d742ade3109da1bd8ea3a27515b24d8009bdef2195925d44e96d
+splib07a_Diopside_HS15.3B_pyroxene_ASDFRc_AREF.txt,splib07a Record=3584: Diopside HS15.3B pyroxene    ASDFRc AREF,9fbba16b8f86720cc6b9d6231e2ac51415c4c1e0369b305a0b4b7a3d32a6fd0e
+splib07a_Diopside_HS317.3B_(Cr)Pyx_ASDFRc_AREF.txt,splib07a Record=3635: Diopside HS317.3B (Cr)Pyx    ASDFRc AREF,dbb9a32fb09c203fefc5b8020a9e5060d5de2ae2667e89fb72f54dafdc92be0c
+splib07a_Dolomite_HS102.3B_ASDNGb_AREF.txt,splib07a Record=3724: Dolomite HS102.3B            ASDNGb AREF,05c4f10d9bc9f40f4087ec915c0d4f53944ad83b5eb3d42bd5d2a8b788f93fb5
+splib07a_Dolomite_ML97-3_Ferroan_ASDFRb_AREF.txt,splib07a Record=3764: Dolomite ML97-3 Ferroan      ASDFRb AREF,a69905972c64c96d2a56fc8418e99bd010d1b1aa2be86429bd71dfef975ad99f
+splib07a_Hornblende_HS16.3B_ASDFRb_AREF.txt,splib07a Record=5082: Hornblende HS16.3B           ASDFRb AREF,8169fb4444a0f97853732377353cddfae4a48cca861896963df7923576dda634
+splib07a_Hornblende_HS177.3B_ASDFRc_AREF.txt,splib07a Record=5129: Hornblende HS177.3B          ASDFRc AREF,ebccb8005187755decae23b2a6f1797020e887a2c5568e91b76938dafdfa9e40
+splib07a_Kaolinite_KGa-1_(wxl)_ASDNGb_AREF.txt,splib07a Record=6047: Kaolinite KGa-1 (wxl)        ASDNGb AREF,2f22cb2f1ffe576bc5770a9089774f0307896c9c2c28cf2ff8aafd056399dcac
+splib07a_Kaolinite_KGa-2_(pxl)_ASDNGb_AREF.txt,splib07a Record=6081: Kaolinite KGa-2 (pxl)        ASDNGb AREF,384b931b0fa93fada9506b99a3c3b4c7fca6581d5b5df756b6e773b3b9dc7a39
+splib07a_Microcline_HS103.3B_Feldspar_ASDFRc_AREF.txt,splib07a Record=6860: Microcline HS103.3B Feldspar ASDFRc AREF,cae19e4629a4e57f5f15a987bae17b2e18ee123feeceaedfe8616339cdbdf3af
+splib07a_Microcline_HS151.3B_Feldspar_ASDFRc_AREF.txt,splib07a Record=6932: Microcline HS151.3B Feldspar ASDFRc AREF,9ef12d48e690f6af07004911691859969008bb2b6a1cc56aff6050c42189451c
+splib07a_Montmorillonite_SAz-1_ASDNGb_AREF.txt,splib07a Record=7255: Montmorillonite SAz-1        ASDNGb AREF,18bdb670653ae2963e087b1400327d17bee4e4c3fca847737c8941f343309b54
+splib07a_Montmorillonite_SWy-1_ASDNGb_AREF.txt,splib07a Record=7337: Montmorillonite SWy-1        ASDNGb AREF,1da72ffc2129051229ed2c9f13ab96019e71b8e0f3e1e68a94dc321776f2dbfd
+splib07a_Muscovite_GDS113_Ruby_ASDNGa_AREF.txt,splib07a Record=7471: Muscovite GDS113 Ruby        ASDNGa AREF,b46949d3bbb67359458526e5adc75f66f5e7dc20a214228efd416173d88bddbe
+splib07a_Muscovite_GDS116_Tanzania_ASDNGa_AREF.txt,splib07a Record=7551: Muscovite GDS116 Tanzania    ASDNGa AREF,e3ada7c73f25a403fcf756add2d584e47b4ddaabb1eeabce669428bd47501012
+splib07a_Serpentine_HS318.3B_ASDFRc_AREF.txt,splib07a Record=9779: Serpentine HS318.3B          ASDFRc AREF,a8fa8b098b986cd2d6d95a42ff0ecad2860f9cbab46500d409e2dfdfdff7811d
+splib07a_Serpentine_HS8.3B_ASDFRc_AREF.txt,splib07a Record=9821: Serpentine HS8.3B            ASDFRc AREF,c646e8f08c4712abb81b9eab219a35202f6510909d3a462246caec2fc427baf5
+splib07a_Talc_GDS23_ASDNGa_AREF.txt,splib07a Record=10417: Talc GDS23                   ASDNGa AREF,b2153f8d147c444cdb8006f07b0ac5616cec6438e8186633897da2c87771016c
+splib07a_Talc_HS21.3B_ASDFRb_AREF.txt,splib07a Record=10468: Talc HS21.3B                 ASDFRb AREF,b29a59ef92a2ce1ea239ce842c62bf47c8aebe2e484dc85fe44c350010951fa1
+splib07a_Gypsum_HS333.3B_(Selenite)_ASDFRa_AREF.txt,splib07a Record=4574: Gypsum HS333.3B (Selenite)   ASDFRa AREF,b4dce51d6b9714f2adbe28c9c8122e79fc1c5af6c7e2043f79c43645b66eb6fe

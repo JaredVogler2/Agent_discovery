@@ -247,3 +247,4 @@
 - 2026-12-28 16:24 UTC • P2 scouting → testing. Registered before reading reflectance. Calibration stress test uses synthetic shift ranges.
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 16:25 UTC • P1 scouting → testing. Registered deterministic potential, thresholds and numerical checks before execution.
+- 2026-12-28 16:25 UTC • P2 testing → review. Frozen reflectances received before outcomes. Independent dual uses coefficient corners and endpoint wavelengths.
