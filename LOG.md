@@ -397,3 +397,4 @@
 - Clean replay at 96b15bd passed for U3 and K4 including figures. K4 cached FITS response rebuild matched all hashes and both drift outputs. V1 primary and extreme checks matched at 6c87ab7.
 - 2026-12-28 17:48 UTC • V1 review → reviewed. Full archived replay passed. One early frame missed coverage. An induced false date resisted 56 deletions.
 - 2026-12-28 17:48 UTC • N3 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 17:48 UTC • M3 scouting → testing. Registered extinction envelope theorem and synthetic thermal mixture comparisons.
