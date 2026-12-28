@@ -81,10 +81,10 @@ def fetch(args):
     return meta,days
 
 
-def retrieve(root):
+def retrieve(root, years=range(2022,2025)):
     cache = root/'cache'
     cache.mkdir(exist_ok=True,parents=True)
-    tasks = [(cache,station,y,m) for y in range(2022,2025)
+    tasks = [(cache,station,y,m) for y in years
              for station in STATIONS for m in range(1,13)]
     with ThreadPoolExecutor(2) as workers:
         tables = list(workers.map(fetch,tasks))
@@ -102,4 +102,4 @@ def retrieve(root):
 
 
 if __name__ == '__main__':
-    retrieve(Path(sys.argv[1]))
+    retrieve(Path(sys.argv[1]), [2025] if sys.argv[2:]==["2025"] else range(2022,2025))

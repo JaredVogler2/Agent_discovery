@@ -57,3 +57,5 @@
 - 2026-12-28 14:33 UTC • G2R1 scouting → testing. Registered astrometric robustness tests.
 - 2026-12-28 14:33 UTC • H4 review → drafting. Independent population review and clean simulation reproduction passed at 7fc177f. H2 and origin audit also passed.
 - J2 lead registered a separate full-grid partial identification analysis after failed day coverage. No change to the registered primary conclusion.
+- 2026-12-28 14:34 UTC • J2 testing → testing. Registered 2025 matched-hour validation before retrieval. Annual completion check allows both signs for all nine original pairs.
+- 2026-12-28 14:34 UTC • G2R1 testing → review. Archived exact surviving-visit cases and orbital sensitivity.

@@ -43,9 +43,11 @@ def test():
     print('Word checks',words)
 
 
-def field():
+def field(hourly=False, holdout=False):
     values = {}
-    with (HERE/'snapshot/categories.csv').open() as f:
+    years = (2025,) if holdout else (2022,2023,2024)
+    source = 'holdout' if holdout else 'snapshot'
+    with (HERE/source/'categories.csv').open() as f:
         for row in csv.DictReader(f):
             station,date,levels = row['station'],row['utc_day'],row['codes']
             assert station in STATIONS and (station,date) not in values
@@ -57,16 +59,23 @@ def field():
         assert metadata==STATIONS
         for threshold,mhhw,gt in metadata.values():
             assert abs(100*(threshold-mhhw-500)-4*gt)<=200
-    expected = {f'{y}-{m:02}-{d:02}' for y in range(2022,2025)
+    expected = {f'{y}-{m:02}-{d:02}' for y in years
                 for m in range(1,13) for d in range(1,calendar.monthrange(y,m)[1]+1)}
     assert set(values)==set(product(STATIONS,expected))
-    matches = [['A','B','year','days','scheduled','eligible','excluded_utc_dates']]
-    results = [['design','A','B','year','days','eligible','refA_tenths','refB_tenths',
+    units = 'hours' if hourly else 'days'
+    prefix = ('holdout_' if holdout else '') + ('hourly_' if hourly else '')
+    print(prefix or 'complete_days')
+    if hourly:
+        values = {(st,f'{day}T{h:02}'):line[10*h:10*(h+1)]
+                  for (st,day),line in values.items() for h in range(24)}
+        expected = {f'{day}T{h:02}' for day in expected for h in range(24)}
+    matches = [['A','B','year',units,'scheduled','eligible','excluded_utc_hours' if hourly else 'excluded_utc_dates']]
+    results = [['design','A','B','year',units,'eligible','refA_tenths','refB_tenths',
                 'runsA','runsB','A_hours','B_hours','diff_tenths','diff_hours',
                 'reversal_minutes','tie_minutes','max_error_tenths','indep_reverse',
                 'indep_tie','indep_max_error_tenths']]
     for a,b in pairwise(STATIONS):
-        for y in (2022,2023,2024):
+        for y in years:
             days = sorted(d for d in expected if d.startswith(str(y)))
             omitted = [d for d in days if '?' in values[a,d] or '?' in values[b,d]]
             keep = sorted(set(days)-set(omitted))
@@ -82,7 +91,7 @@ def field():
                                 sum(ref*j<0 for j in ind),ind.count(0),
                                 max(abs(10*j-ref) for j in ind)])
     for name,rows in [('coverage',matches),('results',results)]:
-        with (HERE/(name+'.csv')).open('w', newline='') as f:
+        with (HERE/(prefix+name+'.csv')).open('w', newline='') as f:
             out = csv.writer(f,lineterminator='\n')
             for row in rows:
                 out.writerow(' '.join(map(str,x)) if isinstance(x,list) else x for x in row)
@@ -103,3 +112,6 @@ if __name__ == '__main__':
         raise RuntimeError('Enable assertions')
     test()
     field()
+    field(hourly=True)
+    field(holdout=True)
+    field(hourly=True, holdout=True)
