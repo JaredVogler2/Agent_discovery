@@ -31,3 +31,5 @@
 - 2026-12-28 14:21 UTC • G3a scouting → testing. Registered six stations and field controls before inspecting observations.
 - Repeated all three studies from clean GitHub clone fcc9c1b including figures, additional tests, G2 and G3 review code, and checksum checks. No tracked differences. Added finite horizon discussion to G2.
 - 2026-12-28 14:22 UTC • C1 scouting → testing. Registered interval-bound hypotheses before computing new partitions.
+- 2026-12-28 14:23 UTC • H2 testing → testing. Archived unit traces and registered continuous extension.
+- 2026-12-28 14:23 UTC • G3a testing → analysis. NOAA inputs archived. Assigned scout_b to review G3a before resuming H2.

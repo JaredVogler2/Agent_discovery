@@ -1,0 +1,10 @@
+1 1 {'profiles': 5824, 'feasible': 552, 'traces': 225780, 'max_error': 0} feasibility_errors 0
+hidden (4, (4, 4), (0, 0), 4, 0) over (2, (4,), (0,), 2, 4)
+2 3 {'profiles': 5824, 'feasible': 669, 'traces': 67228, 'max_error': 0, 'disjoint_over': 57} feasibility_errors 0
+hidden (8, (4, 4, 4), (0, 0, 2), 12, 4) over (6, (4, 4, 4), (0, 1, 0), 6, 12)
+4 5 {'profiles': 5824, 'feasible': 484, 'traces': 83294, 'max_error': 0, 'disjoint_over': 100} feasibility_errors 0
+hidden (16, (4, 4, 4), (0, 0, 1), 20, 4) over (5, (3, 3, 3, 3), (-3, 0, 3, 1), 20, 25)
+3 5 {'profiles': 5824, 'feasible': 440, 'traces': 83728, 'max_error': 0, 'disjoint_over': 109} feasibility_errors 0
+hidden (11, (4, 4), (0, 2), 15, 4) over (5, (3, 3, 3, 3), (-2, 0, 3, 1), 15, 20)
+disjoint {'lengths': '3 3 3', 'a': '2', 'b': '3', 'A': '-1 1 1', 'traces': '81', 'range': '6', 'edges': '4', 'peak': '3', 'trough': '-6', 'peak_mask': '4', 'trough_mask': '3', 'range_trace': 'DDCIICIIC', 'edges_trace': 'DDCIICIIC', 'peak_trace': 'DIIIICCCD', 'trough_trace': 'DDCIICIIC'}
+fractional ((3, 3), (-1, 2), 3, 5)
