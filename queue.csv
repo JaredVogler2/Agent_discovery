@@ -1,6 +1,6 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 AA1,1,testing,scout_a,projects/AA1/continuous-plan.md,,Bound detection over continuous exponents and speeds,4/3/4/4,Can varying sphere density at fixed radius separate shear-dependent drag from an uncertain wall correction in falling-ball viscometry?
-AA3,2,scouting,prior,projects/AA3/assignment.md,,Screen glacier splits and merges,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
+AA3,2,testing,prior,projects/AA3/protocol.md,,Test synthetic overlap controls then first Swiss inventory pair,4/3/4/4,How large can a false glacier retreat be when two inventories split and merge ice bodies differently?
 X2,3,testing,scout_b,projects/X2/protocol.md,,Check projective clock uniqueness and finite precision,3/3/4/4,Can two days of shadow-tip traces identify a tilted dial plane and clock offset without known gnomon inclination?
 X3,4,reserve,,scouting.md,,Test exact crossing counts for two linear solvent strength models with a dwell segment. Compare a common shift and bounded variation of the physical hold.,3/3/4/4,Can two gradients agree on peak order yet allow a reversal between them under uncertain pump delay?
 Y1,5,reserve,,scouting.md,,"Require an anchored sample with feasible orders. Preserve row totals and bound the minimum edits for possible and forced reversal, testing exact small instances first.",3/3/4/4,How many pottery fragments must be recoded to reverse two assemblages in every feasible seriation?

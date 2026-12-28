@@ -500,3 +500,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - AA1 independent reciprocal contrasts found first crossings at five thousandths for the fixed quartet and six for evenly spaced targets. Awaiting primary comparison.
 - 2026-12-28 18:51 UTC • X2 scouting → testing. Circular orbit and eccentric sensitivity protocol fixed before tests.
 - 2026-12-28 18:52 UTC • AA1 testing → testing. Independent quartets confirmed the registered grid crossings. Lead will test intermediate departures.
+- 2026-12-28 18:52 UTC • AA3 scouting → testing. Freeze 1973 to 2010 results before transfer.
