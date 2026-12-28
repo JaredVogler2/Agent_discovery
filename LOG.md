@@ -523,3 +523,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:05 UTC • Y2 scouting → testing. Phase comparison and robustness thresholds registered before outcomes.
 - 2026-12-28 19:05 UTC • Y1 testing → testing. Primary equality of reversal costs motivates historical sensitivity checks.
 - 2026-12-28 19:06 UTC • Z1 scouting → testing. Registered shift geometry and regularity assumptions.
+- 2026-12-28 19:08 UTC • Y2 testing → testing. Independent ideal bound agrees. Add open downstream path in finite stress grid.
