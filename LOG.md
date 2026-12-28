@@ -265,3 +265,5 @@
 - P1 full numerical replay passed a33394d. Independent polynomial interpolation confirmed the fourth-order relaxation bound. Q1 rational interval check confirmed a synthetic triple under the shared marine uncertainty assumption.
 - 2026-12-28 16:35 UTC • Q1 review → testing. Registered a post-selection diagnostic with synchrony and lab error controls.
 - 2026-12-28 16:36 UTC • Q1 testing → review. Spread diagnostic reported sensitivity to lab tolerance and asynchrony. Replaced four unfinished outputs in b415949 after generation.
+- 2026-12-28 16:37 UTC • P2 review → reviewed. All three predictions failed. Investigator clean rerun matched. Lead verified 432 primary scores and 246 blend cases.
+- 2026-12-28 16:37 UTC • P3 reserve → scouting. Next ranked question assigned to prior.

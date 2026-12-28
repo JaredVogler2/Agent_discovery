@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[P2 · Mineral matching](projects/P2/manuscript.md)|No extra labels appeared on 12 unblended specimens. Synthetic mixture rankings reversed even with a flat contaminant and changed with the assumed brightness bounds.|[Reproduction](projects/P2/README.md) · [Review](projects/P2/review.md)|
 |[H7 · Repeat users](projects/H7/draft.md)|Daily totals and the number of users give sharp bounds on repeat use when endpoints can be paired freely. All 617,309 synthetic records matched.|[Reproduction](projects/H7/README.md) · [Review](projects/H7/review.md)|
 |[O1 · Cyclone latitude bounds](projects/O1/draft.md)|The joint minimum acceleration is at most twice the best triple bound. Three tracks met both gap criteria. None did under wider error boxes.|[Reproduction](projects/O1/README.md) · [Review](projects/O1/control-review.md) · [Proof](projects/O1/proof.md)|
 |[O4 · Tree-ring synchrony](projects/O4/manuscript.md)|The predicted 25% peak failed in Arizona and New Mexico. In Colorado and Utah, changing how ties count turned a peak into a trough.|[Reproduction](projects/O4/README.md) · [Review](projects/O4/review.md) · [RMS](projects/O4/population.md)|
