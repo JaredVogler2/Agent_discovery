@@ -206,3 +206,4 @@
 - 2026-12-28 15:58 UTC • N4 scouting → testing. Registered both panels before opening concentration records.
 - 2026-12-28 16:00 UTC • C2 testing → review. Lead initial checker missed the next trip from a simultaneous departure. Corrected and enforced total gaps and wait bounds. All 2015 maxima agreed. Registered sparse and two-trip extensions.
 - 2026-12-28 16:00 UTC • H6 testing → review. Prior received synthetic design before results. Initial direction separation failed.
+- H6 class-wide interpolation analysis and post hoc example registered after seeing the failed grid prediction.
