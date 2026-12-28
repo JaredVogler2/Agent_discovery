@@ -1,0 +1,5 @@
+# Independent upper bounds for the two-date control
+
+The every-fourth-cell diagnostic has maximum D4 below 0.005. The lead will test whether the remaining eligible cells in all three scenes also stay below that threshold, using a separate calculation. The primary F and C values for those scenes are known. Their D4 values have not been examined.
+
+Use a joint quadratic polynomial in both dates' eight reflectances for each cell, fitting the raw response difference by least squares. The mean absolute residual directly bounds the radius because any weight perturbation preserves the polynomial average and each absolute perturbation is at most one. Use the bound for all eligible cells including the development subset. For cells with bound ≥0.004999, refine by least absolute deviations and check box and moment feasibility of the associated dual perturbation before claiming any counterexample. Report unresolved cases. This is a numerical test on fixed spectra. No prediction of physical canopy change.
