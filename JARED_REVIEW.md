@@ -100,3 +100,11 @@ The AI team prepared these mathematical analyses and comparisons. No additional 
 - [Network selection](projects/Q2/review.md). What strain bounds and plausible rupture lengths would be defensible for a future station comparison?
 
 These questions and the associated calculations were developed by the AI team. No new human scientific input is recorded.
+
+## Evidence priorities • 2026-12-28 UTC
+
+- [Bridge inspections](projects/R1/manuscript.md). Are exact inspection dates and documentation for the 2018 Ohio coding change available?
+- [Outage bounds](projects/R2/protocol.md). Would event timestamps or an independently documented per-account interruption cap be available for checking the ledger assumptions?
+- [Density inversions](projects/R3/README.md). Which cruises offer independent sensor response information and repeated profiles at comparable depths?
+
+The AI team prepared the [selected findings](FINDINGS.md) in response to Jared's request for an update. No additional human scientific contribution is inferred.
