@@ -1,0 +1,10 @@
+2024 Forebay 8785 conflicts 0 quality [(0, 8785)]
+2024 Tailwater 8785 conflicts 0 quality [(0, 8785)]
+2024 base complete 366
+2024 all complete 366
+2024 rounded complete 366
+2025 Forebay 8761 conflicts 0 quality [(0, 8761)]
+2025 Tailwater 8761 conflicts 0 quality [(0, 8761)]
+2025 base complete 365
+2025 all complete 365
+2025 rounded complete 365

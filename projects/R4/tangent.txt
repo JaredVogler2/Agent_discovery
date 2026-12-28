@@ -1,0 +1,4 @@
+cases 192 above 66 undecided 0
+max width 3.17e-08
+max (Fraction(592430139, 1250000000), Fraction(1184860281, 2500000000), (Fraction(3, 2), Fraction(1, 10), Fraction(2, 1), Fraction(1, 10), Fraction(3, 2), Fraction(7, 2)), Fraction(16173449369, 10000000000), Fraction(505420293, 312500000), Fraction(2858502063, 2500000000), Fraction(11434008257, 10000000000))
+competitive 3

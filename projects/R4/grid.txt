@@ -1,0 +1,2 @@
+cases 192 certified 64 uncertain 6
+case 24 {'V0': 1.5, 'a': 0.1, 'b': 2.0, 'k': 0.1, 'C': 1.5, 'd': 3.5, 'full': 1143, 'full_rates': '68 0 0 1075', 'ends': 1617, 'ends_rates': '540 27 0 1050', 'head': 1143, 'head_rates': '68 0 0 1075', 'constant': 956, 'constant_rates': '239 239 239 239', 'uniform': 1826, 'uniform_rates': '728 412 348 338', 'no_tail': 1600, 'no_tail_rates': '100 0 0 1500', 'gap_lower': 470, 'gap_upper': 478, 'certified': 1}

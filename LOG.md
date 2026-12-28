@@ -319,3 +319,4 @@
 - R4 locked 2023 gross-head proxy percentiles from 364 complete days before scoring 2024 and 2025. Full transmitted precision used, with separate rounding controls.
 - 2026-12-28 17:04 UTC • H8 testing → review. Primary failed at oblique tilt. Registered continuous phase diagnostic. Lead received headline before direct independent checks.
 - 2026-12-28 17:06 UTC • B3 testing → review. Independent elimination reproduced 96 numerical bounds. Registered perturbed examples for a smaller certificate.
+- 2026-12-28 17:07 UTC • R4 testing → review. Rational tangent enclosures resolved 66 of 192 above threshold, 126 below. Descriptive counts sensitive to rounding.

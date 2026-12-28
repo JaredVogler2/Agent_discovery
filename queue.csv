@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-R4,1,testing,scout_a,projects/R4/protocol.md,,Check synthetic storage constraints and calibrate descriptive proxy,4/3/3/5,Can a reservoir satisfy its daily downstream releases without ever crossing a minimum generation head between observations?
+R4,1,review,scout_a,projects/R4/review.md,,Check maximum gap proof and replay two data routes,4/3/3/5,Can a reservoir satisfy its daily downstream releases without ever crossing a minimum generation head between observations?
 H8,2,review,prior,projects/H8/finite-plan.md,,Assess finite merger rates near competing lattice directions,3/2/5/4,Can subpixel translation change component counts in thresholded particle images?
 B3,3,review,scout_b,projects/B3/small.md,,Check sharp obstruction size for crossing compatibility,4/3/4/5,Can nonlinear oscillator damping be separated from amplitude-dependent readout gain using decay alone?
 K3,4,reserve,,scouting.md,,Compare common three-axis shifts with fitted directional response on held-out storms and injected clock faults.,4/3/3/4,Can nearby magnetic observatories distinguish local induction from timestamp slips using storm direction changes?
