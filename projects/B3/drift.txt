@@ -1,0 +1,4 @@
+-1/2 max fractional gain change 0.0823370645178 mimic False
+0 max fractional gain change 0.0 mimic True
+1/64 max fractional gain change 0.00294262529156 mimic True
+1/2 max fractional gain change 0.10940039245 mimic False

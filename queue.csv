@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 R4,1,testing,scout_a,projects/R4/protocol.md,,Check synthetic storage constraints and calibrate descriptive proxy,4/3/3/5,Can a reservoir satisfy its daily downstream releases without ever crossing a minimum generation head between observations?
 H8,2,review,prior,projects/H8/finite-plan.md,,Assess finite merger rates near competing lattice directions,3/2/5/4,Can subpixel translation change component counts in thresholded particle images?
-B3,3,testing,scout_b,projects/B3/protocol.md,,Check crossing identifiability with a shared nonlinear response,4/3/4/5,Can nonlinear oscillator damping be separated from amplitude-dependent readout gain using decay alone?
+B3,3,review,scout_b,projects/B3/small.md,,Check sharp obstruction size for crossing compatibility,4/3/4/5,Can nonlinear oscillator damping be separated from amplitude-dependent readout gain using decay alone?
 K3,4,reserve,,scouting.md,,Compare common three-axis shifts with fitted directional response on held-out storms and injected clock faults.,4/3/3/4,Can nearby magnetic observatories distinguish local induction from timestamp slips using storm direction changes?
 K4,5,reserve,,scouting.md,,Inject synthetic blends at fixed sky positions through rotated pixel masks and compare joint flux and centroid phase with single-source controls.,3/3/4/4,Can a spacecraft roll reveal a contaminating variable star when both stars have unresolved image centroids?
 L4,6,reserve,,scouting.md,,"Derive directional uncertainty using calm counts and bounded speeds, then censor known low-speed vectors on a frozen hourly panel.",3/3/4/4,Does reporting calm winds separately create apparent changes of prevailing direction near a speed cutoff?
