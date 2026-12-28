@@ -70,3 +70,4 @@
 - Added archive integrity checks. Corrected an unintended Markdown link in the G3 convex-score expansion. Initial check covered 330 relative links, 41 manifest hashes and nine figures.
 - 2026-12-28 14:38 UTC • H3 scouting → testing. Registered baseline rank prediction before temperature observations.
 - 2026-12-28 14:39 UTC • G3b scouting → testing. Registered pair correlation and void contrast test.
+- 2026-12-28 14:39 UTC • H1 scouting → testing. Registered cohort and boarding bounds.
