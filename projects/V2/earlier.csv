@@ -1,0 +1,19 @@
+year,issue,item,statistic,percentage
+2023,1,All food,Lower bound of prediction interval,4.2
+2023,1,All food,Mid point of prediction interval,7.1
+2023,1,All food,Upper bound of prediction interval,10.1
+2023,1,Food at home,Lower bound of prediction interval,4.5
+2023,1,Food at home,Mid point of prediction interval,8
+2023,1,Food at home,Upper bound of prediction interval,11.7
+2023,1,Food away from home,Lower bound of prediction interval,6.7
+2023,1,Food away from home,Mid point of prediction interval,8.2
+2023,1,Food away from home,Upper bound of prediction interval,9.7
+2023,6,All food,Lower bound of prediction interval,5
+2023,6,All food,Mid point of prediction interval,6
+2023,6,All food,Upper bound of prediction interval,7.1
+2023,6,Food at home,Lower bound of prediction interval,4.5
+2023,6,Food at home,Mid point of prediction interval,5.9
+2023,6,Food at home,Upper bound of prediction interval,7.4
+2023,6,Food away from home,Lower bound of prediction interval,7.1
+2023,6,Food away from home,Mid point of prediction interval,7.7
+2023,6,Food away from home,Upper bound of prediction interval,8.3
