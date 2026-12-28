@@ -356,3 +356,4 @@
 - 2026-12-28 17:24 UTC • T2 scouting → testing. Registered six same-platform scenes and locked two transfer panels before retrieving pixels.
 - 2026-12-28 17:24 UTC • T1 testing → review. The primary exclusion failed. Independent backward interval optimization agrees on 544 exceptions.
 - 2026-12-28 17:25 UTC • T1 review → testing. Register follow-up on same month after an inconclusive interval threshold.
+- P1 • Additional lead review of the existing proof registered in [uniform-plan.md](projects/P1/uniform-plan.md). All three worker assignments continue.
