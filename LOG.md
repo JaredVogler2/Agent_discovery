@@ -215,3 +215,5 @@
 - H6 corrected analysis archived with failed claims intact. EPA source audit matched 15,868 blocks. Adding a separate 18-hour minimum removed two blocks without changing the decision.
 - 2026-12-28 16:06 UTC • C2 review → reviewed. Clean replay ea99ba3 matched all phase and rounding checks. Triple alignment conjecture failed.
 - 2026-12-28 16:06 UTC • O1 reserve → scouting. Next ranked question assigned to scout_b.
+- 2026-12-28 16:07 UTC • H6 review → reviewed. Clean 5e1cab3 replay passed including original failed separation and 36 discrepant class predictions.
+- 2026-12-28 16:07 UTC • O2 reserve → scouting. Next ranked question assigned to scout_a.

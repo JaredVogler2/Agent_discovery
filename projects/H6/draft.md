@@ -78,3 +78,31 @@ $$
 This proves the last lower bound using $w\le3p-1$. Set $u=w=3p-1$ on both flanks. The quadratic is convex with equal maxima at the endpoints. All longer-than-half bins overlap the center, allowing every such average on a given flank to fall below the whole-interval average.
 
 In every construction set all remaining knot slopes to one. On each piece the slopes divided by that piece's secant lie in [0,3]. At the four corners of this square the normalized derivatives are $6z(1-z)$, $3z^2$, $3(1-z)^2$ or $3(2z-1)^2$. Affine dependence on both slopes proves nonnegativity throughout. This checks the full chronology, including the outer undisturbed pieces. Alternatively a cubic **age(depth)** fit with all slopes one has age derivative at least one everywhere and hence no above-unit inverted rate. This last fit is free to differ from PCHIP.
+
+## Evidence and prediction failures
+
+The [first plan](protocol.md), committed at 7044765, used 15 anchor geometries, nine widths, two flanks and both orientations. We tested 256 equally spaced phases plus the predicted extrema per setting. Full PCHIP calculations and 60-step inverse bisection agreed with the predicted extrema within $2.5\times10^{-15}$ in normalized rate. We also checked instantaneous rates, the known hiatus and linear controls. The [independent numerical review](review.md) used polynomial inversion and scalar optimization and reports counts for each width.
+
+**The registered 10% separation failed.** None of the 12 positive-pause geometries at any tested width guaranteed 10% inverted excess while excluding 10% directly. Greater instantaneous potential does not imply such a separation. For instance at width 3/4 direct interpolation permitted 10% excess for six geometries, versus five for inversion.
+
+An [exploratory example](posthoc.csv) was chosen analytically after seeing the failure. For g=1 and q=1/8, both small-width branches apply. Write $a=H/(H+2)$ for inversion and $b=H(H+3)/(H^2+6H+6)$ for the direct residual multiplier. An inverted guarantee at least 1.1 requires and suffices that $a[1/3-(1.1q)^2]\ge1/11$, since the tied native increment must be at least $1.1q$. The direct maximum stays below 1.1 if and only if $b(1/3-q^2/4)<0.1$. At H=0.9 these inequalities hold. The inverted minimum was 1.10803 and direct maximum 1.09470. This does not change the original grid outcome.
+
+**Dating perturbations.** At g=1 and q=1/4 we moved each of eight anchors independently by ±0.01 age units, keeping the younger flank evaluation times fixed. Without a pause the largest score across all three models was 1.03003. At H=4 every one of 65,536 phase and sign choices per cubic direction exceeded 1.10. Direct scores ranged from 1.14241 to 1.21933 and inverted from 1.17309 to 1.28648. Linear interpolation stayed within 0.98039–1.02041 up to rounding. These are corners of a particular perturbation box. They do not provide a bound over its interior.
+
+**Correction to the class prediction.** The [class plan](class-plan.md), committed at ed0bf3f, initially proposed one as the minimum whenever $p>1/3$. We evaluated explicit cubic fits and a linear-programming relaxation testing nonnegative derivatives at 33 positions per piece and bin rates at 33 positions per flank plus c. The relaxation disagreed with the proposed minimum in 36 of 300 cases. For H=0 and q=3/4, taking both flank slopes as 3 gives 0.75, contradicting the proposed one. The original construction attained its own prediction but failed to minimize. Omitting c changed 129 of the 300 relaxed scores by more than $10^{-7}$, with a largest absolute discrepancy of about 0.000622 from the relaxation including c.
+
+The [correction](correction-plan.md) at 4aae800 retained the failed predictions and added the long-bin branch. It matched every original critical-bin relaxation and 715 additional cases, including 18 repeats. The explicit cubic extrema agreed within $8\times10^{-16}$. There were 238,095 exact rational comparisons of the endpoint and center inequalities. Default LP error reached $9.81\times10^{-8}$, close to the registered $10^{-7}$ tolerance. A subsequent check tightening feasibility tolerances to $10^{-10}$ reduced the largest discrepancy to $6.9\times10^{-15}$. The [analytical review](class-review.md) followed disclosure of the corrected claim. Sampled inequalities alone cannot establish continuous optimality. The proof supplies that guarantee.
+
+## Limits
+
+Curves with additional knots, nonlinear background rates, explicit hiatus treatment, erosion or compaction can behave differently. The synthetic corner perturbations do not describe radiometric dating uncertainty. The phase analysis does not assume the same attaining phase for both reflected flanks. We have not established how often an observed accumulation pulse has this origin, or how often particular software workflows use either orientation. A useful field test would compare independently mapped breaks and high-resolution chronological controls before assigning any apparent pulse to a sediment supply change.
+
+## References and reproduction
+
+1. [Real and apparent changes in sediment deposition rates through time](https://doi.org/10.1029/2009JF001266).
+2. Breitenbach et al. [COnstructing Proxy Records from Age models](https://doi.org/10.5194/cp-8-1765-2012).
+3. [clam, Classical Age-Depth Modelling of Cores from Deposits](https://doi.org/10.32614/CRAN.package.clam).
+4. Fritsch and Carlson. [Monotone piecewise cubic interpolation](https://doi.org/10.1137/0717021).
+5. Fritsch and Butland. [A method for constructing local monotone piecewise cubic interpolants](https://doi.org/10.1137/0905021).
+
+[Reproduction instructions](README.md) · [Prior-work screen and access gaps](sources.md). All examples are synthetic.
