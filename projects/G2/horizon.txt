@@ -1,0 +1,4 @@
+Sharp family passed for p=10..60
+Classifications matched by exposure [(1, 369040), (2, 369040)]
+Changes on final cycle [((1, 'A', 'D'), 507), ((1, 'F', 'D'), 300), ((2, 'A', 'D'), 632)]
+Maximum cycles saved versus joint period 180

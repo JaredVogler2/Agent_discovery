@@ -20,3 +20,4 @@
 - Registered G2 before transit simulations. Assigned unique G1a and G1b identifiers to the ecology and network reserves.
 - All three investigators archived primary evidence. Reviewer rotation G1 to scout_b, G2 to prior and G3 to scout_a. G3 convex extension registered before new lengths. Investigators resume their original routes after review.
 - All three independent reviews returned. Original investigators resumed their own studies. Lead reproduced the three archived primary calculations from GitHub 3d14874, obtaining no tracked differences. Registered the finite horizon comparison before testing new periods.
+- Lead checked all 277 held-out G3 classes by prefix recursion and all 738,080 G2 finite comparisons against two classification algorithms. The simpler Fine–Wilf baseline narrows the computational advantage.
