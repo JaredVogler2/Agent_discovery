@@ -254,3 +254,4 @@
 - 2026-12-28 16:29 UTC • P1 testing → review. Exact elimination predicts the first unstable chain of length three at inverse coefficient 19 and independently verifies the limiting threshold.
 - 2026-12-28 16:30 UTC • H7 review → reviewed. Priority and transfer proof checked. Enumeration matched all 617309 records. Clean replay passed at 480ee8d.
 - 2026-12-28 16:30 UTC • Q1 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 16:30 UTC • Q1 scouting → testing. Registered synthetic search with separate error boxes and curve uncertainty before inspecting outcomes.
