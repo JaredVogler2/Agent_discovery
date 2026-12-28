@@ -1,0 +1,15 @@
+# AE2 • Literature and prior-art screen, 28 December 2026 UTC
+
+## Before testing
+
+Crossref titles “coupled bending periodic woven yarn locking angle tensile shell crossover mechanics”, “inverse design weave pattern shear locking bending stiffness trellis contact”, “woven fabric bending energy yarn crimp mechanics elastic rod contact”, “textile weave pattern bending rigidity yarn tension interactions”, “woven fabric yarn rod discrete bending torsion contact textile system energy”, “yarn level simulation woven fabric mechanics elastic rod friction interlacing” and “Timoshenko woven textile beam yarn discrete kinematics rotational degrees freedom”. Further flexural-rigidity, geometric shear and inverse-weaving requests returned 429. The following comparisons use metadata and available OpenAlex abstracts. No publisher full texts were reviewed for AE2.
+
+* [Analytical woven fabric mechanics](https://doi.org/10.1108/09556220210437185) connects extension, bending and shear in plain weaves. [Small-deflection model](https://doi.org/10.1108/09556221111166248) treats a yarn as a supported beam. [Simplified tensile and bending geometry](https://doi.org/10.24191/srj.v19i1.13676) uses finite elements and [analytical warp bending](https://doi.org/10.1063/5.0269582) considers a sinusoidal path.
+* [Beyond plain weave](https://doi.org/10.1016/j.compstruct.2010.11.014), [discrete woven structures](https://doi.org/10.1016/j.crme.2007.02.006) and [yarn-level simulation](https://doi.org/10.1145/2661229.2661279) establish modeling precedents. The latter two include interactions beyond our independent internal variables.
+* Closest starting point is [AA4](../AA4/proof.md) in this repository. Its results concern independent gap energies, a six-by-six census and an uncoupled analytic inverse result. They do not justify equality when an entire ribbon is relaxed at once.
+
+arXiv “woven” AND “bending” AND “shear”, “woven fabric” AND “yarn” AND “stiffness”, and “woven” AND “elastic rods” surfaced [a reduced model](https://arxiv.org/abs/2606.23658) and [unbalanced bias extension](https://arxiv.org/abs/1604.04298) also identified by AA4. The latter's asymmetric deformation cautions against applying a rigid uniform trellis directly to a test specimen.
+
+GitHub repository searches “woven fabric bending”, “woven yarn modeling” and “woven textile elastic rods” had weak or no matches. Verified [TexGen](https://github.com/louisepb/TexGen) metadata as a geometry alternative. DataCite “woven AND bending AND shear AND yarn” found [weaving simulation data](https://doi.org/10.25384/sage.c.6308256.v1) and [wrinkling thesis](https://doi.org/10.14288/1.0314593). Two broader fabric/mechanics requests timed out. No paired tests with the prescribed rigid geometry were identified. No third-party data or code used.
+
+Google Patents queries “woven shear locking bending”, “woven ribbon crossover bending stiffness”, “fabric interlacement shear rigidity”, “weave pattern tensile shear bending” gave no readable results (including 503). Justia and FreePatentsOnline for “woven yarn bending shear locking” gave 403. Patent coverage remains unresolved.

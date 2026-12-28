@@ -1,0 +1,2 @@
+all classes 18852 tested pairs 5044 zero classes 18828 zero pairs 24
+positive exceptional values 0

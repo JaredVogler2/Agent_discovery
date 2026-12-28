@@ -1,0 +1,2 @@
+64 cases. Maximum absolute energy, derivative, rotation discrepancy
+5e-13 4.8e-13 4.91e-13

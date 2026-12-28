@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'AE2':'generate cycles contact directors=mechanics.txt independent compare=compare.txt reduced=reduced.txt positive=positive.txt figure',
     'AD3':'',
     'AC4':'search certify independent=independent.txt witness_check=witness_check.txt angle=angle.txt angle_check=angle_check.txt figures',
     'AD2':'evaluate=summary.txt independent compare=comparison.txt observer=observer.txt warning=warning.txt signed=signed.txt figure',

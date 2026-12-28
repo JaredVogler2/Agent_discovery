@@ -1,0 +1,7 @@
+max contrast over weighted base outputs, stationarity, Fourier discrepancy
+2.487e-14 6.939e-17 2.129e-17
+max force gap squared weight and +1% detuning at r=2
+0.00137320279 5.49281116e-05
+A rotation increase k=0 to k=10 at r=2 e=.05
+row 0.00659869757
+column 0.00437932589
