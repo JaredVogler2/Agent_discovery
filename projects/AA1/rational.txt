@@ -1,0 +1,12 @@
+990 simple contrast lower bound 0.012476756713476363
+995 simple contrast lower bound 0.006211621069425455
+1005 simple contrast lower bound 0.006157586677752728
+1010 simple contrast lower bound 0.012260632195956364
+999 continuous speed upper bound 0.0013915284893129768
+998 continuous speed upper bound 0.0026441615029146265
+997 continuous speed upper bound 0.003899038850806272
+996 continuous speed upper bound 0.005156156521649609
+1001 continuous speed upper bound 0.0013903334178105354
+1002 continuous speed upper bound 0.0026393836524214536
+1003 continuous speed upper bound 0.003888294183531697
+1004 continuous speed upper bound 0.005137064690603887
