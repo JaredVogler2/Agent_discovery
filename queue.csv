@@ -1,7 +1,7 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
 N4,1,scouting,prior,projects/N4/assignment.md,,Screen particulate pollution schedule effects,4/3/4/4,Can changes in air sampler schedules manufacture a change in weekday particulate pollution contrasts?
 H6,2,scouting,scout_a,projects/H6/assignment.md,,Check sedimentation changes under missed hiatuses,4/3/3/4,Can an age-depth hiatus mimic a sedimentation pulse after resampling?
-C2,3,scouting,scout_b,projects/C2/assignment.md,,Screen shared-stop waiting under periodic schedules,3/2/5/4,Can rounded headways conceal excess waiting time?
+C2,3,testing,scout_b,projects/C2/protocol.md,,Check worst shared-stop waits over exact real phases,3/2/5/4,Can rounded headways conceal excess waiting time?
 O1,4,reserve,,scouting.md,,Compare three-fix minimum acceleration with whole-track fits on reserved storm seasons and check agency overlap.,4/4/4/5,Can a cyclone track force acceleration despite position rounding?
 O2,5,reserve,,scouting.md,,Compare interpolation and sharp thickness bounds with withheld dense casts after artificial thinning.,4/3/4/5,Can the thickness of a subsurface oxygen minimum be certified from sparse bottle casts?
 O4,6,reserve,,scouting.md,,Hold climate fixed while resampling cohorts from complete records. Compare matched trees with standard chronologies at held-out sites.,4/3/4/4,Can uneven tree-ring replication mimic sudden changes in drought synchrony across forests?
