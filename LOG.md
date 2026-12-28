@@ -441,3 +441,4 @@
 - 2026-12-28 18:16 UTC • Q4 review → reviewed. Clean replay and independent counts agree. No robust change possible in the wider drift band.
 - 2026-12-28 18:16 UTC • Y3 reserve → scouting. Next ranked question assigned to scout_a.
 - X1 archived the second integer verification and registered a targeted check on case 780.
+- 2026-12-28 18:17 UTC • S2 scouting → testing. Registered EFN paired comparison and separate JPL precision audit.
