@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-P3,1,scouting,prior,projects/P3/assignment.md,,Test co-located generation and storage connection ambiguity,4/3/4/4,Does co-location of generators and storage identify how much renewable power can be shifted through a shared export limit?
+P3,1,testing,prior,projects/P3/protocol.md,,Compare branch density bounds and public nameplate eligibility,4/3/4/4,Does co-location of generators and storage identify how much renewable power can be shifted through a shared export limit?
 P4,2,scouting,scout_b,projects/P4/assignment.md,,Screen wave speed identification using paired seismic arrivals,4/3/3/5,Can sparse station timing records distinguish a uniform change in wave speed from a shifted earthquake origin?
 Q2,3,scouting,scout_a,projects/Q2/assignment.md,,Evaluate station offsets versus fault displacement,4/3/4/4,Can a sparse GNSS network distinguish an abrupt fault displacement from independent equipment offsets at a few stations?
 H8,4,reserve,,scouting.md,,Test area-conserving pixels on analytic pairs of disks.,3/2/5/4,Can subpixel translation change component counts in thresholded particle images?

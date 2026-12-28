@@ -272,3 +272,4 @@
 - Independent spread substitution passed all 12 Q1 rows. P1 numerical and figure replay passed 34e1327. P2 complete offline replay passed a33394d including independent blend calculations.
 - 2026-12-28 16:39 UTC • Q1 review → reviewed. Primary negative. Shared error example loses contradiction with ±5 years timing. Clean replay passed 78e5b09, additional figure and witness checks passed c66eb6b.
 - 2026-12-28 16:39 UTC • Q2 reserve → scouting. Next ranked question assigned to scout_a.
+- 2026-12-28 16:39 UTC • P3 scouting → testing. Generator links reported by EIA. Registered a narrower within-generator test before opening numerical rows.
