@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[Q4 · Synthetic orbits](projects/Q4/draft.md)|Rounding flipped 993 labels at zero drift and 719 across a narrow drift range. The wider range ruled out robust flips.|[Replay](projects/Q4/README.md) · [Review](projects/Q4/review.md)|
 |[W1 · Camera timing](projects/W1/draft.md)|The two-frame decoder retained truth in 1,152 off-grid simulations with 1,151 singletons at 16 bits. Shorter exposures can remove timing dependence in the ideal model.|[Disclosure](projects/W1/disclosure.md) · [Replay](projects/W1/README.md) · [Review](projects/W1/review.md)|
 |[Q3 · Word order](projects/Q3/draft.md)|Reweighting one family reversed the Papunesia sample leader. No allowed size-only rule did so even after one family split or merger.|[Replay](projects/Q3/README.md) · [Review](projects/Q3/review.md)|
 |[O3 · Angular coverage](projects/O3/manuscript.md)|Averaging rounding errors cut squared error by 58.6% for 185 synthetic contact cases. Infinitesimal tie resolution did slightly better.|[Replay](projects/O3/README.md) · [Review](projects/O3/review.md)|

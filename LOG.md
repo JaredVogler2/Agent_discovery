@@ -438,3 +438,5 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:14 UTC • X1 testing → review. Checked curvature bound. One of 427 mixed cases remains unresolved at factor 1.5.
 - 2026-12-28 18:14 UTC • Q4 testing → review. Separate fixed-rotation quadrature matched all nine paired counts. Continuous overlap argument verified.
+- 2026-12-28 18:16 UTC • Q4 review → reviewed. Clean replay and independent counts agree. No robust change possible in the wider drift band.
+- 2026-12-28 18:16 UTC • Y3 reserve → scouting. Next ranked question assigned to scout_a.
