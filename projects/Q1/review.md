@@ -15,3 +15,9 @@ It remains to connect the endpoint boxes. Sweep x across all lower and upper end
 Reflection and translation by the marine reading preserve intervals. If nominal pairwise correction sets intersect then the larger outer sets intersect pairwise. Their largest lower endpoint cannot exceed their smallest upper endpoint. Hence there is a common outer correction. The protocol requires strict ordering of the entire outer calendar supports, so the three witnesses automatically respect chronology. This last implication can fail with additional dependence constraints. In particular this calculation allows separate excursions within the pointwise bands.
 
 After fetching [inputs](retrieve.py), run `python3 -B connect.py` from this directory. The [result](connect.txt) uses integer arithmetic scaled separately for the two curves, checks both SHA-256 hashes, and requires no third-party packages.
+
+## Shared marine deviation
+
+Given the three selected synthetic readings and reference 60 before seeing the investigator summary, I checked annual segments with exact fractions in [pair_check.py](pair_check.py). The common multiplier v permits recentering to D=ΔR+60v. Allowing independent residuals up to |r(t)−60| gives a superset. The lower limit is concave and the upper convex on each clipped segment, so their outer extrema occur at endpoints.
+
+The [check](pair_check.txt) gives minimum nominal pair overlap 12033/620 radiocarbon years. Even with the enlarged residuals, the outer two strata restrict D to [−622/55,533/50]. This lies strictly inside the middle gap (−517/25,103/5). The witnesses remain chronologically separated. This verifies the existence example under the [shared model](shared-plan.md), without checking optimality over all candidate triples. The assumption about how marine uncertainty varies changes the conclusion. No regional measurements are involved.

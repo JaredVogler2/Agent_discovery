@@ -1,0 +1,14 @@
+scale 20 cases 27341 inconclusive 0
+first gaps []
+mode 0 span 2003/6
+[(Fraction(-39, 4), Fraction(1919, 30))]
+[(Fraction(-1018, 15), Fraction(-638, 25)), (Fraction(389, 15), Fraction(1229, 10))]
+[(Fraction(-203, 2), Fraction(1497, 155))]
+pair widths [Fraction(1141, 30), Fraction(12033, 620), Fraction(3176, 75)]
+joint []
+mode 1 span 1719/5
+[(Fraction(-622, 55), Fraction(1693, 25))]
+[(Fraction(-707, 10), Fraction(-517, 25)), (Fraction(103, 5), Fraction(141, 1))]
+[(Fraction(-573, 5), Fraction(533, 50))]
+pair widths [Fraction(1178, 25), Fraction(12083, 550), Fraction(2501, 50)]
+joint []

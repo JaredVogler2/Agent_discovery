@@ -36,7 +36,7 @@ suites={
     'H6':'inputs check independent classcheck corrected tight figure',
     'N4':'analyze:development analyze:holdout lead_check=lead_check.txt dependence=dependence.txt figure=figure.svg',
     'O2':'bounds=check.txt study:calibrate study:test sets=sets-check.txt figure lead_check:2016=lead_check.txt',
-    'P1':'differentiate test=results.txt local=local.txt chains=chains.txt inertia=inertia.txt relaxation=relaxation.txt',
+    'P1':'differentiate test=results.txt local=local.txt chains=chains.txt inertia=inertia.txt relaxation=relaxation.txt interp figure',
     'P2':'analyze=results.txt game=game.csv match transfer=lengths.txt blend_game=blend_game.csv blend_match certificate:witness=witness.txt certificate:gypsum=gypsum.txt certificate:reversal=reversal.txt verify=verified.csv bounds=bounds.txt figure=figure.svg',
     'H7':'generate test lead_check=lead_check.txt figure',
     'O1':'synthetic=synthetic.txt analyze:development=development.txt analyze:reserved=reserved.txt control:2016=control2016.csv control:2020=control2020.csv compare:development compare:reserved endpoints=endpoints.txt endpoint_check verify=verify.txt figure',
