@@ -8,6 +8,8 @@ A yearly count of wet days determines how many omitted observations were wet, bu
 
 ## 1. Question
 
+Semper et al. [5] have already linked lost trace observations to changes in dry-spell trend classifications across matched archives. Our narrower question concerns the bounds implied by a surviving annual count when omissions differ in their timing.
+
 Daily precipitation indices often use a 1 mm threshold. Both incomplete records and the convention for runs crossing reporting periods matter [1–3]. Methods for infilling rainfall [4] can provide candidate completions. Here we ask which conclusions survive **every** binary completion if the total number of wet days per year is correct. This addresses a favorable information scenario where a summary survives the loss of daily observations. We do not assume summaries are normally available for incomplete records.
 
 ## 2. Exact bounds
@@ -66,7 +68,7 @@ Table 2. Mean width in days per decade over all origins, plus a check excluding 
 
 ### Verification
 
-Across 113,176 annual inputs through length nine, exact endpoints agreed with 349,524 explicit completions. Slope bounds agreed with exhaustive optimization for 157,464 triples of short years. Each generated witness attained its endpoint. All held-out truths were covered. An [independent reviewer](review.md) used dynamic programming on gaps between successive wet days, checking all 875 annual cases and 30 trend rows of the original designs, including both endpoint schedules. The follow-up reproduced both original ten-date results. No independent check of every new origin is claimed here.
+Across 113,176 annual inputs through length nine, exact endpoints agreed with 349,524 explicit completions. Slope bounds agreed with exhaustive optimization for 157,464 triples of short years. Each generated witness attained its endpoint. All held-out truths were covered. An [independent reviewer](review.md) used dynamic programming on gaps between successive wet days, checking all 875 annual cases and 30 trend rows of the original designs, including both endpoint schedules. The follow-up reproduced both original ten-date results. A post hoc [separate calculation](origin_audit.py) verified all 4,380 station, design and origin comparisons by enumerating wet assignments within gaps between observed wet days and combining them by total hidden wet count.
 
 ## 5. Interpretation and limitations
 
@@ -82,5 +84,6 @@ The strongest candidate contribution is the balanced calendar comparison linked 
 2. Menne et al. [An overview of the Global Historical Climatology Network-Daily Database](https://doi.org/10.1175/JTECH-D-11-00103.1).
 3. Pacific Climate Impacts Consortium. [climdex.pcic precipitation index definitions](https://github.com/pacificclimate/climdex.pcic/blob/master/R/precipitation_indices.R). The CDD function allows spells to span years by default.
 4. [Infilling missing precipitation records – A comparison of a new copula-based method with other techniques](https://doi.org/10.1016/j.jhydrol.2014.08.025).
+5. Semper et al. [Sensitivity of Consecutive-Dry-Day Trends to Trace Loss in Matched Precipitation Archives](https://doi.org/10.1002/joc.70597). International Journal of Climatology (2026).
 
 See [source comparisons](sources.md), [archived inputs](inputs/years.csv), [annual schedules](annual.csv) and [reproduction instructions](README.md).

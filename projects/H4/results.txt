@@ -1,0 +1,7 @@
+null max absolute TV 2.0139153483528464e-15
+null max absolute D 1.1324274851176597e-13
+null max absolute F 2.220446049250313e-16
+null max absolute raw 2.5000000000001137
+null max absolute uniform_error 1.9015937246562835
+alias control False [((-1, -1), 2), ((0, -1), 2), ((0, 0), 8), ((0, 1), 2), ((1, 1), 2)] out of 16, MSD ratio 4
+alias control True [((-1, -1), 2), ((0, -1), 2), ((0, 0), 8), ((0, 1), 2), ((1, 1), 2)] out of 16, MSD ratio 2
