@@ -1,0 +1,7 @@
+# Independent oxygen-run review
+
+The lead used the protocol and calibration input to implement [a separate calculation](lead_check.py) before inspecting the primary cutoffs. Calibration agreed before transfer. Run `python3 -B lead_check.py 2016` with Python 3.12 for the [transcript](lead_check.txt). Argument 2007 limits the calculation to calibration.
+
+The checker tries 512 fills per distinct ten-bit pattern, with each gap interior uniformly high or uniformly low. For equal endpoints without internal transitions the existing constant fill suffices. If equal endpoints bound a changing gap either uniform choice needs at most two transitions, and with unequal endpoints it needs exactly one. To minimize, keep constant gaps unchanged and fill all other gaps high. To maximize, keep constant gaps unchanged and fill the others low. This dominates any given completion in the desired direction without raising its budget. The argument covers extrema only. The [set extension](sets-plan.md) asks which intermediate lengths are possible.
+
+Among 77 calibration profiles with a sampled low, the crossing-pair and interval-membership cutoffs were 2 and 0. On 104 later profiles with sampled lows, the respective hulls covered 104 and 99 with mean widths 575.21 and 130.98 dbar, agreeing with the primary study. These are pressure spans on thinned CTD profiles. Neither calibration nor the enumeration establishes general coverage in other regions.

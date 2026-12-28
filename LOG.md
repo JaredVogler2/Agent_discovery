@@ -229,3 +229,4 @@
 - 2026-12-28 16:13 UTC • O4 testing → review. Independent recursion recovered 1.1371 for the Arizona peak before inspection of the primary analysis. New Mexico not yet scored.
 - Independent lead O2 primary check matched later cruise results. Registered exact feasible sets on observed panels.
 - Registered O1 boundary witness checks on 21 previously unresolved strict threshold comparisons. Original decisions preserved.
+- Colorado and Utah transfer registered as a new test after both original L≥1.25 predictions failed. Archived primary reviews for O1, O2 and O4.
