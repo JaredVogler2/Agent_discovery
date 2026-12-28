@@ -1,0 +1,2 @@
+gain {'mode': 'main', 'A': '63', 'B': '8', 'discordant': '22', 'B_only': '11', 'T': '3', 'm': '5', 'p_count': '3/28', 'p1': '1/57', 'p2': '224/2871', 'p1_holm': '1', 'p2_holm': '1'}
+matched all probabilities and counts n,b 4920 T convention differences when A absent {'main': 414, 'merge': 414, 'midpoint': 414}

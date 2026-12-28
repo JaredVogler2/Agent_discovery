@@ -1,0 +1,22 @@
+prior columns 58 eligible 41 ['6', '7', '8', '9', '10', '12', '13', '14', '15', '16', '17', '18', '19', '20', '21', '22', '23', '24', '34', '35', '36', '37', '38', '39', '40', '41', '42', '43', '44', '45', '46', '52', '55', '56', '57', '58', '59', '60', '61', '62', '63']
+main columns 44 ordered pairs 1640 positive T 227 informative 206
+p_count <=.05 19 minimum 1/300 pair 8 58
+p1 <=.05 20 minimum 1/300 pair 8 58
+p2 <=.05 5 minimum 4/349 pair 8 58
+p1_holm <=.05 0 minimum 1 pair 6 7
+p2_holm <=.05 0 minimum 1 pair 6 7
+nominal gains 1
+merge columns 41 ordered pairs 1640 positive T 227 informative 206
+p_count <=.05 18 minimum 1/276 pair 8 58
+p1 <=.05 20 minimum 1/276 pair 8 58
+p2 <=.05 5 minimum 4/323 pair 8 58
+p1_holm <=.05 0 minimum 1 pair 6 7
+p2_holm <=.05 0 minimum 1 pair 6 7
+nominal gains 2
+midpoint columns 44 ordered pairs 1640 positive T 247 informative 224
+p_count <=.05 23 minimum 1/300 pair 8 58
+p1 <=.05 23 minimum 1/300 pair 8 58
+p2 <=.05 6 minimum 4/349 pair 8 58
+p1_holm <=.05 0 minimum 1 pair 6 7
+p2_holm <=.05 0 minimum 1 pair 6 7
+nominal gains 0

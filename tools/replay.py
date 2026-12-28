@@ -8,6 +8,7 @@ import sys
 
 # Within each study, run Python files and optionally compare stdout with a fixture.
 suites={
+    'AD3':'',
     'AC4':'search certify independent=independent.txt witness_check=witness_check.txt angle=angle.txt angle_check=angle_check.txt figures',
     'AD2':'evaluate=summary.txt independent compare=comparison.txt observer=observer.txt warning=warning.txt signed=signed.txt figure',
     'AD1':'',
@@ -103,7 +104,7 @@ suites={
 def replay(root,name):
     base=root/'projects'/('B' if name=='B1' else name)
     if not suites[name]:
-        check_output(['sh','replay.sh' if name in {'Z3','AC2','AD1'} else 'reproduce.sh'],cwd=base)
+        check_output(['sh','replay.sh' if name in {'Z3','AC2','AD1','AD3'} else 'reproduce.sh'],cwd=base)
     for task in suites[name].split():
         script,_,fixture=task.partition('=')
         folder,_,module=script.partition('/')

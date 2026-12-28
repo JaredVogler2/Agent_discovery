@@ -594,3 +594,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 19:56 UTC • AG1 reserve → scouting. Next ranked question assigned to prior.
 - 2026-12-28 19:56 UTC • AE2 scouting → testing. Frozen before constructive and exhaustive tests.
 - 2026-12-28 19:58 UTC • AG1 scouting → testing. Registered after metadata and before spectra.
+- 2026-12-28 19:59 UTC • AD3 testing → review. 4920 paired probabilities agree. No Holm rejections.

@@ -1,0 +1,8 @@
+markov 0 both=0.7199858 A_first=0.2377463 B_first=0.4168243 informative=0.4437116 count=0.0004123 plain=0.0004123 robust=0.0004123
+markov 1 both=0.7199858 A_first=0.1116601 B_first=0.2412404 informative=0.4437116 count=0.0000495 plain=0.0003658 robust=0.0003658
+iid 0 both=0.8522554 A_first=0.2345886 B_first=0.4082170 informative=0.4594086 count=0.0001253 plain=0.0001253 robust=0.0001253
+iid 1 both=0.8522554 A_first=0.1460238 B_first=0.2842264 informative=0.4594086 count=0.0000238 plain=0.0001041 robust=0.0001041
+fixed 0 both=0.9959419 A_first=0.2006624 B_first=0.3977080 informative=0.7323198 count=0.0013646 plain=0.0013646 robust=0.0013646
+fixed 1 both=0.9959419 A_first=0.0667862 B_first=0.1968938 informative=0.7323198 count=0.0001072 plain=0.0012622 robust=0.0012622
+saturated 0 both=0.7288508 A_first=0.1980820 B_first=0.4378321 informative=0.4105167 count=0.0003482 plain=0.0003482 robust=0.0000529
+saturated 1 both=0.7288508 A_first=0.0878461 B_first=0.2533479 informative=0.4105167 count=0.0000401 plain=0.0003096 robust=0.0000491

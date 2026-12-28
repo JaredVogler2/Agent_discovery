@@ -1,0 +1,6 @@
+span 0 patterns 65536 groups 11191 tails 40824
+gamma=2 extreme configurations 256, tested maxima 56
+span 1 patterns 65536 groups 11191 tails 40824
+gamma=2 extreme configurations 256, tested maxima 56
+span 2 patterns 65536 groups 11191 tails 40824
+gamma=2 extreme configurations 256, tested maxima 56

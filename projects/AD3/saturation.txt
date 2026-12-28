@@ -1,0 +1,2 @@
+markov probability B holds higher discordance 1/2 0.5
+saturated probability B holds higher discordance 470406050980748532389/929631798702762613978 0.5060132964870263
