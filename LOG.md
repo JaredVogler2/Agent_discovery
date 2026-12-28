@@ -377,3 +377,4 @@
 - 2026-12-28 17:34 UTC • U1 testing → testing. Freeze 26 development records and exact bin checks. Twelve shared anchors and eleven correct companion calls.
 - Clean checkout runs passed for P1 and T1 at 7dd5cf4, K3 at ea3e214 and T2 at 2475052. T2 includes the completed 220-cell moment diagnostics and 874-cell upper checks.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
+- 2026-12-28 17:35 UTC • U3 scouting → testing. Registered stock assignment model and 19 industry comparisons before levels.
