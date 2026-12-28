@@ -1,0 +1,8 @@
+histograms checked including repeats 6276 scales 27717 max error 0
+ordinary first minus second 0 0 -1/2 -1/2 -1/2 -2 -3/2 -3/2
+ma first minus second 3/8 -11/8 -1 -1/2 0 0 0 0
+(3, 1, 1, 1, 1, 1, 1) 16/3 8 8
+(2, 2, 1, 1, 1, 1, 1) 6 6 6
+collision at candidate 338997
+(3, 6, 6, 6, 6, 6, 9, 9, 9) missing 51 losses 117 222 917/3 363 1189/3 1237/3 1261/3 423 423 423 423 423
+(4, 4, 4, 8, 8, 8, 8, 8, 8) missing 51 losses 117 222 609/2 363 399 417 423 423 423 423 423 423
