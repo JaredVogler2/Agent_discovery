@@ -159,3 +159,4 @@
 - 2026-12-28 15:29 UTC • M2 scouting → testing. Registered after prior-art screen and before testing.
 - 2026-12-28 15:32 UTC • M1 review → reviewed. Diameter criterion and computational checks independently reproduced. General graph hardness does not establish grid hardness.
 - 2026-12-28 15:32 UTC • M4 reserve → scouting. Next ranked question assigned to prior.
+- 2026-12-28 15:32 UTC • M2 testing → review. Prior receives baseline traces and protocol before outcomes.
