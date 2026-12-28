@@ -379,3 +379,4 @@
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 17:35 UTC • U3 scouting → testing. Registered stock assignment model and 19 industry comparisons before levels.
 - 2026-12-28 17:36 UTC • K4 scouting → testing. Registered roll, mask and pointing perturbation controls.
+- 2026-12-28 17:37 UTC • U1 testing → review. Eight correct held-out companion calls, zero incorrect. Separate transforms verified 35,952 peak bins.
