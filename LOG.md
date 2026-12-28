@@ -481,3 +481,4 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - Added four reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - 2026-12-28 18:40 UTC • V3 testing → testing. Independent regression verified the 10-unit calibration before held-out scores.
 - 2026-12-28 18:40 UTC • W2 scouting → testing. Registered range recovery, finite precision and hidden latency stress before numerical tests.
+- 2026-12-28 18:41 UTC • W3 scouting → testing. Registered exact angular bounds and gain and geometry controls before outcomes.
