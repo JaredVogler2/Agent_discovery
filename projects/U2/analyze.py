@@ -28,6 +28,11 @@ def optimum(a,b):
 def main(era):
     rows=read(era+'-chains')
     base=read(era+'-units')
+    if not rows:
+        print('No retained chains. Sample criterion failed. No optimized estimate.')
+        for r in base:
+            print(r['scope'],r['pairs'],'unit mean',r[COLUMNS[0]],'bias',r['bias'])
+        return
     L=[int(r['weeks']) for r in rows]
     a=[1/n for n in L]
     b=[float(r['b']) for r in rows]

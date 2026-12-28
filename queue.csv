@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-U2,1,testing,prior,projects/U2/freeze.md,,Test 2006–11 holdout then the separately specified 1998–2000 sample,4/3/3/4,Can staggered diary start dates separate second-week reporting loss from a household spending cycle?
+U2,1,testing,prior,projects/U2/spacing-plan.md,,Check paired entry coverage by published spacing,4/3/3/4,Can staggered diary start dates separate second-week reporting loss from a household spending cycle?
 V2,2,review,scout_a,projects/V2/review.md,,Verify archived comparisons and sensitivity to release dates,3/3/4/4,Can apparent improvement of yearly food price forecasts be explained entirely by the shrinking unobserved portion of the year?
 Z2,3,testing,scout_b,projects/Z2/design-plan.md,,Prove or reject a counterrotation schedule optimum,4/3/4/4,Can repeated axle measurements distinguish wheel polygon wear from spatially periodic rail excitation when their wavelengths coincide?
 V3,4,reserve,,scouting.md,,"Check gross versus net generation and boiler links. Fit part-load bounds to separate unit data, then seek a held-out contradiction surviving startup, outage and fuel-quality uncertainty.",4/3/3/4,Do monthly fuel and generation totals force heat-rate degradation even if dispatch can shift among units and loads?

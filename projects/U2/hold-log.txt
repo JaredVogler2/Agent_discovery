@@ -1,0 +1,56 @@
+2006 expd061.csv
+2006 expd062.csv
+2006 expd063.csv
+2006 expd064.csv
+2006 fmld061.csv
+2006 fmld062.csv
+2006 fmld063.csv
+2006 fmld064.csv
+2007 expd071.csv
+2007 expd072.csv
+2007 expd073.csv
+2007 expd074.csv
+2007 fmld071.csv
+2007 fmld072.csv
+2007 fmld073.csv
+2007 fmld074.csv
+2008 expd081.csv
+2008 expd082.csv
+2008 expd083.csv
+2008 expd084.csv
+2008 fmld081.csv
+2008 fmld082.csv
+2008 fmld083.csv
+2008 fmld084.csv
+2009 expd091.csv
+2009 expd092.csv
+2009 expd093.csv
+2009 expd094.csv
+2009 fmld091.csv
+2009 fmld092.csv
+2009 fmld093.csv
+2009 fmld094.csv
+2010 expd101.csv
+2010 expd102.csv
+2010 expd103.csv
+2010 expd104.csv
+2010 fmld101.csv
+2010 fmld102.csv
+2010 fmld103.csv
+2010 fmld104.csv
+2011 expd111.csv
+2011 expd112.csv
+2011 expd113.csv
+2011 expd114.csv
+2011 fmld111.csv
+2011 fmld112.csv
+2011 fmld113.csv
+2011 fmld114.csv
+2006 seven 133 other 6644
+2007 seven 147 other 6384
+2008 seven 194 other 6521
+2009 seven 243 other 6715
+2010 seven 212 other 6620
+2011 seven 213 other 6442
+unit exclusions and missing-week flags [('missing_invalid_outside', 124), ('no_exp_week1', 940), ('no_exp_week2', 821), ('not_seven', 39326), ('unmatched', 4041)]
+paired 1142 chains 0 retained 0

@@ -6,7 +6,7 @@ from collections import defaultdict,Counter
 from decimal import Decimal
 from math import fsum
 
-ERAS={'dev':range(2001,2006),'hold':range(2006,2012)}
+ERAS={'dev':range(2001,2006),'hold':range(2006,2012),'early':range(1998,2001)}
 COLUMNS='cap30 cap10 cap60 all30 distinct30 utility'.split()
 ROOT='https://www.bls.gov/cex/pumd/data/comma/'
 
@@ -45,6 +45,7 @@ def fetch(url):
 def read(era):
     ledger=defaultdict(list)
     manifest=[]
+    scores=defaultdict(lambda:[0,0,set(),0])
     for y in ERAS[era]:
         url=ROOT+f'diary{y%100:02}.zip'
         raw=fetch(url)
@@ -64,8 +65,6 @@ def read(era):
                                 day=None
                             ledger[key//10].append((w,day))
             assert seen=={'fmld':4,'expd':4}
-            if y==ERAS[era][0]:
-                scores=defaultdict(lambda:[0,0,set(),0])
             for path in z.namelist():
                 name=PurePosixPath(path).name.lower()
                 if name.startswith('expd') and name.endswith('.csv'):
@@ -131,6 +130,17 @@ def baseline(cells,tag):
 
 def main(era):
     ledger,scores,manifest=read(era)
+    if era!='dev':
+        counts=Counter()
+        for r in ledger.values():
+            p=dict(r)
+            if len(r)==2 and set(p)=={1,2} and all(p.values()):
+                y=datetime.date.fromordinal(p[1]).year
+                if y in ERAS[era]:
+                    counts[y,p[2]-p[1]]+=1
+        show=lambda n:n if n>=50 or n==0 else '<50'
+        for y in ERAS[era]:
+            print(y,'seven',show(counts[y,7]),'other',show(sum(n for (yr,k),n in counts.items() if yr==y and k!=7)))
     cells,counts=group(era,ledger,scores)
     chains=[]
     keep={}
@@ -149,13 +159,14 @@ def main(era):
         b=fsum(1/n for n in nums)/L**2
         chains.append([L,sum(nums),b,*mean([mean(cells[t]) for t in starts])])
     chains.sort(key=lambda z:(-z[0],z[2]))  # stable order for exact ties
-    assert chains
-    base=[baseline(keep,'retained')]
-    skipped=sum(map(len,cells.values()))-base[0][1]
-    if skipped==0 or skipped>=50:
+    retained=sum(map(len,keep.values()))
+    base=[baseline(keep,'retained')] if retained else []
+    size=sum(map(len,cells.values()))
+    skipped=size-retained
+    if size>=50 and (skipped==0 or skipped>=50):
         base.append(baseline(cells,'all'))
     print('unit exclusions and missing-week flags',sorted((k,v if v>=50 else '<50') for k,v in counts.items()))
-    print('paired',sum(map(len,cells.values())),'chains',len(chains),'retained',base[0][1])
+    print('paired',size if size>=50 else '<50','chains',len(chains),'retained',retained)
     emit(era+'-manifest',['year','url','sha256'],manifest)
     emit(era+'-chains',['weeks','pairs','b',*COLUMNS],chains)
     emit(era+'-units',['scope','pairs','bias',*COLUMNS],base)

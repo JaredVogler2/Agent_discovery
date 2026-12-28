@@ -1,0 +1,29 @@
+1998 expd981.csv
+1998 expd982.csv
+1998 expd983.csv
+1998 expd984.csv
+1998 fmld981.csv
+1998 fmld982.csv
+1998 fmld983.csv
+1998 fmld984.csv
+1999 expd991.csv
+1999 expd992.csv
+1999 expd993.csv
+1999 expd994.csv
+1999 fmld991.csv
+1999 fmld992.csv
+1999 fmld993.csv
+1999 fmld994.csv
+2000 expd001.csv
+2000 expd002.csv
+2000 expd003.csv
+2000 expd004.csv
+2000 fmld001.csv
+2000 fmld002.csv
+2000 fmld003.csv
+2000 fmld004.csv
+1998 seven 5472 other 0
+1999 seven 7348 other 0
+2000 seven 7317 other 0
+unit exclusions and missing-week flags [('missing_invalid_outside', 103), ('no_exp_week1', 959), ('no_exp_week2', 1031), ('unmatched', 1823)]
+paired 20137 chains 7 retained 20137
