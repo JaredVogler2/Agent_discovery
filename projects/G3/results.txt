@@ -1,0 +1,5 @@
+words, classes, nonzero widths: 262128 469 274
+maximum absolute residual: 0
+tightened endpoints, lower and upper: 12 78
+largest variance span, last maximizing (N,M,R): 26/17 (17, 9, 4)
+ordinary example, H_open before/after left shift, H_circular: 00001 1 2 4

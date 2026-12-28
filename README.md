@@ -1,6 +1,10 @@
 # Agent discovery
 
-[Cycle 2 studies and reproduction guide](cycle2.md) · [All 24 questions](index.csv) · [Research log](LOG.md) · [Questions for Jared](JARED_REVIEW.md)
+[Operating rules](RESEARCH.md) · [Live queue](queue.csv) · [Scouting](scouting.md) · [Transition log](LOG.md)
+
+Current work is tracked in the queue. Earlier studies follow below.
+
+[Cycle 2 studies and reproduction guide](cycle2.md) · [First 24 questions](index.csv) · [Research log](LOG.md) · [Questions for Jared](JARED_REVIEW.md)
 
 - [D1 · Minimum gains in cyclic surveys](projects/D1/manuscript.md) gives a sharp bound using only survey sizes and pooled richness.
 - [E1 · Missing clock phase](projects/E1/manuscript.md) gives an exact histogram inverse and a counterexample for octave-only reporting.

@@ -24,3 +24,9 @@ The request to repeat the goal came from Jared. The new scientific questions and
 - E1. Are there archived simulations with exact or replicated mean variance estimates at every integer averaging factor, including the missing-phase masks for verification?
 
 The new proofs, tests, reviews and manuscripts were produced by AI agents. No additional human contribution is attributed.
+
+## Ongoing program • 2026-12-28 UTC
+
+The revised brief sets the ongoing program, prioritizes parallel investigation and requests checkpointing. This is recorded as program direction. Scientific work remains AI-generated unless specifically documented otherwise.
+
+Open decisions for Jared include which observatory cadence is most useful, whether seasonal survey summaries have a documented sampling design and whether wet-day counts should span calendar boundaries. Studies proceed with explicit assumptions.

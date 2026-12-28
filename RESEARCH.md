@@ -15,3 +15,9 @@ Keep up to 10 DIFFERENT investigations running concurrently. Ten is a concurrenc
 6. Draft complete manuscripts with figures, citations, limitations and suitable venues when warranted. For credible inventions prepare technical disclosures with diagrams, variants, measured advantages, prior art and disclosure dates. Pursue both when justified. Record Jared's open research decisions in JARED_REVIEW.md and his actual contributions separately from AI work. Never assume authorship, inventorship, ownership or patentability.
 
 7. Save these operating rules in RESEARCH.md. Maintain a linked README and queue.csv with ID, rank, status, owner, evidence, blocker and next action. Archive all routes, protocols, data provenance, licenses, code, tests, dependencies, seeds, results and reproduction commands. Include lawful data or retrieval instructions. Exclude sensitive or proprietary material. Only the lead updates shared files, integrates changes, pushes milestones and verifies GitHub. Checkpoint after every transition. On restart reconcile live work, recover abandoned assignments and refill slots without duplicating studies. Obtain approval before spending money, contacting others, submitting papers or filing patents.
+
+## Live operation
+
+Source [Goal](Goal) at 2f40a63. Check [queue.csv](queue.csv), remote HEAD, local changes, actual worker state and [log](LOG.md) before restarting. Preserve uncommitted work. [index.csv](index.csv) archives earlier cycles. Only launch confirmation after recording a protocol commit. Reviewers receive raw evidence before interpretation.
+
+The four-agent environment allows a lead and three workers. Ranks prioritize assignments then reserve work. Blank ranks indicate historical or held records. Scores give significance, plausible novelty, feasibility and discriminating power from 1 to 5. Screening scores do not imply originality.
