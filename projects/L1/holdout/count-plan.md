@@ -1,0 +1,3 @@
+# Exploratory comparator check • 2026-12-28 UTC
+
+The lead saw 2025 joint and fraction results and the original analyst's 2024 post hoc count-vote comparison. Before calculating count votes for 2025, use the unchanged [comparator](../audit.py) on every held-out case. Predict it narrows the absolute robust success gap relative to joint decoding on raw displacements and beats joint on coarsened displaced trials. Report both failures if applicable, null counts, and whether the raw count success fraction exceeds joint under any weekly omission. The original two-method result remains separate. No independent sample claim.
