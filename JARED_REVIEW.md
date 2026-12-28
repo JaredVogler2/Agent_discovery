@@ -38,3 +38,11 @@ Open decisions for Jared include which observatory cadence is most useful, wheth
 - Inequality. Which administrative releases preserve exact population size, integer units, rounding conventions and total counts?
 
 The new mathematical hypotheses, code, NOAA checks and drafts are AI contributions. No additional human scientific contribution has been reported.
+
+### Applications and data • 2026-12-28
+
+- Heat persistence. Does the intended warning system count equality at the threshold? This decision affects every primary reversal in the two station panels.
+- Transfers. Which operators can document a shared gate release and a priority rule for the same closed passenger pool?
+- Materials. Is a periodic one-dimensional hard-core lattice relevant to an intended measurement, and which lag range is resolved?
+
+AI agents supplied the analyses, replication and independent computational checks. These questions are open and do not delay the program.

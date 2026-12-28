@@ -78,3 +78,4 @@
 - Additional SciSpace comparison notes for G1, G3, H2 and C1 retained alongside the investigators’ searches.
 - All three fresh reviewers returned independent checks. H3 alternate NOAA distribution agreed across 75,200 station dates after one retry. Applied the first reviewer code to the new panel before consulting analyst interpretations.
 - Archived generated tables for comparison against clean reproductions.
+- Remote checkout 6c85697 reproduced H1, H3 and G3b computations and reviewer checks without a tracked diff. Included both H3 panels and H1 figure. Added four candidates after agency metadata checks.
