@@ -1,0 +1,21 @@
+# AC4 • Registered geometry and adversarial test
+
+The literature already tests sensitivity to collector spacing using observed patterns. Seek a stronger one-sided guarantee covering *every* eligible profile, and explicit low-uniformity alternatives that fit the same finite apertures and discharge. Evaluate a stationary, wind-free, synthetic single-head test and ideal periodic application. No measured advantage is claimed.
+
+## Fixed inputs
+
+Use an identical radial deposition f(r) per head, nonnegative, zero beyond R=12 m with f(12)=0, L-Lipschitz on [0,∞), primary L=0.18 depth units/m. No monotonicity constraint. The nominal profile is max(1−r/12,0), per run in normalized depth units. Known total 2π∫rf(r)dr=48π, hence mean π/3 on a square lattice of pitch 12 m. At a location sum the four corner profiles. True DU is the average of the lowest quarter by continuous area divided by this known mean. Our threshold 0.80 is an illustrative design decision.
+
+Observe isolated head **disk averages** of nominal f, aperture radius a=0.10 m. Twelve cans on four orthogonal rays each with three centers separated by 4 m. Regular replicated (R4) rays all have radii 2,6,10. Staggered (S) use offsets −1.5, −0.5, 0.5 and 1.5 m from those three positions, one offset per ray. Direct cost control is one ray measuring the same 12 radii as S. Partial stagger (R2) uses offsets −1,+1, each twice. A single ray has exactly the same implications as S under radial symmetry. Additional design control uses 12 distinct equal-area midpoints 12 sqrt((j+0.5)/12) for j=0,…,11. Compare certificates only for this control. No replication error reduction under deterministic bounded error.
+
+## Predictions, decided before computation
+
+* Predict the nominal DU exceeds 0.90. S will certify DU ≥0.80 for all compatible profiles at zero observation error. R4 will admit an equal-volume witness with DU below 0.80 despite agreeing with nominal on all disk supports. Failure to prove either inequality fails the respective prediction. The claimed separation requires both. No optimization of thresholds, number of cans or L.
+* Predict the lower certificate for S exceeds R2's lower certificate by at least 0.05 and remains ≥0.80 with ±0.005 absolute measurement tolerance. R2 witness search is secondary. Distinguish weak bounds from actual counterexamples. Repeat bounds at L=0.12,0.24 and a=0.05 m one change at a time. Also evaluate a=0 as point observations. Compare a monotone nonincreasing restriction by lower bound and attempted R4 witness at primary settings.
+* Pair the S and R4 comparison with the one-ray control and discuss wind, angular aliasing, instrument response, edge losses, discharge uncertainty and practical violations. No prevalence or probabilistic claims. A nonradial extension or measured transfer would need a new plan.
+
+## Methods
+
+Bound f at every radius using the maximum of zero and lower constraints y_j minus allowed error minus L times a rigorous upper bound on mean absolute radial distance to aperture j. Use convexity on the finite radial interval and first-moment bounds via Jensen and RMS. For monotonicity use one-sided positive distances. Integrate by summing fields over equal-area square pixels and averaging the bottom quarter with partial ties, using Lipschitz padding to cover whole pixels and radial discretization. Require explicit numerical guards sufficient for the claimed inequality. Use ≥2048 pixels along each direction for final bounds and compare a coarser grid. Upper-bound true DU of each witness by the same method.
+
+Seek adversaries by a piecewise linear profile, 0.1 m knots. Constrain to nominal throughout each measured aperture radial interval to guarantee identical readings independently of quadrature. Enforce nonnegativity, slope, endpoint and exact discharge. Minimize deposition over low-quarter masks of nominal, the lower envelope and at least 8 seeded random profiles (NumPy seed 91463) with alternating LP/mask updates on a 96×96 grid, up to 20 updates each. Keep the best valid candidate per model by coarse evaluation, reporting the search as heuristic. Rationalize and check constraints exactly before certifying the field value. Verify independently by a separate implementation. If no crossing found, report the best certified interval and gap. No interpreting a witness as a least possible value.
