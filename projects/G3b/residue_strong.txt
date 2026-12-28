@@ -1,0 +1,2 @@
+qualified k {'original': 16799, 'additional': 8288}
+integer exclusions {'additional': 7717, 'original': 4098}

@@ -94,3 +94,4 @@
 - 2026-12-28 14:48 UTC • G1a testing → review. prior assigned protocol and raw inputs before interpretations.
 - Verified the first G3b residue argument and registered checks of a stronger criterion proposed by scout_a during independent review.
 - 2026-12-28 14:50 UTC • G2R2 testing → review. scout_b assigned simulated observations before comparison files.
+- Stronger residue proof passed all registered checks. Of 49,999 k values, 25,087 satisfy the resulting sufficient criterion. Remaining full-data cases stay open.

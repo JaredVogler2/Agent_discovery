@@ -4,7 +4,7 @@
 
 ## Abstract
 
-For two periodic binary patterns with identical counts of occupied pairs at each lag, the difference in longest empty runs is strictly less than half the period. The constant is best possible even at fixed minimum spacing and without requiring the patterns to be complements or to lie on a proper sublattice. At half the maximum packing density we give upper and lower bounds differing by at most one less than the minimum spacing. They coincide for unit spacing or a square number of occupied sites. The upper bound is exact if only lags below twice the minimum spacing are given. Exhaustive tests across 30 parameter choices found that the full-data maximum always equaled the lower bound. The remaining general equality is conjectural.
+For two periodic binary patterns with identical counts of occupied pairs at each lag, the difference in longest empty runs is strictly less than half the period. The constant is best possible even at fixed minimum spacing and without requiring the patterns to be complements or to lie on a proper sublattice. At half the maximum packing density we give upper and lower bounds differing by at most one less than the minimum spacing. They coincide for unit spacing or a square number of occupied sites. The upper bound is exact if only lags below twice the minimum spacing are given. Exhaustive tests across 30 parameter choices found that the full-data maximum always equaled the lower bound. A residue argument extends equality to every k with 2[p(c−p)−k] ≤ p−1 for c = ⌈2√k⌉ and p = ⌊c/2⌋. General equality remains conjectural.
 
 ## Problem and prior work
 
@@ -43,6 +43,10 @@ Fix h and choose $k=s^2$, $r=s\ge2$ in the preceding undilated construction. Rep
 $$\frac{D}{N}=\frac{w(s-1)^2}{2ws^2}=\frac{(s-1)^2}{2s^2}\longrightarrow\frac12.$$
 
 This gives a fixed density $1/(2h+1)$ for each h. It does not claim sharpness at every prescribed density or rule out generation by a common motif.
+
+## Extension beyond squares
+
+The [follow-up theorem](residue.md) establishes equality for 25,087 of the 49,999 occupancies from 2 through 50,000, including the square cases. If one pattern has an extreme void then its other spacings have little total excess over their compulsory lengths. The resulting restriction on residues modulo h transfers through the pair counts and rules out sufficiently small maximum spacing in its partner. See the [proof and stronger criterion](residue-review.md).
 
 ## Finite checks
 
