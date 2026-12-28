@@ -1,5 +1,5 @@
 id,rank,status,owner,evidence,blocker,next_action,score,question
-Z3,1,scouting,scout_a,projects/Z3/assignment.md,,Screen sound level percentile constraints,3/3/4/4,Do published average and percentile sound levels force an intermittent source to supply most acoustic energy?
+Z3,1,testing,scout_a,projects/Z3/protocol.md,,Calculate energy bounds and test Dublin daily controls,3/3/4/4,Do published average and percentile sound levels force an intermittent source to supply most acoustic energy?
 AA4,2,scouting,scout_b,projects/AA4/assignment.md,,Screen weave extension and shear locking,3/3/4/4,Can several woven geometries agree on warp and weft extension curves yet predict distinct shear locking angles?
 AB1,3,scouting,prior,projects/AB1/assignment.md,,Screen equal brightness eclipse bead timing,3/3/4/4,Can two lunar valleys with different shapes separate a solar radius shift from an unknown common detector response in eclipse bead recordings?
 AB2,4,reserve,,scouting.md,,Enumerate fringe branches for calibrated and uncertain wavelength response. Compare one additional wavelength against one reference load.,3/3/4/4,How far apart can glass stress estimates be at three measured colors when the stress optic coefficient has uncertain dispersion?
