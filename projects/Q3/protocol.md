@@ -1,0 +1,17 @@
+# Q3 • Before the word-order tabulation
+
+Can two standard weighting endpoints agree on a regional plurality even when correcting only part of a sample would displace it? What if a correction can depend only on sampled family size? Documentation bias, sampling and genealogical coverage are known. The aim is exact fragility under explicitly constrained changes. Only headers, code definitions, language-table coverage and release metadata inspected before registration. No regional order counts or weight effects computed.
+
+## Units
+
+Use [WALS CLDF v2020.6](https://github.com/cldf-datasets/wals/releases/tag/v2020.6) feature 81A, one WALS ID per row, six specific orders in codes 1…6. Exclude no-dominant code 7 in primary and include as seventh category separately. Retain defined WALS macroarea, family and genus, excluding the non-genealogical family label “other”. Check uniqueness, log losses. Each macroarea is evaluated separately with all weights and family sizes defined locally. Use only regions with ≥30 usable rows and ≥3 families, retain tied initial regions in tables but exclude from displacement tests. A test of dominance is about a unique sample plurality. Strict displacement means some competitor strictly exceeds that initial leader. Ties ending uniqueness are separate.
+
+## Registered questions
+
+Primary prediction: at least one eligible region has the **same unique** leader under unit per-record weights and under equal family totals (weight 1/n on each of n records from a family), but some subset of at most three families switched from unit weights to 1/n displaces it strictly. This is an existence test across all regions and rivals. For each eligible region report minimum numbers to break uniqueness and to displace, or impossible. Derive an exact algorithm allowing individual-family weights anywhere in [1/n,1], report named witnesses and check selected plurality directly against all orders. Also compute the first loss of uniqueness on the common interpolation w(n)=1−λ+λ/n, 0≤λ≤1. Never count an endpoint tie as a strict win.
+
+Stronger secondary prediction: some same-endpoint region can be displaced by a **size-only** weighting rule. Normalize w(1)=1. As n grows, require per-record w(n) nonincreasing but total n w(n) nondecreasing. Evaluate exact pairwise maxima and minima over all such rules on observed sizes without a grid. Verify against exhaustive binary boundary choices on small synthetic examples. Report whether a rule exists and its weights if so. The two uniform endpoints obey these constraints. A split by family identity can violate them.
+
+## Sensitivity and interpretation
+
+Repeat with WALS genera nested under families. Compare alternative classification on exactly matched rows using [Glottolog CLDF 5.2](https://github.com/glottolog/glottolog-cldf/tree/v5.2). Retain exact WALS Glottocode matches to Spoken L1 Language or Dialect with a real family root, or documented isolate (including dialects of isolates identifiable through Language_ID). Keep WALS IDs and macroareas unchanged. Compare original and alternative roots on this matched sample and count splits/mergers in each area. If the crosswalk fails, preserve the primary and state the limitation. Report every eligible result, including reversals sensitive to taxonomy, and check the common-weight path against its endpoints. No inferential tests, speaker-population weighting or claims of independent lineages, linguistic universals or validated taxonomic boundaries.
