@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250">
+<rect width="560" height="250" fill="white"/>
+<g fill="#17374b" font-family="sans-serif" text-anchor="middle">
+<text x="280" y="30" font-size="17">Covariance of two overlaps for four singleton surveys</text>
+<path d="M46 62H514" stroke="#17374b"/>
+<rect fill="#087b77" x="83" y="62" width="64" height="-0.000"/>
+<text x="115" y="83.000" font-size="14">0.0000</text>
+<text x="115" y="213" font-size="14">1</text>
+<rect fill="#087b77" x="193" y="62" width="64" height="102.041"/>
+<text x="225" y="185.041" font-size="14">-0.0408</text>
+<text x="225" y="213" font-size="14">2</text>
+<rect fill="#087b77" x="303" y="62" width="64" height="69.444"/>
+<text x="335" y="152.444" font-size="14">-0.0278</text>
+<text x="335" y="213" font-size="14">3</text>
+<rect fill="#087b77" x="413" y="62" width="64" height="-0.000"/>
+<text x="445" y="83.000" font-size="14">0.0000</text>
+<text x="445" y="213" font-size="14">4</text>
+<text x="280" y="239" font-size="15">Pooled richness G</text></g></svg>

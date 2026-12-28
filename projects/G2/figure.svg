@@ -1,0 +1,79 @@
+<svg width="860" height="440" viewBox="0 0 860 440" xmlns="http://www.w3.org/2000/svg">
+<rect width="860" height="440" fill="white"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#1e334b">
+<text x="24" y="32" font-size="22" font-weight="bold">A one-tick change in exposure can switch the period decision</text>
+<text x="24" y="58" font-size="15" font-weight="normal">Transit starts at zero, duration one tick. The mask repeats every 110 ticks.</text>
+<text x="25" y="102" font-size="19" font-weight="bold">A   Alias resolved</text>
+<text x="175" y="134" font-size="15" font-weight="normal">t = 0</text>
+<text x="240" y="134" font-size="15" font-weight="normal">t = 2</text>
+<text x="305" y="134" font-size="15" font-weight="normal">t = 9</text>
+<text x="25" y="172" font-size="15" font-weight="bold">e = 1</text>
+<text x="90" y="172" font-size="15" font-weight="normal">p = 10</text>
+<rect x="170" y="154" width="55" height="27" rx="3" fill="#087573"/>
+<text x="192" y="173" fill="#ffffff">1</text>
+<rect x="235" y="154" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="257" y="173" fill="#1e334b">0</text>
+<rect x="300" y="154" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="322" y="173" fill="#1e334b">0</text>
+<text x="90" y="205" font-size="15" font-weight="normal">p = 11</text>
+<rect x="170" y="187" width="55" height="27" rx="3" fill="#087573"/>
+<text x="192" y="206" fill="#ffffff">1</text>
+<rect x="235" y="187" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="257" y="206" fill="#1e334b">0</text>
+<rect x="300" y="187" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="322" y="206" fill="#1e334b">0</text>
+<text x="90" y="241" font-size="16" font-weight="bold">Alias</text>
+<text x="25" y="302" font-size="15" font-weight="bold">e = 2</text>
+<text x="90" y="302" font-size="15" font-weight="normal">p = 10</text>
+<rect x="170" y="284" width="55" height="27" rx="3" fill="#087573"/>
+<text x="192" y="303" fill="#ffffff">1</text>
+<rect x="235" y="284" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="257" y="303" fill="#1e334b">0</text>
+<rect x="300" y="284" width="55" height="27" rx="3" fill="#087573"/>
+<text x="322" y="303" fill="#ffffff">1</text>
+<text x="90" y="335" font-size="15" font-weight="normal">p = 11</text>
+<rect x="170" y="317" width="55" height="27" rx="3" fill="#087573"/>
+<text x="192" y="336" fill="#ffffff">1</text>
+<rect x="235" y="317" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="257" y="336" fill="#1e334b">0</text>
+<rect x="300" y="317" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="322" y="336" fill="#1e334b">0</text>
+<text x="90" y="371" font-size="16" font-weight="bold">Distinguishable</text>
+<text x="445" y="102" font-size="19" font-weight="bold">B   Alias created</text>
+<text x="595" y="134" font-size="15" font-weight="normal">t = 0</text>
+<text x="660" y="134" font-size="15" font-weight="normal">t = 2</text>
+<text x="725" y="134" font-size="15" font-weight="normal">t = 10</text>
+<text x="445" y="172" font-size="15" font-weight="bold">e = 1</text>
+<text x="510" y="172" font-size="15" font-weight="normal">p = 10</text>
+<rect x="590" y="154" width="55" height="27" rx="3" fill="#087573"/>
+<text x="612" y="173" fill="#ffffff">1</text>
+<rect x="655" y="154" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="677" y="173" fill="#1e334b">0</text>
+<rect x="720" y="154" width="55" height="27" rx="3" fill="#087573"/>
+<text x="742" y="173" fill="#ffffff">1</text>
+<text x="510" y="205" font-size="15" font-weight="normal">p = 11</text>
+<rect x="590" y="187" width="55" height="27" rx="3" fill="#087573"/>
+<text x="612" y="206" fill="#ffffff">1</text>
+<rect x="655" y="187" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="677" y="206" fill="#1e334b">0</text>
+<rect x="720" y="187" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="742" y="206" fill="#1e334b">0</text>
+<text x="510" y="241" font-size="16" font-weight="bold">Distinguishable</text>
+<text x="445" y="302" font-size="15" font-weight="bold">e = 2</text>
+<text x="510" y="302" font-size="15" font-weight="normal">p = 10</text>
+<rect x="590" y="284" width="55" height="27" rx="3" fill="#087573"/>
+<text x="612" y="303" fill="#ffffff">1</text>
+<rect x="655" y="284" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="677" y="303" fill="#1e334b">0</text>
+<rect x="720" y="284" width="55" height="27" rx="3" fill="#087573"/>
+<text x="742" y="303" fill="#ffffff">1</text>
+<text x="510" y="335" font-size="15" font-weight="normal">p = 11</text>
+<rect x="590" y="317" width="55" height="27" rx="3" fill="#087573"/>
+<text x="612" y="336" fill="#ffffff">1</text>
+<rect x="655" y="317" width="55" height="27" rx="3" fill="#e4ebf2"/>
+<text x="677" y="336" fill="#1e334b">0</text>
+<rect x="720" y="317" width="55" height="27" rx="3" fill="#087573"/>
+<text x="742" y="336" fill="#ffffff">1</text>
+<text x="510" y="371" font-size="16" font-weight="bold">Alias</text>
+<text x="25" y="416" font-size="14" font-weight="normal">Cells count the in-transit ticks in each exposure. The three columns are observed exposure starts.</text>
+</g></svg>
