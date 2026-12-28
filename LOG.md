@@ -417,3 +417,4 @@
 - 2026-12-28 17:59 UTC • N3 review → reviewed. Paired challenge regenerated from the disclosed seed in a clean checkout. Smaller offsets favor the comparator.
 - 2026-12-28 17:59 UTC • Q3 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 18:00 UTC • W1 scouting → testing. Registered exact collisions and quantization simulation.
+- 2026-12-28 18:01 UTC • O3 testing → testing. Verified primary MSE comparison and registered follow-up on the same data.

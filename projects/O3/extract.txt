@@ -1,0 +1,5 @@
+https://raw.githubusercontent.com/davidmegginson/ourairports-data/2c29ce8198eea544cf6ee073ff87e0cf34559255/airports.csv e828b909b6d3f10da069896396fa350108b89b08ecf448f9a11d4afff612d62e
+https://raw.githubusercontent.com/davidmegginson/ourairports-data/2c29ce8198eea544cf6ee073ff87e0cf34559255/runways.csv 0c564b97a015b8e99586159d25a1611b0c1b39e1b9c8760d99ace034800a9b40
+type eligible 43161 with length-status eligible records 22738
+origin 0 [('duplicate', 243), ('invalid heading', 101), ('too few', 22190)] kept 204
+origin 5 [('duplicate', 235), ('invalid heading', 101), ('too few', 22190)] kept 212
