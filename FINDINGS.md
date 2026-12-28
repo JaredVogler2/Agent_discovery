@@ -148,3 +148,12 @@ Counting those cells as physical retreat would confound identity changes with di
 - [Shadow clocks](projects/X2/draft.md). Six ideal shadow observations at matched sidereal phases can identify a clock offset. With unknown dial orientation and tip position, 251 of 260 eligible synthetic cases admit an alternative half an hour away within ±.005 mm of a common set of observations. These are constructed examples with [independently verified poses](projects/X2/review.md).
 - [Falling spheres](projects/AA1/review.md). In an inverse drag model a four-speed design comes within about 1% of the best possible exponent threshold in either direction. Allowing a small speed-dependent model discrepancy hides even a 1% exponent change. Feasibility in an instrument remains open.
 - [Repeated order changes](projects/X3/repeated.md). Under a specified monotone slope constraint the largest hold error allowing k complete excursions scales as (1−log 2)/(2k). The proof supplies exact finite bounds and integer enclosures for selected k through 1000. The model is dimensionless.
+
+## Two designs whose axial tests agree
+
+A [weave design study](projects/AA4/draft.md) compared 297,200 balanced binary repeats in each of nine layouts. Two designs have identical modeled force curves along both axes, yet the maximum permitted shear angles are 32.95° and 40.49°. The [technical disclosure](projects/AA4/disclosure.md) specifies the two arrangements, the geometric assumptions and a physical test. Fixed ribbon width, limited slope and no slip are important idealizations. There is no measured performance advantage or patent clearance.
+
+## Limits of compressed observations
+
+- [Eclipse light curves](projects/AB1/manuscript.md). If a brightness transition starts with a jump to half intensity, changing one valley geometry in the model reduces the largest hidden onset shift from 20.71% to 8.16% of the transition width. For smooth profiles with nearly flat maximum slopes, the inflection point can remain poorly determined. The construction uses simulated curves.
+- [Dublin sound](projects/Z3/draft.md). A high L10 alone explains 193 of 196 nominal majority calls under the stated rank, rounding and background assumptions. Three sites had unreadable archives. In a separate check on observed five-minute levels aggregated over 3,826 interior-day windows, the method identified 20 of 239 capped majorities and produced no false positives. Neither analysis identifies a particular source.
