@@ -1,0 +1,27 @@
+site 03611500
+site 06486000
+site 06610000
+site 06813500
+site 06893000
+site 06934500
+site 07010000
+site 07020500
+site 07022000
+site 07032000
+site 07289000
+site 07374000
+eligible primary 19
+omission target F 07289000 2011 44
+omission target gap 03611500 2011 8
+main primary eligible loop Fpositive separation >0.01 maxF maxGap 19 17 5 0 2 0.1403702244978338 0.0
+main preceding eligible loop Fpositive separation >0.01 maxF maxGap 16 14 5 1 3 0.03113307657977818 0.004700233484085533
+main other eligible loop Fpositive separation >0.01 maxF maxGap 169 155 16 0 8 0.08826495304003955 0.0
+exact primary eligible loop Fpositive separation >0.01 maxF maxGap 19 4 17 4 16 0.8426527958387516 0.026686963591948415
+exact preceding eligible loop Fpositive separation >0.01 maxF maxGap 16 3 14 4 13 0.8470588235294118 0.0967771747287296
+exact other eligible loop Fpositive separation >0.01 maxF maxGap 169 43 138 22 112 5.0637362637362635 0.13974404323489092
+wide primary eligible loop Fpositive separation >0.01 maxF maxGap 19 18 1 0 1 0.04870600514118943 0.0
+wide preceding eligible loop Fpositive separation >0.01 maxF maxGap 16 15 2 0 1 0.030561827468222617 0.0
+wide other eligible loop Fpositive separation >0.01 maxF maxGap 169 164 4 0 3 0.02769658341277841 0.0
+quality primary eligible loop Fpositive separation >0.01 maxF maxGap 8 7 3 0 2 0.06047806470192954 0.0
+quality preceding eligible loop Fpositive separation >0.01 maxF maxGap 10 9 3 1 2 0.03113307657977818 0.004700233484085533
+quality other eligible loop Fpositive separation >0.01 maxF maxGap 103 82 5 0 2 0.05914988601876149 0.0

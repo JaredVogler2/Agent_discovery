@@ -183,3 +183,4 @@
 - 2026-12-28 15:45 UTC • B4 review → reviewed. Independent projections and symbolic proof checked the gain and synthetic reversals. B4 replay passed at 41a5b7e.
 - 2026-12-28 15:45 UTC • N1 reserve → scouting. Next ranked question assigned to scout_a.
 - N2 primary and independent field filters agree on all 7,326 retained station timestamps and values. Vertical datum information unavailable.
+- Matched all 733 N2 window and scenario bounds to exact feasible solutions and lower certificates. Registered post-result flow tolerance analysis retaining the 2010 control separately.

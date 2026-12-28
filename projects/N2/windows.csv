@@ -1,0 +1,1201 @@
+site,year,group,scenario,n,status,loop,F,C,R,separation,above,pair,cycle_C,cycle_R,iterations
+03611500,2000,other,main,1,short,0,,,,,,,,,
+03611500,2000,other,exact,1,short,0,,,,,,,,,
+03611500,2000,other,wide,1,short,0,,,,,,,,,
+03611500,2000,other,quality,0,short,0,,,,,,,,,
+03611500,2001,other,main,1,short,0,,,,,,,,,
+03611500,2001,other,exact,1,short,0,,,,,,,,,
+03611500,2001,other,wide,1,short,0,,,,,,,,,
+03611500,2001,other,quality,0,short,0,,,,,,,,,
+03611500,2002,other,main,1,short,0,,,,,,,,,
+03611500,2002,other,exact,1,short,0,,,,,,,,,
+03611500,2002,other,wide,1,short,0,,,,,,,,,
+03611500,2002,other,quality,1,short,0,,,,,,,,,
+03611500,2003,other,main,0,short,0,,,,,,,,,
+03611500,2003,other,exact,0,short,0,,,,,,,,,
+03611500,2003,other,wide,0,short,0,,,,,,,,,
+03611500,2003,other,quality,0,short,0,,,,,,,,,
+03611500,2004,other,main,4,no_crest,0,,,,,,,,,
+03611500,2004,other,exact,4,no_crest,0,,,,,,,,,
+03611500,2004,other,wide,4,no_crest,0,,,,,,,,,
+03611500,2004,other,quality,4,no_crest,0,,,,,,,,,
+03611500,2005,other,main,4,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2005,other,exact,4,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2005,other,wide,4,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2005,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2006,other,main,1,short,0,,,,,,,,,
+03611500,2006,other,exact,1,short,0,,,,,,,,,
+03611500,2006,other,wide,1,short,0,,,,,,,,,
+03611500,2006,other,quality,1,short,0,,,,,,,,,
+03611500,2007,other,main,2,short,0,,,,,,,,,
+03611500,2007,other,exact,2,short,0,,,,,,,,,
+03611500,2007,other,wide,2,short,0,,,,,,,,,
+03611500,2007,other,quality,1,short,0,,,,,,,,,
+03611500,2008,other,main,2,short,0,,,,,,,,,
+03611500,2008,other,exact,2,short,0,,,,,,,,,
+03611500,2008,other,wide,2,short,0,,,,,,,,,
+03611500,2008,other,quality,2,short,0,,,,,,,,,
+03611500,2009,other,main,5,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2009,other,exact,5,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2009,other,wide,5,eligible,1,0,0,0,False,False,,,,0 0
+03611500,2009,other,quality,3,short,0,,,,,,,,,
+03611500,2010,preceding,main,5,eligible,0,47088/1512475,47088/1512475,0,False,True,4 2,3t2 2q4 4t3,,2 1
+03611500,2010,preceding,exact,5,eligible,0,47664/1512475,47664/1512475,0,False,True,4 2,3t2 2q4 4t3,,2 1
+03611500,2010,preceding,wide,5,eligible,0,46224/1512475,46224/1512475,0,False,True,4 2,3t2 2q4 4t3,,2 1
+03611500,2010,preceding,quality,5,eligible,0,47088/1512475,47088/1512475,0,False,True,4 2,3t2 2q4 4t3,,2 1
+03611500,2011,primary,main,8,eligible,1,0,0,0,False,False,,,,0 0
+03611500,2011,primary,exact,8,eligible,0,0,0,0,False,False,,,,0 0
+03611500,2011,primary,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+03611500,2011,primary,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+03611500,2012,other,main,4,no_crest,0,,,,,,,,,
+03611500,2012,other,exact,4,no_crest,0,,,,,,,,,
+03611500,2012,other,wide,4,no_crest,0,,,,,,,,,
+03611500,2012,other,quality,1,short,0,,,,,,,,,
+03611500,2013,other,main,9,eligible,1,75600/2635993,75600/2635993,0,False,True,5 7,5t6 6t7 7q5,,2 1
+03611500,2013,other,exact,9,eligible,0,177120/861401,177120/861401,0,False,True,3 2,3t2 2q3,,2 1
+03611500,2013,other,wide,9,eligible,1,73008/2635993,73008/2635993,0,False,True,5 7,5t6 6t7 7q5,,2 1
+03611500,2013,other,quality,4,eligible,0,75600/2635993,75600/2635993,0,False,True,2 3,3q2 2t3,,2 1
+03611500,2014,other,main,1,short,0,,,,,,,,,
+03611500,2014,other,exact,1,short,0,,,,,,,,,
+03611500,2014,other,wide,1,short,0,,,,,,,,,
+03611500,2014,other,quality,1,short,0,,,,,,,,,
+03611500,2015,other,main,0,short,0,,,,,,,,,
+03611500,2015,other,exact,0,short,0,,,,,,,,,
+03611500,2015,other,wide,0,short,0,,,,,,,,,
+03611500,2015,other,quality,0,short,0,,,,,,,,,
+03611500,2016,other,main,0,short,0,,,,,,,,,
+03611500,2016,other,exact,0,short,0,,,,,,,,,
+03611500,2016,other,wide,0,short,0,,,,,,,,,
+03611500,2016,other,quality,0,short,0,,,,,,,,,
+03611500,2017,other,main,0,short,0,,,,,,,,,
+03611500,2017,other,exact,0,short,0,,,,,,,,,
+03611500,2017,other,wide,0,short,0,,,,,,,,,
+03611500,2017,other,quality,0,short,0,,,,,,,,,
+03611500,2018,preceding,main,0,short,0,,,,,,,,,
+03611500,2018,preceding,exact,0,short,0,,,,,,,,,
+03611500,2018,preceding,wide,0,short,0,,,,,,,,,
+03611500,2018,preceding,quality,0,short,0,,,,,,,,,
+03611500,2019,primary,main,0,short,0,,,,,,,,,
+03611500,2019,primary,exact,0,short,0,,,,,,,,,
+03611500,2019,primary,wide,0,short,0,,,,,,,,,
+03611500,2019,primary,quality,0,short,0,,,,,,,,,
+03611500,2020,other,main,0,short,0,,,,,,,,,
+03611500,2020,other,exact,0,short,0,,,,,,,,,
+03611500,2020,other,wide,0,short,0,,,,,,,,,
+03611500,2020,other,quality,0,short,0,,,,,,,,,
+03611500,2021,other,main,0,short,0,,,,,,,,,
+03611500,2021,other,exact,0,short,0,,,,,,,,,
+03611500,2021,other,wide,0,short,0,,,,,,,,,
+03611500,2021,other,quality,0,short,0,,,,,,,,,
+03611500,2022,other,main,0,short,0,,,,,,,,,
+03611500,2022,other,exact,0,short,0,,,,,,,,,
+03611500,2022,other,wide,0,short,0,,,,,,,,,
+03611500,2022,other,quality,0,short,0,,,,,,,,,
+03611500,2023,other,main,0,short,0,,,,,,,,,
+03611500,2023,other,exact,0,short,0,,,,,,,,,
+03611500,2023,other,wide,0,short,0,,,,,,,,,
+03611500,2023,other,quality,0,short,0,,,,,,,,,
+03611500,2024,other,main,0,short,0,,,,,,,,,
+03611500,2024,other,exact,0,short,0,,,,,,,,,
+03611500,2024,other,wide,0,short,0,,,,,,,,,
+03611500,2024,other,quality,0,short,0,,,,,,,,,
+06486000,2000,other,main,50,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2000,other,exact,50,eligible,1,1116/10825,1116/10825,0,False,True,12 13,13q4 4q12 12t13,,4 1
+06486000,2000,other,wide,50,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2000,other,quality,38,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2001,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2001,other,exact,27,eligible,0,132/1825,132/1825,0,False,True,0 1,1q0 0t1,,3 1
+06486000,2001,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2001,other,quality,2,short,0,,,,,,,,,
+06486000,2002,other,main,26,no_crest,0,,,,,,,,,
+06486000,2002,other,exact,26,no_crest,0,,,,,,,,,
+06486000,2002,other,wide,26,no_crest,0,,,,,,,,,
+06486000,2002,other,quality,16,no_crest,0,,,,,,,,,
+06486000,2003,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2003,other,exact,28,eligible,1,1728/36025,1728/36025,0,False,True,13 14,13t14 14q13,,5 1
+06486000,2003,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2003,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2004,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2004,other,exact,27,eligible,1,228/2405,228/2405,0,False,True,13 14,13t14 14q13,,3 1
+06486000,2004,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2004,other,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2005,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2005,other,exact,27,eligible,0,32/2795,3456/259285,1048/433311,True,True,24 25,5t6 6t7 7q11 11t10 10t9 9q4 4t5,10t9 9q4 4t5 5t6 6t7 7q11 11t10,3 2
+06486000,2005,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2005,other,quality,17,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2006,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2006,other,exact,26,eligible,0,162/9145,162/9145,0,False,True,17 18,17t18 18q13 13q17,,4 1
+06486000,2006,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2006,other,quality,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2007,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2007,other,exact,26,eligible,0,348/25195,4824/208385,163409/143959191,True,True,17 20,6q25 25t24 24t23 23q4 4t5 5t6,6q25 25t24 24t23 23q4 4t5 5t6,4 2
+06486000,2007,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2007,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2008,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2008,other,exact,26,eligible,1,792/75665,792/75665,0,False,True,16 19,19q16 16t17 17t18 18t19,,3 1
+06486000,2008,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2008,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2009,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2009,other,exact,25,eligible,1,1104/67055,1104/67055,0,False,True,0 1,1q0 0t1,,3 1
+06486000,2009,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2009,other,quality,24,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2010,preceding,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2010,preceding,exact,29,eligible,0,168/16825,24768/804805,13387416/1598459125,True,False,12 14,3t2 2q23 23t24 24t25 25t26 26q21 21t20 20q15 15t14 14q6 6t5 5t4 4t3,18t17 17t16 16t15 15t14 14q12 12t11 11t10 10t9 9t8 8q7 7t6 6t5 5t4 4t3 3t2 2q23 23t24 24t25 25t26 26q21 21t20 20t19 19t18,4 5
+06486000,2010,preceding,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2010,preceding,quality,29,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2011,primary,main,28,eligible,1,1440/262153,1440/262153,0,False,False,12 27,15t16 16t17 17t18 18t19 19t20 20t21 21t22 22t23 23t24 24t25 25t26 26t27 27q12 12t13 13t14 14t15,,2 1
+06486000,2011,primary,exact,28,eligible,0,432/5915,432/5915,0,False,True,8 7,8t7 7q8,,3 1
+06486000,2011,primary,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2011,primary,quality,27,eligible,1,1440/262153,1440/262153,0,False,False,12 26,14t15 15t16 16t17 17t18 18t19 19t20 20t21 21t22 22t23 23t24 24t25 25t26 26q12 12t13 13t14,,2 1
+06486000,2012,other,main,30,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2012,other,exact,30,eligible,1,576/17249,576/17249,0,False,True,18 19,19q18 18t19,,3 1
+06486000,2012,other,wide,30,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2012,other,quality,30,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2013,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2013,other,exact,27,eligible,1,1728/74845,1728/74845,0,False,True,18 19,18t19 19q18,,3 1
+06486000,2013,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2013,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2014,other,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2014,other,exact,29,eligible,1,912/18661,912/18661,0,False,True,1 0,0q1 1t0,,3 1
+06486000,2014,other,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2014,other,quality,28,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2015,other,main,27,no_crest,0,,,,,,,,,
+06486000,2015,other,exact,27,no_crest,0,,,,,,,,,
+06486000,2015,other,wide,27,no_crest,0,,,,,,,,,
+06486000,2015,other,quality,26,no_crest,0,,,,,,,,,
+06486000,2016,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2016,other,exact,26,eligible,0,18720/1208927,11808/576355,214659792/162633322529,True,True,13 19,12q8 8t9 9q18 18t19 19q13 13t12,18t19 19q13 13t14 14q16 16t17 17t18,4 2
+06486000,2016,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2016,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2017,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2017,other,exact,26,eligible,1,5616/301627,5616/301627,0,False,True,18 19,19q18 18t19,,3 1
+06486000,2017,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2017,other,quality,26,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2018,preceding,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2018,preceding,exact,27,eligible,0,12096/864799,12096/864799,0,False,True,8 11,11q8 8t9 9t10 10t11,,3 1
+06486000,2018,preceding,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2018,preceding,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2019,primary,main,28,no_crest,0,,,,,,,,,
+06486000,2019,primary,exact,28,no_crest,0,,,,,,,,,
+06486000,2019,primary,wide,28,no_crest,0,,,,,,,,,
+06486000,2019,primary,quality,20,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2020,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2020,other,exact,25,eligible,0,10800/216473,10800/216473,0,False,True,3 2,3t2 2q3,,2 1
+06486000,2020,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2020,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2021,other,main,28,no_crest,0,,,,,,,,,
+06486000,2021,other,exact,28,no_crest,0,,,,,,,,,
+06486000,2021,other,wide,28,no_crest,0,,,,,,,,,
+06486000,2021,other,quality,27,no_crest,0,,,,,,,,,
+06486000,2022,other,main,26,no_crest,0,,,,,,,,,
+06486000,2022,other,exact,26,no_crest,0,,,,,,,,,
+06486000,2022,other,wide,26,no_crest,0,,,,,,,,,
+06486000,2022,other,quality,25,no_crest,0,,,,,,,,,
+06486000,2023,other,main,23,no_crest,0,,,,,,,,,
+06486000,2023,other,exact,23,no_crest,0,,,,,,,,,
+06486000,2023,other,wide,23,no_crest,0,,,,,,,,,
+06486000,2023,other,quality,21,no_crest,0,,,,,,,,,
+06486000,2024,other,main,21,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2024,other,exact,21,eligible,1,10800/302369,10800/302369,0,False,True,18 17,18t17 17q18,,4 1
+06486000,2024,other,wide,21,eligible,1,0,0,0,False,False,,,,0 0
+06486000,2024,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2000,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2000,other,exact,26,eligible,1,1656/50675,1656/50675,0,False,True,0 1,0t1 1q0,,3 1
+06610000,2000,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2000,other,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2001,other,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2001,other,exact,29,eligible,0,2628/21175,2628/21175,0,False,True,11 10,10q11 11t10,,3 1
+06610000,2001,other,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2001,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2002,other,main,27,no_crest,0,,,,,,,,,
+06610000,2002,other,exact,27,no_crest,0,,,,,,,,,
+06610000,2002,other,wide,27,no_crest,0,,,,,,,,,
+06610000,2002,other,quality,14,no_crest,0,,,,,,,,,
+06610000,2003,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2003,other,exact,27,eligible,1,24/665,24/665,0,False,True,7 6,6q7 7t6,,3 1
+06610000,2003,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2003,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2004,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2004,other,exact,26,eligible,1,416/13375,416/13375,0,False,True,21 23,23q21 21t22 22t23,,3 1
+06610000,2004,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2004,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2005,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2005,other,exact,25,eligible,1,256/5625,256/5625,0,False,True,3 4,4q3 3t4,,3 1
+06610000,2005,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2005,other,quality,22,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2006,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2006,other,exact,28,eligible,0,192/3755,192/3755,0,False,True,27 26,27t26 26q27,,3 1
+06610000,2006,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2006,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2007,other,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2007,other,exact,29,eligible,1,168/4825,168/4825,0,False,True,15 14,15t14 14q15,,4 1
+06610000,2007,other,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2007,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2008,other,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2008,other,exact,29,eligible,1,456/33785,504/20591,1675971/769047955,True,True,12 19,3q20 20t19 19q12 12t11 11t10 10q5 5t4 4q2 2t3,10q5 5t4 4t3 3q20 20t19 19q12 12t11 11t10,3 3
+06610000,2008,other,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2008,other,quality,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2009,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2009,other,exact,27,eligible,1,1296/43555,1296/43555,0,False,True,25 26,25t26 26q25,,3 1
+06610000,2009,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2009,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2010,preceding,main,34,eligible,1,144/17483,9072/701255,3201392/1458519275,True,False,21 4,15t14 14t13 13t12 12q1 1t2 2t3 3t4 4q21 21t20 20t19 19t18 18t17 17t16 16t15,2t3 3t4 4q21 21t20 20t19 19t18 18t17 17t16 16t15 15t14 14t13 13t12 12q1 1t2,3 2
+06610000,2010,preceding,exact,34,eligible,0,99/1715,7200/46601,6708123/640813180,True,True,16 17,18t17 17q12 12q16 16t15 15q1 1t2 2q19 19t18,5q19 19t18 18t17 17q16 16t15 15q1 1t2 2t3 3t4 4t5,4 3
+06610000,2010,preceding,wide,34,eligible,1,48/140725,48/140725,0,False,False,20 4,19t18 18t17 17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4q20 20t19,,2 1
+06610000,2010,preceding,quality,33,eligible,1,144/17483,9072/701255,3201392/1458519275,True,False,20 4,3t4 4q20 20t19 19t18 18t17 17t16 16t15 15t14 14t13 13t12 12q1 1t2 2t3,3t4 4q20 20t19 19t18 18t17 17t16 16t15 15t14 14t13 13t12 12q1 1t2 2t3,3 2
+06610000,2011,primary,main,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2011,primary,exact,29,eligible,0,7776/202255,7776/198965,284256/2265862765,True,True,11 9,25t24 24q18 18t17 17q25,25t24 24q18 18t17 17q25,3 2
+06610000,2011,primary,wide,29,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2011,primary,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2012,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2012,other,exact,28,eligible,0,2736/100195,2736/100195,0,False,True,4 5,5q4 4t5,,2 1
+06610000,2012,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2012,other,quality,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2013,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2013,other,exact,28,eligible,1,216/75955,13392/512767,1178224596/609981312875,True,False,9 10,4q22 22t21 21q3 3t4,24t23 23t22 22t21 21q3 3t4 4t5 5t6 6q25 25t24,3 3
+06610000,2013,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2013,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2014,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2014,other,exact,27,eligible,1,18144/697345,18144/697345,0,False,True,2 1,1q2 2t1,,2 1
+06610000,2014,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2014,other,quality,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2015,other,main,26,no_crest,0,,,,,,,,,
+06610000,2015,other,exact,26,no_crest,0,,,,,,,,,
+06610000,2015,other,wide,26,no_crest,0,,,,,,,,,
+06610000,2015,other,quality,26,no_crest,0,,,,,,,,,
+06610000,2016,other,main,27,eligible,1,12096/10884091,12096/10884091,0,False,False,18 0,18t17 17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2t1 1t0 0q18,,2 1
+06610000,2016,other,exact,27,eligible,0,12960/303293,12960/303293,0,False,True,13 14,13t14 14q13,,2 1
+06610000,2016,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2016,other,quality,25,eligible,1,12096/10884091,12096/10884091,0,False,False,16 0,16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2t1 1t0 0q16,,2 1
+06610000,2017,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2017,other,exact,26,eligible,1,31968/690445,31968/690445,0,False,True,17 16,17t16 16q17,,4 1
+06610000,2017,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2017,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2018,preceding,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2018,preceding,exact,26,eligible,0,9936/303035,9936/303035,0,False,True,4 5,5q4 4t5,,2 1
+06610000,2018,preceding,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2018,preceding,quality,24,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2019,primary,main,27,eligible,0,2133/245707,2133/245707,0,False,False,20 7,13t12 12t11 11t10 10t9 9t8 8t7 7q20 20t19 19t18 18t17 17t16 16t15 15t14 14t13,,3 1
+06610000,2019,primary,exact,27,eligible,0,26208/196867,26208/196867,0,False,True,8 7,8t7 7q8,,3 1
+06610000,2019,primary,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2019,primary,quality,17,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2020,other,main,24,eligible,1,46656/6650671,46656/6650671,0,False,False,10 2,9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q10 10t9,,2 1
+06610000,2020,other,exact,24,eligible,0,35640/1684357,1404/33745,6955014960/1699841293901,True,True,9 1,9t8 8t7 7q0 0t1 1q9,12q6 6t5 5t4 4t3 3t2 2t1 1q9 9t8 8t7 7q11 11t12,3 3
+06610000,2020,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2020,other,quality,22,eligible,1,46656/6650671,46656/6650671,0,False,False,8 2,6t5 5t4 4t3 3t2 2q8 8t7 7t6,,2 1
+06610000,2021,other,main,27,no_crest,0,,,,,,,,,
+06610000,2021,other,exact,27,no_crest,0,,,,,,,,,
+06610000,2021,other,wide,27,no_crest,0,,,,,,,,,
+06610000,2021,other,quality,27,no_crest,0,,,,,,,,,
+06610000,2022,other,main,26,no_crest,0,,,,,,,,,
+06610000,2022,other,exact,26,no_crest,0,,,,,,,,,
+06610000,2022,other,wide,26,no_crest,0,,,,,,,,,
+06610000,2022,other,quality,26,no_crest,0,,,,,,,,,
+06610000,2023,other,main,23,no_crest,0,,,,,,,,,
+06610000,2023,other,exact,23,no_crest,0,,,,,,,,,
+06610000,2023,other,wide,23,no_crest,0,,,,,,,,,
+06610000,2023,other,quality,23,no_crest,0,,,,,,,,,
+06610000,2024,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2024,other,exact,24,eligible,1,864/50639,864/50639,0,False,True,21 22,21t22 22q21,,3 1
+06610000,2024,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06610000,2024,other,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2000,other,main,27,eligible,1,72/316825,72/316825,0,False,False,10 3,8t7 7t6 6t5 5t4 4t3 3q10 10t9 9t8,,2 1
+06813500,2000,other,exact,27,eligible,1,138/4775,2988/75625,18516/3213575,True,True,20 21,20q7 7t6 6q14 14t13 13q18 18t19 19t20,15t14 14t13 13q18 18t17 17t16 16q15,4 4
+06813500,2000,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2000,other,quality,13,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2001,other,main,25,eligible,1,4464/50575,4464/50575,0,False,True,12 9,9q12 12t11 11t10 10t9,,2 1
+06813500,2001,other,exact,25,eligible,0,3996/25175,3996/25175,0,False,True,12 10,12t11 11t10 10q12,,4 1
+06813500,2001,other,wide,25,eligible,1,2988/169225,2988/169225,0,False,True,12 5,10t9 9t8 8t7 7t6 6t5 5q12 12t11 11t10,,2 1
+06813500,2001,other,quality,1,short,0,,,,,,,,,
+06813500,2002,other,main,25,eligible,1,24/11275,24/11275,0,False,False,16 3,16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3q16,,2 1
+06813500,2002,other,exact,25,eligible,1,228/4175,228/4175,0,False,True,9 8,9t8 8q9,,3 1
+06813500,2002,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2002,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2003,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2003,other,exact,26,eligible,1,456/16825,456/16825,0,False,True,6 5,5q6 6t5,,4 1
+06813500,2003,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2003,other,quality,11,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2004,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2004,other,exact,26,eligible,0,288/21955,288/21955,0,False,True,24 22,22q24 24t23 23t22,,3 1
+06813500,2004,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2004,other,quality,20,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2005,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2005,other,exact,27,eligible,0,432/18925,432/18925,0,False,True,24 22,22q24 24t23 23t22,,3 1
+06813500,2005,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2005,other,quality,24,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2006,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2006,other,exact,26,eligible,0,18/1261,18/1261,0,False,True,18 19,19q18 18t19,,3 1
+06813500,2006,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2006,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2007,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2007,other,exact,28,eligible,0,1368/51065,1368/51065,0,False,True,21 22,21t22 22q21,,2 1
+06813500,2007,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2007,other,quality,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2008,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2008,other,exact,28,eligible,0,1044/25235,1044/25235,0,False,True,7 6,6q7 7t6,,3 1
+06813500,2008,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2008,other,quality,22,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2009,other,main,27,eligible,1,216/3355,216/3355,0,False,True,15 14,15t14 14q15,,3 1
+06813500,2009,other,exact,27,eligible,1,1152/14453,16128/187255,8690112/3121920265,True,True,15 17,19t18 18q15 15t16 16q19,19t18 18q15 15t16 16q19,4 2
+06813500,2009,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2009,other,quality,22,eligible,1,6624/704495,6624/704495,0,False,False,10 5,7t6 6t5 5q10 10t9 9t8 8t7,,5 1
+06813500,2010,preceding,main,32,eligible,1,24/18589,24/18589,0,False,False,30 2,30t29 29t28 28t27 27t26 26t25 25t24 24t23 23t22 22t21 21t20 20t19 19t18 18t17 17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q30,,2 1
+06813500,2010,preceding,exact,32,eligible,0,72/85,72/85,0,False,True,19 20,20q19 19t20,,3 1
+06813500,2010,preceding,wide,32,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2010,preceding,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2011,primary,main,27,eligible,1,20448/316475,20448/316475,0,False,True,16 19,18t19 19q16 16t17 17t18,,3 1
+06813500,2011,primary,exact,27,eligible,0,21024/316475,224/3201,48499776/19097050925,True,True,16 19,18t19 19q22 22t23 23q16 16t17 17t18,18t19 19q22 22t23 23q16 16t17 17t18,3 2
+06813500,2011,primary,wide,27,eligible,1,2520/51739,2520/51739,0,False,True,16 21,17t18 18t19 19t20 20t21 21q16 16t17,,2 1
+06813500,2011,primary,quality,25,eligible,1,630/10417,630/10417,0,False,True,16 18,16t17 17t18 18q16,,3 1
+06813500,2012,other,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2012,other,exact,27,eligible,1,6624/402745,3936/148735,5624847/1340738105,True,True,7 11,16t15 15q12 12t11 11q7 7t8 8t9 9q17 17t16,16t15 15q12 12t11 11q7 7t8 8t9 9q17 17t16,6 3
+06813500,2012,other,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2012,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2013,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2013,other,exact,26,eligible,1,576/14425,576/14425,0,False,True,15 16,15t16 16q15,,2 1
+06813500,2013,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2013,other,quality,25,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2014,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2014,other,exact,26,eligible,0,27/1256,27/1256,0,False,True,5 4,4q5 5t4,,2 1
+06813500,2014,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2014,other,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2015,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2015,other,exact,26,eligible,0,51696/201095,51696/201095,0,False,True,13 15,14t15 15q13 13t14,,2 1
+06813500,2015,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2015,other,quality,23,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2016,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2016,other,exact,26,eligible,0,26784/3225307,400/22431,1386532836/973168655803,True,False,20 4,4q20 20t21 21q3 3t4,18t17 17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6q2 2t3 3t4 4q20 20t19 19t18,3 3
+06813500,2016,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2016,other,quality,18,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2017,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2017,other,exact,26,eligible,1,2736/532927,41904/1641733,843441584/214875633473,True,False,15 10,23t24 24q17 17t18 18q5 5t4 4t3 3t2 2q23,17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q23 23t24 24q17,3 4
+06813500,2017,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2017,other,quality,17,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2018,preceding,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2018,preceding,exact,27,eligible,1,10368/300683,10368/300683,0,False,True,15 14,15t14 14q15,,2 1
+06813500,2018,preceding,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2018,preceding,quality,16,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2019,primary,main,18,eligible,0,0,0,0,False,False,,,,0 0
+06813500,2019,primary,exact,18,eligible,0,15264/37157,15264/37157,0,False,True,1 2,2q1 1t2,,2 1
+06813500,2019,primary,wide,18,eligible,0,0,0,0,False,False,,,,0 0
+06813500,2019,primary,quality,10,eligible,0,0,0,0,False,False,,,,0 0
+06813500,2020,other,main,22,eligible,1,107136/1811263,107136/1811263,0,False,True,17 14,15t14 14q17 17t16 16t15,,2 1
+06813500,2020,other,exact,22,eligible,0,101520/302297,101520/302297,0,False,True,17 16,17t16 16q17,,2 1
+06813500,2020,other,wide,22,eligible,1,2016/369563,2016/369563,0,False,False,17 6,11t10 10t9 9t8 8t7 7t6 6q17 17t16 16t15 15t14 14t13 13t12 12t11,,2 1
+06813500,2020,other,quality,21,eligible,1,107136/1811263,107136/1811263,0,False,True,17 14,16t15 15t14 14q17 17t16,,2 1
+06813500,2021,other,main,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2021,other,exact,28,eligible,0,837/16598,25824/135793,665779365/28680314924,True,True,18 3,2t3 3q18 18t17 17q0 0q1 1t2,14t13 13t12 12t11 11q8 8t7 7t6 6t5 5t4 4t3 3q18 18t17 17t16 16t15 15t14,4 5
+06813500,2021,other,wide,28,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2021,other,quality,27,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2022,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2022,other,exact,24,eligible,1,2304/172445,2304/172445,0,False,True,20 21,21q20 20t21,,3 1
+06813500,2022,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2022,other,quality,24,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2023,other,main,23,no_crest,0,,,,,,,,,
+06813500,2023,other,exact,23,no_crest,0,,,,,,,,,
+06813500,2023,other,wide,23,no_crest,0,,,,,,,,,
+06813500,2023,other,quality,22,no_crest,0,,,,,,,,,
+06813500,2024,other,main,21,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2024,other,exact,21,eligible,0,20304/302021,20304/302021,0,False,True,8 9,8t9 9q8,,2 1
+06813500,2024,other,wide,21,eligible,1,0,0,0,False,False,,,,0 0
+06813500,2024,other,quality,19,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2000,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2000,other,exact,23,eligible,1,648/2375,648/2375,0,False,True,20 21,21q20 20t21,,4 1
+06893000,2000,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2000,other,quality,10,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2001,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2001,other,exact,24,eligible,0,864/8225,864/8225,0,False,True,20 21,21q20 20t21,,2 1
+06893000,2001,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2001,other,quality,6,no_crest,0,,,,,,,,,
+06893000,2002,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2002,other,exact,24,eligible,0,1296/56825,1632/14125,1488648/201558275,True,True,19 18,12t13 13q8 8t7 7q12,12t13 13q8 8t7 7q12,4 2
+06893000,2002,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2002,other,quality,12,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2003,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2003,other,exact,23,eligible,0,6/175,6/175,0,False,True,6 7,6t7 7q6,,4 1
+06893000,2003,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2003,other,quality,16,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2004,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2004,other,exact,23,eligible,0,972/92155,696/21125,9632898/1449137375,True,True,16 1,2t1 1q17 17t18 18q22 22t21 21q2,16t15 15t14 14t13 13q9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2t1 1q16,4 6
+06893000,2004,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2004,other,quality,9,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2005,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2005,other,exact,23,eligible,0,63/920,63/920,0,False,True,4 3,4t3 3q4,,2 1
+06893000,2005,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2005,other,quality,10,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2006,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2006,other,exact,23,eligible,1,144/1955,144/1955,0,False,True,13 14,13t14 14q6 6q13,,3 1
+06893000,2006,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2006,other,quality,1,short,0,,,,,,,,,
+06893000,2007,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2007,other,exact,26,eligible,0,3888/200465,1944/96205,1043928/1160892815,True,True,8 5,5q8 8t7 7q3 3t4 4t5,8t7 7q3 3t4 4t5 5q8,3 2
+06893000,2007,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2007,other,quality,0,short,0,,,,,,,,,
+06893000,2008,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2008,other,exact,25,eligible,1,2448/25505,2448/25505,0,False,True,15 13,14t13 13q15 15t14,,3 1
+06893000,2008,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2008,other,quality,0,short,0,,,,,,,,,
+06893000,2009,other,main,22,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2009,other,exact,22,eligible,0,784/6435,784/6435,0,False,True,3 4,4q3 3t4,,2 1
+06893000,2009,other,wide,22,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2009,other,quality,1,short,0,,,,,,,,,
+06893000,2010,preceding,main,23,eligible,1,14688/890935,14688/890935,0,False,True,8 1,6t5 5t4 4t3 3t2 2t1 1q8 8t7 7t6,,3 1
+06893000,2010,preceding,exact,23,eligible,1,3792/67445,9168/143935,21760272/38645243105,True,True,21 19,16q3 3t2 2q20 20t19 19q21 21t22 22q10 10t9 9q17 17t16,10t9 9q17 17t16 16q3 3t2 2q20 20t19 19q21 21t22 22q10,4 2
+06893000,2010,preceding,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2010,preceding,quality,0,short,0,,,,,,,,,
+06893000,2011,primary,main,27,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2011,primary,exact,27,eligible,0,864/4901,864/4901,0,False,True,9 8,9t8 8q9,,4 1
+06893000,2011,primary,wide,27,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2011,primary,quality,2,short,0,,,,,,,,,
+06893000,2012,other,main,26,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2012,other,exact,26,eligible,1,48/55,48/55,0,False,True,2 3,2t3 3q2,,6 1
+06893000,2012,other,wide,26,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2012,other,quality,9,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2013,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2013,other,exact,24,eligible,0,2232/50275,2232/50275,0,False,True,11 10,11t10 10q11,,3 1
+06893000,2013,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2013,other,quality,2,short,0,,,,,,,,,
+06893000,2014,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2014,other,exact,23,eligible,0,432/19957,432/19957,0,False,True,17 19,6q17 17t18 18t19 19q6,,3 1
+06893000,2014,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2014,other,quality,3,short,0,,,,,,,,,
+06893000,2015,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2015,other,exact,24,eligible,0,6048/80455,6048/80455,0,False,True,13 11,12t11 11q13 13t12,,4 1
+06893000,2015,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2015,other,quality,1,short,0,,,,,,,,,
+06893000,2016,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2016,other,exact,24,eligible,0,9504/347383,9504/347383,0,False,True,22 21,21q22 22t21,,2 1
+06893000,2016,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2016,other,quality,0,short,0,,,,,,,,,
+06893000,2017,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2017,other,exact,25,eligible,0,8640/525467,8640/525467,0,False,True,6 5,6t5 5q6,,3 1
+06893000,2017,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2017,other,quality,0,short,0,,,,,,,,,
+06893000,2018,preceding,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2018,preceding,exact,25,eligible,0,34560/360937,34560/360937,0,False,True,14 13,13q14 14t13,,2 1
+06893000,2018,preceding,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2018,preceding,quality,0,short,0,,,,,,,,,
+06893000,2019,primary,main,24,eligible,1,8064/2189141,8064/2189141,0,False,False,11 2,10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q11 11t10,,2 1
+06893000,2019,primary,exact,24,eligible,1,56160/1552301,135648/2157749,852485024/129659045627,True,True,11 14,0q12 12t13 13q3 3t2 2t1 1t0,7t6 6q4 4t3 3t2 2t1 1t0 0q12 12t13 13t14 14q11 11t10 10t9 9t8 8t7,3 3
+06893000,2019,primary,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2019,primary,quality,0,short,0,,,,,,,,,
+06893000,2020,other,main,21,eligible,1,5184/4274831,5184/4274831,0,False,False,12 2,3t2 2q12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3,,2 1
+06893000,2020,other,exact,21,eligible,0,96768/1213549,1728/16567,1049446584/39441556049,True,True,12 14,11q13 13t14 14q10 10q12 12t11,12t11 11q13 13t14 14q12,4 3
+06893000,2020,other,wide,21,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2020,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+06893000,2021,other,main,25,eligible,1,21/6424,21/6424,0,False,False,16 2,16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q16,,2 1
+06893000,2021,other,exact,25,eligible,0,28512/585403,28512/585403,0,False,True,22 21,21q22 22t21,,3 1
+06893000,2021,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2021,other,quality,6,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2022,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2022,other,exact,24,eligible,1,5184/192257,5184/192257,0,False,True,17 16,17t16 16q17,,3 1
+06893000,2022,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2022,other,quality,0,short,0,,,,,,,,,
+06893000,2023,other,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2023,other,exact,23,eligible,0,5184/131689,5184/131689,0,False,True,7 8,7t8 8q7,,2 1
+06893000,2023,other,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2023,other,quality,0,short,0,,,,,,,,,
+06893000,2024,other,main,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2024,other,exact,25,eligible,1,432/1225,432/1225,0,False,True,5 4,5t4 4q5,,3 1
+06893000,2024,other,wide,25,eligible,1,0,0,0,False,False,,,,0 0
+06893000,2024,other,quality,0,short,0,,,,,,,,,
+06934500,2000,other,main,18,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2000,other,exact,18,eligible,0,1024/34775,1024/34775,0,False,True,17 12,17t16 16t15 15t14 14t13 13t12 12q17,,3 1
+06934500,2000,other,wide,18,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2000,other,quality,4,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2001,other,main,16,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2001,other,exact,16,eligible,0,414/48565,2124/151205,1351773/162935575,True,False,3 1,1q3 3t4 4t5 5t6 6q2 2t1,1q3 3t4 4t5 5t6 6q2 2t1,3 2
+06934500,2001,other,wide,16,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2001,other,quality,3,short,0,,,,,,,,,
+06934500,2002,other,main,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2002,other,exact,17,eligible,0,384/28525,384/28525,0,False,True,3 2,3t2 2q3,,2 1
+06934500,2002,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2002,other,quality,0,short,0,,,,,,,,,
+06934500,2003,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2003,other,exact,15,eligible,0,1944/396595,1944/396595,0,False,False,7 3,5t4 4t3 3q7 7t6 6t5,,3 1
+06934500,2003,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2003,other,quality,1,short,0,,,,,,,,,
+06934500,2004,other,main,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2004,other,exact,17,eligible,0,1908/122525,752/28855,191811/54713750,True,True,6 13,13q6 6t5 5t4 4q12 12t13,13q6 6t5 5t4 4q12 12t13,3 2
+06934500,2004,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2004,other,quality,0,short,0,,,,,,,,,
+06934500,2005,other,main,16,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2005,other,exact,16,eligible,0,52/3175,52/3175,0,False,True,12 13,13q12 12t13,,2 1
+06934500,2005,other,wide,16,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2005,other,quality,3,short,0,,,,,,,,,
+06934500,2006,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2006,other,exact,15,eligible,0,648/57215,648/57215,0,False,True,8 7,7q8 8t7,,3 1
+06934500,2006,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2006,other,quality,0,short,0,,,,,,,,,
+06934500,2007,other,main,19,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2007,other,exact,19,eligible,1,576/2375,576/2375,0,False,True,5 3,5t4 4t3 3q5,,2 1
+06934500,2007,other,wide,19,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2007,other,quality,0,short,0,,,,,,,,,
+06934500,2008,other,main,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2008,other,exact,17,eligible,0,8/159,8/159,0,False,True,3 4,4q3 3t4,,2 1
+06934500,2008,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2008,other,quality,2,short,0,,,,,,,,,
+06934500,2009,other,main,18,eligible,1,4968/358895,4968/358895,0,False,True,11 4,10t9 9t8 8t7 7t6 6t5 5t4 4q11 11t10,,2 1
+06934500,2009,other,exact,18,eligible,0,5256/358895,5256/358895,0,False,True,11 4,10t9 9t8 8t7 7t6 6t5 5t4 4q11 11t10,,3 1
+06934500,2009,other,wide,18,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2009,other,quality,2,short,0,,,,,,,,,
+06934500,2010,preceding,main,18,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2010,preceding,exact,18,eligible,0,11232/295415,512/13147,224086/165136985,True,True,13 7,7q13 13t12 12t11 11t10 10t9 9q5 5t6 6t7,7q13 13t12 12t11 11t10 10t9 9q5 5t6 6t7,4 2
+06934500,2010,preceding,wide,18,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2010,preceding,quality,2,short,0,,,,,,,,,
+06934500,2011,primary,main,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2011,primary,exact,17,eligible,1,35424/598807,35424/598807,0,False,True,14 15,15q14 14t15,,3 1
+06934500,2011,primary,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2011,primary,quality,5,no_crest,0,,,,,,,,,
+06934500,2012,other,main,14,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2012,other,exact,14,eligible,0,21168/304375,21168/304375,0,False,True,2 1,1q2 2t1,,2 1
+06934500,2012,other,wide,14,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2012,other,quality,8,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2013,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2013,other,exact,15,eligible,0,42336/5436115,42336/5436115,0,False,False,8 2,7t6 6t5 5t4 4t3 3t2 2q8 8t7,,2 1
+06934500,2013,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2013,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2014,other,main,17,eligible,1,5472/787781,5472/787781,0,False,False,14 6,11t10 10t9 9t8 8t7 7t6 6q14 14t13 13t12 12t11,,2 1
+06934500,2014,other,exact,17,eligible,0,13824/605849,13824/605849,0,False,True,8 6,8t7 7t6 6q8,,2 1
+06934500,2014,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2014,other,quality,8,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2015,other,main,22,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2015,other,exact,22,eligible,0,2304/455,2304/455,0,False,True,13 12,12q13 13t12,,3 1
+06934500,2015,other,wide,22,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2015,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+06934500,2016,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2016,other,exact,15,eligible,0,1152/20813,1152/20813,0,False,True,1 2,1t2 2q1,,2 1
+06934500,2016,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2016,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2017,other,main,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2017,other,exact,17,eligible,0,64800/95261,64800/95261,0,False,True,6 5,5q6 6t5,,2 1
+06934500,2017,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2017,other,quality,3,short,0,,,,,,,,,
+06934500,2018,preceding,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2018,preceding,exact,15,eligible,1,864/3925,864/3925,0,False,True,2 1,1q2 2t1,,4 1
+06934500,2018,preceding,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2018,preceding,quality,1,short,0,,,,,,,,,
+06934500,2019,primary,main,23,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2019,primary,exact,23,eligible,1,1296/1681,1296/1681,0,False,True,4 3,4t3 3q4,,4 1
+06934500,2019,primary,wide,23,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2019,primary,quality,0,short,0,,,,,,,,,
+06934500,2020,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2020,other,exact,11,eligible,0,0,0,0,False,False,,,,0 0
+06934500,2020,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2020,other,quality,1,short,0,,,,,,,,,
+06934500,2021,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2021,other,exact,15,eligible,0,1056/110267,1056/110267,0,False,False,3 1,1q3 3t2 2t1,,3 1
+06934500,2021,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2021,other,quality,2,short,0,,,,,,,,,
+06934500,2022,other,main,12,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2022,other,exact,12,eligible,0,0,0,0,False,False,,,,0 0
+06934500,2022,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2022,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2023,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2023,other,exact,15,eligible,0,10656/1007407,10656/1007407,0,False,True,4 7,4t5 5t6 6t7 7q4,,2 1
+06934500,2023,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2023,other,quality,9,no_crest,0,,,,,,,,,
+06934500,2024,other,main,12,eligible,0,0,0,0,False,False,,,,0 0
+06934500,2024,other,exact,12,eligible,0,0,0,0,False,False,,,,0 0
+06934500,2024,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+06934500,2024,other,quality,0,short,0,,,,,,,,,
+07010000,2000,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2000,other,exact,10,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2000,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2000,other,quality,0,short,0,,,,,,,,,
+07010000,2001,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2001,other,exact,11,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2001,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2001,other,quality,3,short,0,,,,,,,,,
+07010000,2002,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2002,other,exact,10,eligible,0,11016/193925,11016/193925,0,False,True,5 3,5t4 4t3 3q5,,2 1
+07010000,2002,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2002,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2003,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2003,other,exact,10,eligible,0,48/201505,48/201505,0,False,False,9 0,9t8 8t7 7t6 6t5 5t4 4t3 3t2 2t1 1t0 0q9,,2 1
+07010000,2003,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2003,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2004,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2004,other,exact,10,eligible,0,2448/100735,2448/100735,0,False,True,7 6,7t6 6q7,,2 1
+07010000,2004,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2004,other,quality,3,short,0,,,,,,,,,
+07010000,2005,other,main,12,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2005,other,exact,12,eligible,0,528/57605,288/28835,136536/515737565,True,False,11 9,2q8 8t7 7q3 3t2,2q8 8t7 7q3 3t2,3 2
+07010000,2005,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2005,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2006,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2006,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2006,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2006,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2007,other,main,7,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2007,other,exact,7,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2007,other,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2007,other,quality,1,short,0,,,,,,,,,
+07010000,2008,other,main,13,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2008,other,exact,13,eligible,0,264/775,264/775,0,False,True,8 7,8t7 7q8,,2 1
+07010000,2008,other,wide,13,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2008,other,quality,0,short,0,,,,,,,,,
+07010000,2009,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2009,other,exact,9,eligible,0,768/153595,768/153595,0,False,False,6 7,7q6 6t7,,2 1
+07010000,2009,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2009,other,quality,5,no_crest,0,,,,,,,,,
+07010000,2010,preceding,main,7,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2010,preceding,exact,7,eligible,0,2592/143245,2592/143245,0,False,True,1 0,1t0 0q1,,2 1
+07010000,2010,preceding,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2010,preceding,quality,5,no_crest,0,,,,,,,,,
+07010000,2011,primary,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2011,primary,exact,9,eligible,0,7344/1814045,14256/3142937,33893856/53493488105,True,False,5 8,7t8 8q5 5t4 4t3 3t2 2q6 6t7,7t8 8q5 5t4 4t3 3t2 2q6 6t7,3 2
+07010000,2011,primary,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2011,primary,quality,2,short,0,,,,,,,,,
+07010000,2012,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2012,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2012,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2012,other,quality,4,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2013,other,main,13,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2013,other,exact,13,eligible,0,48/55,48/55,0,False,True,3 2,2q3 3t2,,3 1
+07010000,2013,other,wide,13,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2013,other,quality,3,short,0,,,,,,,,,
+07010000,2014,other,main,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2014,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2014,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2014,other,quality,1,short,0,,,,,,,,,
+07010000,2015,other,main,68,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2015,other,exact,68,eligible,1,672/181,672/181,0,False,True,10 12,11t12 12q10 10t11,,7 1
+07010000,2015,other,wide,68,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2015,other,quality,15,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2016,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2016,other,exact,6,eligible,0,81216/2424259,81216/2424259,0,False,True,3 4,3t4 4q3,,2 1
+07010000,2016,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2016,other,quality,1,short,0,,,,,,,,,
+07010000,2017,other,main,1,short,0,,,,,,,,,
+07010000,2017,other,exact,1,short,0,,,,,,,,,
+07010000,2017,other,wide,1,short,0,,,,,,,,,
+07010000,2017,other,quality,0,short,0,,,,,,,,,
+07010000,2018,preceding,main,3,short,0,,,,,,,,,
+07010000,2018,preceding,exact,3,short,0,,,,,,,,,
+07010000,2018,preceding,wide,3,short,0,,,,,,,,,
+07010000,2018,preceding,quality,1,short,0,,,,,,,,,
+07010000,2019,primary,main,12,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2019,primary,exact,12,eligible,0,18000/344681,18000/344681,0,False,True,4 3,4t3 3q4,,3 1
+07010000,2019,primary,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2019,primary,quality,2,short,0,,,,,,,,,
+07010000,2020,other,main,4,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2020,other,exact,4,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2020,other,wide,4,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2020,other,quality,0,short,0,,,,,,,,,
+07010000,2021,other,main,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2021,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2021,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07010000,2021,other,quality,3,short,0,,,,,,,,,
+07010000,2022,other,main,5,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2022,other,exact,5,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2022,other,wide,5,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2022,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2023,other,main,9,no_crest,0,,,,,,,,,
+07010000,2023,other,exact,9,no_crest,0,,,,,,,,,
+07010000,2023,other,wide,9,no_crest,0,,,,,,,,,
+07010000,2023,other,quality,4,no_crest,0,,,,,,,,,
+07010000,2024,other,main,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2024,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2024,other,wide,6,eligible,0,0,0,0,False,False,,,,0 0
+07010000,2024,other,quality,2,short,0,,,,,,,,,
+07020500,2000,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2000,other,exact,10,eligible,0,336/50275,336/50275,0,False,False,7 6,7t6 6q7,,2 1
+07020500,2000,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2000,other,quality,6,no_crest,0,,,,,,,,,
+07020500,2001,other,main,12,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2001,other,exact,12,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2001,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2001,other,quality,4,no_crest,0,,,,,,,,,
+07020500,2002,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2002,other,exact,10,eligible,0,824/35115,824/35115,0,False,True,6 2,5t4 4t3 3t2 2q6 6t5,,3 1
+07020500,2002,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2002,other,quality,4,no_crest,0,,,,,,,,,
+07020500,2003,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2003,other,exact,11,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2003,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2003,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2004,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2004,other,exact,11,eligible,0,72/86165,72/86165,0,False,False,3 2,3t2 2q3,,2 1
+07020500,2004,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2004,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2005,other,main,12,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2005,other,exact,12,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2005,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2005,other,quality,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2006,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2006,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2006,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2006,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2007,other,main,7,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2007,other,exact,7,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2007,other,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2007,other,quality,3,short,0,,,,,,,,,
+07020500,2008,other,main,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2008,other,exact,6,eligible,0,369/26095,369/26095,0,False,True,2 3,3q2 2t3,,2 1
+07020500,2008,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2008,other,quality,1,short,0,,,,,,,,,
+07020500,2009,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2009,other,exact,6,eligible,0,81/49550,81/49550,0,False,False,3 1,2t1 1q3 3t2,,2 1
+07020500,2009,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2009,other,quality,1,short,0,,,,,,,,,
+07020500,2010,preceding,main,7,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2010,preceding,exact,7,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2010,preceding,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2010,preceding,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2011,primary,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2011,primary,exact,8,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2011,primary,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2011,primary,quality,3,short,0,,,,,,,,,
+07020500,2012,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2012,other,exact,6,eligible,1,2916/431837,2916/431837,0,False,False,0 2,2q0 0t1 1t2,,2 1
+07020500,2012,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2012,other,quality,4,no_crest,0,,,,,,,,,
+07020500,2013,other,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2013,other,exact,8,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2013,other,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2013,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2014,other,main,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2014,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2014,other,wide,6,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2014,other,quality,3,short,0,,,,,,,,,
+07020500,2015,other,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2015,other,exact,8,eligible,0,864/3427073,864/3427073,0,False,False,7 2,7t6 6t5 5t4 4t3 3t2 2q7,,2 1
+07020500,2015,other,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2015,other,quality,4,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2016,other,main,3,short,0,,,,,,,,,
+07020500,2016,other,exact,3,short,0,,,,,,,,,
+07020500,2016,other,wide,3,short,0,,,,,,,,,
+07020500,2016,other,quality,0,short,0,,,,,,,,,
+07020500,2017,other,main,1,short,0,,,,,,,,,
+07020500,2017,other,exact,1,short,0,,,,,,,,,
+07020500,2017,other,wide,1,short,0,,,,,,,,,
+07020500,2017,other,quality,1,short,0,,,,,,,,,
+07020500,2018,preceding,main,0,short,0,,,,,,,,,
+07020500,2018,preceding,exact,0,short,0,,,,,,,,,
+07020500,2018,preceding,wide,0,short,0,,,,,,,,,
+07020500,2018,preceding,quality,0,short,0,,,,,,,,,
+07020500,2019,primary,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2019,primary,exact,10,eligible,0,648/769,648/769,0,False,True,5 4,5t4 4q5,,2 1
+07020500,2019,primary,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2019,primary,quality,3,short,0,,,,,,,,,
+07020500,2020,other,main,3,short,0,,,,,,,,,
+07020500,2020,other,exact,3,short,0,,,,,,,,,
+07020500,2020,other,wide,3,short,0,,,,,,,,,
+07020500,2020,other,quality,1,short,0,,,,,,,,,
+07020500,2021,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2021,other,exact,6,eligible,0,42336/8376085,42336/8376085,0,False,False,3 0,3t2 2t1 1t0 0q3,,2 1
+07020500,2021,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2021,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+07020500,2022,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2022,other,exact,6,eligible,0,2448/316907,2448/316907,0,False,False,3 2,3t2 2q3,,2 1
+07020500,2022,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2022,other,quality,3,short,0,,,,,,,,,
+07020500,2023,other,main,6,no_crest,0,,,,,,,,,
+07020500,2023,other,exact,6,no_crest,0,,,,,,,,,
+07020500,2023,other,wide,6,no_crest,0,,,,,,,,,
+07020500,2023,other,quality,3,short,0,,,,,,,,,
+07020500,2024,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2024,other,exact,6,eligible,0,2880/480361,2880/480361,0,False,False,4 3,3q4 4t3,,2 1
+07020500,2024,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07020500,2024,other,quality,4,no_crest,0,,,,,,,,,
+07022000,2000,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2000,other,exact,11,eligible,0,6264/655375,792/50395,2542284/1817354875,True,False,4 9,9q4 4t5 5q10 10t9,9q4 4t5 5q10 10t9,3 2
+07022000,2000,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2000,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2001,other,main,12,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2001,other,exact,12,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2001,other,wide,12,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2001,other,quality,3,short,0,,,,,,,,,
+07022000,2002,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2002,other,exact,10,eligible,0,864/158275,864/158275,0,False,False,1 0,1t0 0q1,,2 1
+07022000,2002,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2002,other,quality,4,no_crest,0,,,,,,,,,
+07022000,2003,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2003,other,exact,11,eligible,0,72/50837,72/50837,0,False,False,9 3,9t8 8t7 7t6 6t5 5t4 4t3 3q9,,2 1
+07022000,2003,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2003,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2004,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2004,other,exact,11,eligible,0,768/24175,768/24175,0,False,True,3 4,3t4 4q3,,2 1
+07022000,2004,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2004,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2005,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2005,other,exact,11,eligible,0,84/3145,999/29755,463629/76967585,True,True,4 5,6t5 5q0 0q4 4t3 3q6,3q6 6t5 5q0 0t1 1t2 2t3,5 2
+07022000,2005,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2005,other,quality,7,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2006,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2006,other,exact,6,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2006,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2006,other,quality,4,no_crest,0,,,,,,,,,
+07022000,2007,other,main,7,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2007,other,exact,7,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2007,other,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2007,other,quality,3,short,0,,,,,,,,,
+07022000,2008,other,main,7,no_crest,0,,,,,,,,,
+07022000,2008,other,exact,7,no_crest,0,,,,,,,,,
+07022000,2008,other,wide,7,no_crest,0,,,,,,,,,
+07022000,2008,other,quality,0,short,0,,,,,,,,,
+07022000,2009,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2009,other,exact,6,eligible,0,624/133495,624/133495,0,False,False,3 1,2t1 1q3 3t2,,2 1
+07022000,2009,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2009,other,quality,1,short,0,,,,,,,,,
+07022000,2010,preceding,main,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2010,preceding,exact,7,eligible,0,1344/46973,1344/46973,0,False,True,2 0,2t1 1t0 0q2,,2 1
+07022000,2010,preceding,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2010,preceding,quality,2,short,0,,,,,,,,,
+07022000,2011,primary,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2011,primary,exact,10,eligible,0,3084/33563,3084/33563,0,False,True,5 6,5t6 6q5,,2 1
+07022000,2011,primary,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2011,primary,quality,2,short,0,,,,,,,,,
+07022000,2012,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2012,other,exact,9,eligible,0,22464/1167805,22464/1167805,0,False,True,4 2,3t2 2q4 4t3,,2 1
+07022000,2012,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2012,other,quality,6,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2013,other,main,14,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2013,other,exact,14,eligible,0,72/295,72/295,0,False,True,5 4,5t4 4q5,,3 1
+07022000,2013,other,wide,14,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2013,other,quality,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2014,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2014,other,exact,11,eligible,0,216/135497,216/135497,0,False,False,2 7,5t6 6t7 7q2 2t3 3t4 4t5,,2 1
+07022000,2014,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2014,other,quality,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2015,other,main,12,eligible,1,38448/2461333,38448/2461333,0,False,True,1 5,4t5 5q1 1t2 2t3 3t4,,2 1
+07022000,2015,other,exact,12,eligible,0,64800/949841,64800/949841,0,False,True,1 2,1t2 2q1,,2 1
+07022000,2015,other,wide,12,eligible,1,35856/2461333,35856/2461333,0,False,True,1 5,4t5 5q1 1t2 2t3 3t4,,2 1
+07022000,2015,other,quality,5,eligible,0,0,0,0,False,False,,,,0 0
+07022000,2016,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2016,other,exact,24,eligible,1,1377/18694,1377/18694,0,False,True,22 23,23q22 22t23,,3 1
+07022000,2016,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2016,other,quality,1,short,0,,,,,,,,,
+07022000,2017,other,main,2,short,0,,,,,,,,,
+07022000,2017,other,exact,2,short,0,,,,,,,,,
+07022000,2017,other,wide,2,short,0,,,,,,,,,
+07022000,2017,other,quality,0,short,0,,,,,,,,,
+07022000,2018,preceding,main,0,short,0,,,,,,,,,
+07022000,2018,preceding,exact,0,short,0,,,,,,,,,
+07022000,2018,preceding,wide,0,short,0,,,,,,,,,
+07022000,2018,preceding,quality,0,short,0,,,,,,,,,
+07022000,2019,primary,main,13,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2019,primary,exact,13,eligible,0,44928/101825,44928/101825,0,False,True,1 2,1t2 2q1,,2 1
+07022000,2019,primary,wide,13,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2019,primary,quality,3,short,0,,,,,,,,,
+07022000,2020,other,main,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2020,other,exact,6,eligible,0,24192/12696905,24192/12696905,0,False,False,0 4,4q0 0t1 1t2 2t3 3t4,,2 1
+07022000,2020,other,wide,6,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2020,other,quality,3,short,0,,,,,,,,,
+07022000,2021,other,main,13,eligible,1,588/63773,588/63773,0,False,False,0 4,4q0 0t1 1t2 2t3 3t4,,2 1
+07022000,2021,other,exact,13,eligible,1,17712/602485,17712/602485,0,False,True,2 3,2t3 3q2,,3 1
+07022000,2021,other,wide,13,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2021,other,quality,3,short,0,,,,,,,,,
+07022000,2022,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2022,other,exact,11,eligible,0,275616/11408797,275616/11408797,0,False,True,0 8,8q0 0t1 1t2 2t3 3t4 4t5 5t6 6t7 7t8,,2 1
+07022000,2022,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2022,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2023,other,main,8,no_crest,0,,,,,,,,,
+07022000,2023,other,exact,8,no_crest,0,,,,,,,,,
+07022000,2023,other,wide,8,no_crest,0,,,,,,,,,
+07022000,2023,other,quality,7,no_crest,0,,,,,,,,,
+07022000,2024,other,main,15,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2024,other,exact,15,eligible,0,432/451,432/451,0,False,True,6 5,5q6 6t5,,3 1
+07022000,2024,other,wide,15,eligible,1,0,0,0,False,False,,,,0 0
+07022000,2024,other,quality,12,eligible,0,0,0,0,False,False,,,,0 0
+07032000,2000,other,main,0,short,0,,,,,,,,,
+07032000,2000,other,exact,0,short,0,,,,,,,,,
+07032000,2000,other,wide,0,short,0,,,,,,,,,
+07032000,2000,other,quality,0,short,0,,,,,,,,,
+07032000,2001,other,main,0,short,0,,,,,,,,,
+07032000,2001,other,exact,0,short,0,,,,,,,,,
+07032000,2001,other,wide,0,short,0,,,,,,,,,
+07032000,2001,other,quality,0,short,0,,,,,,,,,
+07032000,2002,other,main,0,short,0,,,,,,,,,
+07032000,2002,other,exact,0,short,0,,,,,,,,,
+07032000,2002,other,wide,0,short,0,,,,,,,,,
+07032000,2002,other,quality,0,short,0,,,,,,,,,
+07032000,2003,other,main,0,short,0,,,,,,,,,
+07032000,2003,other,exact,0,short,0,,,,,,,,,
+07032000,2003,other,wide,0,short,0,,,,,,,,,
+07032000,2003,other,quality,0,short,0,,,,,,,,,
+07032000,2004,other,main,0,short,0,,,,,,,,,
+07032000,2004,other,exact,0,short,0,,,,,,,,,
+07032000,2004,other,wide,0,short,0,,,,,,,,,
+07032000,2004,other,quality,0,short,0,,,,,,,,,
+07032000,2005,other,main,0,short,0,,,,,,,,,
+07032000,2005,other,exact,0,short,0,,,,,,,,,
+07032000,2005,other,wide,0,short,0,,,,,,,,,
+07032000,2005,other,quality,0,short,0,,,,,,,,,
+07032000,2006,other,main,0,short,0,,,,,,,,,
+07032000,2006,other,exact,0,short,0,,,,,,,,,
+07032000,2006,other,wide,0,short,0,,,,,,,,,
+07032000,2006,other,quality,0,short,0,,,,,,,,,
+07032000,2007,other,main,0,short,0,,,,,,,,,
+07032000,2007,other,exact,0,short,0,,,,,,,,,
+07032000,2007,other,wide,0,short,0,,,,,,,,,
+07032000,2007,other,quality,0,short,0,,,,,,,,,
+07032000,2008,other,main,0,short,0,,,,,,,,,
+07032000,2008,other,exact,0,short,0,,,,,,,,,
+07032000,2008,other,wide,0,short,0,,,,,,,,,
+07032000,2008,other,quality,0,short,0,,,,,,,,,
+07032000,2009,other,main,0,short,0,,,,,,,,,
+07032000,2009,other,exact,0,short,0,,,,,,,,,
+07032000,2009,other,wide,0,short,0,,,,,,,,,
+07032000,2009,other,quality,0,short,0,,,,,,,,,
+07032000,2010,preceding,main,0,short,0,,,,,,,,,
+07032000,2010,preceding,exact,0,short,0,,,,,,,,,
+07032000,2010,preceding,wide,0,short,0,,,,,,,,,
+07032000,2010,preceding,quality,0,short,0,,,,,,,,,
+07032000,2011,primary,main,7,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2011,primary,exact,7,eligible,0,1152/15125,1152/15125,0,False,True,5 4,5t4 4q5,,2 1
+07032000,2011,primary,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2011,primary,quality,1,short,0,,,,,,,,,
+07032000,2012,other,main,0,short,0,,,,,,,,,
+07032000,2012,other,exact,0,short,0,,,,,,,,,
+07032000,2012,other,wide,0,short,0,,,,,,,,,
+07032000,2012,other,quality,0,short,0,,,,,,,,,
+07032000,2013,other,main,0,short,0,,,,,,,,,
+07032000,2013,other,exact,0,short,0,,,,,,,,,
+07032000,2013,other,wide,0,short,0,,,,,,,,,
+07032000,2013,other,quality,0,short,0,,,,,,,,,
+07032000,2014,other,main,0,short,0,,,,,,,,,
+07032000,2014,other,exact,0,short,0,,,,,,,,,
+07032000,2014,other,wide,0,short,0,,,,,,,,,
+07032000,2014,other,quality,0,short,0,,,,,,,,,
+07032000,2015,other,main,7,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2015,other,exact,7,eligible,0,470016/8379581,60264/692011,239641102944/13261901971745,True,True,5 2,3t2 2q5 5t6 6q3,3t2 2q5 5t6 6q3,2 2
+07032000,2015,other,wide,7,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2015,other,quality,2,short,0,,,,,,,,,
+07032000,2016,other,main,10,no_crest,0,,,,,,,,,
+07032000,2016,other,exact,10,no_crest,0,,,,,,,,,
+07032000,2016,other,wide,10,no_crest,0,,,,,,,,,
+07032000,2016,other,quality,3,short,0,,,,,,,,,
+07032000,2017,other,main,17,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2017,other,exact,17,eligible,0,864/325,864/325,0,False,True,8 7,7q8 8t7,,3 1
+07032000,2017,other,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2017,other,quality,10,eligible,0,0,0,0,False,False,,,,0 0
+07032000,2018,preceding,main,13,no_crest,0,,,,,,,,,
+07032000,2018,preceding,exact,13,no_crest,0,,,,,,,,,
+07032000,2018,preceding,wide,13,no_crest,0,,,,,,,,,
+07032000,2018,preceding,quality,10,no_crest,0,,,,,,,,,
+07032000,2019,primary,main,18,no_crest,0,,,,,,,,,
+07032000,2019,primary,exact,18,no_crest,0,,,,,,,,,
+07032000,2019,primary,wide,18,no_crest,0,,,,,,,,,
+07032000,2019,primary,quality,8,no_crest,0,,,,,,,,,
+07032000,2020,other,main,11,no_crest,0,,,,,,,,,
+07032000,2020,other,exact,11,no_crest,0,,,,,,,,,
+07032000,2020,other,wide,11,no_crest,0,,,,,,,,,
+07032000,2020,other,quality,3,short,0,,,,,,,,,
+07032000,2021,other,main,11,no_crest,0,,,,,,,,,
+07032000,2021,other,exact,11,no_crest,0,,,,,,,,,
+07032000,2021,other,wide,11,no_crest,0,,,,,,,,,
+07032000,2021,other,quality,8,no_crest,0,,,,,,,,,
+07032000,2022,other,main,4,no_crest,0,,,,,,,,,
+07032000,2022,other,exact,4,no_crest,0,,,,,,,,,
+07032000,2022,other,wide,4,no_crest,0,,,,,,,,,
+07032000,2022,other,quality,2,short,0,,,,,,,,,
+07032000,2023,other,main,7,no_crest,0,,,,,,,,,
+07032000,2023,other,exact,7,no_crest,0,,,,,,,,,
+07032000,2023,other,wide,7,no_crest,0,,,,,,,,,
+07032000,2023,other,quality,7,no_crest,0,,,,,,,,,
+07032000,2024,other,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2024,other,exact,8,eligible,0,0,0,0,False,False,,,,0 0
+07032000,2024,other,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07032000,2024,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+07289000,2000,other,main,0,short,0,,,,,,,,,
+07289000,2000,other,exact,0,short,0,,,,,,,,,
+07289000,2000,other,wide,0,short,0,,,,,,,,,
+07289000,2000,other,quality,0,short,0,,,,,,,,,
+07289000,2001,other,main,0,short,0,,,,,,,,,
+07289000,2001,other,exact,0,short,0,,,,,,,,,
+07289000,2001,other,wide,0,short,0,,,,,,,,,
+07289000,2001,other,quality,0,short,0,,,,,,,,,
+07289000,2002,other,main,0,short,0,,,,,,,,,
+07289000,2002,other,exact,0,short,0,,,,,,,,,
+07289000,2002,other,wide,0,short,0,,,,,,,,,
+07289000,2002,other,quality,0,short,0,,,,,,,,,
+07289000,2003,other,main,0,short,0,,,,,,,,,
+07289000,2003,other,exact,0,short,0,,,,,,,,,
+07289000,2003,other,wide,0,short,0,,,,,,,,,
+07289000,2003,other,quality,0,short,0,,,,,,,,,
+07289000,2004,other,main,0,short,0,,,,,,,,,
+07289000,2004,other,exact,0,short,0,,,,,,,,,
+07289000,2004,other,wide,0,short,0,,,,,,,,,
+07289000,2004,other,quality,0,short,0,,,,,,,,,
+07289000,2005,other,main,0,short,0,,,,,,,,,
+07289000,2005,other,exact,0,short,0,,,,,,,,,
+07289000,2005,other,wide,0,short,0,,,,,,,,,
+07289000,2005,other,quality,0,short,0,,,,,,,,,
+07289000,2006,other,main,0,short,0,,,,,,,,,
+07289000,2006,other,exact,0,short,0,,,,,,,,,
+07289000,2006,other,wide,0,short,0,,,,,,,,,
+07289000,2006,other,quality,0,short,0,,,,,,,,,
+07289000,2007,other,main,2,short,0,,,,,,,,,
+07289000,2007,other,exact,2,short,0,,,,,,,,,
+07289000,2007,other,wide,2,short,0,,,,,,,,,
+07289000,2007,other,quality,0,short,0,,,,,,,,,
+07289000,2008,other,main,43,eligible,1,101/3500,101/3500,0,False,True,22 4,21t20 20t19 19t18 18t17 17t16 16t15 15t14 14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4q22 22t21,,2 1
+07289000,2008,other,exact,43,eligible,1,44/75,44/75,0,False,True,15 14,14q15 15t14,,3 1
+07289000,2008,other,wide,43,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2008,other,quality,1,short,0,,,,,,,,,
+07289000,2009,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2009,other,exact,9,eligible,0,0,0,0,False,False,,,,0 0
+07289000,2009,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2009,other,quality,6,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2010,preceding,main,8,eligible,1,432/14369,432/14369,0,False,True,3 4,4q3 3t4,,2 1
+07289000,2010,preceding,exact,8,eligible,0,2352/71845,2352/71845,0,False,True,3 4,4q3 3t4,,2 1
+07289000,2010,preceding,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2010,preceding,quality,8,eligible,1,432/14369,432/14369,0,False,True,3 4,4q3 3t4,,2 1
+07289000,2011,primary,main,44,eligible,1,1782/12695,1782/12695,0,False,True,30 32,32q30 30t31 31t32,,2 1
+07289000,2011,primary,exact,44,eligible,1,2448/3235,2448/3235,0,False,True,24 25,24t25 25q24,,4 1
+07289000,2011,primary,wide,44,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2011,primary,quality,20,eligible,1,13032/446455,13032/446455,0,False,True,14 2,14t13 13t12 12t11 11t10 10t9 9t8 8t7 7t6 6t5 5t4 4t3 3t2 2q14,,2 1
+07289000,2012,other,main,38,eligible,1,1548/119185,1548/119185,0,False,True,9 16,15t16 16q9 9t10 10t11 11t12 12t13 13t14 14t15,,2 1
+07289000,2012,other,exact,38,eligible,1,212/665,212/665,0,False,True,12 13,13q12 12t13,,3 1
+07289000,2012,other,wide,38,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2012,other,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2013,other,main,24,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2013,other,exact,24,eligible,1,864/919,864/919,0,False,True,1 0,1t0 0q1,,4 1
+07289000,2013,other,wide,24,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2013,other,quality,3,short,0,,,,,,,,,
+07289000,2014,other,main,0,short,0,,,,,,,,,
+07289000,2014,other,exact,0,short,0,,,,,,,,,
+07289000,2014,other,wide,0,short,0,,,,,,,,,
+07289000,2014,other,quality,0,short,0,,,,,,,,,
+07289000,2015,other,main,10,eligible,0,0,0,0,False,False,,,,0 0
+07289000,2015,other,exact,10,eligible,0,5184/276221,5184/276221,0,False,True,6 7,7q6 6t7,,2 1
+07289000,2015,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07289000,2015,other,quality,10,eligible,0,0,0,0,False,False,,,,0 0
+07289000,2016,other,main,0,short,0,,,,,,,,,
+07289000,2016,other,exact,0,short,0,,,,,,,,,
+07289000,2016,other,wide,0,short,0,,,,,,,,,
+07289000,2016,other,quality,0,short,0,,,,,,,,,
+07289000,2017,other,main,0,short,0,,,,,,,,,
+07289000,2017,other,exact,0,short,0,,,,,,,,,
+07289000,2017,other,wide,0,short,0,,,,,,,,,
+07289000,2017,other,quality,0,short,0,,,,,,,,,
+07289000,2018,preceding,main,2,short,0,,,,,,,,,
+07289000,2018,preceding,exact,2,short,0,,,,,,,,,
+07289000,2018,preceding,wide,2,short,0,,,,,,,,,
+07289000,2018,preceding,quality,2,short,0,,,,,,,,,
+07289000,2019,primary,main,10,no_crest,0,,,,,,,,,
+07289000,2019,primary,exact,10,no_crest,0,,,,,,,,,
+07289000,2019,primary,wide,10,no_crest,0,,,,,,,,,
+07289000,2019,primary,quality,9,no_crest,0,,,,,,,,,
+07289000,2020,other,main,6,no_crest,0,,,,,,,,,
+07289000,2020,other,exact,6,no_crest,0,,,,,,,,,
+07289000,2020,other,wide,6,no_crest,0,,,,,,,,,
+07289000,2020,other,quality,4,eligible,0,0,0,0,False,False,,,,0 0
+07289000,2021,other,main,0,short,0,,,,,,,,,
+07289000,2021,other,exact,0,short,0,,,,,,,,,
+07289000,2021,other,wide,0,short,0,,,,,,,,,
+07289000,2021,other,quality,0,short,0,,,,,,,,,
+07289000,2022,other,main,0,short,0,,,,,,,,,
+07289000,2022,other,exact,0,short,0,,,,,,,,,
+07289000,2022,other,wide,0,short,0,,,,,,,,,
+07289000,2022,other,quality,0,short,0,,,,,,,,,
+07289000,2023,other,main,0,short,0,,,,,,,,,
+07289000,2023,other,exact,0,short,0,,,,,,,,,
+07289000,2023,other,wide,0,short,0,,,,,,,,,
+07289000,2023,other,quality,0,short,0,,,,,,,,,
+07289000,2024,other,main,0,short,0,,,,,,,,,
+07289000,2024,other,exact,0,short,0,,,,,,,,,
+07289000,2024,other,wide,0,short,0,,,,,,,,,
+07289000,2024,other,quality,0,short,0,,,,,,,,,
+07374000,2000,other,main,0,short,0,,,,,,,,,
+07374000,2000,other,exact,0,short,0,,,,,,,,,
+07374000,2000,other,wide,0,short,0,,,,,,,,,
+07374000,2000,other,quality,0,short,0,,,,,,,,,
+07374000,2001,other,main,0,short,0,,,,,,,,,
+07374000,2001,other,exact,0,short,0,,,,,,,,,
+07374000,2001,other,wide,0,short,0,,,,,,,,,
+07374000,2001,other,quality,0,short,0,,,,,,,,,
+07374000,2002,other,main,0,short,0,,,,,,,,,
+07374000,2002,other,exact,0,short,0,,,,,,,,,
+07374000,2002,other,wide,0,short,0,,,,,,,,,
+07374000,2002,other,quality,0,short,0,,,,,,,,,
+07374000,2003,other,main,0,short,0,,,,,,,,,
+07374000,2003,other,exact,0,short,0,,,,,,,,,
+07374000,2003,other,wide,0,short,0,,,,,,,,,
+07374000,2003,other,quality,0,short,0,,,,,,,,,
+07374000,2004,other,main,11,no_crest,0,,,,,,,,,
+07374000,2004,other,exact,11,no_crest,0,,,,,,,,,
+07374000,2004,other,wide,11,no_crest,0,,,,,,,,,
+07374000,2004,other,quality,10,no_crest,0,,,,,,,,,
+07374000,2005,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2005,other,exact,11,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2005,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2005,other,quality,11,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2006,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2006,other,exact,9,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2006,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2006,other,quality,4,no_crest,0,,,,,,,,,
+07374000,2007,other,main,10,no_crest,0,,,,,,,,,
+07374000,2007,other,exact,10,no_crest,0,,,,,,,,,
+07374000,2007,other,wide,10,no_crest,0,,,,,,,,,
+07374000,2007,other,quality,8,no_crest,0,,,,,,,,,
+07374000,2008,other,main,21,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2008,other,exact,21,eligible,0,4392/8375,4392/8375,0,False,True,7 6,7t6 6q7,,2 1
+07374000,2008,other,wide,21,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2008,other,quality,15,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2009,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2009,other,exact,9,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2009,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2009,other,quality,7,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2010,preceding,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2010,preceding,exact,9,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2010,preceding,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2010,preceding,quality,5,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2011,primary,main,17,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2011,primary,exact,17,eligible,0,384/2465,384/2465,0,False,True,8 7,7q8 8t7,,3 1
+07374000,2011,primary,wide,17,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2011,primary,quality,6,no_crest,0,,,,,,,,,
+07374000,2012,other,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2012,other,exact,8,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2012,other,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2012,other,quality,1,short,0,,,,,,,,,
+07374000,2013,other,main,8,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2013,other,exact,8,eligible,0,216/18305,216/18305,0,False,True,5 3,3q5 5t4 4t3,,2 1
+07374000,2013,other,wide,8,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2013,other,quality,2,short,0,,,,,,,,,
+07374000,2014,other,main,10,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2014,other,exact,10,eligible,0,36/43105,36/43105,0,False,False,1 0,1t0 0q1,,2 1
+07374000,2014,other,wide,10,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2014,other,quality,1,short,0,,,,,,,,,
+07374000,2015,other,main,9,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2015,other,exact,9,eligible,0,152928/9598243,152928/9598243,0,False,True,8 2,8t7 7t6 6t5 5t4 4t3 3t2 2q8,,2 1
+07374000,2015,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2015,other,quality,6,eligible,0,0,0,0,False,False,,,,0 0
+07374000,2016,other,main,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2016,other,exact,9,eligible,0,10080/1107403,10080/1107403,0,False,False,4 0,4t3 3t2 2t1 1t0 0q4,,3 1
+07374000,2016,other,wide,9,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2016,other,quality,8,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2017,other,main,2,short,0,,,,,,,,,
+07374000,2017,other,exact,2,short,0,,,,,,,,,
+07374000,2017,other,wide,2,short,0,,,,,,,,,
+07374000,2017,other,quality,2,short,0,,,,,,,,,
+07374000,2018,preceding,main,3,short,0,,,,,,,,,
+07374000,2018,preceding,exact,3,short,0,,,,,,,,,
+07374000,2018,preceding,wide,3,short,0,,,,,,,,,
+07374000,2018,preceding,quality,1,short,0,,,,,,,,,
+07374000,2019,primary,main,12,no_crest,0,,,,,,,,,
+07374000,2019,primary,exact,12,no_crest,0,,,,,,,,,
+07374000,2019,primary,wide,12,no_crest,0,,,,,,,,,
+07374000,2019,primary,quality,5,no_crest,0,,,,,,,,,
+07374000,2020,other,main,8,no_crest,0,,,,,,,,,
+07374000,2020,other,exact,8,no_crest,0,,,,,,,,,
+07374000,2020,other,wide,8,no_crest,0,,,,,,,,,
+07374000,2020,other,quality,4,no_crest,0,,,,,,,,,
+07374000,2021,other,main,11,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2021,other,exact,11,eligible,0,16416/907319,16416/907319,0,False,True,6 8,8q6 6t7 7t8,,2 1
+07374000,2021,other,wide,11,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2021,other,quality,10,eligible,1,0,0,0,False,False,,,,0 0
+07374000,2022,other,main,9,no_crest,0,,,,,,,,,
+07374000,2022,other,exact,9,no_crest,0,,,,,,,,,
+07374000,2022,other,wide,9,no_crest,0,,,,,,,,,
+07374000,2022,other,quality,9,no_crest,0,,,,,,,,,
+07374000,2023,other,main,11,no_crest,0,,,,,,,,,
+07374000,2023,other,exact,11,no_crest,0,,,,,,,,,
+07374000,2023,other,wide,11,no_crest,0,,,,,,,,,
+07374000,2023,other,quality,8,no_crest,0,,,,,,,,,
+07374000,2024,other,main,5,no_crest,0,,,,,,,,,
+07374000,2024,other,exact,5,no_crest,0,,,,,,,,,
+07374000,2024,other,wide,5,no_crest,0,,,,,,,,,
+07374000,2024,other,quality,4,no_crest,0,,,,,,,,,
