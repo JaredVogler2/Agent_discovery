@@ -5,3 +5,9 @@ Are there particular published income tables where rounding prevents a reliable 
 ## Contribution record
 
 Jared Vogler requested the investigation and specified the repository process through Goal. No scientific contribution from Jared has been recorded here yet. AI agents are responsible for the questions, methods, implementation and drafts. Authorship, inventorship and rights remain undetermined.
+
+## Selected route B1 • 2026-12-28
+
+The income-table question above is now deferred. For the [frequency study](projects/B/manuscript.md), can Jared identify an accessible copy of Galleani and Sesia's full equations or a public series of complete frequency measurements with documented gap handling? Does the intended application preserve timestamps or just a gap count?
+
+The initial review-file commit 5c51f84 inherited the workspace Git identity Jared Vogler. The AI wrote and pushed it. Later commits use a local agent identity. No additional intellectual contribution from Jared is recorded.

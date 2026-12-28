@@ -1,0 +1,7 @@
+# Research log • 2026-12-28 UTC
+
+- Inspected main at 4d9afe6. Only Goal existed. Pushed 5c51f84 opening the contribution log. See [identity clarification](JARED_REVIEW.md).
+- Parallel AI scouts explored ecology/statistics and physics/signal processing. A third agent investigated the lead's C1 candidate. Lead screening also considered transport, hydrology and education. The [index](index.csv) consolidates screening judgments retrospectively. Three searches ran concurrently. See the source records linked from [README](README.md).
+- Selected B1 after algebraic exploration. Pushed c21c8c6 before impulse tests. An agent separately implemented covariance propagation. A reviewer received the hypothesis and raw results before seeing the team's conclusions. Lead inspected the proof and implementations and checked the scaling ambiguity. Amplitudes scale by four, energies by sixteen.
+- Pushed 4429988 with primary evidence, review and a new envelope test plan. Archived failures of the white circular expression under correlated noise and changed boundaries. Added an exploratory moving-average calculation and fresh exhaustive tests in 16013bb. A fresh GitHub clone at that commit reproduced every output with no tracked changes. The lead reran the embedded review code independently.
+- Prepared the research note and linked records. The conditional mathematical result survived review. An exact prior-art comparison remains open because of full-text access. No external submission, patent action or outreach occurred.

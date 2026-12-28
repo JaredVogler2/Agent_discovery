@@ -1,0 +1,28 @@
+# When missing readings share a neighbor
+
+[Research note](projects/B/manuscript.md) · [Proof](projects/B/proof.md) · [Independent review](projects/B/review.md) · [Ranked questions](index.csv) · [Dated log](LOG.md) · [Questions for Jared](JARED_REVIEW.md) · [Original brief](Goal)
+
+For isolated gaps in white frequency noise, the expected overlapping Allan variance after midpoint interpolation depends on how many readings are missing and how many gaps share a neighbor. In circular records the pair effect changes sign as the averaging factor passes three. Ordinary records require attention to boundaries. The result passed independent computational review under the model. Priority and performance on real instruments remain open.
+
+## Reproduce all B1 results
+
+From a clean checkout on Linux with CPython 3.12.14, POSIX sh and GNU sha256sum, run
+
+~~~sh
+sh projects/B/reproduce.sh
+~~~
+
+The script regenerates three tracked outputs in place and verifies their [hashes](projects/B/SHA256SUMS). Only Python's standard library is used. Everything is deterministic. There are no random seeds or input downloads.
+
+- [Primary protocol](projects/B/protocol.md) → [impulse calculation](projects/B/study.py) → [raw energies](projects/B/raw.csv) → [analysis](projects/B/analyze.py) → [results](projects/B/results.txt) and Figure 1 in the research note. [Separate covariance implementation](projects/B/replicate.py) checks coverage and both energy columns.
+- [Sharp bounds and boundary plan](projects/B/extension.md) → [exhaustive checks](projects/B/check_extension.py) → [output](projects/B/extension.txt). The [moving-average check](projects/B/check_ma.py) prints its post hoc case count.
+
+Each CSV row represents one synthetic configuration. n is record length, m is averaging factor, and bit i of mask marks missing position i starting at zero. a2 is twice the coefficient of the previous periodic innovation. wrap selects all circular starts (1) or ordinary starts (0). Interpolation in the CSV always uses periodic neighbors. filled and complete sum squared differences of window sums over starts and coordinate impulses of amplitude four. Divide each by 32 times m squared times the number of starts for expected Allan variance with unit innovation variance. Their ratio cancels this scaling.
+
+## Scouting and provenance
+
+[A1–A4 ecology and statistics](projects/A/notes.md) · [B1–B4 metrology and physics](projects/B/notes.md) · [C1–C4 aggregation](projects/C1/scout.md) · [C1 income research](projects/C1/sources.md)
+
+The index scores each dimension from 1 to 5. Ranks use total score with judgment to break ties. B1 edged A1 because a single matched-mask contrast discriminates between predictions and the ecology route may reduce to a known tree bound. Folder A contains A1 and its screening notes, B contains B1 and its screening notes, and C1 contains C1 and related screening notes. Parked questions have no experimental results.
+
+All generated code, evidence and drafts are AI work. No external data or software is redistributed. Linked papers, software, patents and datasets retain their own terms. No new license or assertion of rights is made here. This is a mathematical analysis without a proposed device or patent filing.

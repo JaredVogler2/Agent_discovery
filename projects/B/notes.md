@@ -21,3 +21,5 @@ All searches below were run on the date above. Search results change over time. 
 ## Decision
 
 The proposed contribution is a reduction to two gap counts for a particular linear fill operator, including a cancellation at averaging factor two when gaps share no neighbors. A practitioner can predict bias from the mask alone under the stated covariance assumptions. The rival that only the number of gaps matters predicts equal means for matched masks. An exact contradictory energy under the stated model would falsify the formula. See [protocol](protocol.md) and [proof](proof.md). A previous equivalent formula would defeat a priority claim even if every prediction passes.
+
+Lead follow-up, 2026-12-28 after extension. OpenAlex searches `"Allan variance" "gap pairs" interpolation` and `"Allan variance" "minimax" "missing data" interpolation` both returned HTTP 429. No inference of absence is justified.
