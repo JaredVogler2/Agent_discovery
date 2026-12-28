@@ -173,3 +173,4 @@
 - 2026-12-28 15:37 UTC • N2 reserve → scouting. Next ranked question assigned to scout_b.
 - 2026-12-28 15:37 UTC • B4 scouting → testing. Registered exact and synthetic Welch comparisons before testing.
 - 2026-12-28 15:37 UTC • M4 testing → review. Scout_a received protocol and K2 input locations independently of results.
+- M4 independent review matched 161 path and 73 complete graph bit savings over private bins under the gap promise. Registered exact feasibility follow-up on existing panels. Lead separately checked B4 before investigator results.

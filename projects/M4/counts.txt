@@ -1,0 +1,6 @@
+path 50000 {'n': 80, 'p_tight': 39, 'c_tight': 28, 'save': 67, 'base_cert': 9, 'proven_p_vs_c': 27}
+path 100000 {'n': 80, 'p_tight': 41, 'c_tight': 28, 'save': 56, 'base_cert': 10, 'proven_p_vs_c': 23}
+path 250000 {'n': 80, 'p_tight': 58, 'c_tight': 30, 'save': 38, 'base_cert': 12, 'proven_p_vs_c': 21}
+complete 50000 {'n': 80, 'p_tight': 28, 'c_tight': 34, 'save': 34, 'base_cert': 5, 'proven_p_vs_c': 9}
+complete 100000 {'n': 80, 'p_tight': 29, 'c_tight': 34, 'save': 27, 'base_cert': 6, 'proven_p_vs_c': 7}
+complete 250000 {'n': 80, 'p_tight': 45, 'c_tight': 36, 'save': 12, 'base_cert': 10, 'proven_p_vs_c': 5}
