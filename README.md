@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[AC4 · Sprinkler collectors](projects/AC4/manuscript.md)|A three-direction group detects a modeled transverse spray missed by a single ray. Field validation remains open.|[Replay](projects/AC4/README.md) · [Review](projects/AC4/review.md) · [Disclosure](projects/AC4/disclosure.md)|
 |[AD1 · Diffraction](projects/AD1/draft.md)|A repeated order bounds directional strain variance in a convolution model. Equal peak breadths can hide opposite rankings.|[Replay](projects/AD1/README.md) · [Review](projects/AD1/review.md)|
 |[AC3 · Stroke timing](projects/AC3/manuscript.md)|Speed variance and hull drag power selected the same delay in all 135 modeled settings. Acceleration differed in 26.|[Replay](projects/AC3/README.md) · [Review](projects/AC3/review.md)|
 |[AE1 · California gauges](projects/AE1/report.md)|Inconclusive. Six gauges exceeded their 2025 limits and no pair qualified that year.|[Replay](projects/AE1/README.md) · [Review](projects/AE1/review.md)|
