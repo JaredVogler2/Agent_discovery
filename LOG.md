@@ -381,3 +381,5 @@
 - 2026-12-28 17:36 UTC • K4 scouting → testing. Registered roll, mask and pointing perturbation controls.
 - 2026-12-28 17:37 UTC • U1 testing → review. Eight correct held-out companion calls, zero incorrect. Separate transforms verified 35,952 peak bins.
 - 2026-12-28 17:38 UTC • U3 testing → testing. Direct network flow agrees on the three and two qualifying industries. Register follow-up after viewing full-period outcomes.
+- 2026-12-28 17:39 UTC • U1 review → reviewed. Clean replay passed. Eight correct higher-load companion calls with no wrong calls, but fundamentals resolved twelve.
+- 2026-12-28 17:39 UTC • V1 reserve → scouting. Next ranked question assigned to scout_a.
