@@ -139,3 +139,6 @@
 - Count voting reduced the apparent joint advantage to one raw displacement and prevailed after rounding on 2025 reports.
 - 2026-12-28 15:15 UTC • L1 review → reviewed. 2025 joint robust score exceeded count voting by only one trial. Clean 6c51cb7 replayed all original and held-out labels.
 - 2026-12-28 15:15 UTC • A3 reserve → scouting. Next ranked question assigned to scout_a.
+- Added four reserve candidates from prior study limitations. Candidate scores are provisional until screening.
+- Clean 6c51cb7 reproduction passed for L1, L2 initial study and K2 precision. Archived L2 paths.
+- 2026-12-28 15:17 UTC • A3 scouting → testing. Registered pooled-effect ambiguity test before enumeration.
