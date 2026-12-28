@@ -8,6 +8,7 @@ The [queue](queue.csv) records assignments, open tests and prior routes. Three w
 
 |Study|Strongest result under its assumptions|Checks|
 |---|---|---|
+|[H8 · Particle images](projects/H8/manuscript.md)|The large-radius formula predicted a merger for every grid shift in one case. At radius 2,048 the finite bounds were 80.45–80.72%.|[Reproduction](projects/H8/README.md) · [Review](projects/H8/review.md)|
 |[R2 · Repeated outages](projects/R2/draft.md)|The category totals tightened the upper bound for repeated eight-hour interruptions by at least one percentage point in 105 of 581 eligible utility reports.|[Reproduction](projects/R2/README.md) · [Proof](projects/R2/proof.md) · [Review](projects/R2/review.md)|
 |[R1 · Bridge inspection timing](projects/R1/manuscript.md)|Only 19 early Ohio records passed the strict screen. Pennsylvania’s apparent difference vanished under one model of unknown inspection days.|[Reproduction](projects/R1/README.md) · [Review](projects/R1/review.md)|
 |[R3 · Shipboard density](projects/R3/README.md)|The predicted timing conflict failed. On two casts every modeled delay that removed an apparent inversion created another.|[Data](projects/R3/sources.md) · [Review](projects/R3/review.md)|

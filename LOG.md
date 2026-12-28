@@ -322,3 +322,5 @@
 - 2026-12-28 17:07 UTC • R4 testing → review. Rational tangent enclosures resolved 66 of 192 above threshold, 126 below. Descriptive counts sensitive to rounding.
 - Added three reserve candidates after checking public research resources. Candidate scores are provisional until screening.
 - B3 proof review and detector-free rate checks agreed. H8 integrated all direct phase cases and separately checked a finite lens. Added replay for H8, B3 and R4.
+- 2026-12-28 17:10 UTC • H8 review → reviewed. The five-point finite criterion failed. Direct integral and one-row lens diagnostics agreed. Worker rerun matched.
+- 2026-12-28 17:10 UTC • S1 reserve → scouting. Next ranked question assigned to prior.
