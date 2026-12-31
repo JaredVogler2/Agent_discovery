@@ -5,12 +5,16 @@ from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.platypus import Paragraph
 from reportlab.lib.styles import ParagraphStyle
 from pathlib import Path
-from ah1_verify import *
+from datetime import datetime, timezone
+import csv, os
+from ah1_verify import PIN
 for name,base in [('Body','DejaVuSans'),('Bold','DejaVuSans-Bold'),('Serif','DejaVuSerif'),('SB','DejaVuSerif-Bold')]:
     pdfmetrics.registerFont(TTFont(name,'/usr/share/fonts/truetype/dejavu/'+base+'.ttf'))
 pdfmetrics.registerFontFamily('Body',normal='Body',bold='Bold',italic='Body',boldItalic='Bold')
 pdfmetrics.registerFontFamily('Serif',normal='Serif',bold='SB',italic='Serif',boldItalic='SB')
-c=canvas.Canvas('AH1_proof.pdf',pagesize=(612,792))
+# Pin metadata to the revision date for deterministic document builds.
+os.environ["SOURCE_DATE_EPOCH"] = str(int(datetime(2026,12,30,0,0,0,tzinfo=timezone.utc).timestamp()))
+c=canvas.Canvas('AH1_proof.pdf',pagesize=(612,792),invariant=1)
 c.setTitle('Greedy cuts for alternating forward extrema | AH1 independent investigation')
 ink='#102B40'; teal='#006D69'; muted='#485F70'; wash='#E9F5F2'; rule='#C9D8DC'; gold='#A54E27'
 def txt(x,y,t,f='Body',s=10,col=ink,align='left'):
@@ -25,19 +29,19 @@ def start(n,cat,title):
     global current
     current=n
     if n>1:
-        print('bottom',y)
+        assert y >= 50, (current,y)
         c.showPage()
     txt(46,752,'AH1     /     INDEPENDENT INVESTIGATION', 'Bold',9,teal)
     txt(566,752,'30 DEC 2026     •     '+cat,'Bold',8.5,muted,'right')
     line(46,741,566,741,teal,1.3)
     txt(46,706,title,'SB',21)
     line(46,45,566,45)
-    txt(46,28,'JaredVogler2 / Agent_discovery     •     AH1 at 69539c7838','Body',8.2,muted)
-    txt(566,28,f'{n}   /   4','Bold',8.5,muted,'right')
+    txt(46,28,'JaredVogler2 / Agent_discovery     •     Registration 69539c7838','Body',8.2,muted)
+    txt(566,28,f'{n}   /   5','Bold',8.5,muted,'right')
     y=687
 def par(t,sz=10.05,ld=14.5,after=7,col=ink,x=46,w=520,font='Body'):
     global y
-    if current==3 and sz==10.05: sz,ld,after=9.6,13.3,5
+    if current in (2,3) and sz==10.05: sz,ld,after=9.6,13.3,5
     t=t.replace('ᵦ₊₁','<sub>b+1</sub>').replace('ᵦ₋₁','<sub>b−1</sub>').replace('ᵦ','<sub>b</sub>')
     ob=Paragraph(t,ParagraphStyle('p',fontName=font,fontSize=sz,leading=ld,textColor=HexColor(col)))
     h=ob.wrap(w,1000)[1];y-=h;ob.drawOn(c,x,y);y-=after
@@ -89,7 +93,7 @@ par('Under primary uncertainty, 24 of 169 feasible field profiles force this seq
 plot()
 par('This example reaches all three latest indices (28, 43, 53). At the last cut the running upper minimum is −4346 and the next eight lower values have minimum −4297, in centi-degree units with the constant height offset removed. One step earlier, −4346 exceeds −4385, so the cut fails there.',9.2,13,6,muted)
 head('The general statement')
-par('Take a feasible chain of n real variables T with closed interval bounds, finite closed adjacent increment bounds and finite tight envelopes. At each stage let xᵢ = sTᵢ + cᵢ with sign s = ±1, reversing sign between stages. Offsets may change by stage and site. Each transformed edge interval [−dᵢ, uᵢ] has dᵢ, uᵢ &gt; 0. Use a fixed positive width w per stage and complete windows through horizon H. A hit means xᵢ ≤ all of the next w values, or &lt; all for a strict stage.')
+par('Take a feasible chain of n real variables T with closed interval bounds, finite closed adjacent increment bounds and finite tight envelopes. At each stage let xᵢ = sTᵢ + cᵢ with sign s = ±1, reversing sign between stages. Offsets may change by stage and site. The allowed transformed steps [−dᵢ, uᵢ] before applying boxes have dᵢ, uᵢ &gt; 0. Use a fixed positive width w per stage and complete windows through horizon H. A hit means xᵢ ≤ all of the next w values, or &lt; all for a strict stage.')
 par('Let L and U be tight lower and upper envelopes of x over the original feasible set. From start a through H compute')
 eq('Mᵢ = min { Uₖ ∣ a ≤ k ≤ i }     &nbsp; &nbsp; &nbsp;   Fᵢ = min { Lⱼ ∣ i &lt; j ≤ i + w }')
 par('Take the first b with Mᵦ ≤ Fᵦ for a weak stage, or Mᵦ &lt; Fᵦ for a strict one. Restart at b + 1. Stop at the first failure. The returned prefix is exactly the prefix forced on every profile. No statement about earliest indices or endpoint-only windows is needed.')
@@ -98,12 +102,12 @@ par('<b>Envelope fact.</b> Coordinatewise minima and maxima preserve every box a
 head('1    A cut is a universal deadline')
 par('On any profile pick the <b>rightmost</b> actual minimum on [a,b]. Its value is at most Mᵦ. Later sites up to b are strictly higher, and those beyond b in its window have value at least Fᵦ. Hence this site qualifies, including for the strict rule. If a previous stage hit earlier, the current search begins no later than a and still hits by b. Induction gives all deadlines.')
 head('2    Construct a feasible delaying profile')
-par('For a strict test set δ = 0. For a weak test take δ &gt; 0 smaller than every dᵢ, with nδ smaller than every positive Uₖ − Lⱼ in this stage. Ignore an empty set of restrictions. Start at the upper envelope and use')
+par('For a strict test set δ = 0. For a weak test take the minimum of 1, all dᵢ and Mᵢ − Fᵢ over failed cuts scanned before success or exhaustion. Divide by n + 1 to get δ &gt; 0. In integer units δ = 1/(n + 1). Start at the upper envelope and use')
 eq('vₐ = Uₐ,       vᵢ = min(Uᵢ, vᵢ₋₁ − δ)    for i &gt; a,       xᵢ = max(Lᵢ, vᵢ).')
 par('The auxiliary v stays below U and never increases. Both choices for vᵢ are at least vᵢ₋₁ − dᵢ₋₁, since U satisfies that edge. Taking the maximum with L preserves the edge constraints and restores the boxes. In particular Mᵢ − nδ ≤ vᵢ ≤ Mᵢ. Construct through b, or to the end of the chain if there is no cut.')
 head('3    Exclude earlier hits, including overlapping windows')
-par('At every failed i, some j in its window has Lⱼ &lt; Mᵢ for a weak test or Lⱼ ≤ Mᵢ for a strict test. If the window stays within the constructed part, xⱼ &lt; xᵢ or xⱼ ≤ xᵢ respectively, by the choice of δ and the decrease of v. This also proves avoidance when no cut exists.')
-par('For a window reaching b, use j = b. If b &gt; a then Lᵦ &lt; Mᵦ₋₁ in the weak case and Lᵦ ≤ Mᵦ₋₁ in the strict case. Otherwise Uᵦ ≥ Lᵦ gives Mᵦ = Mᵦ₋₁, and the cut at b together with Lᵦ would already force a cut at b − 1. Thus b itself defeats every earlier test reaching it, since Mᵢ ≥ Mᵦ₋₁. No later changes can undo these failures.')
+par('When the failed window at i stays within the constructed part, take j with Lⱼ = Fᵢ. For weak tests Lⱼ &lt; Mᵢ − nδ ≤ vᵢ and vⱼ &lt; vᵢ. For strict tests Lⱼ ≤ Mᵢ = vᵢ and vⱼ ≤ vᵢ. Hence xⱼ &lt; xᵢ or xⱼ ≤ xᵢ respectively. This also proves avoidance when no cut exists.')
+par('For a window reaching b, use j = b. If b &gt; a then Lᵦ &lt; Mᵦ₋₁ in the weak case and Lᵦ ≤ Mᵦ₋₁ in the strict case. Otherwise Uᵦ ≥ Lᵦ gives Mᵦ = Mᵦ₋₁, and the cut at b together with Lᵦ would already force a cut at b − 1. Then Lᵦ ≤ Mᵦ ≤ Fᵦ, so Fᵦ₋₁ = Lᵦ. The failed margin at b − 1 therefore suffices for b to defeat every earlier test reaching it, since Mᵢ ≥ Mᵦ₋₁. No later changes can undo these failures.')
 head('4    Join at the next site')
 par('That same inequality gives Lᵦ ≤ Mᵦ, also immediate if b = a. Thus xᵦ ≤ Mᵦ and b qualifies under any feasible continuation. Choose xᵦ₊₁ = Lᵦ₊₁. The joining edge obeys')
 eq('0 ≤ Lᵦ₊₁ − xᵦ ≤ Lᵦ₊₁ − Lᵦ ≤ uᵦ.')
@@ -123,15 +127,28 @@ par('For each stage r and site i the oracle tracks whether stage r has occurred 
 par('<b>Query 1.</b> Can any proposed deadline be missed, including a missing hit? Always unsatisfiable. <b>Query 2.</b> Can one profile hit all proposed indices exactly and omit the first uncut stage, if any? Always satisfiable on feasible inputs. For infeasible archive rows, Z3 checked the raw bounds alone. ')
 table([172,76,86,98,88],[['Design','Cases','All forced','≥3 cuts','Mismatch'],['Seeded random','1,500','85','210','0'],['Small factorial grid','3,888','135','135','0'],['Feasible archive','651','165','165','0']])
 par('NumPy seed 68014 generated chains of length 8–18 with heterogeneous boxes, asymmetric edge capacities, 3–6 alternating stages, varying offsets, widths 1–4 and both tie rules. In 1,064 random cases a missing stage followed a successful one. The small grid crosses 3⁵ binary-endpoint boxes, 2³ tie patterns and two width patterns, with continuous real variables and unit step caps.',9.4,13.3,3,muted)
-start(4,'SCOPE & SOURCES','What could be publishable?')
-par('<b>A short methods paper is plausible.</b> The strongest claim is an exact joint deadline theorem for ordered, one-sided comparisons on a slope-constrained chain. Priority remains open. The archived atmospheric result illustrates the distinction between forced order and fixed locations. It does not establish atmospheric prevalence.',10.9,15.6,6,font='Serif')
+start(4,'INTERNAL REVIEW','Which prefixes can be kept?')
+par('<b>Any prefix that delays the current stage to its cut can be kept.</b> Assume that some completion avoids a hit before b, starting at a. The rightmost minimum on [a,b] must be b itself, since it qualifies by the deadline argument. In the weak case any earlier tie for that minimum would also qualify. In the strict case a tie fails against b.',10.8,15.5,7,font='Serif')
+par('Consequently b defeats each earlier window reaching it. Windows ending before b are fixed. The cut value is at most Mᵦ, so the joining inequality on page 2 applies to every such prefix. Replacing the suffix preserves previous stages if they too attained their own cuts. Arbitrary earlier decisions need not survive.')
+head('A counterexample that separates the two claims')
+par('Drop alternation. Test T twice, weak then strict, with windows of two, start 0, final candidate 3 and unit step caps. Use boxes {0}, [−1,1], [0,2], {1}, {2}, {2}. Each deadline is individually attainable. Their combination is impossible.')
+table([170,190,160],[['First-hit pair','Example profile','Attainability'],['(0, 3)','(0, 1, 1, 1, 2, 2)','Possible'],['(1, 2)','(0, −1, 0, 1, 2, 2)','Possible'],['(1, 3)','Greedy prediction','Impossible']])
+par('To delay the first hit to 1 requires T₁ &lt; 0 because T₂ ≥ 0. The step cap then forces T₂ &lt; 1. Since T₃ = 1 and T₄ = 2, site 2 must be the next hit.')
+head('Independent search for counterexamples')
+par('A separate AI reviewer encoded the continuous problem using exact bounds on pairwise differences. The program split each window by its first failed comparison or a hit, projected out scanned variables and recovered rational profiles. It compared the cut vector with the separate maxima and checked that the full vector occurred as a single outcome.')
+table([209,98,117,96],[['Family','Cases','Hit tuples','Discrepancies'],['Six-site factorial','46,656','117,089','0'],['Seeded irregular chains','4,000','119,088','0']])
+par('The counts sum attainable hit tuples per case. In 21,335 cases a missing stage followed a cut with candidates remaining. A second check on the same cases verified the restart edge for all feasible cut values after local failures across 82,977 cut stages. Only the specified six-site family was exhaustive.')
+head('A limitation of using only tight intervals')
+par('Removing the edge constraints after tightening the boxes preserves the deadlines, since the same envelopes give the same cuts. It may change whether a pattern is possible. For boxes {2}, [1,2], [0,1], {0}, the width-one sequence weak T, strict −T, weak T requires (2,2,0,0). Its middle step violates a unit cap even though each value belongs to its tight box.')
+start(5,'SCOPE & SOURCES','What could be publishable?')
+par('<b>Position this as a candidate methods note.</b> The strongest contribution is the explicit construction attaining all latest hits on one slope-constrained profile. Related results make priority uncertain. The internal AI review does not establish external acceptance or atmospheric prevalence.',10.9,15.6,6,font='Serif')
 head('Two boundaries of the proof')
-par('<b>Repeat the sign.</b> Take the four boxes {0}, [−1,1], [0,2], {1} with unit step caps. Search two weak forward minima with w = 1 and H = 2. The first cut is 1, and the second search finds none since U₂ = 2 &gt; L₃ = 1. Yet if T₁ ≥ 0, site 0 hits and a second hit must follow, because avoiding both requires T₁ &gt; T₂ &gt; 1. If T₁ &lt; 0, site 1 hits and T₂ ≤ T₁ + 1 &lt; 1 forces site 2. The latest pair is (1,2), for example on (0, −1, 0, 1). The required high start at site 2 cannot follow a delayed first hit.')
+par('<b>Repeat the sign.</b> Take the four boxes {0}, [−1,1], [0,2], {1} with unit step caps. Search two weak forward minima with w = 1 and H = 2. The first cut is 1, and the second search finds none since U₂ = 2 &gt; L₃ = 1. Yet if T₁ ≥ 0, site 0 hits and a second hit must follow, because avoiding both requires T₁ &gt; T₂ &gt; 1. If T₁ &lt; 0, site 1 hits and T₂ ≤ T₁ + 1 &lt; 1 forces site 2. The latest pair is (1,2), for example on (0, −1, 0, 1). The high start at site 2 needed to avoid that hit cannot follow a delayed first hit.')
 par('<b>Remove downward motion.</b> Two [0,1] boxes with increment in [0,1] always give a weak hit at index 0 for w = 1. The cut fails because U₀ = 1 &gt; L₁ = 0. Both controls were checked by the real solver. These examples refute unrestricted extensions. They do not prove every hypothesis is necessary.')
 head('How the result differs from prior work')
-par('<b>Villaverde and Kreinovich (1993)</b> already use running extrema to locate alternating extrema under interval error. Their proof even assembles one continuous function with chosen extrema. For w = 1, avoiding a strict minimum means maintaining a nonincreasing sequence, directly linking AH1 to their monotonicity test. This close precedent rules out a broad originality claim about greedy alternation or joining alone. [1]')
-par('<b>Related approaches.</b> Guaranteed local-minimum sets on undirected graphs [2], ordered intervals for robust extrema via merge trees [3] and tight bounds for temporal difference constraints [4] address important parts of the problem. I did not identify this precise combination of directed windows, changing offsets, edge bounds, mixed ties and simultaneous latest first hits in this targeted search.')
-par('A submission should lead with the proof and failure examples, compare directly to [1–3] and benchmark against a general solver. With fixed AH1 predicates and widths the scan and construction take linear time. The reference code favors clarity and recomputes stage arrays. The method decides necessity. Distinguishing ambiguity from impossibility requires a separate existence test.')
+par('<b>Villaverde and Kreinovich (1993)</b> already use running extrema to locate alternating extrema under interval error. Their proof even assembles one continuous function with chosen extrema. For w = 1, avoiding a strict minimum means maintaining a nonincreasing sequence, directly linking AH1 to their monotonicity test. Greedy alternation and joining alone have clear precedents. [1]')
+par('<b>Driemel et al. (2013)</b> give the same boundary comparison for imprecise minima [5, Lemma 10]. Join suffix indices at distances 1 to w. The neighbors outside a prefix are exactly its next w sites. This yields the strict single-stage rule for independent boxes. A small increasing tilt handles weak ties. Meyer’s graph flooding [6] also explains much of the single-stage construction.')
+par('The question for external review is whether the signed restart and simultaneous deadlines add enough beyond those methods. References [2–4] cover related extrema and difference constraints. The AH1 scan uses linear arithmetic work for fixed widths and stage count. A separate existence test is needed to distinguish impossible and ambiguous cases.')
 head('Sources and provenance   /   clickable')
 base='https://github.com/JaredVogler2/Agent_discovery/blob/'+PIN+'/projects/AH1/'
 def link(url,t): return '<link href="'+url+'" color="#006D69"><u>'+t+'</u></link>'
@@ -140,7 +157,9 @@ for s in [
     '[2] Villaverde &amp; Kreinovich. '+link('https://www.cs.utep.edu/vladik/2012/tr12-05.pdf','Locating Local Extrema under Interval Uncertainty. Multi-D Case')+' (2012).',
     '[3] Berry et al. '+link('https://doi.org/10.1007/s00285-020-01471-4','Using extremal events to characterize noisy time series')+'. J. Math. Biol. 80 (2020), 1523–1557.',
     '[4] Dechter, Meiri &amp; Pearl. '+link('https://doi.org/10.1016/0004-3702(91)90006-6','Temporal constraint networks')+'. Artificial Intelligence 49 (1991), 61–95.',
-    'AH1   /   '+'   •   '.join(link(base+p,p) for p in ['blocks-plan.md','protocol.md','profiles.csv','results.csv','independent.csv'])+'. Registration remained the latest visible commit on 30 December. No later branch or pull request surfaced.']:
+    '[5] Driemel et al. '+link('https://doi.org/10.20382/jocg.v4i1a3','Flow computations on imprecise terrains')+'. JoCG 4 (2013), 38–78. Definition 6 and Lemma 10.',
+    '[6] Meyer. '+link('https://arxiv.org/abs/1305.5756','Flooding edge or node weighted graphs')+'. arXiv 1305.5756 (2013).',
+    'AH1   /   '+'   •   '.join(link(base+p,p) for p in ['blocks-plan.md','protocol.md','profiles.csv','results.csv','independent.csv'])+'. See the '+link('https://github.com/JaredVogler2/Agent_discovery/blob/main/projects/AH1/review.md','review record')+' for code, scope and comparisons.']:
     par(s,8.25,11.5,3,muted)
-print('bottom',y)
+assert y >= 50, (current,y)
 c.save()

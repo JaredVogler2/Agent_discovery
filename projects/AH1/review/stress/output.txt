@@ -1,0 +1,7 @@
+Exhaustive
+instances=46656 reports=117089 tied_comparisons=57423 complete=9153 live_failed_suffix=23739 joined_failed_suffix=19899 adjacent_cuts=24795 fractional_replay=24931 max_joined_hits=3
+Random seed=94520317
+instances=4000 reports=119088 tied_comparisons=1729 complete=245 live_failed_suffix=3257 joined_failed_suffix=1436 adjacent_cuts=340 fractional_replay=3950 max_joined_hits=6
+excluded same_sign greedy=(1, 3) attainable=[(0, 1), (0, 2), (0, 3), (1, 2)]
+excluded no_straddle greedy=() attainable=[(0,)]
+PASS

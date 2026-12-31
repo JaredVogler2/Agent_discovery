@@ -1,0 +1,14 @@
+{
+  "interval_cases": 62208,
+  "mismatches": 0,
+  "strict_fixed_profiles_by_width": 972,
+  "vertices": 5,
+  "widths": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "with_deadline": 23740,
+  "without_deadline": 38468
+}

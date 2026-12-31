@@ -1,0 +1,15 @@
+{
+  "controls": "passed",
+  "exhaustive": {
+    "cut_stages": 79365,
+    "distinct_endpoints_possible": 17208,
+    "nontrivial_delays": 19689,
+    "projected_states": 79557
+  },
+  "random": {
+    "cut_stages": 3612,
+    "distinct_endpoints_possible": 2270,
+    "nontrivial_delays": 2648,
+    "projected_states": 3733
+  }
+}

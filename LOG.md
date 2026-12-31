@@ -616,3 +616,8 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 
 - AH1 testing → review. Preserved the [registration](https://github.com/JaredVogler2/Agent_discovery/commit/69539c78385170cac5349f9a1468beae8061345b) and every original AH1 file. Added the [proof, two failure controls and reproduction materials](projects/AH1/README.md) in a separate follow-up. The queue retains the previous investigator of record. A fresh review is pending.
 - Replayed the follow-up in an isolated checkout of the study files. The summary and trajectory CSV matched byte for byte. The full-window run covered 651 feasible and 57 infeasible rows, 1,500 random instances and 3,888 small cases. This is internal computational verification on reused inputs. No new field sample or priority determination.
+
+## AH1 independent internal review · 2026-12-30, America/New_York
+
+- AH1 review → reviewed. [Three AI reports](projects/AH1/review.md) cover the mathematics, counterexample search and novelty of [05a4a34](https://github.com/JaredVogler2/Agent_discovery/commit/05a4a34e9f6a4c0e7154514f4ebaf8c4fdb4ca32). Released the historical queue assignment. No external review or submission.
+- No in-scope discrepancy in 50,656 exact cases. Same-sign controls separate sharp marginal deadlines from simultaneous attainment. Added the delayed-prefix argument, a linear perturbation rule and comparisons with Driemel et al. and Meyer. The original Z3 results replayed unchanged. Preserved the registered files, panel, computational bundle and witnesses.

@@ -67,3 +67,5 @@ AB3's default offline run checks simulations, the fixed-window example and four-
 ### AH1 · Alternating extrema follow-up
 
 Use the [study replay instructions](projects/AH1/README.md) for the December 30 proof and exact checks against the [December 28 plan](projects/AH1/blocks-plan.md). This standalone suite uses the three pinned CSV inputs already in the project. From the repository root run `python3 projects/AH1/alternating-extrema/ah1_verify.py --input projects/AH1 --field-smt --out "$(mktemp -d)"` with NumPy and Z3 installed. The [archived summary](projects/AH1/alternating-extrema/results/summary.json) records the seed and runtime versions.
+
+The [AH1 review](projects/AH1/review.md) includes a second exact method, prefix checks and a prior-art comparison. Run `sh projects/AH1/review/run.sh` from the repository root for those tests or add `--with-archive` to rerun the original full-window experiment as well.
