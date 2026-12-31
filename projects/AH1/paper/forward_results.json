@@ -1,0 +1,16 @@
+{
+  "case_seed": 94520317,
+  "counts": {
+    "all_stages_hit": 176,
+    "alternating_signs": 726,
+    "attainable_reports": 65470,
+    "fractional_witness": 2358,
+    "instances": 5000,
+    "same_sign_neighbors": 4274,
+    "shorter_report_possible": 11,
+    "two_or_more_hits": 752,
+    "variable_width": 4596
+  },
+  "mismatches": 0,
+  "schedule_seed": 73191
+}

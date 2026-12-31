@@ -200,3 +200,10 @@ No external consultation, instrument work or filing undertaken. Research and cod
 
 - [Coupled ribbon variant](projects/AE2/disclosure.md). A physical comparison needs separate estimates of bending response per unit width for the two ribbon types. Is a public coupon dataset available to evaluate that assumption before any prototype work?
 - [Matched apertures](projects/AD2/manuscript.md). Are direct diffuse readings with background subtraction available at both eye and workplane locations? Interreflection could change the numerical reversals.
+
+## AH1 algorithms manuscript • 30 December 2026
+
+Jared Vogler requested the investigation of successive joins, independent criticism, solver comparisons and a paper for *Information Processing Letters*. AI agents developed the mathematical arguments, software, experiments, literature comparisons, manuscript and internal reviews. No byline or affiliation has been assumed.
+
+- [Draft and contribution context](projects/AH1/paper/README.md). Who will independently check the reasoning, take responsibility for the work and determine which human contributions justify authorship?
+- [Review record](projects/AH1/paper/review.md). Does a specialist in graph flooding, play operators or constraint projection find the explicit boundary rule sufficiently distinct to pursue publication? Human review of disclosure and the journal's current requirements is still pending. No submission has been made.

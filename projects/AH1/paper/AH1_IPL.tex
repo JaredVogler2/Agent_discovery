@@ -1,0 +1,554 @@
+% Standalone research draft. Compile twice with pdfLaTeX.
+% Human authorship and approval have not been established.
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
+\usepackage[width=155mm,height=249mm,headheight=15pt,headsep=7mm]{geometry}
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{RGB}{22,62,84}
+\usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
+  pdftitle={Delaying successive forward extrema on interval-constrained chains},
+  pdfsubject={Research draft for Information Processing Letters},
+  pdfauthor={}]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\itshape Delaying successive forward extrema}
+\fancyhead[R]{\small Research draft}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{1.25em}
+\setlength{\emergencystretch}{1em}
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 2pt minus 2pt}
+\clubpenalty=9000 \widowpenalty=9000
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\miss}{\mathrel{\trianglerighteq}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\Top}{\operatorname{top}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\scshape Research draft \enspace$\cdot$\enspace Information Processing Letters}\\[9pt]
+{\LARGE\bfseries Delaying successive forward extrema\\[3pt]
+on interval-constrained chains\par}
+\end{center}
+\begin{abstract}
+A detector scans a real sequence subject to interval bounds on values and
+increments. Each stage chooses a sign and sitewise shifts and takes the
+first minimum relative to a forward window, with ties optionally allowed.
+Each transformed increment interval must contain zero in its interior.
+How late can the detections occur on one feasible sequence?
+We characterize the possible values at each delayed hit.
+For lexicographic maximization, one upper endpoint and its inclusion bit
+suffice between stages. A forward construction also returns a witnessing
+sequence. If successive transforms reverse sign, one sequence attains
+all coordinatewise maxima, including omission of the first avoidable stage.
+For contiguous windows, the running-minimum test works universally
+exactly when their right endpoints are nondecreasing.
+The algorithm uses $O(Kn)$ arithmetic operations for $K$ stages on $n$
+sites and linear time for a fixed number of stages.
+\end{abstract}
+\noindent\textbf{Keywords}\quad Algorithms, interval uncertainty, sliding minima, lexicographic optimization
+
+\section{Why successive extrema must be joined}
+
+An uncertain signal may be known only within a band, with additional
+bounds on how far it can move in one step. A detector waits for a low
+point relative to the next few samples, then searches for a high point,
+possibly with a different drift correction and a different window.
+The first detection determines where the next search starts.
+Even if each detection can be delayed separately, the corresponding
+pieces of signal may disagree at their common boundary.
+
+For instance, take five sites with intervals
+$\{0\},[0,1],[1,2],\{2\},\{1\}$ and absolute steps at most one.
+First seek a strict rise and then a strict fall, reporting the left
+index of each step, starting at index zero. The latest first rise is at 1
+and the latest subsequent first fall is at 3. The prefix $(0,0)$ delays
+the rise in $(0,0,1,2,1)$. The suffix $(2,2,1)$ delays the fall when
+searched from 2 in $(0,1,2,2,1)$. Their concatenation jumps by two.
+Using $(1,2,1)$ as the suffix realizes both deadlines.
+
+Once a prefix attains a stage's latest first hit, every feasible
+continuation preserves that hit. The value chosen at the hit can still
+constrain later delays. We derive the exact range of such values and
+show why reversing the sign removes this dependence. For arbitrary
+signs we construct a lexicographically optimal sequence without
+revising any part of it. The crucial distinction is whether the
+upper bound on the next starting value is attained or
+can only be approached. Two four-site instances in
+Section~\ref{sec:projection} have the same supremum yet different
+optimal reports.
+
+\paragraph{Related work.}
+Villaverde and Kreinovich~\cite{vk} study extrema from interval
+measurements, including monotone feasibility and continuous witnesses
+with alternating extrema. For strict one-step comparisons on a single
+series and its negative, the upward switch of
+\L{}ochowski and Ghomrasni~\cite{play} is the first $j$ such that
+$\min_{a\le i\le j}U_i<L_j$, where $L,U$ are the lower and upper
+bounds. Since $L_j\le U_j$, a switch within the search horizon
+($j\le H+1$) occurs one site after our first upward cut. Their alternating switches iterate from that new site.
+The identification uses the prescribed first direction and their switch
+maps, independently of their choice of initial value for minimizing
+variation. For larger windows ordinary projection can give an early
+hit. With boxes $\{0\},\{1\},[0,1],\{2\},\{2\}$ and absolute steps
+at most two, clamping each previous value to the next box gives
+$(0,1,1,2,2)$. Its first strict width-two hit is 0, whereas
+$(0,1,0,2,2)$ delays that hit to 2.
+
+\newpage
+\noindent For fixed width $w$, join suffix sites at distances one through $w$.
+The exterior neighbors of a prefix are exactly its next $w$ sites.
+Thus the strict cut uses the boundary inequality of Driemel
+et al.~\cite{terrain} for imprecise minima. Their characterization
+also requires inclusion minimality. Meyer's highest flooding below
+a ceiling~\cite{meyer} also gives a one-stage construction. Assign
+each site the minimum over paths ending there of the maximum of the
+starting ceiling and all floors along the path. Across any unequal
+adjacent pair the higher value equals its floor, by extending a path
+from the lower site. Thus the flood inherits step bounds allowing zero
+from the feasible floor. At its first strict hit $i$, the next $w$
+neighbors lie on higher floors. No minimizing path to $i$ can enter
+or jump across this block. Its start lies in the prefix, giving
+$M_i\le x_i<F_i$ in the notation of Section~\ref{sec:model}.
+
+For a fixed stage put $z=-x$. A miss has the form
+$z_i\le\max_{i<j\le e_i}z_j$ or its strict version. Boxes, increments
+and a required hit give ordinary difference bounds. Thus mixed
+tropical elimination~\cite[Theorem~11]{tropical} permits projection
+for a prescribed first hit. We give the explicit relation between the
+start and exit values at the latest hit, then show how it composes
+when the coordinates, windows and tie rules change.
+
+\section{Model and the single-stage test}\label{sec:model}
+
+Let $T_0,\ldots,T_{n-1}$ satisfy closed interval bounds and
+$\ell_i\le T_{i+1}-T_i\le h_i$ for $0\le i<n-1$.
+Assume finite step bounds and a nonempty bounded feasible set.
+These adjacent constraints are the only coupling.
+Each of $K\ge1$ stages specifies its own coordinates
+$x_i=sT_i+c_i$, $s\in\{-1,1\}$, and a tie rule.
+Write $[-d_i,u_i]$ for the image of $[\ell_i,h_i]$ under
+$v\mapsto sv+c_{i+1}-c_i$. We assume $d_i,u_i>0$.
+This condition concerns the allowed step before intersecting
+with the site bounds.
+
+A stage starts at site $a$ and searches through a common horizon $H<n-1$.
+For each candidate $i$ its window consists of all sites $i+1,\ldots,e_i$,
+where $i<e_i<n$. Unless stated otherwise, the $e_i$ are nondecreasing
+within a stage. A \emph{strict hit} means $x_i<x_j$ throughout the
+window. A \emph{weak hit} permits equality. The first stage starts at
+a prescribed $a_1\in[0,H]$. After a first hit at $b$, the next stage
+starts at $b+1$. A missing hit, including an empty search, ends the
+scan. Pad the report to length $K$ with $+\infty$.
+We maximize reports lexicographically, giving earlier stages priority.
+A coordinatewise maximum, when attainable, maximizes each entry over
+all feasible signals without conditioning on earlier entries.
+
+Let $L_i,U_i$ be the minimum and maximum of $x_i$ over the original feasible set.
+Both envelope vectors are feasible. Indeed, coordinatewise minima
+and maxima preserve boxes and difference bounds, and compactness
+gives an optimizer for each coordinate. In the original coordinates,
+propagate intervals forward by adding the step interval and intersecting
+the next box, then backward by subtracting the step and intersecting
+the forward interval. Each surviving value joins a prefix and suffix
+because they meet at just one site. Thus the two passes give the exact
+coordinate intervals. Each stage then transforms them pointwise.
+
+For the current stage define
+\begin{equation}\label{eq:bars}
+ M_i=\min_{a\le j\le i}U_j,\qquad
+ F_i=\min_{i<j\le e_i}L_j,\qquad
+ D_i=\sum_{a\le j<i}d_j .
+\end{equation}
+Write $v\miss z$ for $v\ge z$ in a strict stage and $v>z$ in a weak
+stage. This is the comparison that witnesses a \emph{miss}.
+
+\begin{lemma}[Pinned avoidance]\label{lem:pin}
+Fix $x_a=p\in[L_a,U_a]$. There is a feasible suffix missing every
+candidate from $a$ through $t\le H$ if and only if
+\begin{equation}\label{eq:pin}
+ A_i(p):=\min(p,M_i)\miss F_i\qquad(a\le i\le t).
+\end{equation}
+\end{lemma}
+\begin{proof}
+If the comparison fails at $i$, take the rightmost minimum $k$ of
+$x$ on $[a,i]$. Its value is at most $A_i(p)$. All later sites up to
+$i$ are strictly higher. Any site in its window beyond $i$ lies at
+most at $e_i$ and hence has value at least $F_i$. Thus $k$ hits.
+
+Conversely set $\delta=0$ for a strict stage. In a weak stage choose
+$0<\delta<\min_j d_j$ with $n\delta$ smaller than every margin
+$A_i(p)-F_i$ in~\eqref{eq:pin}. Put
+\begin{equation}\label{eq:forward}
+ v_a=p,\qquad v_i=\min(U_i,v_{i-1}-\delta)\ (i>a),\qquad
+ y_i=\max(L_i,v_i).
+\end{equation}
+The sequence $v$ is nonincreasing and each term is at least
+$v_{i-1}-d_{i-1}$ by feasibility of $U$. Taking the maximum with $L$
+gives a feasible suffix. Expanding the recursion gives
+$A_i(p)-(i-a)\delta\le v_i\le A_i(p)$. If $j$ minimizes $L$ in the
+window of $i$, then $v_i\miss L_j$ and $v_i\miss v_j$.
+Hence $y_i\miss y_j$.
+\end{proof}
+
+\begin{theorem}[Sharp window condition]\label{thm:window}
+Fix $a,H$ and the window ends. For either tie rule the first failure of
+$M_i\miss F_i$, with absence interpreted as $+\infty$, gives the latest
+first hit for every admissible single-stage input if and only if
+$e_a,\ldots,e_H$ are nondecreasing.
+\end{theorem}
+\begin{proof}
+For nondecreasing ends, $p=U_a$ makes~\eqref{eq:pin} easiest to satisfy.
+A prefix before $a$ can follow $U$. Apply Lemma~\ref{lem:pin}.
+
+Conversely suppose $e_i>e_{i+1}$. Fix all values by singleton boxes,
+with $s=1$, zero offsets and step bounds $[-3,3]$. Set $x_j=i-j$
+for $j\le i$, $x_{i+1}=2$, and all later values to 1 except
+$x_{e_i}=-1$. Every candidate before $i$ misses and passes the
+avoidance comparison because its successor is lower.
+Now $M_i=M_{i+1}=0$, $F_i=-1$ and $F_{i+1}=1$.
+The rule predicts a hit by $i+1$, although both $i$ and $i+1$ miss.
+\end{proof}
+
+\section{Which values can cross a cut?}\label{sec:exit}
+
+Let $P\subseteq[L_a,U_a]$ be the set of all starts compatible with
+the previously selected first hits. The invariant is that $P$ is a
+nonempty interval, possibly open at either end, and that feasible
+continuations preserve the earlier decisions. Initially $P=[L_a,U_a]$.
+Let $b$ be the first index through which no $p\in P$ satisfies
+\eqref{eq:pin}. If none exists, one can miss the stage entirely.
+Otherwise call $b$ the \emph{cut} and put
+\[
+ Q=\{p\in P:A_i(p)\miss F_i\ \text{for all }a\le i<b\}.
+\]
+This interval is nonempty. Every test trims only the lower end of $P$,
+so $Q$ retains its supremum and the information whether it is attained.
+
+\begin{theorem}[Exact exit values]\label{thm:exit}
+For every $p\in Q$ the values $r=x_b$ attainable with first hit $b$
+are exactly $r=p$ if $b=a$, and otherwise
+\begin{equation}\label{eq:exit}
+ \max(L_b,p-D_b)\le r\le U_b,\qquad
+ \min(p,M_{b-1})\miss r .
+\end{equation}
+Every prefix through $b$ attaining this delay keeps its first hit under
+every feasible continuation. Each can continue at $x_{b+1}=L_{b+1}$.
+\end{theorem}
+\begin{proof}
+Each $p\in Q$ fails the comparison at $b$. The rightmost minimum
+argument in Lemma~\ref{lem:pin} forces that minimum to be at $b$.
+For a weak stage an earlier tie would itself hit, since all sites in
+its window past $b$ are at least $F_b\ge A_b(p)$. Thus $x_i\miss r$ for all $a\le i<b$. This gives
+the upper bounds in~\eqref{eq:exit}. The lower bounds follow from the
+box and total allowed descent. Earlier windows reaching $b$ can use
+$b$ itself as a witness to failure. Earlier windows ending before $b$
+are fixed. Since $r\le A_b(p)$, the cut makes $b$ a hit regardless of the suffix.
+
+For sufficiency suppose $b>a$. Form~\eqref{eq:forward} through $b$,
+using the margins through $b-1$. In a weak stage require also
+$n\delta<\min(p,M_{b-1})-r$. Cap this construction from above by
+\begin{equation}\label{eq:clip}
+ C_i=r+D_b-D_i,\qquad x_i=\min(y_i,C_i)\quad(a\le i\le b).
+\end{equation}
+The cap obeys the step bounds and lies above $L_i$ by feasibility
+of $L$ and $r\ge L_b$. It starts at least at $p$. For $i<b$ we have
+$v_i\miss r$ and $C_i>r$. Also $v_{b-1}-\delta\ge r$ by the margin
+choice, so $v_b\ge r$. Thus $x_a=p$ and $x_b=r$.
+Windows reaching $b$ miss by comparison with $r$. For a window ending
+earlier, the partner $j$ used in Lemma~\ref{lem:pin} still works, since
+$C_i>C_j$ and taking the minimum preserves the two comparisons.
+For $b=a$ no construction is needed.
+
+In all cases $L_b\le r\le A_b(p)\le F_b\le L_{b+1}$. Therefore
+\begin{equation}\label{eq:join}
+ 0\le L_{b+1}-r\le L_{b+1}-L_b\le u_b .
+\end{equation}
+The edge to the floor is legal, and the remaining suffix can follow
+that floor.
+\end{proof}
+
+\section{The information passed between stages}\label{sec:projection}
+
+For a bounded nonempty interval $I$ let $\Top(I)$ be its supremum
+with a bit recording whether it belongs to $I$. In minima of upper
+bounds, an open end precedes a closed end at the same value.
+A plain real bound is closed. Addition of a constant preserves the bit.
+For a marked bound $A$, write $A\miss z$ when its
+value exceeds $z$, or when equality holds, the bound is closed and
+the stage is strict.
+
+\begin{theorem}[Boundary update]\label{thm:top}
+Let $S=\Top(P)$ and $A_i=\min(S,M_i)$. The cut is the first $i$
+failing $A_i\miss F_i$. The interval $B$ of attainable exits at this
+cut has upper bound
+\begin{equation}\label{eq:top}
+ R=\Top(B)=
+ \begin{cases}
+ S,&b=a,\\
+ \min(U_b,A_{b-1}^*),&b>a,
+ \end{cases}
+\end{equation}
+where the star leaves a bound unchanged for a strict stage and makes
+it open for a weak stage. The possible next values in the \emph{old}
+coordinates form an interval with attained lower end $L_{b+1}$ and
+upper bound
+\begin{equation}\label{eq:z}
+ Z=\min(U_{b+1},R+u_b).
+\end{equation}
+Consequently one marked upper endpoint suffices between stages to
+compute the lexicographically largest report.
+\end{theorem}
+\begin{proof}
+Each successful test in~\eqref{eq:pin} intersects the surviving starts
+with an upper ray without changing their marked supremum. Thus using
+$A_i$ tests exactly whether any start survives.
+
+For $b>a$, fix $p\in Q$. Its exit interval is nonempty by
+Lemma~\ref{lem:pin} and the definition of the cut. Its supremum is
+$\min(U_b,p,M_{b-1})$ with the bound from $p$ and $M_{b-1}$ made
+strict for weak hits, by~\eqref{eq:exit}. The set of all such pairs $(p,r)$ is convex, so projecting onto $r$ gives an interval.
+Letting $p$ approach the top of $Q$ gives~\eqref{eq:top}. Specifically,
+a smaller $U_b$ is attained as soon as both other bounds exceed it.
+Otherwise equality holds exactly when the stage is strict and any
+binding start supremum is attained. For $b=a$ the exit is the start itself.
+
+For each $r\in B$, the possible next values are exactly
+$[L_{b+1},\min(U_{b+1},r+u_b)]$. Indeed $L_{b+1}\ge r$ leaves only
+the upward step bound to check, and every value in the tight interval
+has a feasible suffix. All these intervals share their left endpoint, so
+their union has the claimed upper bound, with its inclusion bit.
+If the sign repeats, translate $Z$ by $c'_{b+1}-c_{b+1}$, where
+primes refer to the next stage. If it reverses, the old floor becomes
+the new attained ceiling $U'_{b+1}$. In either case the surviving
+prefixes admit every feasible continuation from their new starts by
+Theorem~\ref{thm:exit}. Induction maximizes each entry subject to the
+previous entries. When a stage can be missed, all remaining entries
+are infinite.
+\end{proof}
+
+\begin{corollary}[Alternating signs]\label{cor:alt}
+If each stage reverses the sign of its predecessor, take the first
+failure of $M_i\miss F_i$ at every stage and restart one site later.
+One feasible sequence realizes the coordinatewise maximum report.
+Its finite entries are precisely the stages forced on every sequence.
+\end{corollary}
+\begin{proof}
+Each new stage can start at its upper envelope. Hence every finite cut
+is attainable and is an unconditional upper bound for that stage
+searched from its designated start. On any other sequence the first
+hit is no later than the first cut. Inductively the next search begins
+no later either, and searching earlier cannot postpone a first hit
+on that sequence. This proves the upper bounds through the last finite
+cut. Theorem~\ref{thm:top} attains them together with any missing stage.
+\end{proof}
+
+\paragraph{Why the bit matters.}
+Use the four boxes $\{0\},[-1,1],[1,3],\{2\}$ with absolute steps at
+most two, $a_1=0$, $H=2$ and width one. Test $T$ first and then apply
+a strict test to $T+(0,1,0,0)$. The first hit can be delayed to 1
+under either tie rule. The edge bound $T_2\le T_1+2$ determines whether $T_2=2$ is attainable.
+
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+First rule & Delay requires & Possible $T_2$ & Latest report & Witness\\
+\midrule
+Weak   & $T_1<0$   & $[1,2)$ & $(1,2)$      & $(0,-1,1,2)$ \\
+Strict & $T_1\le0$ & $[1,2]$ & $(1,\infty)$ & $(0,0,2,2)$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+The numerical supremum at the next start is the same in both rows.
+In the weak-first case $(0,1,2,2)$ gives $(0,\infty)$. Thus even
+when the lexicographic optimum is finite in every coordinate,
+a repeated sign can prevent simultaneous attainment of the marginal
+maxima. In the strict-first row, fixing $T_1=-1$ also delays the first
+hit to 1 but forces $T_2=1$, losing the optimal second miss.
+
+\section{A forward witness without backtracking}\label{sec:witness}
+
+Choosing an arbitrary value below an open supremum may lose a later
+deadline. We use standard symbolic perturbation~\cite[Section~5]{dm}.
+Write $\alpha-m\eps$ for an integer $m\ge0$ and a positive infinitesimal
+$\eps$. Compare by $\alpha$, favoring smaller $m$ on ties. This order
+holds for all sufficiently small positive real $\eps$. To represent a
+marked bound take $\alpha$ equal to its supremum and $m=0$ exactly
+for an attained end. In the weak-first row above the scan takes
+$T_1=-\eps$ and $T_2=2-\eps$, forcing a hit at 2. In the strict-first
+row it takes $T_1=0$ and $T_2=2$, avoiding that hit.
+
+\begin{theorem}[Forward construction]\label{thm:witness}
+A scan after envelope computation constructs a sequence realizing
+the lexicographically largest report for arbitrary signs. It uses
+$O(Kn)$ arithmetic and comparison operations and $O(n)$ working
+space apart from input and output. For integer data one may use
+$\eps=1/(n+1)$.
+\end{theorem}
+
+\noindent
+\begin{minipage}{\linewidth}
+\small
+\hrule\smallskip
+\textbf{Algorithm 1. Forward construction after envelope computation}\\[2pt]
+Set $a=a_1$. Follow the first upper envelope to $a$ and set $p=U_a$.\\
+\textbf{For} each stage in order, use its coordinates $x_i=sT_i+c_i$.
+\begin{enumerate}
+\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}\setlength{\topsep}{1pt}
+\item Set $v_a=p$. Use $\delta=0$ for strict hits and $\delta=\eps$ for weak hits.
+\item For $i=a,\ldots,H$ compute $y_i$ by~\eqref{eq:forward} and write
+$T_i=s(y_i-c_i)$. Stop this loop at the first failure of $v_i\miss F_i$.
+\item If no failure occurs, continue~\eqref{eq:forward} through $n-1$,
+write the remaining $T_i$, and return with all missing entries infinite.
+\item Otherwise report $b=i$. If $b=H$ or this is the last stage, finish on
+the current lower envelope from $b+1$ and return, padding with infinities.
+\item In the current coordinates take
+\begin{equation}\label{eq:policy}
+ x_{b+1}=
+ \begin{cases}
+ \min(U_{b+1},v_b+u_b),&\text{if the next sign repeats},\\
+ L_{b+1},&\text{if the next sign reverses}.
+ \end{cases}
+\end{equation}
+Set $a=b+1$ and $p=s's(x_a-c_a)+c'_a$ in the next stage's coordinates.
+\end{enumerate}
+\hrule
+\end{minipage}
+
+\begin{proof}
+For every sufficiently small positive $\eps$, we maintain that the
+prefix is extendible, its earlier hits survive all feasible continuations
+and its current $p\in P$ represents $\Top(P)$. This holds initially.
+The constant term of $v_i$ is the numerical value of $A_i$.
+In a strict stage $v_i$ carries the exact inclusion flag. In a weak
+stage only strict excess over the constant $F_i$ permits avoidance.
+Thus the stopping test is precisely Theorem~\ref{thm:top}'s test.
+
+At a cut, $v_b$ represents $R$. This is immediate if $b=a$.
+Otherwise the last decrement opens the bound from $A_{b-1}$ for a
+weak stage, and the minimum with $U_b$ implements~\eqref{eq:top}.
+Since the nonempty exit interval is bounded below by $L_b$, this
+representative satisfies $v_b\ge L_b$ for sufficiently small $\eps$,
+even when its constant term equals $L_b$ (then the end is closed).
+In particular the emitted value is $y_b=v_b$.
+For an earlier window ending before $b$, the minimizing partner in
+Lemma~\ref{lem:pin} works directly because $v_i\miss F_i$ and
+$v_i\miss v_j$ for $j>i$. A window reaching $b$ uses $b$, since
+$y_i\ge v_i\miss v_b$. Since $y_b=v_b$ fails the miss comparison and later values in
+its window are at least $F_b$, the hit at $b$ survives every feasible
+continuation. With no cut, the same minimizing-partner argument works throughout.
+The step bounds follow as in~\eqref{eq:forward}. Finally
+\eqref{eq:policy} uses a legal edge and represents exactly the next
+marked upper bound by~\eqref{eq:z}. This proves the induction.
+
+Only an internal step of a weak stage increments $m$. Each physical
+edge is internal to at most one stage and a reversal resets $m$ to
+zero. Thus $0\le m\le n-1$ in stage coordinates. Every comparison
+in the scan, including the outgoing edge update, uses one such frame.
+For integer data distinct constant terms differ by at least one, so
+$\eps=1/(n+1)$ preserves these orders and is smaller than all $d_i$.
+By Theorem~\ref{thm:exit}, no comparison across a later change of sign
+needs to be preserved separately.
+
+For real data retain the affine expressions. Start a running minimum
+at 1 and include each $d_i$ and the ratio
+$|\alpha-\alpha'|/(1+|m-m'|)$ for every comparison of expressions
+with distinct constants in the minima, maxima and stopping tests.
+Choose $\eps$ equal to half the final minimum. This preserves the
+branch decisions and the step and partner arguments above.
+
+Compute the $F_i$ with a deque of potential window minima in increasing
+value order. Delete expired sites at the front and discard dominated
+sites at the back as the right end advances. Each site enters and leaves
+at most once per stage. The remaining updates take constant time per site.
+The deque and envelope arrays use linear space. These are arithmetic
+bounds, without a unit-cost claim for arbitrary-precision bit operations.
+\end{proof}
+
+\paragraph{Cost of short windows.}
+When the assumptions are promised and stage data have constant-time
+random access, transformed bounds can be evaluated on demand.
+For each stage $r$ searched, write $a_r,t_r$ for its first and last
+candidate examined. Its deque visits at most $e^{(r)}_{t_r}-a_r$ sites.
+Since the candidate ranges are disjoint, the total cost, including
+initial envelopes and final completion, is
+\[
+ O\!\left(n+\sum_{r\ \mathrm{searched}}(e^{(r)}_{t_r}-t_r)\right).
+\]
+Here one needs the downward allowances only on the edges used by
+the recurrence. Thus uniformly bounded look-ahead gives a linear
+scan even with many stages, apart from writing any unvisited report
+entries. Reading and validating all explicit stage data can still
+cost $O(Kn)$.
+
+\newpage
+\section{Verification and scope}
+
+We checked the integer specialization against an independent
+enumeration of attainable reports on 5,000 chains of 6 to 17 sites.
+The oracle branches on the first failed comparison or a hit, closes
+strict and non-strict difference constraints over the reals, and
+projects past sites away. It uses neither the cut nor the endpoint
+recurrence. The enumeration yielded 65,470 reports summed over the cases.
+All computed reports matched the lexicographic maxima. All rational
+witnesses passed direct checks of the original bounds and windows.
+In 4,596 cases a stage had variable width. All 726 alternating schedules
+also matched the coordinatewise maxima. Only 752 cases had two or more finite entries
+in the maximizing report. These finite checks concern implementation.
+The proofs require adjacent coupling and complete forward windows.
+The necessity in Theorem~\ref{thm:window} concerns the stated cut rule alone.
+
+\paragraph{Reproducibility.}
+The \href{https://github.com/JaredVogler2/Agent_discovery/tree/main/projects/AH1/paper}{companion source}
+includes the construction, oracle adapter, seeds and counts.
+The \href{https://github.com/JaredVogler2/Agent_discovery/commit/8f549b26b4d1c008111fa60f9aff296d00b7e058}{verification plan}
+fixed the new schedules before the reported run. The base generator
+and some chains were reused. OpenAI Codex agents developed the
+mathematical arguments and programs, generated test schedules and
+checked the proofs and computations.
+
+\section*{Declaration of generative AI use}
+OpenAI Codex agents drafted and revised this manuscript, searched the
+literature and performed internal critical reviews. Human authorship,
+external verification and approval for submission remain pending.
+
+\begin{thebibliography}{9}
+\small
+\bibitem{vk}
+K. Villaverde, V. Kreinovich,
+A linear-time algorithm that locates local extrema of a function of one
+variable from interval measurement results,
+\emph{Interval Computations}, no.~4 (1993) 176--194.
+\href{https://www.reliable-computing.org/archive/reliable-computing-journal/1993/interval-computations-1993-4-pp-176-194.pdf}{Article}.
+\bibitem{play}
+R. \L{}ochowski, R. Ghomrasni,
+The play operator, the truncated variation and the generalisation of
+the Jordan decomposition,
+\emph{Math. Methods Appl. Sci.} 38 (2015) 403--419.
+\doi{10.1002/mma.3077}. Switches in the proof of Theorem 8, Step 1,
+\href{https://arxiv.org/abs/1311.6405}{arXiv:1311.6405}.
+\bibitem{terrain}
+A. Driemel, H. Haverkort, M. L\"offler, R. Silveira,
+Flow computations on imprecise terrains,
+\emph{J. Comput. Geom.} 4 (2013) 38--78.
+\doi{10.20382/jocg.v4i1a3}. See Definition 6 and Lemma 10.
+\bibitem{meyer}
+F. Meyer, Flooding edge or node weighted graphs, 2013,
+\href{https://arxiv.org/abs/1305.5756}{arXiv:1305.5756}, slides 22--24, 45--50.
+\bibitem{tropical}
+X. Allamigeon, U. Fahrenberg, S. Gaubert, R. D. Katz, A. Legay,
+Tropical Fourier--Motzkin elimination, with an application to real-time
+verification, \emph{Int. J. Algebra Comput.} 24 (2014) 569--607.
+\doi{10.1142/S0218196714500258}.
+\bibitem{dm}
+B. Dutertre, L. de Moura,
+A fast linear-arithmetic solver for DPLL(T), in Computer Aided
+Verification, Lecture Notes in Computer Science, vol.~4144,
+Springer, 2006, pp.~81--94. \doi{10.1007/11817963_11}.
+\end{thebibliography}
+\end{document}

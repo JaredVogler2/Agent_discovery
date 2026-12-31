@@ -2,6 +2,10 @@
 
 **Status — [internal review complete](review.md), external review pending.** For the registered full-window grid rule, 24 of 169 feasible primary soundings force a P → R → P sequence. In each of those 24, every fixed triple of locations fails on at least one admissible profile. The follow-up gives a constructive proof that one profile realizes all three latest first hits. The result concerns a finite sensitivity model. It does not establish atmospheric prevalence or validate an official operational detector.
 
+**Algorithms paper** · [Read the PDF](paper/AH1_IPL.pdf) · [LaTeX](paper/AH1_IPL.tex) · [Reproduce](paper/README.md) · [Review and revisions](paper/review.md)
+
+The draft identifies all heights at which successive pieces can join. For arbitrary signs it constructs a trajectory maximizing detections in priority order. With alternating signs this same trajectory attains every individual maximum. The additional 5,000 generated cases check the algorithm. The draft is intended for *Information Processing Letters*. Priority and human authorship remain open.
+
 ## Registration and evidence
 
 | Stage | Record |
@@ -12,6 +16,7 @@
 | December 30 investigation | [Proof and counterexamples](alternating-extrema/proof.md) · [Illustrated PDF](alternating-extrema/AH1_proof.pdf) · [Original reproduction ZIP](alternating-extrema/AH1_reproduction.zip) |
 | Internal review | [Decision](review.md) · [Mathematical audit](review/math.md) · [Exact stress tests](review/stress/review.md) · [Prior art and publication assessment](review/novelty.md) |
 | Follow-up comparison | [Plan](benchmark/plan.md) · [Flooding and solver benchmark](benchmark/README.md) · [Boundary proof](benchmark/flood_theory.md) · [Publication assessment](benchmark/README.md#publication-assessment) |
+| Mathematical manuscript | [Draft](paper/AH1_IPL.pdf) · [Verification plan](paper/verification-plan.md) · [Algorithm](paper/forward.py) · [Results](paper/forward_results.json) |
 | Verification | [Code](alternating-extrema/ah1_verify.py) · [Summary](alternating-extrema/results/summary.json) · [Constructed trajectories](alternating-extrema/results/witnesses.csv) · [Checksums](alternating-extrema/SHA256SUMS) |
 
 The follow-up reuses the frozen grids. The new trajectories are separate from the original [panel witnesses](witnesses.csv.gz). The original protocol, conjecture, data, code and audit are unchanged.
