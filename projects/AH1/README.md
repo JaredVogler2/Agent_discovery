@@ -1,0 +1,46 @@
+# AH1 · When does every admissible temperature profile have a second tropopause?
+
+**Status — ready for independent review.** For the registered full-window grid rule, 24 of 169 feasible primary soundings force a P → R → P sequence. In each of those 24, every fixed triple of locations fails on at least one admissible profile. The follow-up gives a constructive proof that one profile realizes all three latest first hits. The result concerns a finite sensitivity model. It does not establish atmospheric prevalence or validate an official operational detector.
+
+## Registration and evidence
+
+| Stage | Record |
+| --- | --- |
+| Original field study | [Protocol](protocol.md) · [Registration commit](https://github.com/JaredVogler2/Agent_discovery/commit/b8d9f2806d7f908e00fdb4eb66e2ac2dd9101a4f) · [Input manifest](manifest.csv) |
+| Archived panel | [Gridded profiles](profiles.csv) · [Results](results.csv) · [Second encoding](independent.csv) · [Audit](audit.txt) |
+| December 28 follow-up | [Original conjecture](blocks-plan.md) · [Registration commit](https://github.com/JaredVogler2/Agent_discovery/commit/69539c78385170cac5349f9a1468beae8061345b) |
+| December 30 investigation | [Proof and counterexamples](alternating-extrema/proof.md) · [Illustrated PDF](alternating-extrema/AH1_proof.pdf) · [Reproduction ZIP](alternating-extrema/AH1_reproduction.zip) |
+| Verification | [Code](alternating-extrema/ah1_verify.py) · [Summary](alternating-extrema/results/summary.json) · [Constructed trajectories](alternating-extrema/results/witnesses.csv) · [Checksums](alternating-extrema/SHA256SUMS) |
+
+The follow-up reuses the frozen grids. The new trajectories are separate from the original [panel witnesses](witnesses.csv.gz). The original protocol, conjecture, data, code and audit are unchanged.
+
+## Reproduce from this repository
+
+From the repository root, use Python 3.12 with NumPy 2.3.5 and the Z3 shared library 4.13.3. The [reproduction guide](alternating-extrema/README.md) gives installation details. The first command after changing directories uses only the standard library. The full experiment checks the three parent CSVs against pinned SHA-256 digests and writes to a temporary directory.
+
+```sh
+cd projects/AH1/alternating-extrema
+python3 replay_csv.py
+out=$(mktemp -d)
+python3 ah1_verify.py --input .. --field-smt --out "$out"
+python3 replay_csv.py "$out/witnesses.csv"
+cmp results/witnesses.csv "$out/witnesses.csv"
+sha256sum -c SHA256SUMS
+```
+
+The [PDF generator](alternating-extrema/make_note.py) uses ReportLab 4.4.10, NumPy and the Debian DejaVu fonts under `/usr/share/fonts/truetype/dejavu/`. Run it in a working copy of the follow-up directory because it writes the PDF there. PDF metadata can vary.
+
+## Reading the evidence
+
+| Field setting | Feasible | Forced doubles | With a universal triple |
+| --- | ---: | ---: | ---: |
+| Alternate levels, ±0.10 K | 169 | 24 | 0 |
+| All levels, ±0.10 K | 133 | 109 | 106 |
+| Every fourth level, ±0.10 K | 176 | 1 | 0 |
+| Alternate levels, exact | 169 | 27 | 0 |
+
+Four of 180 scheduled soundings lacked bracketing. The 176 remaining profiles appear under each setting. Adding four synthetic positives gives 708 rows, including 57 infeasible and 651 feasible. All 165 forced rows matched both archived latest P heights. The other 486 feasible rows have explicit trajectories missing at least one stage. Such a trajectory refutes necessity but does not decide whether the sequence is possible.
+
+The separate real-arithmetic encoding also agreed on 1,500 seeded random cases and 3,888 small factorial cases. Two out-of-scope controls failed as intended. These are internal AI-generated analyses requested by Jared Vogler. Priority and external review remain open. The next review should challenge the join and compare the theorem with earlier work on guaranteed extrema.
+
+[Research index](../../README.md) · [Live queue](../../queue.csv) · [Research log](../../LOG.md)

@@ -182,3 +182,9 @@ The [coupled-ribbon study](projects/AE2/draft.md) constructs matching repeats fo
 ## Sampling and apparent endpoints
 
 The [Seymour Island reanalysis](projects/AD3/draft.md) considers overlapping collection intervals. The more precise conditional tail changed one nominal comparison out of 1,640 ordered pairs. That comparison no longer passed when relative detection odds could differ by a factor of two. No comparison survived the correction for multiple tests, so the result supplies no extinction order.
+
+## AH1 · Guaranteed order with uncertain locations
+
+December 30 follow-up. In the [radiosonde study](projects/AH1/README.md), 24 of 169 feasible primary profiles force a second tropopause under the grid rule. Each of the 24 admits a counterexample to every proposed fixed triple. The [constructive proof](projects/AH1/alternating-extrema/proof.md) identifies the latest possible first hit for each stage and attains them together. At a cut the next lower endpoint is reachable. Reversing the sign turns that endpoint into the upper starting value for the next stage.
+
+The [separate real-arithmetic check](projects/AH1/alternating-extrema/results/summary.json) matched 1,500 random cases, 3,888 small factorial cases and 708 archived setting rows including controls. All 330 archived latest P endpoint comparisons agreed. The field inputs were reused. Publication priority and independent review of the proof remain open.

@@ -1,0 +1,76 @@
+{
+  "archive_including_synthetic": {
+    "full": {
+      "fixed": 107,
+      "forced": 110,
+      "infeasible": 43,
+      "not_forced": 24,
+      "synthetic_fixed": true,
+      "synthetic_indices": [
+        16,
+        28,
+        40
+      ]
+    },
+    "primary": {
+      "fixed": 0,
+      "forced": 25,
+      "infeasible": 7,
+      "not_forced": 145,
+      "synthetic_fixed": false,
+      "synthetic_indices": [
+        19,
+        29,
+        43
+      ]
+    },
+    "sparse": {
+      "fixed": 0,
+      "forced": 2,
+      "not_forced": 175,
+      "synthetic_fixed": false,
+      "synthetic_indices": [
+        22,
+        30,
+        46
+      ]
+    },
+    "zero": {
+      "fixed": 0,
+      "forced": 28,
+      "infeasible": 7,
+      "not_forced": 142,
+      "synthetic_fixed": false,
+      "synthetic_indices": [
+        17,
+        29,
+        41
+      ]
+    }
+  },
+  "controls": "both out-of-scope predictions refuted",
+  "field_smt": true,
+  "numpy": "2.3.5",
+  "pin": "69539c78385170cac5349f9a1468beae8061345b",
+  "python": "3.12.16",
+  "random": {
+    "all_forced": 85,
+    "at_least_three": 210,
+    "cases": 1500,
+    "cuts": 2050,
+    "failure_after_hit": 1064,
+    "joins_between_hits": 901,
+    "missing_stage": 1415
+  },
+  "seed": 68014,
+  "tiny": {
+    "all_forced": 135,
+    "at_least_three": 135,
+    "cases": 3888,
+    "cuts": 3231,
+    "failure_after_hit": 2121,
+    "joins_between_hits": 975,
+    "missing_stage": 3753
+  },
+  "z3": "4.13.3.0"
+}

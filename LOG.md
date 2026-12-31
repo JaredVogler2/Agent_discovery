@@ -611,3 +611,8 @@ All 66 listed offline suites passed together at 1118104, with single-threaded Op
 - 2026-12-28 20:13 UTC • AG2 reserve → scouting. Next ranked question assigned to scout_a.
 - 2026-12-28 20:14 UTC • AF2 scouting → testing. Synthetic beam family and comparison grid fixed before numerical tests.
 - AH1 primary classifications agree across two encodings and the raw data audit. Register alternating extrema follow-up using the same data.
+
+## AH1 follow-up · 2026-12-30, America/New_York
+
+- AH1 testing → review. Preserved the [registration](https://github.com/JaredVogler2/Agent_discovery/commit/69539c78385170cac5349f9a1468beae8061345b) and every original AH1 file. Added the [proof, two failure controls and reproduction materials](projects/AH1/README.md) in a separate follow-up. The queue retains the previous investigator of record. A fresh review is pending.
+- Replayed the follow-up in an isolated checkout of the study files. The summary and trajectory CSV matched byte for byte. The full-window run covered 651 feasible and 57 infeasible rows, 1,500 random instances and 3,888 small cases. This is internal computational verification on reused inputs. No new field sample or priority determination.
