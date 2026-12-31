@@ -4,7 +4,7 @@
 
 **Algorithms paper** · [Read the PDF](paper/AH1_IPL.pdf) · [LaTeX](paper/AH1_IPL.tex) · [Reproduce](paper/README.md) · [Review and revisions](paper/review.md)
 
-The draft identifies all heights at which successive pieces can join. For arbitrary signs it constructs a trajectory maximizing detections in priority order. With alternating signs this same trajectory attains every individual maximum. The additional 5,000 generated cases check the algorithm. The draft is intended for *Information Processing Letters*. Priority and human authorship remain open.
+The draft identifies all heights at which successive pieces can join. For arbitrary signs it constructs a trajectory maximizing detections in priority order. With alternating signs this same trajectory attains every individual maximum. The additional 5,000 generated cases check the algorithm. The draft is intended for *Information Processing Letters*. The draft lists Jared Vogler as author and is dated December 30, 2026. Priority and external review remain open.
 
 ## Registration and evidence
 

@@ -2,7 +2,9 @@
 
 [Paper PDF](AH1_IPL.pdf) · [LaTeX source](AH1_IPL.tex) · [Internal review and revisions](review.md) · [AH1 study](../README.md)
 
-**Research draft for Information Processing Letters, 30 December 2026.** No submission or external peer review. The byline is open. The [contribution record](../../../JARED_REVIEW.md) separates the human request from AI research and writing.
+**Jared Vogler · December 30, 2026**
+
+Research draft for *Information Processing Letters*. No submission or external peer review. The [contribution record](../../../JARED_REVIEW.md) separates the human request from AI research and writing.
 
 ## Why the join matters
 
@@ -27,7 +29,7 @@ Run from this directory with pdfLaTeX and the packages listed in the source. The
 
 ```sh
 out=$(mktemp -d)
-export TZ=UTC SOURCE_DATE_EPOCH=1798675200 FORCE_SOURCE_DATE=1
+export TZ=UTC SOURCE_DATE_EPOCH=1798650000 FORCE_SOURCE_DATE=1
 for pass in 1 2 3
 do
     pdflatex -interaction=nonstopmode -halt-on-error -output-directory="$out" AH1_IPL.tex || exit 1

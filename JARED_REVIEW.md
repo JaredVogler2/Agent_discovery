@@ -203,7 +203,7 @@ No external consultation, instrument work or filing undertaken. Research and cod
 
 ## AH1 algorithms manuscript • 30 December 2026
 
-Jared Vogler requested the investigation of successive joins, independent criticism, solver comparisons and a paper for *Information Processing Letters*. AI agents developed the mathematical arguments, software, experiments, literature comparisons, manuscript and internal reviews. No byline or affiliation has been assumed.
+Jared Vogler requested the investigation of successive joins, independent criticism, solver comparisons and a paper for *Information Processing Letters*. AI agents developed the mathematical arguments, software, experiments, literature comparisons, manuscript and internal reviews. At his request, the draft lists Jared Vogler as author and is dated December 30, 2026. No affiliation is listed.
 
-- [Draft and contribution context](projects/AH1/paper/README.md). Who will independently check the reasoning, take responsibility for the work and determine which human contributions justify authorship?
+- [Draft and contribution context](projects/AH1/paper/README.md). Who will independently check the reasoning before submission, and how will the author's contributions and responsibility be documented?
 - [Review record](projects/AH1/paper/review.md). Does a specialist in graph flooding, play operators or constraint projection find the explicit boundary rule sufficiently distinct to pursue publication? Human review of disclosure and the journal's current requirements is still pending. No submission has been made.

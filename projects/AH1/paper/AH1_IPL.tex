@@ -1,15 +1,20 @@
 % Standalone research draft. Compile twice with pdfLaTeX.
-% Human authorship and approval have not been established.
+% Draft for review. No submission has been made.
 \documentclass[11pt,a4paper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,microtype}
 \usepackage[width=155mm,height=249mm,headheight=15pt,headsep=7mm]{geometry}
 \usepackage{xcolor,fancyhdr}
 \definecolor{ink}{RGB}{22,62,84}
+\author{Jared Vogler}
+\date{December 30, 2026}
+\makeatletter
+\newcommand{\paperbyline}{{\large\@author}\enspace$\cdot$\enspace\@date}
+\makeatother
 \usepackage[colorlinks,linkcolor=ink,citecolor=ink,urlcolor=ink,
   pdftitle={Delaying successive forward extrema on interval-constrained chains},
   pdfsubject={Research draft for Information Processing Letters},
-  pdfauthor={}]{hyperref}
+  pdfauthor={Jared Vogler}]{hyperref}
 \pagestyle{fancy}\fancyhf{}
 \fancyhead[L]{\small\itshape Delaying successive forward extrema}
 \fancyhead[R]{\small Research draft}
@@ -29,11 +34,13 @@
 \newcommand{\Top}{\operatorname{top}}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
 \begin{document}
-\thispagestyle{plain}
+\fancypagestyle{opening}{\fancyhead[L]{\small\itshape Information Processing Letters}}
+\thispagestyle{opening}
 \begin{center}
-{\small\scshape Research draft \enspace$\cdot$\enspace Information Processing Letters}\\[9pt]
 {\LARGE\bfseries Delaying successive forward extrema\\[3pt]
 on interval-constrained chains\par}
+\vspace{6pt}
+\paperbyline
 \end{center}
 \begin{abstract}
 A detector scans a real sequence subject to interval bounds on values and
@@ -514,8 +521,8 @@ checked the proofs and computations.
 
 \section*{Declaration of generative AI use}
 OpenAI Codex agents drafted and revised this manuscript, searched the
-literature and performed internal critical reviews. Human authorship,
-external verification and approval for submission remain pending.
+literature and performed internal critical reviews. External verification
+and approval for submission remain pending.
 
 \begin{thebibliography}{9}
 \small
