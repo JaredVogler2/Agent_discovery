@@ -1,0 +1,222 @@
+{
+  "complete_vectors": {
+    "all": 15,
+    "synthetic": 12,
+    "field": 3
+  },
+  "initial": {
+    "rows": 480,
+    "worse_reported_optima": 108,
+    "cases_with_worse_optima": 36,
+    "greedy": {
+      "all": {
+        "ms": 0.285992,
+        "relative": 1.0,
+        "spread": 1.2762,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 0.415254,
+        "relative": 1.0,
+        "spread": 1.4072,
+        "faster": 0
+      },
+      "field": {
+        "ms": 0.193808,
+        "relative": 1.0,
+        "spread": 1.2466,
+        "faster": 0
+      }
+    },
+    "heap": {
+      "all": {
+        "ms": 0.632092,
+        "relative": 2.6026,
+        "spread": 1.3707,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 1.233763,
+        "relative": 2.6026,
+        "spread": 1.3515,
+        "faster": 0
+      },
+      "field": {
+        "ms": 0.492642,
+        "relative": 2.5803,
+        "spread": 1.3832,
+        "faster": 0
+      }
+    },
+    "marker": {
+      "all": {
+        "ms": 0.268757,
+        "relative": 0.9598,
+        "spread": 1.3661,
+        "faster": 30
+      },
+      "synthetic": {
+        "ms": 0.407867,
+        "relative": 0.9118,
+        "spread": 1.3145,
+        "faster": 21
+      },
+      "field": {
+        "ms": 0.190485,
+        "relative": 0.9794,
+        "spread": 1.3846,
+        "faster": 9
+      }
+    }
+  },
+  "supplementary": {
+    "rows": 480,
+    "worse_reported_optima": 0,
+    "cases_with_worse_optima": 0,
+    "greedy": {
+      "all": {
+        "ms": 0.297006,
+        "relative": 1.0,
+        "spread": 1.9478,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 0.402365,
+        "relative": 1.0,
+        "spread": 1.8383,
+        "faster": 0
+      },
+      "field": {
+        "ms": 0.197852,
+        "relative": 1.0,
+        "spread": 2.1924,
+        "faster": 0
+      }
+    },
+    "heap": {
+      "all": {
+        "ms": 0.682697,
+        "relative": 2.5558,
+        "spread": 1.5612,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 1.173859,
+        "relative": 2.5902,
+        "spread": 1.5053,
+        "faster": 0
+      },
+      "field": {
+        "ms": 0.45496,
+        "relative": 1.9753,
+        "spread": 1.6929,
+        "faster": 0
+      }
+    },
+    "marker": {
+      "all": {
+        "ms": 0.311184,
+        "relative": 0.9885,
+        "spread": 1.6067,
+        "faster": 22
+      },
+      "synthetic": {
+        "ms": 0.410721,
+        "relative": 1.0283,
+        "spread": 1.6569,
+        "faster": 11
+      },
+      "field": {
+        "ms": 0.171791,
+        "relative": 0.8924,
+        "spread": 1.5741,
+        "faster": 11
+      }
+    },
+    "highs": {
+      "all": {
+        "ms": 60.552085,
+        "relative": 207.0357,
+        "spread": 1.598,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 99.196191,
+        "relative": 218.5773,
+        "spread": 1.5858,
+        "faster": 0
+      },
+      "field": {
+        "ms": 37.820526,
+        "relative": 198.0865,
+        "spread": 1.8833,
+        "faster": 0
+      }
+    }
+  },
+  "smt": {
+    "rows": 360,
+    "worse_reported_optima": 0,
+    "cases_with_worse_optima": 0,
+    "greedy": {
+      "all": {
+        "ms": 0.26859,
+        "relative": 1.0,
+        "spread": 1.7608,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 0.376628,
+        "relative": 1.0,
+        "spread": 1.8236,
+        "faster": 0
+      },
+      "field": {
+        "ms": 0.202665,
+        "relative": 1.0,
+        "spread": 1.6847,
+        "faster": 0
+      }
+    },
+    "QF_LRA": {
+      "all": {
+        "ms": 114.24449,
+        "relative": 488.0304,
+        "spread": 1.5204,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 236.454501,
+        "relative": 509.2249,
+        "spread": 1.6021,
+        "faster": 0
+      },
+      "field": {
+        "ms": 94.426167,
+        "relative": 475.8606,
+        "spread": 1.491,
+        "faster": 0
+      }
+    },
+    "QF_RDL": {
+      "all": {
+        "ms": 98.157882,
+        "relative": 444.2786,
+        "spread": 1.4831,
+        "faster": 0
+      },
+      "synthetic": {
+        "ms": 206.071523,
+        "relative": 425.6319,
+        "spread": 1.5852,
+        "faster": 0
+      },
+      "field": {
+        "ms": 86.539879,
+        "relative": 444.2786,
+        "spread": 1.4182,
+        "faster": 0
+      }
+    }
+  }
+}

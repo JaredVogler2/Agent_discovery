@@ -1,0 +1,33 @@
+{
+  "False": {
+    "cuts": [
+      33
+    ],
+    "meta": {
+      "constraints": 895,
+      "gap": 0.0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "status": 0,
+      "variables": 700
+    }
+  },
+  "True": {
+    "cuts": [
+      29
+    ],
+    "meta": {
+      "constraints": 895,
+      "gap": 0.0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "nodes": 1,
+      "status": 0,
+      "variables": 700
+    }
+  },
+  "audited_feasible_cost": 24,
+  "case": "field-USM00072357-2026-01-01",
+  "greedy": [
+    33
+  ]
+}

@@ -1,0 +1,111 @@
+DISCREPANCY full-n32-w4-k3 {'greedy': [8, 17, 25], 'heap': [8, 17, 25], 'marker': [8, 17, 25], 'highs': [7, 17, 23]}
+DISCREPANCY omit-n32-w4-k3 {'heap': [8, 17], 'marker': [8, 17], 'highs': [7, 17], 'greedy': [8, 17]}
+DISCREPANCY full-n64-w4-k3 {'marker': [16, 33, 48], 'highs': [15, 32, 47], 'greedy': [16, 33, 48], 'heap': [16, 33, 48]}
+DISCREPANCY omit-n64-w4-k3 {'highs': [15, 32], 'greedy': [16, 33], 'heap': [16, 33], 'marker': [16, 33]}
+DISCREPANCY full-n128-w4-k3 {'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 65, 95]}
+DISCREPANCY omit-n128-w4-k3 {'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 65], 'greedy': [32, 66]}
+DISCREPANCY full-n256-w4-k3 {'marker': [65, 128, 194], 'highs': [63, 128, 192], 'greedy': [65, 128, 194], 'heap': [65, 128, 194]}
+DISCREPANCY omit-n256-w4-k3 {'highs': [63, 128], 'greedy': [65, 128], 'heap': [65, 128], 'marker': [65, 128]}
+DISCREPANCY full-n512-w4-k3 {'greedy': [129, 256, 384], 'heap': [129, 256, 384], 'marker': [129, 256, 384], 'highs': [127, 256, 383]}
+DISCREPANCY omit-n512-w4-k3 {'heap': [129, 256], 'marker': [129, 256], 'highs': [127, 256], 'greedy': [129, 256]}
+DISCREPANCY full-n128-w1-k3 {'marker': [32, 66, 96], 'highs': [31, 63, 64], 'greedy': [32, 66, 96], 'heap': [32, 66, 96]}
+DISCREPANCY omit-n128-w1-k3 {'highs': [31, 63, 64], 'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66]}
+DISCREPANCY full-n128-w8-k3 {'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 65, 95]}
+DISCREPANCY omit-n128-w8-k3 {'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 65], 'greedy': [32, 66]}
+DISCREPANCY full-n128-w16-k3 {'marker': [32, 66, 96], 'highs': [31, 65, 95], 'greedy': [32, 66, 96], 'heap': [32, 66, 96]}
+DISCREPANCY omit-n128-w16-k3 {'highs': [31, 65], 'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66]}
+DISCREPANCY full-n128-w4-k1 {'greedy': [64], 'heap': [64], 'marker': [64], 'highs': [63]}
+DISCREPANCY full-n128-w4-k2 {'marker': [43, 86], 'highs': [42, 84], 'greedy': [43, 86], 'heap': [43, 86]}
+DISCREPANCY omit-n128-w4-k2 {'highs': [42], 'greedy': [43], 'heap': [43], 'marker': [43]}
+DISCREPANCY full-n128-w4-k5 {'greedy': [23, 43, 64, 86, 107], 'heap': [23, 43, 64, 86, 107], 'marker': [23, 43, 64, 86, 107], 'highs': [21, 41, 63, 84, 105]}
+DISCREPANCY omit-n128-w4-k5 {'heap': [23, 43, 64, 86], 'marker': [23, 43, 64, 86], 'highs': [21, 43, 63, 84], 'greedy': [23, 43, 64, 86]}
+DISCREPANCY full-n128-w4-k8 {'marker': [16, 30, 44, 58, 71, 86, 99, 115], 'highs': [14, 28, 42, 56, 70, 84, 98, 112], 'greedy': [16, 30, 44, 58, 71, 86, 99, 115], 'heap': [16, 30, 44, 58, 71, 86, 99, 115]}
+DISCREPANCY omit-n128-w4-k8 {'highs': [14, 28, 42, 56, 70, 84, 98], 'greedy': [16, 30, 44, 58, 71, 86, 99], 'heap': [16, 30, 44, 58, 71, 86, 99], 'marker': [16, 30, 44, 58, 71, 86, 99]}
+DISCREPANCY field-USM00072357-2026-01-12 {'heap': [27], 'marker': [27], 'highs': [27, 39, 40], 'greedy': [27]}
+DISCREPANCY field-USM00072357-2026-01-23 {'marker': [23], 'highs': [23, 29, 42], 'greedy': [23], 'heap': [23]}
+DISCREPANCY field-USM00072357-2026-02-03 {'highs': [20, 31, 40], 'greedy': [23, 35, 45], 'heap': [23, 35, 45], 'marker': [23, 35, 45]}
+DISCREPANCY field-USM00072357-2026-02-14 {'greedy': [23], 'heap': [23], 'marker': [23], 'highs': [23, 29, 34]}
+DISCREPANCY field-USM00072357-2026-03-08 {'marker': [25, 41, 53], 'highs': [22, 35, 44], 'greedy': [25, 41, 53], 'heap': [25, 41, 53]}
+DISCREPANCY field-USM00072357-2026-03-20 {'highs': [38], 'greedy': [47], 'heap': [47], 'marker': [47]}
+DISCREPANCY field-USM00072357-2026-03-31 {'greedy': [29], 'heap': [29], 'marker': [29], 'highs': [26, 45, 49]}
+DISCREPANCY field-USM00072451-2026-01-12 {'heap': [25], 'marker': [25], 'highs': [25, 33, 42], 'greedy': [25]}
+DISCREPANCY field-USM00072451-2026-01-24 {'marker': [21], 'highs': [20, 27, 48], 'greedy': [21], 'heap': [21]}
+DISCREPANCY field-USM00072451-2026-02-05 {'highs': [22, 33, 36], 'greedy': [25], 'heap': [25], 'marker': [25]}
+DISCREPANCY field-USM00072451-2026-02-16 {'greedy': [23, 31, 41], 'heap': [23, 31, 41], 'marker': [23, 31, 41], 'highs': [23, 27, 38]}
+DISCREPANCY field-USM00072451-2026-02-27 {'heap': [41], 'marker': [41], 'highs': [20, 27, 32], 'greedy': [41]}
+DISCREPANCY field-USM00072451-2026-03-10 {'marker': [31], 'highs': [31, 37, 40], 'greedy': [31], 'heap': [31]}
+round 1 done
+DISCREPANCY full-n32-w4-k3 {'heap': [8, 17, 25], 'marker': [8, 17, 25], 'highs': [7, 17, 23], 'greedy': [8, 17, 25]}
+DISCREPANCY omit-n32-w4-k3 {'marker': [8, 17], 'highs': [7, 17], 'greedy': [8, 17], 'heap': [8, 17]}
+DISCREPANCY full-n64-w4-k3 {'highs': [15, 32, 47], 'greedy': [16, 33, 48], 'heap': [16, 33, 48], 'marker': [16, 33, 48]}
+DISCREPANCY omit-n64-w4-k3 {'greedy': [16, 33], 'heap': [16, 33], 'marker': [16, 33], 'highs': [15, 32]}
+DISCREPANCY full-n128-w4-k3 {'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 65, 95], 'greedy': [32, 66, 96]}
+DISCREPANCY omit-n128-w4-k3 {'marker': [32, 66], 'highs': [31, 65], 'greedy': [32, 66], 'heap': [32, 66]}
+DISCREPANCY full-n256-w4-k3 {'highs': [63, 128, 192], 'greedy': [65, 128, 194], 'heap': [65, 128, 194], 'marker': [65, 128, 194]}
+DISCREPANCY omit-n256-w4-k3 {'greedy': [65, 128], 'heap': [65, 128], 'marker': [65, 128], 'highs': [63, 128]}
+DISCREPANCY full-n512-w4-k3 {'heap': [129, 256, 384], 'marker': [129, 256, 384], 'highs': [127, 256, 383], 'greedy': [129, 256, 384]}
+DISCREPANCY omit-n512-w4-k3 {'marker': [129, 256], 'highs': [127, 256], 'greedy': [129, 256], 'heap': [129, 256]}
+DISCREPANCY full-n128-w1-k3 {'highs': [31, 63, 64], 'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96]}
+DISCREPANCY omit-n128-w1-k3 {'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 63, 64]}
+DISCREPANCY full-n128-w8-k3 {'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 65, 95], 'greedy': [32, 66, 96]}
+DISCREPANCY omit-n128-w8-k3 {'marker': [32, 66], 'highs': [31, 65], 'greedy': [32, 66], 'heap': [32, 66]}
+DISCREPANCY full-n128-w16-k3 {'highs': [31, 65, 95], 'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96]}
+DISCREPANCY omit-n128-w16-k3 {'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 65]}
+DISCREPANCY full-n128-w4-k1 {'heap': [64], 'marker': [64], 'highs': [63], 'greedy': [64]}
+DISCREPANCY full-n128-w4-k2 {'highs': [42, 84], 'greedy': [43, 86], 'heap': [43, 86], 'marker': [43, 86]}
+DISCREPANCY omit-n128-w4-k2 {'greedy': [43], 'heap': [43], 'marker': [43], 'highs': [42]}
+DISCREPANCY full-n128-w4-k5 {'heap': [23, 43, 64, 86, 107], 'marker': [23, 43, 64, 86, 107], 'highs': [21, 41, 63, 84, 105], 'greedy': [23, 43, 64, 86, 107]}
+DISCREPANCY omit-n128-w4-k5 {'marker': [23, 43, 64, 86], 'highs': [21, 43, 63, 84], 'greedy': [23, 43, 64, 86], 'heap': [23, 43, 64, 86]}
+DISCREPANCY full-n128-w4-k8 {'highs': [14, 28, 42, 56, 70, 84, 98, 112], 'greedy': [16, 30, 44, 58, 71, 86, 99, 115], 'heap': [16, 30, 44, 58, 71, 86, 99, 115], 'marker': [16, 30, 44, 58, 71, 86, 99, 115]}
+DISCREPANCY omit-n128-w4-k8 {'greedy': [16, 30, 44, 58, 71, 86, 99], 'heap': [16, 30, 44, 58, 71, 86, 99], 'marker': [16, 30, 44, 58, 71, 86, 99], 'highs': [14, 28, 42, 56, 70, 84, 98]}
+DISCREPANCY field-USM00072357-2026-01-12 {'marker': [27], 'highs': [27, 39, 40], 'greedy': [27], 'heap': [27]}
+DISCREPANCY field-USM00072357-2026-01-23 {'highs': [23, 29, 42], 'greedy': [23], 'heap': [23], 'marker': [23]}
+DISCREPANCY field-USM00072357-2026-02-03 {'greedy': [23, 35, 45], 'heap': [23, 35, 45], 'marker': [23, 35, 45], 'highs': [20, 31, 40]}
+DISCREPANCY field-USM00072357-2026-02-14 {'heap': [23], 'marker': [23], 'highs': [23, 29, 34], 'greedy': [23]}
+DISCREPANCY field-USM00072357-2026-03-08 {'highs': [22, 35, 44], 'greedy': [25, 41, 53], 'heap': [25, 41, 53], 'marker': [25, 41, 53]}
+DISCREPANCY field-USM00072357-2026-03-20 {'greedy': [47], 'heap': [47], 'marker': [47], 'highs': [38]}
+DISCREPANCY field-USM00072357-2026-03-31 {'heap': [29], 'marker': [29], 'highs': [26, 45, 49], 'greedy': [29]}
+DISCREPANCY field-USM00072451-2026-01-12 {'marker': [25], 'highs': [25, 33, 42], 'greedy': [25], 'heap': [25]}
+DISCREPANCY field-USM00072451-2026-01-24 {'highs': [20, 27, 48], 'greedy': [21], 'heap': [21], 'marker': [21]}
+DISCREPANCY field-USM00072451-2026-02-05 {'greedy': [25], 'heap': [25], 'marker': [25], 'highs': [22, 33, 36]}
+DISCREPANCY field-USM00072451-2026-02-16 {'heap': [23, 31, 41], 'marker': [23, 31, 41], 'highs': [23, 27, 38], 'greedy': [23, 31, 41]}
+DISCREPANCY field-USM00072451-2026-02-27 {'marker': [41], 'highs': [20, 27, 32], 'greedy': [41], 'heap': [41]}
+DISCREPANCY field-USM00072451-2026-03-10 {'highs': [31, 37, 40], 'greedy': [31], 'heap': [31], 'marker': [31]}
+round 2 done
+DISCREPANCY full-n32-w4-k3 {'marker': [8, 17, 25], 'highs': [7, 17, 23], 'greedy': [8, 17, 25], 'heap': [8, 17, 25]}
+DISCREPANCY omit-n32-w4-k3 {'highs': [7, 17], 'greedy': [8, 17], 'heap': [8, 17], 'marker': [8, 17]}
+DISCREPANCY full-n64-w4-k3 {'greedy': [16, 33, 48], 'heap': [16, 33, 48], 'marker': [16, 33, 48], 'highs': [15, 32, 47]}
+DISCREPANCY omit-n64-w4-k3 {'heap': [16, 33], 'marker': [16, 33], 'highs': [15, 32], 'greedy': [16, 33]}
+DISCREPANCY full-n128-w4-k3 {'marker': [32, 66, 96], 'highs': [31, 65, 95], 'greedy': [32, 66, 96], 'heap': [32, 66, 96]}
+DISCREPANCY omit-n128-w4-k3 {'highs': [31, 65], 'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66]}
+DISCREPANCY full-n256-w4-k3 {'greedy': [65, 128, 194], 'heap': [65, 128, 194], 'marker': [65, 128, 194], 'highs': [63, 128, 192]}
+DISCREPANCY omit-n256-w4-k3 {'heap': [65, 128], 'marker': [65, 128], 'highs': [63, 128], 'greedy': [65, 128]}
+DISCREPANCY full-n512-w4-k3 {'marker': [129, 256, 384], 'highs': [127, 256, 383], 'greedy': [129, 256, 384], 'heap': [129, 256, 384]}
+DISCREPANCY omit-n512-w4-k3 {'highs': [127, 256], 'greedy': [129, 256], 'heap': [129, 256], 'marker': [129, 256]}
+DISCREPANCY full-n128-w1-k3 {'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 63, 64]}
+DISCREPANCY omit-n128-w1-k3 {'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 63, 64], 'greedy': [32, 66]}
+DISCREPANCY full-n128-w8-k3 {'marker': [32, 66, 96], 'highs': [31, 65, 95], 'greedy': [32, 66, 96], 'heap': [32, 66, 96]}
+DISCREPANCY omit-n128-w8-k3 {'highs': [31, 65], 'greedy': [32, 66], 'heap': [32, 66], 'marker': [32, 66]}
+DISCREPANCY full-n128-w16-k3 {'greedy': [32, 66, 96], 'heap': [32, 66, 96], 'marker': [32, 66, 96], 'highs': [31, 65, 95]}
+DISCREPANCY omit-n128-w16-k3 {'heap': [32, 66], 'marker': [32, 66], 'highs': [31, 65], 'greedy': [32, 66]}
+DISCREPANCY full-n128-w4-k1 {'marker': [64], 'highs': [63], 'greedy': [64], 'heap': [64]}
+DISCREPANCY full-n128-w4-k2 {'greedy': [43, 86], 'heap': [43, 86], 'marker': [43, 86], 'highs': [42, 84]}
+DISCREPANCY omit-n128-w4-k2 {'heap': [43], 'marker': [43], 'highs': [42], 'greedy': [43]}
+DISCREPANCY full-n128-w4-k5 {'marker': [23, 43, 64, 86, 107], 'highs': [21, 41, 63, 84, 105], 'greedy': [23, 43, 64, 86, 107], 'heap': [23, 43, 64, 86, 107]}
+DISCREPANCY omit-n128-w4-k5 {'highs': [21, 43, 63, 84], 'greedy': [23, 43, 64, 86], 'heap': [23, 43, 64, 86], 'marker': [23, 43, 64, 86]}
+DISCREPANCY full-n128-w4-k8 {'greedy': [16, 30, 44, 58, 71, 86, 99, 115], 'heap': [16, 30, 44, 58, 71, 86, 99, 115], 'marker': [16, 30, 44, 58, 71, 86, 99, 115], 'highs': [14, 28, 42, 56, 70, 84, 98, 112]}
+DISCREPANCY omit-n128-w4-k8 {'heap': [16, 30, 44, 58, 71, 86, 99], 'marker': [16, 30, 44, 58, 71, 86, 99], 'highs': [14, 28, 42, 56, 70, 84, 98], 'greedy': [16, 30, 44, 58, 71, 86, 99]}
+DISCREPANCY field-USM00072357-2026-01-12 {'highs': [27, 39, 40], 'greedy': [27], 'heap': [27], 'marker': [27]}
+DISCREPANCY field-USM00072357-2026-01-23 {'greedy': [23], 'heap': [23], 'marker': [23], 'highs': [23, 29, 42]}
+DISCREPANCY field-USM00072357-2026-02-03 {'heap': [23, 35, 45], 'marker': [23, 35, 45], 'highs': [20, 31, 40], 'greedy': [23, 35, 45]}
+DISCREPANCY field-USM00072357-2026-02-14 {'marker': [23], 'highs': [23, 29, 34], 'greedy': [23], 'heap': [23]}
+DISCREPANCY field-USM00072357-2026-03-08 {'greedy': [25, 41, 53], 'heap': [25, 41, 53], 'marker': [25, 41, 53], 'highs': [22, 35, 44]}
+DISCREPANCY field-USM00072357-2026-03-20 {'heap': [47], 'marker': [47], 'highs': [38], 'greedy': [47]}
+DISCREPANCY field-USM00072357-2026-03-31 {'marker': [29], 'highs': [26, 45, 49], 'greedy': [29], 'heap': [29]}
+DISCREPANCY field-USM00072451-2026-01-12 {'highs': [25, 33, 42], 'greedy': [25], 'heap': [25], 'marker': [25]}
+DISCREPANCY field-USM00072451-2026-01-24 {'greedy': [21], 'heap': [21], 'marker': [21], 'highs': [20, 27, 48]}
+DISCREPANCY field-USM00072451-2026-02-05 {'heap': [25], 'marker': [25], 'highs': [22, 33, 36], 'greedy': [25]}
+DISCREPANCY field-USM00072451-2026-02-16 {'marker': [23, 31, 41], 'highs': [23, 27, 38], 'greedy': [23, 31, 41], 'heap': [23, 31, 41]}
+DISCREPANCY field-USM00072451-2026-02-27 {'highs': [20, 27, 32], 'greedy': [41], 'heap': [41], 'marker': [41]}
+DISCREPANCY field-USM00072451-2026-03-10 {'greedy': [31], 'heap': [31], 'marker': [31], 'highs': [31, 37, 40]}
+round 3 done

@@ -1,0 +1,194 @@
+{
+  "archive": {
+    "complete": 165,
+    "feasible": 651,
+    "infeasible_skipped": 57,
+    "unanchored_edge_violations": 173,
+    "unanchored_violations_on_complete": 8
+  },
+  "example": {
+    "anchored": [
+      0,
+      0,
+      1,
+      2,
+      1
+    ],
+    "cuts": [
+      1,
+      3
+    ],
+    "raw": [
+      0,
+      0,
+      2,
+      2,
+      1
+    ]
+  },
+  "factorial": {
+    "complete": 135,
+    "feasible": 3888,
+    "infeasible_skipped": 0,
+    "unanchored_edge_violations": 0,
+    "unanchored_violations_on_complete": 0
+  },
+  "primary_edge_failures": [
+    {
+      "anchored_step_centi_C_num": 23035,
+      "cuts": [
+        33
+      ],
+      "date": "2026-01-01",
+      "denominator": 66,
+      "edge_from": 33,
+      "raw_step_centi_C_num": 24355,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": -22110,
+      "cuts": [
+        23,
+        35,
+        49
+      ],
+      "date": "2026-01-24",
+      "denominator": 66,
+      "edge_from": 35,
+      "raw_step_centi_C_num": -23430,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": 22643,
+      "cuts": [
+        25,
+        35,
+        51
+      ],
+      "date": "2026-01-25",
+      "denominator": 66,
+      "edge_from": 25,
+      "raw_step_centi_C_num": 23963,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": 22973,
+      "cuts": [
+        51
+      ],
+      "date": "2026-02-15",
+      "denominator": 66,
+      "edge_from": 51,
+      "raw_step_centi_C_num": 24293,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": 11882,
+      "cuts": [
+        28
+      ],
+      "date": "2026-02-20",
+      "denominator": 66,
+      "edge_from": 28,
+      "raw_step_centi_C_num": 23300,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": -22374,
+      "cuts": [
+        25,
+        39,
+        45
+      ],
+      "date": "2026-03-30",
+      "denominator": 66,
+      "edge_from": 39,
+      "raw_step_centi_C_num": -23694,
+      "station": "USM00072357"
+    },
+    {
+      "anchored_step_centi_C_num": 22911,
+      "cuts": [
+        49
+      ],
+      "date": "2026-01-03",
+      "denominator": 66,
+      "edge_from": 49,
+      "raw_step_centi_C_num": 24231,
+      "station": "USM00072451"
+    },
+    {
+      "anchored_step_centi_C_num": -22044,
+      "cuts": [
+        23,
+        29,
+        40
+      ],
+      "date": "2026-02-08",
+      "denominator": 66,
+      "edge_from": 29,
+      "raw_step_centi_C_num": -23364,
+      "station": "USM00072451"
+    },
+    {
+      "anchored_step_centi_C_num": 22989,
+      "cuts": [
+        41
+      ],
+      "date": "2026-02-27",
+      "denominator": 66,
+      "edge_from": 41,
+      "raw_step_centi_C_num": 24309,
+      "station": "USM00072451"
+    },
+    {
+      "anchored_step_centi_C_num": 21981,
+      "cuts": [
+        29
+      ],
+      "date": "2026-03-18",
+      "denominator": 66,
+      "edge_from": 29,
+      "raw_step_centi_C_num": 23301,
+      "station": "USM00072451"
+    },
+    {
+      "anchored_step_centi_C_num": -23034,
+      "cuts": [
+        25,
+        37,
+        47
+      ],
+      "date": "2026-03-23",
+      "denominator": 66,
+      "edge_from": 37,
+      "raw_step_centi_C_num": -24354,
+      "station": "USM00072451"
+    },
+    {
+      "anchored_step_centi_C_num": 22313,
+      "cuts": [
+        31
+      ],
+      "date": "2026-03-31",
+      "denominator": 66,
+      "edge_from": 31,
+      "raw_step_centi_C_num": 23633,
+      "station": "USM00072451"
+    }
+  ],
+  "primary_subset": {
+    "complete": 24,
+    "feasible": 169,
+    "infeasible_skipped": 7,
+    "unanchored_edge_violations": 12,
+    "unanchored_violations_on_complete": 5
+  },
+  "seeded": {
+    "complete": 85,
+    "feasible": 1500,
+    "infeasible_skipped": 0,
+    "unanchored_edge_violations": 211,
+    "unanchored_violations_on_complete": 11
+  }
+}

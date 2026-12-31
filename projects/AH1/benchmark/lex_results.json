@@ -1,0 +1,39 @@
+{
+  "case_seed": 94520317,
+  "control": {
+    "lex_latest": [
+      1,
+      2
+    ],
+    "reports": [
+      [
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "mismatches": 0,
+  "random_cases": {
+    "different_from_unconditional_greedy": 34,
+    "instances": 2500,
+    "same_sign_neighbors": 2137,
+    "shorter_report_possible": 8,
+    "two_or_more_hits": 627
+  },
+  "sign_seed": 40196,
+  "tested": [
+    "interval projection",
+    "upper endpoint only"
+  ]
+}

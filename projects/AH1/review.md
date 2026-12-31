@@ -4,6 +4,8 @@
 
 [Revised proof](alternating-extrema/proof.md) · [Illustrated PDF](alternating-extrema/AH1_proof.pdf) · [Original proof under review](https://github.com/JaredVogler2/Agent_discovery/blob/05a4a34e9f6a4c0e7154514f4ebaf8c4fdb4ca32/projects/AH1/alternating-extrema/proof.md) · [Registered conjecture](blocks-plan.md)
 
+**Later follow-up.** The [comparison study](benchmark/README.md) now includes repeated graph floodings, two general solvers, a play-operator comparison and a sharper boundary theorem. The original assessment below records the review before those tests.
+
 ## Review process
 
 Three separate AI reviewers started with the question and protocol, without the preceding conversation or the lead’s conclusion. The mathematical reviewer reconstructed an argument before reading the proof. The experimental reviewer built an exact oracle before comparing it with the original test suite, then replaced an overlapping test family. The literature reviewer searched for earlier results and compared the strongest ones with the claim. The reviewers had access to the public repository. The integrating reviewer discussed the delayed-prefix refinement and the terrain reduction with the relevant reviewers after their initial findings. All work was internal to the same model family. No external human peer review or journal submission occurred.

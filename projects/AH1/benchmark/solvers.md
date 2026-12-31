@@ -1,0 +1,33 @@
+# What the general solvers checked
+
+Both implementations receive the same raw instances. Neither receives a proposed event index or trajectory during timing. [smt_bench.py](smt_bench.py) defines the input generator. [compare.py](compare.py) uses it too. Code for tight envelopes, scanning the greedy reference and replaying a returned trajectory comes from the [prior study](../alternating-extrema/ah1_verify.py). The graph and integer-model routines share those envelopes. Only the SMT search works directly from the untightened boxes and edge bounds. All examples have integral input units with real-valued feasible profiles.
+
+## Z3 over the reals
+
+Use one real variable per site and Boolean $B_{r,i}$ for occurrence of stage $r$ by site $i$, starting from stage zero. Set $B_{-1,i}$ true and $B_{r,i}$ false for $i<r$ when $r\ge 0$. Assert
+
+$$
+B_{r,i}\iff B_{r,i-1}\lor(B_{r-1,i-1}\land \operatorname{hit}_r(i)).
+$$
+
+Every comparison is a strict or weak rational difference bound. Ask whether $B_{r,H}$ can fail. For a forced stage, binary search the first $i$ for which its failure is unsatisfiable. These searches put **no restrictions** on the times of previous events. The latest preceding hit is a valid excluded lower bound for the next search by strict ordering. Finally request one model satisfying all sharp dates and the absence of the first unforced event. Convert its rationals to a common denominator and check the original inequalities separately. The two modes use Z3 4.13.3.0 with arithmetic solver settings 6 and 2. They share the encoding and solver codebase. Unsatisfiability relies on Z3. No independently checkable proof traces were produced.
+
+## HiGHS mixed-integer model
+
+Minimize the sum of completion bits over stages and candidates. A hit at $b$ contributes $H+1-b$, a missing stage contributes zero. Put the bits in nondecreasing time order and require each completion to have its predecessor by the previous site. When the predecessor is present, require either a completion or at least one binary witness to a failed comparison. Each such witness can be set only if its inequality holds, using bounds from the boxes and accumulated steps for a local big-M. Guaranteed failures and impossible witnesses are simplified before optimization.
+
+For fixed temperatures the true completion bits are a feasible assignment. Induction in time shows any allowed assignment dominates them. Positive costs therefore make the minimal bits exact. The sum is optimized by a single jointly latest trajectory if it exists. A scalar optimum alone cannot prove that every component is separately latest. Z3 checks those separate claims. The MILP is an independent optimization check with a weaker certificate and floating-point computation.
+
+**Grid justification.** Scale by $D=n+1$ and require one unit of separation for strict inequalities. To see why this preserves attainable reports, fix the truth value of every atomic comparison on a feasible profile. The resulting strict and closed difference constraints have integer constants, with at most $n+1$ vertices including an origin for boxes. Every simple cycle containing a strict edge must have strictly positive integral total slack, at least one. Subtracting $1/D$ per strict edge leaves every simple cycle nonnegative. The closed scaled system therefore has integral shortest-path potentials, which can be translated to make the origin zero. Conversely every such solution satisfies the original comparisons.
+
+The first benchmark used all integer variables. In the supplementary benchmark only completion and comparison flags must be integral. With those flags fixed, all bounds on scaled temperatures are integer difference constraints. Applying a common floor preserves them. The two models have the same exact optimum. The implementation adds a common $10^{-6}$ before flooring to mitigate numerical noise, checks the reported objective against an exact rescan and replays all inequalities with integers. Exact replay validates a returned trajectory. It cannot establish the solver's optimality claim.
+
+## What went wrong in the first campaign
+
+A development check with all-integer temperatures and presolve enabled returned first hit 29 instead of 33 on USM00072357, 1 January. Disabling presolve gave 33. We therefore used presolve off uniformly in the first full run. The [original rows](results/initial/compare_runs.csv), [metadata](results/initial/compare_meta.json) and [discrepancy log](results/initial/discrepancies.txt) are retained. Here “ok” records solver status and trajectory replay. **108 of 120 HiGHS runs** (36 of 40 cases, each in all three rounds) reported zero gap while returning a strictly worse objective than an available feasible assignment. All first-run HiGHS timings are excluded, including the agreeing cases.
+
+After timing, [certify.py](certify.py) constructed every completion and comparison flag for the reference trajectories and verified every original matrix entry used, row, bound and objective with Python integers. [The 40 certificates](results/certificates.csv) list the achievable costs and the first reported costs. The code reconstructs the assignments. For example, on the 32-site full synthetic instance, feasible cost 34 beats the reported 37. A [separate check](presolve_check.py) fixes temperatures only after timing and verifies all resulting rows on the January example. Its [output](presolve.json) shows the opposite presolve sensitivity.
+
+An independent reviewer bypassed the high-level optimizer with [highs_direct.py](highs_direct.py). The [low-level results](highs_direct.json) reproduce both discrepancies and include a six-site control selected after seeing the anomaly. It uses one weak width-one test, $H=4$, offsets $(0,1,1,0,1,0)$ and the boxes and steps generated by the synthetic routine with arguments $(6,1,1,\mathrm{False})$. In transformed coordinates $x_2\le-2$ and $x_5\ge0$, so a strictly descending trajectory is impossible. Cost is at least one. Temperature numerators $(35,0,-21,-15,-23,0)$ over 7 yield transformed numerators $(35,7,-14,-15,-16,0)$, attaining cost one. With integer temperatures and presolve disabled the bundled solver reported primal and dual values of 3. The JSON includes the complete 16-variable feasible assignment.
+
+For the supplementary run we used continuous scaled temperatures and turned presolve back on. Both changes are disclosed. All 120 results agreed. This does not isolate the cause of the discrepancies in the first run. The observation concerns this SciPy 1.17.0 build with bundled HiGHS 1.8.0 and these formulations. No conclusion about other releases or a general solver defect follows. No issue was filed externally.

@@ -1,0 +1,17 @@
+{
+  "endpoint": {
+    "delayed": 2594,
+    "immediate": 2195,
+    "missing": 3085,
+    "open_exit_upper": 736,
+    "pins": 7874,
+    "planted_cases": 3000
+  },
+  "geometry": {
+    "backward_vectors": 78,
+    "fixed_window_schedule_checks": 306180,
+    "nondecreasing_vectors": 42,
+    "projection": 58000
+  },
+  "mismatches": 0
+}

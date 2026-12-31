@@ -11,6 +11,7 @@
 | December 28 follow-up | [Original conjecture](blocks-plan.md) · [Registration commit](https://github.com/JaredVogler2/Agent_discovery/commit/69539c78385170cac5349f9a1468beae8061345b) |
 | December 30 investigation | [Proof and counterexamples](alternating-extrema/proof.md) · [Illustrated PDF](alternating-extrema/AH1_proof.pdf) · [Original reproduction ZIP](alternating-extrema/AH1_reproduction.zip) |
 | Internal review | [Decision](review.md) · [Mathematical audit](review/math.md) · [Exact stress tests](review/stress/review.md) · [Prior art and publication assessment](review/novelty.md) |
+| Follow-up comparison | [Plan](benchmark/plan.md) · [Flooding and solver benchmark](benchmark/README.md) · [Boundary proof](benchmark/flood_theory.md) · [Publication assessment](benchmark/README.md#publication-assessment) |
 | Verification | [Code](alternating-extrema/ah1_verify.py) · [Summary](alternating-extrema/results/summary.json) · [Constructed trajectories](alternating-extrema/results/witnesses.csv) · [Checksums](alternating-extrema/SHA256SUMS) |
 
 The follow-up reuses the frozen grids. The new trajectories are separate from the original [panel witnesses](witnesses.csv.gz). The original protocol, conjecture, data, code and audit are unchanged.
@@ -43,5 +44,9 @@ The [PDF generator](alternating-extrema/make_note.py) uses ReportLab 4.4.10, Num
 Four of 180 scheduled soundings lacked bracketing. The 176 remaining profiles appear under each setting. Adding four synthetic positives gives 708 rows, including 57 infeasible and 651 feasible. All 165 forced rows matched both archived latest P heights. The other 486 feasible rows have explicit trajectories missing at least one stage. Such a trajectory refutes necessity but does not decide whether the sequence is possible.
 
 The separate real-arithmetic encoding also agreed on 1,500 seeded random cases and 3,888 small factorial cases. Two out-of-scope controls failed as intended. These are internal AI-generated analyses requested by Jared Vogler. Priority and external review remain open. Three reviewers found no in-scope counterexample. The new [test suite](review/run.sh) covers 50,656 chains. Earlier work on terrain minima and flooding substantially narrows the candidate advance to the joint construction. See the [review and reproduction commands](review.md#reproduce).
+
+## What the benchmark adds
+
+The [flooding comparison](benchmark/flooding.md) shows why two valid floods can give an invalid join. This happened in 5 of the 24 forced primary cases when the boundary condition was omitted. The [40-case benchmark](benchmark/README.md) found similar times for AH1 and a path-specific flooding scan. Both Z3 modes and the revised HiGHS model agreed with the latest dates. The [first integer run](benchmark/solvers.md) had 108 suboptimal results and was excluded from solver timing comparisons. The best case for a short paper is the [boundary projection and sharp window condition](benchmark/flood_theory.md). These extensions are exploratory.
 
 [Research index](../../README.md) · [Live queue](../../queue.csv) · [Research log](../../LOG.md)

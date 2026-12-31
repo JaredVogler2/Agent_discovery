@@ -1,0 +1,153 @@
+{
+  "cases": {
+    "field-USM00072357-2026-01-01": {
+      "audited_feasible_cost": 24,
+      "columns": 700,
+      "rows": 895,
+      "runs": [
+        {
+          "continuous_temperatures": false,
+          "dual": 24.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 24.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": false,
+          "dual": 28.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 28.0,
+          "presolve": true,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 24.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 24.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 24.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 24.0,
+          "presolve": true,
+          "status": "kOptimal"
+        }
+      ]
+    },
+    "full-n32-w4-k3": {
+      "audited_feasible_cost": 34,
+      "columns": 290,
+      "rows": 386,
+      "runs": [
+        {
+          "continuous_temperatures": false,
+          "dual": 37.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 37.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": false,
+          "dual": 34.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 34.0,
+          "presolve": true,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 34.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 34.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 34.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 34.0,
+          "presolve": true,
+          "status": "kOptimal"
+        }
+      ]
+    },
+    "supplementary-six": {
+      "assignment": [
+        35,
+        0,
+        -21,
+        -15,
+        -23,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "audited_feasible_cost": 1,
+      "columns": 16,
+      "rows": 19,
+      "runs": [
+        {
+          "continuous_temperatures": false,
+          "dual": 3.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 3.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": false,
+          "dual": 1.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 1.0,
+          "presolve": true,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 1.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 1.0,
+          "presolve": false,
+          "status": "kOptimal"
+        },
+        {
+          "continuous_temperatures": true,
+          "dual": 1.0,
+          "gap": 0.0,
+          "nodes": 1,
+          "objective": 1.0,
+          "presolve": true,
+          "status": "kOptimal"
+        }
+      ]
+    }
+  },
+  "highs": "1.8.0",
+  "scipy": "1.17.0"
+}
